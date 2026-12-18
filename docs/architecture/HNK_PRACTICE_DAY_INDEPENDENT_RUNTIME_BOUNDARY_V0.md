@@ -9,7 +9,7 @@
 
 Define the smallest safe boundary that lets HNK Practice execute a versioned, non-Day practice through the existing `QuestRuntime`, `ExperienceDirector`, and `QuestRendererRegistry`, without fabricating a CODEX Day, weakening Day contracts, or creating a second state machine.
 
-This document records the approved design. PR #8 now implements the minimum runtime boundary and focused tests; release readiness remains unproven until the repository commands and QA gates are executed.
+This document records the approved design. PR #9 implements the minimum runtime boundary and focused tests; release readiness remains unproven until the repository commands and QA gates are executed.
 
 ## 2. Re-inspected source facts
 
@@ -153,4 +153,4 @@ This runtime design adds no persistence, private reflection, telemetry, analytic
 
 ## 10. Approval and implementation boundary
 
-The user approved this design on 2026-12-18. PR #8 implements the runtime input contract, local completion boundary, definition validation, required renderer coverage, and focused regression tests. Portal catalog, first content package, IndexedDB progress, private reflection, synchronization, agents, XP, and Day progression remain separate gated work.
+The user approved this design on 2026-12-18. PR #9 implements the runtime input contract, local completion boundary, definition validation, required renderer coverage, and focused regression tests. Portal catalog, first content package, IndexedDB progress, private reflection, synchronization, agents, XP, and Day progression remain separate gated work.
