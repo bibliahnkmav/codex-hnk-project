@@ -5,34 +5,99 @@
   "algorithm": "git_blob_sha1",
   "scope": "authored Quest Pack source artifacts; runtime pack builder emits SHA-256 over payload bytes",
   "entries": [
-    {"path":"day-001.quest.json","sha":"09a7aa7b9ba57e16e3a5d275f1a6719e6fc465ab"},
-    {"path":"day-001.canon-blocks.json","sha":"7a4d10da081a04b3c94b6e8fad98b9f3766ad73e"},
-    {"path":"day-001.renderer-profile.json","sha":"2360cdb2eb102bc8601eb8f77f8febf0d294f485"},
-    {"path":"day-001.visual.manifest.json","sha":"2666c5fd79c5394ccc8a7a171ac61cacc3227ff5"},
-    {"path":"day-001.art-direction.json","sha":"17d1fcde0503d8a913c8f43ca2bcd5c90028aee1"},
-    {"path":"day-001.editorial-reconciliation.json","sha":"a6ce7c6652669fa01af02c0a494902e38d4039c0"},
-    {"path":"day-001.evidence.schema.json","sha":"56d2df21e0985f0246624899ff42a2e89b7beff5"},
-    {"path":"day-001.completion.schema.json","sha":"5edd2567afd3c798605c5d2cc2227dac36175cde"},
-    {"path":"day-001.completion.service.json","sha":"077abd3ddd915a0d91b7eaa8d22998d682c2490c"},
-    {"path":"day-001.completion.rpc.request.schema.json","sha":"5ca1041e74a5db35d0c36e5a0cef28b19c42ab35"},
-    {"path":"day-001.completion.rpc.response.schema.json","sha":"a290cb74bd84f4fe8f52c2dc44708dbd2b250a3b"},
-    {"path":"day-001.assets.manifest.json","sha":"18d933bfe3175b55bae1408230d8f96195c5900e"},
-    {"path":"day-001.audio.manifest.json","sha":"8f0811e7e25affd352842170c29bf5f10fef9ac9"},
-    {"path":"day-001.safety.policy.json","sha":"ac300fea10135a8a772d7ed0efdab6a5f78078d3"},
-    {"path":"day-001.episteme.manifest.json","sha":"d843dd92d425287d08700e0073fac29caa4fab8d"}
+    {
+      "path": "day-001.quest.json",
+      "sha": "7d8518ca8de761edf30f895d07ec9a74e942efd1"
+    },
+    {
+      "path": "day-001.canon-blocks.json",
+      "sha": "7727f538eec110adca29b3c9f1562dec81acd9c2"
+    },
+    {
+      "path": "day-001.renderer-profile.json",
+      "sha": "2360cdb2eb102bc8601eb8f77f8febf0d294f485"
+    },
+    {
+      "path": "day-001.visual.manifest.json",
+      "sha": "2666c5fd79c5394ccc8a7a171ac61cacc3227ff5"
+    },
+    {
+      "path": "day-001.art-direction.json",
+      "sha": "17d1fcde0503d8a913c8f43ca2bcd5c90028aee1"
+    },
+    {
+      "path": "day-001.editorial-reconciliation.json",
+      "sha": "41b77586a681c5c54eac0c75288ab7d04f0bd7f1"
+    },
+    {
+      "path": "day-001.evidence.schema.json",
+      "sha": "56d2df21e0985f0246624899ff42a2e89b7beff5"
+    },
+    {
+      "path": "day-001.completion.schema.json",
+      "sha": "5edd2567afd3c798605c5d2cc2227dac36175cde"
+    },
+    {
+      "path": "day-001.completion.service.json",
+      "sha": "077abd3ddd915a0d91b7eaa8d22998d682c2490c"
+    },
+    {
+      "path": "day-001.completion.rpc.request.schema.json",
+      "sha": "5ca1041e74a5db35d0c36e5a0cef28b19c42ab35"
+    },
+    {
+      "path": "day-001.completion.rpc.response.schema.json",
+      "sha": "a290cb74bd84f4fe8f52c2dc44708dbd2b250a3b"
+    },
+    {
+      "path": "day-001.assets.manifest.json",
+      "sha": "18d933bfe3175b55bae1408230d8f96195c5900e"
+    },
+    {
+      "path": "day-001.audio.manifest.json",
+      "sha": "8f0811e7e25affd352842170c29bf5f10fef9ac9"
+    },
+    {
+      "path": "day-001.safety.policy.json",
+      "sha": "ac300fea10135a8a772d7ed0efdab6a5f78078d3"
+    },
+    {
+      "path": "day-001.episteme.manifest.json",
+      "sha": "d843dd92d425287d08700e0073fac29caa4fab8d"
+    }
   ],
   "canonical_source": {
-    "repository": "Tehkne-Solutions/hnk-codex-365",
+    "repository": "bibliahnkmav/codex-hnk-project",
     "path": "canon/capitulo-01-kether/dia-001.md",
-    "git_blob_sha1": "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29"
+    "git_blob_sha1": "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366"
   },
   "canonical_assets": [
-    {"path":"assets/canonical/kether/dai-koo-myo-usui-hnk-master-v1.svg","git_blob_sha1":"973ed0e6da0bc1d48990970a9e10d7e811dc785c","sha256":"25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0"},
-    {"path":"assets/canonical/kether/kether-sigil-v1.svg","git_blob_sha1":"303af75e50ccf5dfd0f4be606143ae06739da4eb","sha256":"7792ad999497f502d29c4377d3497c02241421701e5762ed247c5351fb24320a"}
+    {
+      "path": "assets/canonical/kether/dai-koo-myo-usui-hnk-master-v1.svg",
+      "git_blob_sha1": "973ed0e6da0bc1d48990970a9e10d7e811dc785c",
+      "sha256": "25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0"
+    },
+    {
+      "path": "assets/canonical/kether/kether-sigil-v1.svg",
+      "git_blob_sha1": "303af75e50ccf5dfd0f4be606143ae06739da4eb",
+      "sha256": "7792ad999497f502d29c4377d3497c02241421701e5762ed247c5351fb24320a"
+    }
   ],
   "product_assets": [
-    {"path":"assets/derived/kether/day001-crown-mark-v1.svg","git_blob_sha1":"a238932ad8afb80e7135a41e1e5016240ecd8e63","sha256":"62643446db75e6f22c492a07bc7cb434c0aa365429417795fa414c29b9a08801"},
-    {"path":"assets/derived/kether/day001-key-art-v1.svg","git_blob_sha1":"8c79a2b60df22a1d457732a2f643dc912716391e","sha256":"e194a43156aaed6034eed144e83eb49651629c3aa1858f98503d957730662579"},
-    {"path":"assets/derived/kether/day001-soul-mirror-field-v1.svg","git_blob_sha1":"d9ad81483530436394fd334630df3ef70e4fe9eb","sha256":"c0370b159d4ce54b3a81ef2c15256667b27b5c9b9f6a6e4c559edeb023c985cc"}
+    {
+      "path": "assets/derived/kether/day001-crown-mark-v1.svg",
+      "git_blob_sha1": "a238932ad8afb80e7135a41e1e5016240ecd8e63",
+      "sha256": "62643446db75e6f22c492a07bc7cb434c0aa365429417795fa414c29b9a08801"
+    },
+    {
+      "path": "assets/derived/kether/day001-key-art-v1.svg",
+      "git_blob_sha1": "8c79a2b60df22a1d457732a2f643dc912716391e",
+      "sha256": "e194a43156aaed6034eed144e83eb49651629c3aa1858f98503d957730662579"
+    },
+    {
+      "path": "assets/derived/kether/day001-soul-mirror-field-v1.svg",
+      "git_blob_sha1": "d9ad81483530436394fd334630df3ef70e4fe9eb",
+      "sha256": "c0370b159d4ce54b3a81ef2c15256667b27b5c9b9f6a6e4c559edeb023c985cc"
+    }
   ]
 }
