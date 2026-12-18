@@ -29,7 +29,7 @@ These distinctions must be retained by CODEX. Do not infer approval from a file 
 Relevant source records:
 - `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/TEXTO_HNK_MAV_APROVADO_HISTORICO.md`
 - `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/NOTA_DE_STATUS_DA_CONSOLIDACAO.md`
-- `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/ESTUDO_BASE_HISTORICO_SALMO_23.md)
+- `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/ESTUDO_BASE_HISTORICO_SALMO_23.md`
 
 Findings:
 - A historical HNK-MAV text is explicitly labeled as editorially approved in the historical record.
