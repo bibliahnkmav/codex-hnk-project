@@ -2,7 +2,7 @@ import type { QuestRuntimeDefinition, QuestRunState, SessionSnapshot } from "./t
 import { ExperienceDirector } from "./experience-director.js";
 
 function isCheckpoint(definition: QuestRuntimeDefinition, phaseId: string): boolean {
-  return Boolean(definition.runtime.checkpoint_states?.some((checkpointId) => checkpointId.toLowerCase() === phaseId.toLowerCase()));
+  return Boolean(definition.runtime?.checkpoint_states?.some((checkpointId) => checkpointId.toLowerCase() === phaseId.toLowerCase()));
 }
 
 export class QuestRuntime {
