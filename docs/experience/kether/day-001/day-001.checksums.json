@@ -1,13 +1,13 @@
 {
   "id": "HNK-KETHER-D001-CHECKSUMS-V1",
   "kind": "hnk.repository_integrity_index",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "algorithm": "git_blob_sha1",
   "scope": "authored Quest Pack source artifacts; runtime pack builder emits SHA-256 over payload bytes",
   "entries": [
     {
       "path": "day-001.quest.json",
-      "sha": "7d8518ca8de761edf30f895d07ec9a74e942efd1"
+      "sha": "78e4205a7b4f9866c34429e46a40fe5d34d25316"
     },
     {
       "path": "day-001.canon-blocks.json",
@@ -55,7 +55,7 @@
     },
     {
       "path": "day-001.audio.manifest.json",
-      "sha": "8f0811e7e25affd352842170c29bf5f10fef9ac9"
+      "sha": "fadad47652015c7305754c87feb1959a716f96e9"
     },
     {
       "path": "day-001.safety.policy.json",
