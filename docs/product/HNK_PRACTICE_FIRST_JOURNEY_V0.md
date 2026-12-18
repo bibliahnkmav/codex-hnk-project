@@ -8,7 +8,7 @@
 
 ## 1. Journey outcome
 
-A person arrives at the Portal HNK, understands that there is no required pace, chooses one area that matters now, performs one small meaningful practice, and can close or pause without pressure. The user returns to the portal with essential progress preserved locally, if they chose to save it.
+A person arrives at the Portal HNK, understands that there is no required pace, chooses one area that matters now, performs one small meaningful practice, and can close or pause without pressure. The user returns to the portal with eligible, non-sensitive progress preserved locally, if they chose to save it. Private reflection is not persisted in the first implementation slice; see ADR-002.
 
 The first journey validates orientation, choice, practice flow, user control, and local continuity. It does not attempt to validate spiritual maturity, guarantee personal outcomes, or prove every HNK domain is already implemented.
 
@@ -94,7 +94,7 @@ A practice card/detail view contains:
 - optional materials;
 - optional short path and deeper path, if both are editorially approved;
 - pause/close guidance;
-- optional reflection prompt.
+- optional reflection prompt, only if the implementation can clearly present it as ephemeral until ADR-002 security gates pass; otherwise omit it from the first slice.
 
 For a biblical practice, the content architecture must preserve the HNK-MAV study sequence:
 1. **Teológico-Espiritual:** foundational analysis, including textual, linguistic, historical, and theological grounding as applicable.
@@ -128,12 +128,12 @@ No action is scored as proof of spiritual advancement. No practice is failed bec
 **Prompt:** “Deseja registrar algo sobre esta prática?”
 
 Choices:
-- Registrar uma nota privada.
+- Escrever uma nota temporária nesta sessão, se o recurso estiver explicitamente identificado como **não salvo**.
 - Apenas concluir, sem escrever.
 - Voltar à prática.
 - Encerrar agora.
 
-If the user writes a note, it is stored locally by default. The UI must clearly state where the note is stored and that it is not published to GitHub. No reflection text is sent to telemetry, analytics, agent context, or remote storage in MVP.
+Until the identity, encryption, and recovery gates in ADR-002 are implemented and tested, do not persist private reflection. If an ephemeral field is offered, warn clearly before entry that its contents will be lost when the session ends or the page is closed. Prefer omitting the field from the first technical slice. No reflection text is sent to telemetry, analytics, agent context, or remote storage in MVP.
 
 Do not ask the user to disclose clinical details or sensitive personal history.
 
@@ -181,7 +181,7 @@ This is a product-level proposal, not a confirmed schema or implementation.
 - `status`: `not_started | in_progress | paused | completed`.
 - `currentStepId`: current step, if applicable.
 - `startedAt` / `updatedAt`: local timestamps.
-- `reflectionText`: optional private text, local-only in MVP.
+- No `reflectionText` field in the generic progress record. Private reflection persistence is blocked until ADR-002 gates pass.
 - `sourceRefs`: canonical or bibliographic references.
 - `userPreferences`: minimal local preferences only.
 
@@ -190,10 +190,10 @@ No health profile, diagnosis, medication list, clinical notes, credentials, or s
 ## 6. Privacy and security requirements
 
 - Local-first; no account or remote sync required.
-- Reflection text stays in local browser storage in MVP.
+- Private reflection is not persisted in the first implementation slice. Any temporary input must be explicitly ephemeral and must not be written to browser storage, progress records, telemetry, analytics, agent context, or remote services.
 - Do not include personal notes in Git commits, GitHub issues, bug reports, or telemetry.
 - Do not send reflection text to an AI agent or external service in MVP.
-- Provide clear export/import controls and explain that exported backups may contain private content.
+- Export/import in the first slice covers only the non-intimate progress dataset. Do not include private reflection.
 - Provide a clear local-data deletion control with confirmation.
 - If multi-device sync is added later, require a separate security design, explicit opt-in, and client-side encryption for intimate data before remote transmission.
 - Do not claim that local browser storage is equivalent to encrypted vault storage; document its actual protection limits.
@@ -218,7 +218,7 @@ The first journey is accepted when:
 5. Practice content exposes purpose, source, and clear instructions.
 6. Christian and Kardecist study paths remain distinct and explicitly sourced.
 7. A user can pause, shorten, skip optional reflection, or end without penalty.
-8. A user-entered reflection is local-only in MVP and excluded from telemetry.
+8. Private reflection is not persisted in the first slice; any temporary field is clearly marked ephemeral and excluded from all storage and telemetry.
 9. A resumable session survives a browser reload on the same device, subject to storage availability.
 10. The user can return to the Portal HNK at the end.
 11. No unsupported agent/runtime capability is presented as implemented.
