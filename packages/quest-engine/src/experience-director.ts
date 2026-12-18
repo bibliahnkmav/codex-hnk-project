@@ -3,6 +3,8 @@ import type {
   PlayerContext,
   QuestRuntimeDefinition,
   QuestPhase,
+  QuestPhaseType,
+  QuestSourceKind,
   SessionSnapshot,
 } from "./types.js";
 
@@ -145,9 +147,28 @@ export class ExperienceDirector<TDefinition extends QuestRuntimeDefinition = Que
       throw new Error("Quest must contain at least one phase");
     }
 
+    const phaseTypes = new Set<QuestPhaseType>([
+      "NARRATIVE", "INSTRUCTION", "TERM_REVEAL", "READ", "FOCUS", "AUDIO",
+      "RETURN", "RELAXATION", "JOURNAL", "VOICE", "PHENOMENOLOGY_CAPTURE",
+      "STRUCTURED_JOURNAL", "EXPERIMENT", "REAL_WORLD_ACTION",
+      "CORRESPONDENCE_REVEAL", "COMPLETION", "UNLOCK",
+    ]);
+    const sourceKinds = new Set<QuestSourceKind>([
+      "CANON", "PLATFORM_MICROCOPY", "PLATFORM_EXPERIENCE", "GUIDE_SAFETY", "SYSTEM", "USER",
+    ]);
     const ids = new Set<string>();
     for (const phase of this.quest.phases) {
-      if (!phase.id.trim()) throw new Error("Quest phase id is required");
+      if (!phase || typeof phase !== "object") throw new Error("Quest phase must be an object");
+      if (typeof phase.id !== "string" || !phase.id.trim()) {
+        throw new Error("Quest phase id is required");
+      }
+      if (!phaseTypes.has(phase.type)) throw new Error(`Unsupported quest phase type: ${phase.type}`);
+      if (!phase.source || !sourceKinds.has(phase.source.kind)) {
+        throw new Error(`Unsupported quest phase source kind: ${phase.id}`);
+      }
+      if (typeof phase.required_for_completion !== "boolean") {
+        throw new Error(`Quest phase completion requirement is invalid: ${phase.id}`);
+      }
       if (ids.has(phase.id)) throw new Error(`Duplicate phase id: ${phase.id}`);
       ids.add(phase.id);
     }
