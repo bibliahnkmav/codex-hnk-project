@@ -24,12 +24,12 @@ function resolveFallback(phase: QuestPhase, context: PlayerContext): ExperienceD
   return undefined;
 }
 
-export class ExperienceDirector {
-  constructor(private readonly quest: QuestRuntimeDefinition) {
+export class ExperienceDirector<TDefinition extends QuestRuntimeDefinition = QuestRuntimeDefinition> {
+  constructor(private readonly quest: TDefinition) {
     this.assertDefinition();
   }
 
-  getDefinition(): QuestRuntimeDefinition {
+  getDefinition(): TDefinition {
     return this.quest;
   }
 
