@@ -1,4 +1,4 @@
-import type { ExperienceDirective, QuestPhaseType } from "./types.js";
+import type { ExperienceDirective, QuestPhaseType, QuestRuntimeDefinition } from "./types.js";
 
 export interface QuestRenderContext<TEnvironment = unknown> {
   environment: TEnvironment;
@@ -20,6 +20,22 @@ export class MissingQuestRendererError extends Error {
   constructor(type: QuestPhaseType) {
     super(`No QuestRenderer registered for phase type ${type}`);
     this.name = "MissingQuestRendererError";
+  }
+}
+
+
+/**
+ * Ensures a definition cannot be exposed as executable when a required phase
+ * has no renderer. Optional phases may be absent and remain skippable.
+ */
+export function assertQuestRendererCoverage(
+  definition: QuestRuntimeDefinition,
+  registry: QuestRendererRegistry,
+): void {
+  for (const phase of definition.phases) {
+    if (phase.required_for_completion && !registry[phase.type]) {
+      throw new MissingQuestRendererError(phase.type);
+    }
   }
 }
 

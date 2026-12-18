@@ -9,7 +9,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit",
-    "test": "node -e \"console.log('quest-engine: contract/runtime core; integration tests live at repo level')\""
+    "test": "pnpm exec tsc --target ES2022 --module ESNext --moduleResolution Bundler --strict --skipLibCheck --outDir .test-build src/types.ts src/experience-director.ts src/runtime.ts src/registry.ts src/renderer-registry.ts && node --test test/*.test.mjs"
   },
   "dependencies": {
     "@hnk/canon-contract": "workspace:*",
