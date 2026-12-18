@@ -1,10 +1,10 @@
 # HNK CODEX — DAY 001 QUEST DEFINITION V2
 
-**Status:** APPROVED PRODUCT DESIGN / EDITORIAL PATCHES REQUIRED BEFORE PRODUCTION  
+**Status:** APPROVED PRODUCT DESIGN / 528 Hz ACTIVE / THETA-432 EXPERIMENTAL AND DISABLED FOR DAY 001 PRODUCTION  
 **ID:** `HNK-KETHER-D001-V2`  
 **Completion Contract:** `HNK-KETHER-D001-COMP-V2`  
-**Canonical Source:** `Tehkne-Solutions/hnk-codex-365/canon/capitulo-01-kether/dia-001.md`  
-**Canonical Source SHA:** `a01d13b43cbddb92236fc1e3b6c2a7e140d87d29`  
+**Canonical Source:** `bibliahnkmav/codex-hnk-project/canon/capitulo-01-kether/dia-001.md`  
+**Canonical Source SHA:** `6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366`  
 **XP:** `+150`  
 **Sephirah:** Kether  
 **World:** Atziluth  
@@ -19,7 +19,7 @@ Esta versão incorpora as decisões aprovadas:
 2. **Meaning Anchor é contexto global de perfil**, não evidência do Day 001.
 3. **Prática vocal é obrigatória; gravação é opcional e privada.**
 4. **528 Hz é tratado como operador ritual independente** conforme a Ordália de Jachin.
-5. **432 Hz / Theta permanece `CANONICAL_MAPPING_PENDING`**, sem diferença binaural inventada.
+5. **432/438 Hz / Theta permanece experimental no Day 001:** o mapeamento HNK de 6 Hz é preservado como decisão de produto, mas o playback está desabilitado para produção até validação técnica.
 6. **Completion Contract V2** exige execução dos três atos, retornos, Ordália de Boaz, Espelho e confirmação voluntária.
 7. **Safety Guidance acompanha o Canon** quando necessário, sem se passar por texto canônico.
 8. **HNK-EP-1.1 é visível na interface** através de anotações E1–E5 e `OPERATIONAL_HYPOTHESIS`.
@@ -130,13 +130,19 @@ Atualizar o enquadramento global/Capítulo 0 para compatibilizar Porta Universal
 ### `EDITORIAL-001-VOICE`
 Atualizar a Ordália do Caminho do Meio para tornar obrigatória a prática vocal, mas opcional o arquivo de áudio, mantendo a matriz editorial de 26 palavras.
 
-### `AUDIO-001-THETA-432`
-Definir o mapeamento técnico do perfil Theta/432 antes do playback de produção.
+### `AUDIO-001-THETA-432-VALIDATION`
+O mapeamento de produto está documentado (432 Hz à esquerda, 438 Hz à direita, diferença de 6 Hz), sem atribuí-lo ao Canon. O perfil permanece experimental e fora do payload de produção do Day 001. Antes de habilitar playback, validar hash/render, frequências reais por canal, fones, volume, pausa, parada imediata e compatibilidade navegador/dispositivo.
 
 ### `BACKEND-001-COMPLETION-V2`
 Fazer `complete_codex_day(...)` validar um `completion_contract_id` versionado.
 
-## 8. Regra de publicação
+## 8. Estado dos perfis de áudio
+
+- `RITUAL_TONE 528 Hz`: operador principal de Jachin, ativo no Day 001, início manual e volume sob controle do usuário.
+- `HNK-THETA432-BINAURAL-V1`: mapeamento técnico preservado para rastreabilidade; no Day 001 é experimental, não integra o payload de produção e não pode ser iniciado pelo usuário até a validação indicada no blocker `AUDIO-001-THETA-432-VALIDATION`.
+- O perfil compartilhado e seu runtime permanecem no repositório para usos governados separadamente; esta decisão não altera a composição de áudio de outros Days.
+
+## 9. Regra de publicação
 
 O Day 001 pode ser implementado e testado como Golden Day V2.
 

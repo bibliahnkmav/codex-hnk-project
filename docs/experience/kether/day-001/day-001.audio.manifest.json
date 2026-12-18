@@ -1,7 +1,7 @@
 {
   "id": "HNK-KETHER-D001-AUDIO-V1",
   "kind": "hnk.audio_manifest",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "quest_definition_id": "HNK-KETHER-D001-V2",
   "profiles": {
     "ritual_528": {
@@ -24,13 +24,15 @@
       "binaural_difference_hz": 6,
       "mapping_classification": "HNK_PRODUCT_DECISION_V1",
       "required_for_completion": false,
-      "included_in_release_payload": true,
-      "status": "PUBLISHED",
+      "included_in_release_payload": false,
+      "status": "EXPERIMENTAL",
       "render_sha256": "381e06f1ae0ef4a97c063635d8d80d387b4c009ff604b7b188ffcdabcc902785",
       "autoplay": false,
       "volume_user_controlled": true,
       "headphones_required_for_binaural_difference": true,
-      "neurological_state_claim": false
+      "neurological_state_claim": false,
+      "production_enabled": false,
+      "experimental_reason": "Day 001 production playback is disabled pending verification of render integrity, actual channel frequencies, headphone behavior, volume, pause, stop and browser/device compatibility."
     }
   },
   "rules": {
@@ -40,5 +42,7 @@
     "stop_on_significant_discomfort": true,
     "silence_fallback_allowed_for_optional_audio_only": true
   },
-  "release_blockers": []
+  "release_blockers": [
+    "AUDIO-001-THETA-432-VALIDATION"
+  ]
 }

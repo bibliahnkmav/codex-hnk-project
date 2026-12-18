@@ -30,15 +30,18 @@ The work should be sequenced: resolve release blockers and safety/content integr
 - UI, backend and documentation state the same rule.
 
 ### D1-P0-02 — Reconcile audio specification and status
-**Finding:** the quest definition narrative says Theta/432 is pending, while the quest JSON includes a published 432 Hz / 438 Hz binaural profile with production enabled. The current Day001GoldenV2 component shown in the audit implements the 528 Hz tone and does not visibly implement the Theta profile in the same flow.
+**Finding:** the Day 001 quest definition previously described Theta/432 as pending while its quest JSON and audio manifest marked a 432/438 Hz binaural profile as published and production-enabled. The Golden V2 Day 001 experience implements the separate 528 Hz ritual tone; it does not expose the Theta profile in that flow.
 
-**Improvement:** establish one authoritative audio decision record, verify asset/render hashes and actual runtime behavior, and align quest JSON, definition, UI, release blockers and user-facing copy. Do not infer brainwave entrainment from a profile label.
+**Owner decision and implementation:** the 432/438 Hz mapping is preserved as an HNK product decision (432 Hz left carrier, 438 Hz right carrier, 6 Hz difference), not attributed to the Canon. For Day 001, the profile is now classified as experimental, excluded from the release payload, and production-disabled. The 528 Hz Jachin operator remains the active audio practice. The shared runtime/profile remains available for separately governed Days; this Day 001 decision does not silently change those configurations.
+
+**Validation still required:** verify the rendered asset/hash, actual per-channel frequencies, stereo routing, headphone disclosure, bounded/user-controlled volume, pause, immediate stop, and browser/device compatibility. No neurological or therapeutic outcome is claimed.
 
 **Acceptance criteria:**
-- One approved state for Theta/432: enabled, disabled or explicitly experimental.
-- Actual implementation matches the approved profile.
-- Headphone, volume, pause and stop behavior are verified.
-- No neurological outcome claim is made without appropriate evidence.
+- Day 001 quest JSON, audio manifest, quest pack and editorial documentation agree that Theta/432 is experimental and disabled for production. (Source changes prepared; validation pending.)
+- The 528 Hz ritual operator remains independent and active.
+- The optional Theta phase cannot start through the generic Web/Expo phase renderer while marked unavailable.
+- The profile is not included in the Day 001 release payload.
+- Audio behavior is validated before any later enablement.
 
 ### D1-P0-03 — Remove unsafe or obsolete fallback canonical copy from active rendering paths
 **Finding:** `Day001ImmersiveExperience.tsx` contains a local FALLBACK with older instructions including forced eyelid fatigue/paralysis, deep trance, guaranteed dream recall, claims about disabling a brain hemisphere and recording requirements. The current safety policy contradicts these instructions. A fallback that can render without an explicit source/version validation can expose stale content.

@@ -57,6 +57,31 @@ export function QuestAudioPhase({ directive, onCompletePhase, onSafetyStop }: Qu
   const playing = snapshot.status === 'PLAYING';
   const paused = snapshot.status === 'PAUSED';
 
+  if (directive.status === 'OPTIONAL_UNAVAILABLE') {
+    return (
+      <section className={styles.panel}>
+        <header>
+          <span className={styles.eyebrow}>ÁUDIO EXPERIMENTAL · INDISPONÍVEL NESTE DAY</span>
+          <h3>Perfil Theta/432 não habilitado</h3>
+          <p>O mapeamento 432/438 Hz está preservado para avaliação, mas não está liberado para reprodução no Day 001. A prática principal de áudio deste Day continua sendo o operador ritual independente de 528 Hz.</p>
+        </header>
+        <button type="button" onClick={() => void onCompletePhase(directive.phase.id)}>CONTINUAR SEM ESTE ÁUDIO</button>
+      </section>
+    );
+  }
+
+  if (directive.status === 'BLOCKED') {
+    return (
+      <section className={styles.panel}>
+        <header>
+          <span className={styles.eyebrow}>ÁUDIO BLOQUEADO</span>
+          <h3>Esta fase não está disponível</h3>
+          <p>{directive.reason ?? 'O perfil de áudio não foi liberado para produção.'}</p>
+        </header>
+      </section>
+    );
+  }
+
   return (
     <section className={styles.panel} data-audio-profile={controller.profileId}>
       <header>
