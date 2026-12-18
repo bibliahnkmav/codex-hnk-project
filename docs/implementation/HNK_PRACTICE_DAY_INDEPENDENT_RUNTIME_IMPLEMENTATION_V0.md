@@ -45,7 +45,7 @@ In `packages/quest-engine/src/renderer-registry.ts`:
 
 ### Executable tests
 
-Added `packages/quest-engine/test/runtime.test.mjs` and changed the package test script to compile the package into an ignored temporary directory before running Node's test runner.
+Added `packages/quest-engine/test/runtime.test.mjs` and changed the package test script to compile the focused runtime modules into an ignored temporary directory before running Node's test runner. The separate package typecheck remains responsible for checking the complete package.
 
 Coverage includes:
 
