@@ -1,6 +1,6 @@
 # ADR-001 — Local-first Practice Progress and Session Persistence
 
-**Status:** PROPOSED — requires project-owner approval  
+**Status:** ACCEPTED — explicitly approved by the project owner on 2026-12-18  
 **Date:** 2026-12-18  
 **Scope:** HNK Practice progress, resumable sessions, and non-intimate local preferences
 

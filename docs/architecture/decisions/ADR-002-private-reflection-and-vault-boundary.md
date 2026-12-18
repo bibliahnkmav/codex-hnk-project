@@ -1,6 +1,6 @@
 # ADR-002 — Private Reflection, Local Identity, and Vault Boundary
 
-**Status:** PROPOSED — requires project-owner approval  
+**Status:** ACCEPTED — explicitly approved by the project owner on 2026-12-18  
 **Date:** 2026-12-18  
 **Scope:** Private notes/reflections, local identity, device binding, encryption, recovery, and future synchronization
 
