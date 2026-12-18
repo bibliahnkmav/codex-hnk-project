@@ -117,4 +117,4 @@ Quando `packages/supabase-client` chegar ao novo repo:
 
 ## Invariante
 
-> Evidência estruturada prova execução do protocolo; Vault preserva a experiência íntima; nenhum dos dois prova sucesso paranormal.
+> A evidência técnica registra os eventos, estados e artefatos que o software consegue observar e verificar. Seu escopo é limitado ao sistema instrumentado e não constitui julgamento completo da ontologia HNK.
