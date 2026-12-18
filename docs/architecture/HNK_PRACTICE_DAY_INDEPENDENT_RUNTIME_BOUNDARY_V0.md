@@ -1,6 +1,6 @@
 # HNK Practice — Day-Independent Quest Runtime Boundary V0
 
-**Status:** APPROVED DESIGN — implementation included in PR #8; not release authorization  
+**Status:** APPROVED DESIGN — implementation proposed in PR #9; not release authorization  
 **Date:** 2026-12-18  
 **Target:** `packages/quest-engine` consumed by `apps/web/app/practice`  
 **Baseline:** `main` at merge commit `9ffb1f751f290e39106b15bcaf67f68a637b85ea`
