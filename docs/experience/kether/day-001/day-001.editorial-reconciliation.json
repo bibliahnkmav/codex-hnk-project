@@ -24,8 +24,14 @@
   },
   "middle_voice_ordalia": {
     "blocker_id": "EDITORIAL-001-VOICE",
-    "state": "CANONICAL_AMENDMENT_PREPARED_SOURCE_WRITE_PENDING",
+    "state": "CANONICAL_AMENDMENT_APPROVED_SOURCE_WRITE_PENDING",
     "canonical_source_change_required": true,
+    "owner_approval": {
+      "status": "APPROVED",
+      "approved_at": "2026-12-18",
+      "source_write_status": "BLOCKED_BY_GITHUB_INTEGRATION_PERMISSION",
+      "source_write_error": "HTTP 403 Resource not accessible by integration"
+    },
     "target_block": "middle-ordalia",
     "target_words": 26,
     "current_problem": [
