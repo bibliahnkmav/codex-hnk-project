@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "quest_definition_id": "HNK-KETHER-D001-V2",
   "canonical_source": {
-    "repository": "Tehkne-Solutions/hnk-codex-365",
+    "repository": "bibliahnkmav/codex-hnk-project",
     "path": "canon/capitulo-01-kether/dia-001.md",
-    "git_blob_sha1": "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29",
+    "git_blob_sha1": "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366",
     "counted_core_words": 705
   },
   "universal_entry": {
@@ -24,13 +24,13 @@
   },
   "middle_voice_ordalia": {
     "blocker_id": "EDITORIAL-001-VOICE",
-    "state": "CANONICAL_AMENDMENT_APPROVED_SOURCE_WRITE_PENDING",
-    "canonical_source_change_required": true,
+    "state": "CANONICAL_AMENDMENT_APPLIED_IN_WORKING_SOURCE",
+    "canonical_source_change_required": false,
     "owner_approval": {
       "status": "APPROVED",
       "approved_at": "2026-12-18",
-      "source_write_status": "BLOCKED_BY_GITHUB_INTEGRATION_PERMISSION",
-      "source_write_error": "HTTP 403 Resource not accessible by integration"
+      "source_write_status": "APPLIED_IN_WORKING_REPOSITORY",
+      "source_write_error": "Earlier attempt to write the former external repository returned HTTP 403; this repository is now the sole operational source by project-owner decision."
     },
     "target_block": "middle-ordalia",
     "target_words": 26,
@@ -48,11 +48,23 @@
       "day001_first_completion_xp": 150,
       "extra_xp_for_recording": 0
     },
-    "patch_document": "../../../editorial-drafts/DAY001_CANONICAL_AMENDMENT_V1.md"
+    "patch_document": "../../../editorial-drafts/DAY001_CANONICAL_AMENDMENT_V1.md",
+    "applied_source": {
+      "repository": "bibliahnkmav/codex-hnk-project",
+      "path": "canon/capitulo-01-kether/dia-001.md",
+      "git_blob_sha1": "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366",
+      "editorial_version": "1.1"
+    }
   },
   "execution_boundary": {
     "canonical_text_may_not_be_silently_rewritten_by_renderer": true,
     "system_safety_copy_may_constrain_unsafe_execution": true,
     "canonical_amendment_must_update_source_sha_before_release": true
+  },
+  "previous_source_reference": {
+    "repository": "Tehkne-Solutions/hnk-codex-365",
+    "path": "canon/capitulo-01-kether/dia-001.md",
+    "git_blob_sha1": "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29",
+    "relationship": "read-only provenance reference; no longer the operational source"
   }
 }
