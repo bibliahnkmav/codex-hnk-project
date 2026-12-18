@@ -1,0 +1,81 @@
+# HNK Practice — Implementation Preflight and Portal Shell V0
+
+**Status:** IMPLEMENTATION IN PROGRESS — Portal shell only; not a complete practice journey  
+**Date:** 2026-12-18  
+**Route:** `/practice`  
+**Branch:** `implementation/hnk-practice-portal-shell-v0`
+
+## 1. Verified repository state
+
+This implementation branch was created from the current `main` after PR #6 was merged. The following source paths were re-inspected before implementation:
+
+- `apps/web/app/layout.tsx` — shared Next.js root layout, hydration gate, HNK runtime provider, and `CodexShell`.
+- `apps/web/app/_components/CodexShell.tsx` — shared navigation and viewport shell.
+- `apps/web/app/page.tsx` — existing CODEX 365 editorial home; left unchanged.
+- `apps/web/app/_components/PortalHome.tsx` and `portal-home.css` — existing Kether/Chokhmah/Binah tree, not the HNK Practice product portal.
+- `packages/quest-engine/src/types.ts`, `runtime.ts`, `experience-director.ts`, `renderer-registry.ts`, `registry.ts`, and `persistence.ts`.
+- `packages/practice-contract/src/types.ts` — existing Day-bound session identity and evidence contract.
+- `packages/quest-library/src/library.ts`, `portal-library.ts`, and `types.ts` — current bundled Quest library and loader contracts.
+
+The repository remains a Next.js 16 / React 19 app in the pnpm workspace. The web package declares `build`, `typecheck`, and `test` scripts.
+
+## 2. First implementation increment
+
+This branch adds:
+
+- A dedicated App Router page at `apps/web/app/practice/page.tsx`.
+- A scoped responsive stylesheet at `apps/web/app/practice/page.module.css`.
+- Portuguese product copy reflecting flexible duration, user-controlled pauses, and no penalty for stopping.
+- Three planned domain areas: Christian/Biblical spirituality, study/development, and HNK creation.
+- An explicit empty/preparation state: no practice is advertised as executable until its content, sources, permissions, and runtime mapping are validated.
+- A direct return link to the existing CODEX home and a link to Day 001 for the existing numbered journey.
+
+The root home, numbered Day routes, Day-specific contracts, and global navigation were not changed. The route uses the existing root layout and CodexShell automatically.
+
+## 3. Runtime integration finding — generic practice boundary
+
+The current runtime is reusable, but the existing Quest Definition and registry have a Day-oriented boundary:
+
+- `QuestDefinition` currently requires `day`, `canonical`, and the Day-oriented runtime metadata shape.
+- `QuestRegistry.register()` indexes definitions by Day and rejects values outside 1–365.
+- `@hnk/quest-library` currently bundles and loads Day-based quest/canon/pack triples.
+- `@hnk/practice-contract` uses `PracticeSessionIdentity.day` and Day-specific evidence semantics.
+- `QuestRuntime` and `ExperienceDirector` operate on the phase lifecycle and do not themselves need a fabricated Day identity for the transitions.
+
+Therefore, the generic Portal catalog must not invent a Day number or reuse Day-specific evidence contracts as a shortcut. The next runtime work should introduce a clearly scoped, Day-independent runtime definition/adapter that is structurally compatible with the existing phase lifecycle while leaving Day registry and canonical progression semantics intact. This design must be tested against existing Day flows before it is used by Portal practices.
+
+## 4. Content gate
+
+No initial Bible passage, translation, theological study, or other spiritual content is selected by this shell. The first biblical practice remains gated on locating a content package already approved by HNK-MAV editorial authority and confirming its provenance and the three required study models:
+
+1. Teológico-Espiritual — foundational study.
+2. Terapêutico-Devocional — distinct derived material.
+3. Focado para Espiritualidade — concise preacher support material.
+
+If no approved package is available, engineering fixtures must remain neutral and must not be presented as biblical content.
+
+Kardecist materials, when later introduced, must retain their own source and domain labels and must not be merged silently into Christian/Biblical canon.
+
+## 5. Persistence and privacy gates
+
+- This shell stores no user data and has no journal/reflection field.
+- No telemetry, analytics, remote sync, or agent processing is introduced.
+- Generic non-intimate progress persistence remains governed by accepted ADR-001 and requires an IndexedDB schema/adapter plus migration, corruption, quota, deletion, export/import, and resume tests before it is claimed.
+- Private reflection remains excluded from this increment. ADR-002's identity, key lifecycle, encryption, recovery, deletion, and security gates must pass before any persisted private content is enabled.
+- No offline guarantee is made by this route; route/content caching must be tested separately before an offline claim.
+
+## 6. Validation status
+
+This increment was authored through GitHub source operations. No local checkout, dependency installation, Next.js build, TypeScript check, automated test, browser walkthrough, accessibility audit, or production deployment was executed in this environment.
+
+Accordingly, this document does not claim that the route has passed build, typecheck, automated, accessibility, browser, security, or release validation. Those checks remain required before merge/release acceptance.
+
+## 7. Next implementation sequence
+
+1. Validate this route shell through repository CI and a browser walkthrough.
+2. Define and test a Day-independent runtime definition boundary without changing Day progression.
+3. Inventory approved content and identify the smallest first practice with complete renderer coverage.
+4. Add a versioned, source-linked Portal catalog and a loader that does not pretend to be the Day library.
+5. Implement one approved practice through the existing `QuestRuntime`, with start/pause/resume/early exit and renderer coverage tests.
+6. Implement the ADR-001 IndexedDB snapshot adapter and non-sensitive progress schema only after its failure and privacy tests are present.
+7. Keep private reflection persistence out of scope until ADR-002 security gates pass.
