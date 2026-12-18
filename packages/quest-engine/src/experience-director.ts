@@ -1,7 +1,7 @@
 import type {
   ExperienceDirective,
   PlayerContext,
-  QuestDefinition,
+  QuestRuntimeDefinition,
   QuestPhase,
   SessionSnapshot,
 } from "./types.js";
@@ -25,11 +25,11 @@ function resolveFallback(phase: QuestPhase, context: PlayerContext): ExperienceD
 }
 
 export class ExperienceDirector {
-  constructor(private readonly quest: QuestDefinition) {
+  constructor(private readonly quest: QuestRuntimeDefinition) {
     this.assertDefinition();
   }
 
-  getDefinition(): QuestDefinition {
+  getDefinition(): QuestRuntimeDefinition {
     return this.quest;
   }
 
@@ -137,13 +137,17 @@ export class ExperienceDirector {
   }
 
   private assertDefinition(): void {
-    if (this.quest.kind !== "hnk.quest_definition") {
-      throw new Error("Invalid quest kind");
+    if (this.quest.kind !== "hnk.quest_definition" && this.quest.kind !== "hnk.practice_definition") {
+      throw new Error("Invalid quest runtime kind");
     }
-    if (!this.quest.phases.length) throw new Error("Quest must contain at least one phase");
+    if (!this.quest.id.trim()) throw new Error("Quest runtime id is required");
+    if (!Array.isArray(this.quest.phases) || this.quest.phases.length === 0) {
+      throw new Error("Quest must contain at least one phase");
+    }
 
     const ids = new Set<string>();
     for (const phase of this.quest.phases) {
+      if (!phase.id.trim()) throw new Error("Quest phase id is required");
       if (ids.has(phase.id)) throw new Error(`Duplicate phase id: ${phase.id}`);
       ids.add(phase.id);
     }
