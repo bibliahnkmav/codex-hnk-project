@@ -1,0 +1,94 @@
+# ADR-003 — Portal HNK and Existing Quest Runtime Integration
+
+**Status:** PROPOSED — requires project-owner approval  
+**Date:** 2026-12-18  
+**Scope:** Portal route, practice catalog, quest execution, CODEX Day boundaries, and domain provenance
+
+## Context
+
+The approved product direction establishes Portal HNK as the primary entry and flexible duration as the initial model. The current CODEX web root is an existing CODEX 365/editorial experience, while the current PortalHome is a Kether/Chokhmah/Binah tree. Neither is the HNK Practice portal described in the Product Brief.
+
+The source audit found a reusable quest engine:
+
+- `QuestRuntime` supports active, paused, interrupted, safety-stop, evidence-pending, and complete states, with snapshot/restore and checkpoints.
+- `ExperienceDirector` resolves phases, optional/required availability, and resume behavior.
+- `QuestRendererRegistry` provides the renderer adapter boundary.
+- `@hnk/quest-library` currently loads Day-oriented definitions and packs; it is not yet a general cross-domain Portal catalog.
+- `@hnk/practice-contract` and `@hnk/journey-contract` have Day-specific responsibilities and should retain them.
+- Generic practices are not automatically authorized to grant CODEX XP, canonical progression, or completion seals.
+
+## Decision proposed
+
+1. Add HNK Practice as a distinct web experience at **`/practice`** in `apps/web`.
+2. Do not replace the existing root home or the current numbered Day experience in the first implementation. Integrate the new route into navigation after its first journey is validated.
+3. Build a thin, versioned, source-linked practice catalog. Each entry references approved content and, where applicable, an existing `QuestDefinition`; the catalog is not a second execution engine.
+4. For phase-based practices that fit the existing model, adapt the approved practice definition to `QuestRuntime`, `ExperienceDirector`, and `QuestRendererRegistry`. Reuse the existing lifecycle and snapshot semantics.
+5. Verify renderer coverage for every required phase type used by the first practice. Missing required renderers must fail visibly; they must not silently complete or skip a phase.
+6. Preserve the existing Day contracts:
+   - `@hnk/practice-contract` remains responsible for its current Day-oriented session/evidence semantics.
+   - `@hnk/journey-contract` remains responsible for numbered Day navigation/progression.
+   - Existing canonical completion and server-authoritative seals remain on their governed path.
+7. Do not create a second practice/quest state machine and do not model cross-domain personal practices as fake numbered CODEX Days.
+8. Do not award XP, rank, canonical completion, or spiritual status for generic personal practices unless a separately approved existing governance contract explicitly authorizes that outcome.
+9. Preserve domain and source provenance in the catalog:
+   - Christian spiritual and biblical practices identify their Christian/Biblical sources.
+   - Kardecist study identifies its own sources and framework and remains distinct from Christian biblical canon.
+   - Comparative study, if introduced, must be explicit and critically framed rather than silently syncretic.
+   - HNK ontology is preserved as the project's declared domain foundation; software capability/implementation status is described separately and accurately.
+10. Keep agent participation out of the first execution slice unless a specific agent capability is already implemented, tested, and explicitly authorized for that flow. Do not present conceptual HNK Agent capabilities as available runtime behavior.
+
+## Consequences
+
+**Positive**
+- Adds a dedicated Portal without destabilizing the existing CODEX home or Day journey.
+- Reuses the established quest lifecycle and renderer boundaries.
+- Keeps generic practice separate from canonical progression.
+- Preserves source provenance and distinctions among study traditions.
+
+**Costs and risks**
+- A catalog/loader integration gap remains and needs an explicit implementation design.
+- The first practice must be chosen to fit currently supported phase/renderers.
+- Navigation and visual integration require product review.
+- Some practice types may need renderer work, but not a new engine.
+
+## Required implementation gates
+
+- Confirm route and layout integration with the existing Next.js app shell.
+- Define the catalog schema, validation, versioning, source references, and loader behavior.
+- Map the first practice to existing QuestDefinition/phase types.
+- Verify all required renderers and accessible controls.
+- Verify pause/resume, snapshot/restore, early exit, and same-device persistence.
+- Verify that no generic practice invokes Day completion, XP, rank, or canonical seals.
+- Verify Christian and Kardecist content labels/source references remain distinct.
+- Verify that no unsupported HNK Agent capability is presented as implemented.
+- Complete responsive and accessibility checks.
+
+## Acceptance criteria
+
+- `/practice` opens without replacing the existing root CODEX home.
+- A user can discover and begin an approved practice without a mandatory duration.
+- A supported practice runs through the existing Quest Runtime.
+- Pause, resume, and early exit work without penalty.
+- Required phase renderers are present and tested.
+- Generic practices do not alter CODEX Day progression or award unauthorized XP/seals.
+- Content provenance and domain distinctions are visible.
+- No duplicate practice engine is introduced.
+
+## Rejected alternatives
+
+- **Replace the root CODEX home immediately:** rejected for the first slice because it risks destabilizing the existing product surface before the Portal journey is validated.
+- **Build a new HNK Practice engine:** rejected because `@hnk/quest-engine` already owns the relevant runtime lifecycle.
+- **Force all practices into numbered Days:** rejected because the Portal is flexible and cross-domain, while the existing journey contract is intentionally Day-oriented.
+- **Grant XP for every personal practice:** rejected because no such generic progression authorization was established by the audit.
+
+## Open questions
+
+- Should the thin catalog live in `@hnk/quest-library` as a governed extension or in a dedicated product package?
+- Which first practice has complete renderer coverage and the smallest privacy risk?
+- Which existing navigation component should expose `/practice` after validation?
+
+## References
+
+- `docs/product/HNK_PRACTICE_PRODUCT_BRIEF_V0.md`
+- `docs/product/HNK_PRACTICE_FIRST_JOURNEY_V0.md`
+- Technical feasibility audit from branch `product/hnk-practice-brief-v0` (source inspection only).
