@@ -1,6 +1,6 @@
 # HNK Practice — Day-Independent Quest Runtime Boundary V0
 
-**Status:** PROPOSED TECHNICAL DESIGN — not implementation or release authorization  
+**Status:** APPROVED DESIGN — implementation included in PR #8; not release authorization  
 **Date:** 2026-12-18  
 **Target:** `packages/quest-engine` consumed by `apps/web/app/practice`  
 **Baseline:** `main` at merge commit `9ffb1f751f290e39106b15bcaf67f68a637b85ea`
@@ -9,7 +9,7 @@
 
 Define the smallest safe boundary that lets HNK Practice execute a versioned, non-Day practice through the existing `QuestRuntime`, `ExperienceDirector`, and `QuestRendererRegistry`, without fabricating a CODEX Day, weakening Day contracts, or creating a second state machine.
 
-This document is a design proposal. No runtime source code or Day behavior is changed by this PR.
+This document records the approved design. PR #8 now implements the minimum runtime boundary and focused tests; release readiness remains unproven until the repository commands and QA gates are executed.
 
 ## 2. Re-inspected source facts
 
@@ -151,6 +151,6 @@ This runtime design adds no persistence, private reflection, telemetry, analytic
 - No private prayer, journal, dreams, voice transcripts, health information, or intimate content belongs in GitHub, generic progress snapshots, logs, telemetry, or unencrypted remote storage.
 - HNK ontology remains an accepted domain foundation. Technical verification statements describe only what the instrumented software observes; they do not adjudicate or reduce the HNK ontology.
 
-## 10. Decision requested
+## 10. Approval and implementation boundary
 
-Review this proposed boundary before implementation. The implementation PR should be limited to the runtime input contract, local completion boundary, validation, renderer coverage, and regression tests. Portal catalog, first content package, IndexedDB progress, private reflection, synchronization, agents, XP, and Day progression remain separate gated work.
+The user approved this design on 2026-12-18. PR #8 implements the runtime input contract, local completion boundary, definition validation, required renderer coverage, and focused regression tests. Portal catalog, first content package, IndexedDB progress, private reflection, synchronization, agents, XP, and Day progression remain separate gated work.
