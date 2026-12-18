@@ -91,15 +91,16 @@ export function Day001GoldenV2Mobile() {
   const current = STEPS.indexOf(step);
   const distractionCount = distractions.filter((value) => value.trim().length > 0).length;
   const totalDuration = durations.jachin + durations.boaz + durations.middle;
+  const canonicalVerified = Boolean(day?.source === 'supabase' && day.sourceSha === '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366');
   const canSeal = Boolean(
-    session && toneStarted && returns.jachin && returns.boaz && returns.middle &&
+    canonicalVerified && session && toneStarted && returns.jachin && returns.boaz && returns.middle &&
     durations.jachin > 0 && durations.boaz > 0 && durations.middle > 0 &&
     distractionCount >= 3 && mirror.trim() && voluntary,
   );
 
   async function ensureSession(): Promise<Session | null> {
     if (session) return session;
-    if (!live || !auth.client || !auth.userId) return null;
+    if (!live || !auth.client || !auth.userId || !canonicalVerified) throw new Error('canonical_source_not_verified');
     const created = await startDay001PracticeSessionV2(auth.client, {
       clientSessionId: sessionKey(auth.userId),
       appVersion: '0.3.0-mobile-golden-v2',
@@ -111,7 +112,7 @@ export function Day001GoldenV2Mobile() {
   async function advance(next: Step) {
     setError(null);
     try {
-      if (next === 'jachin') await ensureSession();
+      if (next === 'jachin') { if (!canonicalVerified) throw new Error('A prática canônica exige fonte oficial verificada.'); await ensureSession(); }
       setStep(next);
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : 'practice_session_start_failed');
@@ -239,7 +240,7 @@ export function Day001GoldenV2Mobile() {
           <Text style={styles.hero}>O ponto anterior à forma.</Text>
           <Text style={styles.body}>Kether é apresentado aqui como a Coroa: origem, possibilidade e atenção antes da definição.</Text>
           <View style={styles.meta}><Meta k="MUNDO" v={day.world} /><Meta k="ANJO" v={day.angel} /><Meta k="GRAU" v="Neófito" /></View>
-          <Action label="ENTRAR EM JACHIN" onPress={() => void advance('jachin')} />
+          <Action label={canonicalVerified ? 'ENTRAR EM JACHIN' : 'PRÁTICA BLOQUEADA · FONTE NÃO VALIDADA'} disabled={!canonicalVerified} onPress={() => void advance('jachin')} />
         </Card> : null}
 
         {step === 'jachin' ? <Card>

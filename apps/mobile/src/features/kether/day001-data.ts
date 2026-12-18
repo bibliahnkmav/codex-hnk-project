@@ -91,6 +91,7 @@ function isStringArray(value: unknown): value is string[] {
 
 function fromSupabaseRow(row: SupabaseDayRow): Day001Snapshot | null {
   if (
+    row.source_sha !== '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366' ||
     row.day !== 1 ||
     row.chapter !== 1 ||
     row.sephira !== 'Kether' ||
