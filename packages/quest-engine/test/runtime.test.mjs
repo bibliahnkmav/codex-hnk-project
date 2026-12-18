@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { QuestRuntime } from "../.test-build/runtime.js";
 import { QuestRegistry } from "../.test-build/registry.js";
 import { ExperienceDirector } from "../.test-build/experience-director.js";
+import { assertQuestRendererCoverage } from "../.test-build/renderer-registry.js";
 
 const phase = (id, type = "READ", required = true) => ({
   id,
@@ -130,4 +131,18 @@ test("generic practice snapshots restore and resume without Day metadata", () =>
   const restored = second.restore(first.snapshot());
   assert.equal(restored.runState, "PAUSED");
   assert.equal(second.resume().currentPhaseId, "two");
+});
+
+test("required renderer coverage blocks executable publication; optional renderer may be absent", () => {
+  const definition = practice([
+    phase("read", "READ"),
+    phase("optional-focus", "FOCUS", false),
+  ]);
+  assert.throws(
+    () => assertQuestRendererCoverage(definition, {}),
+    /No QuestRenderer registered for phase type READ/,
+  );
+  assert.doesNotThrow(() => assertQuestRendererCoverage(definition, {
+    READ: () => "rendered",
+  }));
 });
