@@ -25,7 +25,7 @@ test('Day 001 private free text remains ephemeral and outside persistence APIs',
 });
 
 test('Day 001 completion sends only the distraction count, never private prose', () => {
-  const seal = between(day, 'async function seal()', 'return <div');
+  const seal = between(day, 'async function seal(){', 'return <div');
   assert.match(seal, /environmentDistractionsCount:distractionCount/);
   assert.match(seal, /soulMirror:\{\}/);
   assert.doesNotMatch(seal, /\bintention\s*:|\bmirror\s*:|\bdistractions\s*:/i);
