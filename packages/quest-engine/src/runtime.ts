@@ -1,7 +1,7 @@
-import type { QuestDefinition, QuestRunState, SessionSnapshot } from "./types.js";
+import type { QuestRuntimeDefinition, QuestRunState, SessionSnapshot } from "./types.js";
 import { ExperienceDirector } from "./experience-director.js";
 
-function isCheckpoint(definition: QuestDefinition, phaseId: string): boolean {
+function isCheckpoint(definition: QuestRuntimeDefinition, phaseId: string): boolean {
   return Boolean(definition.runtime.checkpoint_states?.some((checkpointId) => checkpointId.toLowerCase() === phaseId.toLowerCase()));
 }
 
@@ -12,7 +12,7 @@ export class QuestRuntime {
   private readonly completed = new Set<string>();
   private readonly director: ExperienceDirector;
 
-  constructor(private readonly definition: QuestDefinition) {
+  constructor(private readonly definition: QuestRuntimeDefinition) {
     this.director = new ExperienceDirector(definition);
   }
 
@@ -91,6 +91,31 @@ export class QuestRuntime {
     if (!["PAUSED", "INTERRUPTED", "SAFETY_STOP"].includes(this.state)) return this.snapshot();
     this.state = "ACTIVE";
     this.currentPhaseId = this.director.getResumePhase(this.snapshot()).id;
+    return this.snapshot();
+  }
+
+  /**
+   * Completes a non-Day HNK Practice locally. This is deliberately separate
+   * from server-validated CODEX Day completion.
+   */
+  confirmLocalCompletion(): SessionSnapshot {
+    if (this.definition.kind !== "hnk.practice_definition") {
+      throw new Error("quest_local_completion_not_allowed_for_day_definition");
+    }
+    if (this.state !== "EVIDENCE_PENDING") {
+      throw new Error(`Cannot confirm local completion while state=${this.state}`);
+    }
+    if (this.currentPhaseId) {
+      throw new Error("quest_local_completion_has_active_phase");
+    }
+    if (this.definition.phases.some((phase) => phase.type === "COMPLETION")) {
+      throw new Error("quest_local_completion_cannot_bypass_completion_phase");
+    }
+    if (!this.director.canRequestCompletion(this.snapshot())) {
+      const missing = this.director.getMissingRequiredPhases(this.snapshot()).map((phase) => phase.id);
+      throw new Error(`Required phases still missing: ${missing.join(", ")}`);
+    }
+    this.state = "COMPLETE";
     return this.snapshot();
   }
 
