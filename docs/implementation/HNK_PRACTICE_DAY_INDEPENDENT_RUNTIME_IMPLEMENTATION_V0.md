@@ -21,7 +21,7 @@ In `packages/quest-engine/src/runtime.ts` and `experience-director.ts`:
 
 - `QuestRuntime` and `ExperienceDirector` accept `QuestRuntimeDefinition`.
 - Existing Day definitions remain structurally compatible.
-- Definition validation accepts the two explicit runtime kinds and rejects empty IDs, empty phase lists, blank phase IDs, and duplicate phase IDs.
+- Definition validation accepts the two explicit runtime kinds and rejects empty IDs, empty phase lists, blank or duplicate phase IDs, unsupported phase/source kinds, and invalid completion flags.
 - Checkpoint lookup supports absent runtime metadata.
 
 ### Local versus server completion
@@ -54,7 +54,7 @@ Coverage includes:
 - Protection against local completion bypassing a completion phase.
 - Day server-completion boundary.
 - Day registry rejection of generic practice.
-- Invalid and duplicate phase IDs.
+- Invalid and duplicate phase IDs and invalid phase/source metadata.
 - Snapshot restore/resume.
 - Required renderer coverage.
 
