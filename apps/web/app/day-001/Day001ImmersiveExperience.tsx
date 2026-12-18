@@ -200,7 +200,7 @@ export function Day001ImmersiveExperience() {
 
   const actId = ACTS[act].id;
 
-  if (!canon) {
+  if (!canon || !blocks) {
     return (
       <main className={styles.shell} data-hnk-theme="kether">
         <section className={styles.act} role="status" aria-live="polite">
