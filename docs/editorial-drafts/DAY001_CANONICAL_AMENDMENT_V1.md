@@ -1,10 +1,12 @@
 # DAY 001 — Canonical Amendment V1
 
-Status: `PREPARED_SOURCE_WRITE_PENDING`  
+Status: `APPROVED_FOR_SOURCE_APPLICATION__SOURCE_WRITE_PENDING`  
 Target repository: `Tehkne-Solutions/hnk-codex-365`  
 Target path: `canon/capitulo-01-kether/dia-001.md`  
 Current source blob: `a01d13b43cbddb92236fc1e3b6c2a7e140d87d29`  
 Scope: `middle-ordalia` only  
+Approval: project owner approved application of the exact 26-word replacement on 2026-12-18.  
+Write status: source repository branch creation was denied to the current GitHub integration (HTTP 403); canonical source remains unchanged.
 Protocol: preserve the 705-word counted core and the 137/72/26 pillar discipline.
 
 ## Reason
@@ -45,4 +47,4 @@ After the canonical source is amended, the migration repository must refresh:
 4. `day-001.checksums.json`;
 5. raw-source Golden Gate verification.
 
-Until that source write occurs, `EDITORIAL-001-VOICE` remains an explicit release blocker.
+The project owner has approved this exact amendment. Until an authorized source write is completed and the new SHA is propagated, `EDITORIAL-001-VOICE` remains an explicit release blocker. Do not update synchronized source hashes or claim the canonical text is amended before that write.
