@@ -21,7 +21,7 @@ The work should be sequenced: resolve release blockers and safety/content integr
 ### D1-P0-01 — Reconcile canonical voice ordalia with the completion contract
 **Finding:** the canonical block manifest still contains wording that requires validating a voice recording and promises an additional 150 XP. The editorial reconciliation says vocal practice is required, recording is optional, and the first completion awards 150 XP with no additional XP for recording.
 
-**Improvement:** apply the prepared 26-word canonical amendment in the authoritative source, obtain the required editorial approval, update the source SHA and synchronized content, and verify that renderer, quest definition and backend completion contract agree.
+**Decision:** the project owner approved the exact prepared 26-word amendment on 2026-12-18. **Remaining work:** apply it in the authoritative source repository, update the source SHA and synchronized content, and verify that renderer, quest definition and backend completion contract agree. The current GitHub integration cannot create a branch in the authoritative repository (HTTP 403), so the source write is still pending.
 
 **Acceptance criteria:**
 - Canonical source and synchronized bundle carry the approved amendment and new SHA.
@@ -183,7 +183,7 @@ Show source/version and editorial state in an appropriate detail view. Ensure a 
 The following should not be decided by implementation convenience:
 
 - Whether the Theta/432 profile is part of Day 1 production, experimental or removed from this Day.
-- Whether and how to approve the 26-word canonical voice amendment.
+- **Resolved:** the project owner approved the exact 26-word canonical voice amendment. The authoritative source write and SHA propagation remain pending because the current GitHub integration lacks write permission.
 - What private journaling persistence is actually supported in the first release.
 - Whether a shorter practice mode is allowed and how it affects completion evidence.
 - Which single Day 1 route is the production authority.
