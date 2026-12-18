@@ -13,6 +13,7 @@ assert.match(mirror, /styles\.privateVault/, 'Private Vault boundary must be vis
 assert.match(mirror, /LOCAL ONLY|SOMENTE LOCAL/, 'Private plaintext must be explicitly marked local-only');
 assert.match(mirror, /não entra na Evidence|nao entra na Evidence/i, 'Private plaintext must be excluded from Evidence');
 assert.match(mirror, /não sincroniza plaintext|nao sincroniza plaintext/i, 'Plaintext sync must remain disabled until a proper Vault exists');
+assert.match(mirror, /fechar ou recarregar a página pode apagá-los sem recuperação/i, 'Ephemeral private text loss must be disclosed before entry');
 assert.match(mirror, /voluntary/, 'Seal must remain explicitly voluntary');
 assert.match(mirror, /canSeal/, 'Server seal gate must remain authoritative');
 
