@@ -1,6 +1,6 @@
 # ADR-004 — Technical Evidence Boundary and HNK Ontology
 
-**Status:** PROPOSED — requires project-owner approval  
+**Status:** ACCEPTED — explicitly approved by the project owner on 2026-12-18  
 **Date:** 2026-12-18  
 **Scope:** Wording and interpretation of software evidence, observations, and HNK domain ontology
 
