@@ -1,6 +1,6 @@
 # ADR-003 — Portal HNK and Existing Quest Runtime Integration
 
-**Status:** PROPOSED — requires project-owner approval  
+**Status:** ACCEPTED — explicitly approved by the project owner on 2026-12-18  
 **Date:** 2026-12-18  
 **Scope:** Portal route, practice catalog, quest execution, CODEX Day boundaries, and domain provenance
 
