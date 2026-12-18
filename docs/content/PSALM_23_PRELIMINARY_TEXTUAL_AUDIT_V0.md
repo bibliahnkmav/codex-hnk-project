@@ -40,7 +40,7 @@ O cotejo preliminar, porém, identifica pontos que exigem decisão editorial ant
 - [NET Bible — Salmo 23 e notas](https://classic.net.bible.org/bible.php?book=Psa&chapter=23&mode=print)
 - [NET Bible — notas lexicais e textuais do Salmo 23](https://classic.net.bible.org/bible.php?book=psalm&chapter=23&search=psalm+23)
 - [Interlinear hebraico — Salmo 23](https://www.studylight.org/interlinear-study-bible/hebrew/psalms/23-1.html)
-- [Barrick — Early Versions & Psalm 23, comparação de versões antigas](https://drbarrick.org/files/papers/translation/Psalm_23_Nat l_2005.pdf)
+- [Barrick — Early Versions & Psalm 23, comparação de versões antigas](https://drbarrick.org/files/papers/translation/Psalm_23_Natl_2005.pdf)
 
 ### Limites
 - A Peshitta é testemunho antigo em siríaco; não deve ser chamada de “original aramaico” do Salmo, pois o salmo pertence ao corpus hebraico. Ela é uma testemunha de tradução/tradição textual.
