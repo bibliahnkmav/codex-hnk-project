@@ -72,15 +72,6 @@ export function QuestAudioPhase({ directive, onCompletePhase, onSafetyStop }: Qu
     );
   }
 
-  if (directive.status === 'BLOCKED') {
-    return (
-      <View style={styles.panel}>
-        <Text style={styles.eyebrow}>ÁUDIO BLOQUEADO</Text>
-        <Text style={styles.title}>Esta fase não está disponível</Text>
-        <Text style={styles.notice}>{directive.reason ?? 'O perfil de áudio não foi liberado para produção.'}</Text>
-      </View>
-    );
-  }
 
   return (
     <View style={styles.panel}>
