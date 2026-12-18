@@ -42,7 +42,7 @@ Verified constraints:
 
 ## 3. Proposed runtime definition contract
 
-Introduce a small shared input type in `packages/quest-engine/src/types.ts`, tentatively named `QuestRuntimeDefinition`:
+The implementation adds a small shared input type in `packages/quest-engine/src/types.ts`, named `QuestRuntimeDefinition`:
 
 - `kind`: discriminated runtime kind, initially `"hnk.quest_definition" | "hnk.practice_definition"`.
 - `id`: stable non-empty definition ID.
@@ -66,7 +66,7 @@ Names and exact optionality may be refined during implementation after reviewing
 
 The generic runtime currently lacks a safe local completion method for a practice without a server-backed `COMPLETION` phase. Simply calling `confirmServerCompletion()` would misrepresent the Portal's local practice outcome as a server validation event.
 
-Proposed behavior:
+Implemented behavior in PR #9:
 
 - Preserve `confirmServerCompletion()` unchanged for existing Day/server flows.
 - Add an explicit local completion operation, tentatively `confirmLocalCompletion()`, for a definition that has no `COMPLETION` phase.
@@ -76,7 +76,7 @@ Proposed behavior:
 - Keep `interrupt()` / `resume()` semantics unchanged. The Portal may present interruption as “encerrar por agora” and allow later resumption, but must not claim a terminal abandonment state that the runtime does not model.
 - Do not add a new run state until a distinct terminal early-exit requirement is proven necessary.
 
-This is a proposed API behavior requiring explicit tests and review before code is written.
+This API is implemented with focused regression tests; test execution and review remain required before merge.
 
 ## 5. Definition validation and renderer requirements
 
