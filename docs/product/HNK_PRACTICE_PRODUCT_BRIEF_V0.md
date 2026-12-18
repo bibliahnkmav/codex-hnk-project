@@ -40,7 +40,7 @@ The product must not assume a user's health, clinical status, beliefs beyond the
 1. When I open HNK, help me see a clear and safe place to begin.
 2. When I have limited or changing capacity, let me choose a practice without a fixed time commitment.
 3. When I want to study, show the source and distinguish canonical text from interpretation and application.
-4. When I want to reflect, let me do so privately and optionally.
+4. When I want to reflect, let me do so optionally, with clear disclosure of whether the input is ephemeral or securely persisted.
 5. When I return, help me resume or choose something new without guilt or loss of status.
 6. When I create within HNK, help me connect an idea to a concrete next action while preserving its provenance.
 
@@ -58,7 +58,7 @@ The portal promises orientation, not transformation guarantees; support for prac
 4. **Source integrity:** distinguish canonical source, study, interpretation, reflection, and application.
 5. **Tradition integrity:** Christian biblical study and Kardecist study remain separately identified; comparison is explicit and critical, never silently syncretic.
 6. **HNK ontology integrity:** preserve the HNK foundations as internal domain axioms while recording implementation state separately.
-7. **Privacy by default:** intimate reflections remain local by default and never enter public repository content, issues, commits, or telemetry.
+7. **Privacy by default:** intimate reflections are not persisted in the first implementation slice. Any temporary input is explicitly ephemeral; persisted reflection is blocked until the identity, encryption, and recovery gates in ADR-002 pass. Intimate content never enters public repository content, issues, commits, telemetry, analytics, or agent context.
 8. **No false agency:** an HNK Agent may be represented according to HNK ontology, but software claims about an agent's memory, actions, or runtime capabilities must match what is actually implemented and available.
 9. **No coercion:** the user can skip, shorten, pause, or finish without punishment.
 10. **Care boundary:** practices do not replace medical, psychological, clinical, or other professional care.
@@ -83,9 +83,9 @@ These are product domains, not a claim that every domain already has complete co
 - A clear **Começar uma prática** path and a **Retomar** path when local progress exists.
 - Practice discovery by domain and purpose.
 - Flexible duration: no fixed session requirement; optional suggested ranges may be displayed as guidance only.
-- A practice detail view containing purpose, source/foundation, instructions, optional materials, pause/close guidance, and optional reflection.
-- Local progress and session state using browser storage (IndexedDB where appropriate).
-- Export/import of a user-controlled backup.
+- A practice detail view containing purpose, source/foundation, instructions, optional materials, pause/close guidance, and optional reflection prompt. Any reflection input in the first slice is omitted or explicitly ephemeral and not saved.
+- Non-intimate local progress and session state using browser storage (IndexedDB where appropriate). Private reflection is excluded from generic progress storage.
+- Export/import of a user-controlled backup containing only the approved non-intimate progress dataset in the first slice.
 - Responsive web UI in the existing `apps/web` application.
 - Offline-capable behavior after the required assets/content have been loaded, subject to implementation verification.
 - Clear privacy and care notices.
@@ -115,7 +115,7 @@ These are product domains, not a claim that every domain already has complete co
 - **FR-08 Local persistence:** Essential progress is stored locally without a mandatory account.
 - **FR-09 User control:** The user can pause, stop, skip optional steps, and clear or export local data through a transparent control.
 - **FR-10 Backup:** The user can export and import a documented backup format.
-- **FR-11 Privacy:** No intimate reflection text, health data, credentials, or private personal details are written to GitHub or analytics/telemetry.
+- **FR-11 Privacy:** No intimate reflection text, health data, credentials, or private personal details are written to GitHub, analytics, telemetry, generic progress storage, agent context, or remote services. Private reflection persistence remains disabled until ADR-002 security gates pass.
 - **FR-12 Accessibility:** The portal and first journey support keyboard navigation, readable contrast, semantic structure, and mobile layouts.
 - **FR-13 Honest capability state:** UI labels and agent interactions do not imply unimplemented runtime functionality.
 
