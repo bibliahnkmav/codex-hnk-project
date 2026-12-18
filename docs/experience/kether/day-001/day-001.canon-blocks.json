@@ -3,10 +3,10 @@
   "kind": "hnk.canon_block_manifest",
   "version": "1.0.0",
   "source": {
-    "repository": "Tehkne-Solutions/hnk-codex-365",
+    "repository": "bibliahnkmav/codex-hnk-project",
     "path": "canon/capitulo-01-kether/dia-001.md",
-    "blob_sha": "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29",
-    "editorial_version": "1.0",
+    "blob_sha": "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366",
+    "editorial_version": "1.1",
     "day": 1,
     "target_words": 705
   },
@@ -100,8 +100,8 @@
       "kind": "COUNTED",
       "target_words": 26,
       "word_count": 26,
-      "sha256": "37823e1c2b5ac4fff62d45cfacf436d793a861a01275cb32ce2d0272a56e3129",
-      "text": "Valide agora o seu primeiro registro vocal de glossolália no cofre criptografado do aplicativo HNK para receber mais cento e cinquenta pontos de experiência do Codex."
+      "sha256": "9085a341fc19b85d944fd58542d94d0f951fe9021b4ca506dc3edd4a45a9b648",
+      "text": "Registre, se desejar, sua prática vocal no cofre criptografado do HNK; a gravação é opcional, e a conclusão do Dia não depende dela nem de intensidade."
     },
     {
       "id": "qr-code-interativo",

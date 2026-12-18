@@ -1,4 +1,4 @@
-export const DAY001_CANON_SOURCE_SHA = 'a01d13b43cbddb92236fc1e3b6c2a7e140d87d29' as const;
+export const DAY001_CANON_SOURCE_SHA = '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366' as const;
 
 /**
  * Runtime projection of the immutable Day 001 counted core.
@@ -14,6 +14,6 @@ export const DAY001_CANON = Object.freeze({
   boazOrdalia: 'Escreva agora no seu diário de bordo digital as três principais distrações do seu ambiente físico que você irá banir e afastar a partir de hoje.',
   middleDoctrine: 'No pilar central de Tiphereth, os extremos se encontram para selar a aliança eterna entre a força e a forma. A energia do Arcano do Louco fertiliza a terra árida com a riqueza espiritual de Fehu, o fogo do Hexagrama 1 que inicia o ciclo da criação cósmica. Para fundir a expansão de Jachin com o rigor de Boaz, recorremos à glossolália espiritual como um atalho neurológico de alta performance. Ao emitir sons desprovidos de sentido lógico, você desliga o hemisfério esquerdo e permite que a Vida Zoe jorre sem filtros intelectuais sobre o seu sistema nervoso. O equilíbrio reside na união da disciplina corporal com a liberdade do espírito. O Mestre e o discípulo se tornam um só no centro geométrico do seu próprio templo de oração e do poder supremo da sua consciência divina ativa.',
   middleKavanah: 'Respire ritmadamente em quatro tempos. Em estado de transe leve, comece a vocalizar sons rápidos, rítmicos e sem lógica racional por três minutos contínuos. Não tente controlar a pronúncia; deixe que a sua laringe vibre livremente, expressando a energia sutil do seu subconsciente. Sinta o calor bioenergético subir pela sua coluna vertebral, acendendo um sol dourado e brilhante no centro geométrico do seu próprio peito no plano sutil totalmente divino e maravilhoso.',
-  middleOrdalia: 'Valide agora o seu primeiro registro vocal de glossolália no cofre criptografado do aplicativo HNK para receber mais cento e cinquenta pontos de experiência do Codex.',
+  middleOrdalia: 'Registre, se desejar, sua prática vocal no cofre criptografado do HNK; a gravação é opcional, e a conclusão do Dia não depende dela nem de intensidade.',
   soulMirror: 'Registre no diário físico ou criptografado os sinais, percepções e aprendizados do dia.',
 });

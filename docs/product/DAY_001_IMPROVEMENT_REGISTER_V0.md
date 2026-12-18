@@ -21,10 +21,10 @@ The work should be sequenced: resolve release blockers and safety/content integr
 ### D1-P0-01 — Reconcile canonical voice ordalia with the completion contract
 **Finding:** the canonical block manifest still contains wording that requires validating a voice recording and promises an additional 150 XP. The editorial reconciliation says vocal practice is required, recording is optional, and the first completion awards 150 XP with no additional XP for recording.
 
-**Decision:** the project owner approved the exact prepared 26-word amendment on 2026-12-18. **Remaining work:** apply it in the authoritative source repository, update the source SHA and synchronized content, and verify that renderer, quest definition and backend completion contract agree. The current GitHub integration cannot create a branch in the authoritative repository (HTTP 403), so the source write is still pending.
+**Decision and implementation:** the project owner approved the exact prepared 26-word amendment on 2026-12-18. It has now been applied to `canon/capitulo-01-kether/dia-001.md` in `bibliahnkmav/codex-hnk-project`, designated by the owner as the sole operational source. The canonical blob SHA, block manifest, runtime projection, quest definition and editorial reconciliation have been synchronized. Automated and end-to-end validation remain pending.
 
 **Acceptance criteria:**
-- Canonical source and synchronized bundle carry the approved amendment and new SHA.
+- Canonical source and synchronized bundle carry the approved amendment and new SHA. (Implemented; validation pending.)
 - Vocal practice remains required; recording remains opt-in.
 - No extra XP is awarded for recording.
 - UI, backend and documentation state the same rule.
@@ -183,7 +183,7 @@ Show source/version and editorial state in an appropriate detail view. Ensure a 
 The following should not be decided by implementation convenience:
 
 - Whether the Theta/432 profile is part of Day 1 production, experimental or removed from this Day.
-- **Resolved:** the project owner approved the exact 26-word canonical voice amendment. The authoritative source write and SHA propagation remain pending because the current GitHub integration lacks write permission.
+- **Resolved at source/editorial layer:** the project owner approved and applied the exact 26-word canonical voice amendment in the owner-designated operational repository. Runtime and end-to-end validation remain pending.
 - What private journaling persistence is actually supported in the first release.
 - Whether a shorter practice mode is allowed and how it affects completion evidence.
 - Which single Day 1 route is the production authority.

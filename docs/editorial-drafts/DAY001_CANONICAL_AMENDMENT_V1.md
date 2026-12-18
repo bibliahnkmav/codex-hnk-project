@@ -1,12 +1,12 @@
 # DAY 001 — Canonical Amendment V1
 
-Status: `APPROVED_FOR_SOURCE_APPLICATION__SOURCE_WRITE_PENDING`  
-Target repository: `Tehkne-Solutions/hnk-codex-365`  
+Status: `APPLIED_IN_WORKING_REPOSITORY__VALIDATION_PENDING`  
+Operational source repository: `bibliahnkmav/codex-hnk-project`  
 Target path: `canon/capitulo-01-kether/dia-001.md`  
-Current source blob: `a01d13b43cbddb92236fc1e3b6c2a7e140d87d29`  
+Applied source blob: `6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366`  
 Scope: `middle-ordalia` only  
 Approval: project owner approved application of the exact 26-word replacement on 2026-12-18.  
-Write status: source repository branch creation was denied to the current GitHub integration (HTTP 403); canonical source remains unchanged.
+Write status: amendment applied to the owner-designated operational source in this repository. The former external repository remains a read-only provenance reference.
 Protocol: preserve the 705-word counted core and the 137/72/26 pillar discipline.
 
 ## Reason
@@ -39,7 +39,7 @@ Proposed counted block — **26 words**:
 
 ## Release action
 
-After the canonical source is amended, the migration repository must refresh:
+The amendment has been applied to the operational source. Synchronized artifacts have been updated in this branch; validation remains required:
 
 1. canonical source Git blob SHA;
 2. `day-001.canon-blocks.json` block hash for `middle-ordalia`;
@@ -47,4 +47,4 @@ After the canonical source is amended, the migration repository must refresh:
 4. `day-001.checksums.json`;
 5. raw-source Golden Gate verification.
 
-The project owner has approved this exact amendment. Until an authorized source write is completed and the new SHA is propagated, `EDITORIAL-001-VOICE` remains an explicit release blocker. Do not update synchronized source hashes or claim the canonical text is amended before that write.
+The project owner approved this exact amendment. It is now present in the operational canonical source and synchronized artifacts. `EDITORIAL-001-VOICE` is resolved at the editorial/source synchronization layer; runtime, automated validation and end-to-end behavior remain subject to verification.
