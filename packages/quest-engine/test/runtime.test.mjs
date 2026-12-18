@@ -64,17 +64,13 @@ test("generic practice runs without Day or canonical fields and completes locall
   assert.deepEqual(completed.completedPhaseIds, ["read", "observe"]);
 });
 
-test("local completion is blocked while required phases remain incomplete", () => {
-  const runtime = new QuestRuntime(practice([
-    phase("required"),
-    phase("optional", "FOCUS", false),
-  ]));
-  runtime.start();
-  runtime.completePhase("required");
-  assert.equal(runtime.snapshot().runState, "ACTIVE");
-  runtime.completePhase("optional");
-  assert.equal(runtime.snapshot().runState, "EVIDENCE_PENDING");
-  assert.equal(runtime.confirmLocalCompletion().runState, "COMPLETE");
+test("local completion rejects a pending snapshot with missing required phases", () => {
+  const runtime = new QuestRuntime(practice([phase("required")]));
+  runtime.restore({
+    runState: "EVIDENCE_PENDING",
+    completedPhaseIds: [],
+  });
+  assert.throws(() => runtime.confirmLocalCompletion(), /Required phases still missing: required/);
 });
 
 test("local completion cannot bypass a generic completion phase", () => {
