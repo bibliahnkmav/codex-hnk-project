@@ -77,8 +77,20 @@ export interface QuestPhase {
   label?: string;
 }
 
-export interface QuestDefinition {
+export interface QuestRuntimeDefinition {
   id: string;
+  kind: "hnk.quest_definition" | "hnk.practice_definition";
+  phases: QuestPhase[];
+  runtime?: {
+    checkpoint_states?: string[];
+  };
+}
+
+/**
+ * Canonical CODEX Day definition. Day and canonical metadata remain required;
+ * generic HNK Practice definitions must use QuestRuntimeDefinition instead.
+ */
+export interface QuestDefinition extends QuestRuntimeDefinition {
   kind: "hnk.quest_definition";
   version: string;
   status: string;
@@ -108,7 +120,6 @@ export interface QuestDefinition {
     checkpoint_states?: string[];
     interrupt_states?: string[];
   };
-  phases: QuestPhase[];
   release_blockers?: Array<Record<string, unknown>>;
   [key: string]: unknown;
 }
