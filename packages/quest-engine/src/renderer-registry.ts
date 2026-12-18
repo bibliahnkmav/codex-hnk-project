@@ -23,17 +23,17 @@ export class MissingQuestRendererError extends Error {
   }
 }
 
-
 /**
- * Ensures a definition cannot be exposed as executable when a required phase
- * has no renderer. Optional phases may be absent and remain skippable.
+ * Ensures every reachable phase has a renderer before a definition is exposed
+ * as executable. Optional phases still need a renderer so the experience can
+ * present the phase and its explicit skip affordance.
  */
 export function assertQuestRendererCoverage(
   definition: QuestRuntimeDefinition,
   registry: QuestRendererRegistry,
 ): void {
   for (const phase of definition.phases) {
-    if (phase.required_for_completion && !registry[phase.type]) {
+    if (!registry[phase.type]) {
       throw new MissingQuestRendererError(phase.type);
     }
   }
