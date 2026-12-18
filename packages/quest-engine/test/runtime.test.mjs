@@ -142,3 +142,26 @@ test("required renderer coverage blocks executable publication; optional rendere
     READ: () => "rendered",
   }));
 });
+
+test("runtime definition validation rejects unsupported phase and source metadata", () => {
+  const invalidType = phase("bad-type");
+  invalidType.type = "NOT_A_PHASE";
+  assert.throws(
+    () => new ExperienceDirector(practice([invalidType])),
+    /Unsupported quest phase type/,
+  );
+
+  const invalidSource = phase("bad-source");
+  invalidSource.source.kind = "NOT_A_SOURCE";
+  assert.throws(
+    () => new ExperienceDirector(practice([invalidSource])),
+    /Unsupported quest phase source kind/,
+  );
+
+  const invalidRequirement = phase("bad-requirement");
+  invalidRequirement.required_for_completion = "yes";
+  assert.throws(
+    () => new ExperienceDirector(practice([invalidRequirement])),
+    /completion requirement is invalid/,
+  );
+});
