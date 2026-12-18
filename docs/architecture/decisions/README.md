@@ -17,7 +17,8 @@ A merged pull request does not by itself change an ADR's status to ACCEPTED. App
 |---|---|---|
 | [ADR-001](./ADR-001-local-first-practice-progress.md) | Local-first progress and session persistence | ACCEPTED |
 | [ADR-002](./ADR-002-private-reflection-and-vault-boundary.md) | Private reflection, local identity, and Vault boundary | ACCEPTED |
-| [ADR-003](./ADR-003-portal-and-quest-runtime-integration.md) | Portal HNK integration with the existing Quest Runtime | ACCEPTED |\n| [ADR-004](./ADR-004-technical-evidence-and-hnk-ontology.md) | Technical evidence boundary and HNK ontology | ACCEPTED |
+| [ADR-003](./ADR-003-portal-and-quest-runtime-integration.md) | Portal HNK integration with the existing Quest Runtime | ACCEPTED |
+| [ADR-004](./ADR-004-technical-evidence-and-hnk-ontology.md) | Technical evidence boundary and HNK ontology | ACCEPTED |
 
 ## Governing constraints
 
