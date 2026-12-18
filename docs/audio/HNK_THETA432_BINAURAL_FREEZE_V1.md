@@ -1,7 +1,7 @@
 # HNK Theta/432 Binaural Profile — Freeze V1
 
 **Preset:** `HNK-THETA432-BINAURAL-V1`  
-**Status:** published product mapping  
+**Status:** technical mapping frozen; Day 001 release status is experimental / production-disabled  
 **Purpose:** provide one reusable technical interpretation for Canon QR references that say `Theta / 432Hz base` without inventing a different mapping per Day.
 
 ## Source boundary
@@ -71,3 +71,8 @@ Current intended reuse:
 - Day 001 QR — optional audio;
 - Day 003 QR — optional audio;
 - future Days only after source-by-source reconciliation.
+
+
+## Day 001 release boundary (decision V1)
+
+The 432/438 Hz mapping remains preserved as a versioned HNK product interpretation, not as a value supplied by the Canon. For Day 001 specifically, the profile is **experimental**, excluded from the Day 001 release payload, and production_enabled is **false** until the validation gates in docs/audio/DAY001_THETA432_RELEASE_DECISION_V1.md pass. The 528 Hz Jachin ritual operator remains the active Day 001 audio practice. This Day 001 decision does not silently change the separately governed Day 002/Day 003 audio configurations or the shared runtime registration.

@@ -2,7 +2,7 @@
   "id": "HNK-KETHER-D001-V2",
   "kind": "hnk.quest_definition",
   "version": "2.1.0",
-  "status": "APPROVED_PRODUCT_DESIGN__AUDIO_RESOLVED__EDITORIAL_VOICE_AMENDED",
+  "status": "APPROVED_PRODUCT_DESIGN__AUDIO_528_ACTIVE__THETA432_EXPERIMENTAL__EDITORIAL_VOICE_AMENDED",
   "day": 1,
   "title": "A Coroa Antes da Forma",
   "canonical": {
@@ -229,13 +229,15 @@
         "target_label": "Theta",
         "binaural_difference_hz": 6,
         "mapping_classification": "HNK_PRODUCT_DECISION_V1",
-        "status": "PUBLISHED",
-        "production_enabled": true,
+        "status": "EXPERIMENTAL",
+        "production_enabled": false,
         "autoplay": false,
         "volume_user_controlled": true,
         "headphones_required_for_binaural_difference": true,
         "neurological_state_claim": false,
-        "render_sha256": "381e06f1ae0ef4a97c063635d8d80d387b4c009ff604b7b188ffcdabcc902785"
+        "render_sha256": "381e06f1ae0ef4a97c063635d8d80d387b4c009ff604b7b188ffcdabcc902785",
+        "included_in_release_payload": false,
+        "experimental_reason": "Day 001 keeps the 432/438 Hz mapping for traceability and optional future evaluation; production playback is disabled pending technical validation."
       },
       "required_for_completion": false
     },
@@ -514,6 +516,8 @@
     ],
     "production_policy": "APPROVED_OR_PUBLISHED_ONLY"
   },
-  "release_blockers": [],
+  "release_blockers": [
+    "AUDIO-001-THETA-432-VALIDATION"
+  ],
   "schema_contract": "HNK_QUEST_DEFINITION_V1"
 }
