@@ -74,13 +74,19 @@ test("local completion rejects a pending snapshot with missing required phases",
 });
 
 test("local completion cannot bypass a generic completion phase", () => {
-  const runtime = new QuestRuntime(practice([
+  const definition = practice([
     phase("read"),
     phase("server-completion", "COMPLETION"),
-  ]));
-  runtime.start();
-  runtime.completePhase("read");
-  assert.throws(() => runtime.confirmLocalCompletion(), /active phase|completion_phase/);
+  ]);
+  const runtime = new QuestRuntime(definition);
+  runtime.restore({
+    runState: "EVIDENCE_PENDING",
+    completedPhaseIds: ["read"],
+  });
+  assert.throws(
+    () => runtime.confirmLocalCompletion(),
+    /quest_local_completion_cannot_bypass_completion_phase/,
+  );
 });
 
 test("Day definitions retain the server completion boundary", () => {
@@ -108,12 +114,10 @@ test("runtime definition validation rejects empty and duplicate phase IDs", () =
   assert.throws(() => new ExperienceDirector(practice([])), /at least one phase/);
   assert.throws(
     () => new ExperienceDirector(practice([phase("same"), phase("same")])),
-    /Duplicate phase id/,
-  );
+    /Duplicate phase id/);
   assert.throws(
     () => new ExperienceDirector(practice([phase("   ")])),
-    /phase id is required/,
-  );
+    /phase id is required/);
 });
 
 test("generic practice snapshots restore and resume without Day metadata", () => {
@@ -129,39 +133,33 @@ test("generic practice snapshots restore and resume without Day metadata", () =>
   assert.equal(second.resume().currentPhaseId, "two");
 });
 
-test("required renderer coverage blocks executable publication; optional renderer may be absent", () => {
+test("renderer coverage requires renderers for required and optional phases", () => {
   const definition = practice([
     phase("read", "READ"),
     phase("optional-focus", "FOCUS", false),
   ]);
   assert.throws(
     () => assertQuestRendererCoverage(definition, {}),
-    /No QuestRenderer registered for phase type READ/,
-  );
+    /No QuestRenderer registered for phase type READ/);
+  assert.throws(
+    () => assertQuestRendererCoverage(definition, { READ: () => "rendered" }),
+    /No QuestRenderer registered for phase type FOCUS/);
   assert.doesNotThrow(() => assertQuestRendererCoverage(definition, {
-    READ: () => "rendered",
+    READ: () => "read-rendered",
+    FOCUS: () => "focus-rendered",
   }));
 });
 
 test("runtime definition validation rejects unsupported phase and source metadata", () => {
   const invalidType = phase("bad-type");
   invalidType.type = "NOT_A_PHASE";
-  assert.throws(
-    () => new ExperienceDirector(practice([invalidType])),
-    /Unsupported quest phase type/,
-  );
+  assert.throws(() => new ExperienceDirector(practice([invalidType])), /Unsupported quest phase type/);
 
   const invalidSource = phase("bad-source");
   invalidSource.source.kind = "NOT_A_SOURCE";
-  assert.throws(
-    () => new ExperienceDirector(practice([invalidSource])),
-    /Unsupported quest phase source kind/,
-  );
+  assert.throws(() => new ExperienceDirector(practice([invalidSource])), /Unsupported quest phase source kind/);
 
   const invalidRequirement = phase("bad-requirement");
   invalidRequirement.required_for_completion = "yes";
-  assert.throws(
-    () => new ExperienceDirector(practice([invalidRequirement])),
-    /completion requirement is invalid/,
-  );
+  assert.throws(() => new ExperienceDirector(practice([invalidRequirement])), /completion requirement is invalid/);
 });
