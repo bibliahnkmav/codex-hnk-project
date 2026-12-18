@@ -23,7 +23,7 @@ const domains = [
 
 export default function PracticePortalPage() {
   return (
-    <main className={styles.page}>
+    <div className={styles.page}>
       <div className={styles.eyebrow}>CODEX HNK · PORTAL DE PRÁTICAS</div>
       <section className={styles.hero} aria-labelledby="practice-title">
         <div className={styles.heroCopy}>
@@ -86,6 +86,6 @@ export default function PracticePortalPage() {
         <span>HNK PRACTICE · V0</span>
         <span>O seu ritmo importa.</span>
       </footer>
-    </main>
+    </div>
   );
 }
