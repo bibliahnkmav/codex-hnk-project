@@ -23,7 +23,6 @@ export type WebDay001RuntimeState = {
   configured: boolean;
   userId: string | null;
   email: string | null;
-  accessToken: string | null;
   client: HnkSupabaseClient | null;
   message: string | null;
   signIn(email: string, password: string): Promise<void>;
@@ -81,7 +80,6 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
   const [phase, setPhase] = useState<WebAuthPhase>(webSupabaseConfigured ? 'loading' : 'offline');
   const [userId, setUserId] = useState<string | null>(null);
   const [email, setEmail] = useState<string | null>(null);
-  const [accessToken, setAccessToken] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
 
   useEffect(() => {
@@ -98,7 +96,6 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
       const session = data.session;
       setUserId(session?.user.id ?? null);
       setEmail(session?.user.email ?? null);
-      setAccessToken(session?.access_token ?? null);
       setPhase(session ? 'signed-in' : 'signed-out');
     });
 
@@ -106,7 +103,6 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
       if (!active) return;
       setUserId(session?.user.id ?? null);
       setEmail(session?.user.email ?? null);
-      setAccessToken(session?.access_token ?? null);
       setPhase(session ? 'signed-in' : 'signed-out');
       if (session) setMessage(null);
     });
@@ -161,7 +157,6 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
     configured: webSupabaseConfigured,
     userId,
     email,
-    accessToken,
     client,
     message,
     async signIn(inputEmail, password) {
@@ -202,7 +197,7 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
       }
       setMessage(null);
     },
-  }), [phase, userId, email, accessToken, client, message, redirectPath]);
+  }), [phase, userId, email, client, message, redirectPath]);
 
   return <RuntimeContext.Provider value={value}>{children}</RuntimeContext.Provider>;
 }
