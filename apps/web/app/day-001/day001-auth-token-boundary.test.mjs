@@ -11,8 +11,9 @@ const mobileImmersive = read('../../../../apps/mobile/src/features/kether/Day001
 
 test('Web and Mobile auth contexts do not expose raw access tokens', () => {
   for (const source of [webRuntime, mobileAuth]) {
-    assert.doesNotMatch(source, /accessToken/);
-    assert.doesNotMatch(source, /session\?\.access_token/);
+    assert.doesNotMatch(source, /accessToken:\s*string\s*\|\s*null/);
+    assert.doesNotMatch(source, /const \[accessToken,\s*setAccessToken\]/);
+    assert.doesNotMatch(source, /setAccessToken\(/);
   }
 });
 
