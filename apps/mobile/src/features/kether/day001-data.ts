@@ -44,8 +44,8 @@ const OFFLINE_DAY_001: Day001Snapshot = {
   rune: 'Fehu',
   iching: 'Hexagrama 1 — O Criativo',
   experienceTitle: 'O Salto Cósmico',
-  sourceSha: 'a01d13b43cbddb92236fc1e3b6c2a7e140d87d29',
-  sourceCommitSha: 'eeb1be4ff704e2bd4cd598e4d5bc2bc449a26c83',
+  sourceSha: '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366',
+  sourceCommitSha: '80a100886e9777d9f01eb4f3397f930084b5085e',
   source: 'offline-bundle',
   jachinDoctrine:
     'No primeiro dia da sua travessia, você depara-se com o abismo silencioso de Kether, a Coroa inacessível onde a existência repousa antes de qualquer forma. Aqui não há pensamentos, conceitos ou imagens; existe apenas a pulsação pura da Vida Zoe, o sopro divino incriado que sustenta a realidade inteira. O Louco ergue o seu bastão à beira do precipício, convidando-o a dar o salto de fé em direção ao absoluto esvaziamento da mente lógica. Para que a luz perpétua possa preencher o seu templo, a sua Psuche deve render-se de forma voluntária ao silêncio. Esqueça tudo o que aprendeu; apague as definições mundanas e as amarras intelectuais que limitam a sua percepção espiritual. Hoje, sintonizamos o símbolo mestre Dai Koo Myo, abrindo todos os canais sutis para receber a torrente ilimitada do Espírito Santo na terra sagrada.',
