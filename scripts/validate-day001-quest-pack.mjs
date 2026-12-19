@@ -32,12 +32,14 @@ const qid = "HNK-KETHER-D001-V2";
 const cid = "HNK-KETHER-D001-COMP-V2";
 const sourceSha = "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366";
 const backendMigration = "20260908011647_day001_completion_contract_v2";
+const canonicalShaMigration = "20261219000000_day001_canonical_source_sha_reconciliation";
 const thetaProfile = "HNK-THETA432-BINAURAL-V1";
 
 if (pack.id !== "HNK-KETHER-D001-PACK-V1") fail("unexpected pack id");
 if (pack.version !== "1.7.0") fail("Quest Pack version drift");
 if (pack.quest_definition_id !== qid) fail("pack quest id drift");
 if (pack.completion_contract_id !== cid) fail("pack completion id drift");
+if (pack.server_completion?.canonical_source_reconciliation_migration !== canonicalShaMigration) fail("canonical source SHA reconciliation migration drift");
 if (pack.canonical_source_sha !== sourceSha) fail("pack canonical SHA drift");
 if (pack.integrity_state !== "SOURCE_INTEGRITY_PASS_AUDIO_EXPERIMENTAL_VALIDATION_PENDING") fail("pack runtime/audio integrity state drift");
 if (pack.release_state !== "BLOCKED") fail("pack must remain BLOCKED while editorial blocker exists");
