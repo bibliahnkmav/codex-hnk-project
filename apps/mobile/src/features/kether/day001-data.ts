@@ -1,3 +1,5 @@
+import type { HnkSupabaseClient } from '@hnk/supabase-client';
+
 export type Day001Source = 'supabase' | 'offline-bundle';
 
 // Editorial display title for the canonical Jachin doctrine passage.
@@ -136,29 +138,18 @@ function fromSupabaseRow(row: SupabaseDayRow): Day001Snapshot | null {
   };
 }
 
-export async function loadDay001Snapshot(accessToken?: string): Promise<Day001Snapshot> {
-  const url = process.env.EXPO_PUBLIC_SUPABASE_URL;
-  const publishableKey = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
-
-  if (!url || !publishableKey || !accessToken) return OFFLINE_DAY_001;
+export async function loadDay001Snapshot(client?: HnkSupabaseClient | null): Promise<Day001Snapshot> {
+  if (!client) return OFFLINE_DAY_001;
 
   try {
-    const response = await fetch(
-      `${url}/rest/v1/codex_days?day=eq.1&select=day,chapter,sephira,world,angel,level,xp,tracks,source_sha,content&limit=1`,
-      {
-        headers: {
-          apikey: publishableKey,
-          Authorization: `Bearer ${accessToken}`,
-          Accept: 'application/json',
-        },
-      },
-    );
+    const { data, error } = await client
+      .from('codex_days')
+      .select('day,chapter,sephira,world,angel,level,xp,tracks,source_sha,content')
+      .eq('day', 1)
+      .maybeSingle();
 
-    if (!response.ok) return OFFLINE_DAY_001;
-    const rows: unknown = await response.json();
-    if (!Array.isArray(rows) || rows.length !== 1) return OFFLINE_DAY_001;
-
-    return fromSupabaseRow(rows[0] as SupabaseDayRow) ?? OFFLINE_DAY_001;
+    if (error || !data) return OFFLINE_DAY_001;
+    return fromSupabaseRow(data as SupabaseDayRow) ?? OFFLINE_DAY_001;
   } catch {
     return OFFLINE_DAY_001;
   }

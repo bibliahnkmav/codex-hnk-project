@@ -110,13 +110,13 @@ export function Day001ImmersiveMobileVerticalSlice() {
 
   useEffect(() => {
     let active = true;
-    void loadDay001Snapshot(auth.accessToken ?? undefined).then((snapshot) => {
+    void loadDay001Snapshot(auth.client).then((snapshot) => {
       if (active) setDay(snapshot);
     });
     return () => {
       active = false;
     };
-  }, [auth.accessToken]);
+  }, [auth.client]);
 
   useEffect(() => {
     let active = true;
