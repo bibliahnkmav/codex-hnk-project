@@ -23,7 +23,7 @@
     "day": {"const": 1},
     "completion_contract_id": {"const": "HNK-KETHER-D001-COMP-V2"},
     "quest_definition_id": {"const": "HNK-KETHER-D001-V2"},
-    "canonical_source_sha": {"const": "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29"},
+    "canonical_source_sha": {"const": "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366"},
     "first_completion": {"type": "boolean"},
     "xp_awarded": {"type": "integer", "minimum": 0, "maximum": 150},
     "xp_total": {"type": "integer", "minimum": 0},

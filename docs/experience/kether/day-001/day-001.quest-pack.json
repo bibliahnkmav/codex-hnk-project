@@ -151,7 +151,8 @@
     "public_rpc_security": "INVOKER",
     "privileged_impl_schema": "hnk_private",
     "legacy_rpc_still_enabled": true,
-    "legacy_retirement_gate": "WEB_EXPO_V2_CUTOVER_AND_E2E_REPLAY_CONCURRENCY_GREEN"
+    "legacy_retirement_gate": "WEB_EXPO_V2_CUTOVER_AND_E2E_REPLAY_CONCURRENCY_GREEN",
+    "canonical_source_reconciliation_migration": "20261219000000_day001_canonical_source_sha_reconciliation"
   },
   "asset_reconciliation": {
     "state": "ASSET_LAYER_READY",

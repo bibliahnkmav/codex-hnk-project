@@ -1,7 +1,7 @@
 import type { SafeMetricRecord } from "./types.js";
 
 export const DAY001_QUEST_ID = "HNK-KETHER-D001-V2" as const;
-export const DAY001_SOURCE_SHA = "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29" as const;
+export const DAY001_SOURCE_SHA = "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366" as const;
 
 export type Day001Phenomenology =
   | "MANY_THOUGHTS"

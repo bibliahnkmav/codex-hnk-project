@@ -53,10 +53,10 @@ for (const source of [web, mobile]) {
 }
 
 requireText(web, 'source_sha,status', 'web canon verification');
-requireText(web, 'data.source_sha !== DAY001_CANON_SOURCE_SHA', 'web canon verification');
+if (!/data\.source_sha\s*!==\s*DAY001_CANON_SOURCE_SHA/.test(web)) fail('web canon verification: missing source SHA comparison');
 requireText(web, 'new AudioContext()', 'web 528 synthesis');
-requireText(web, 'source.frequency.value = 528', 'web 528 synthesis');
-requireText(web, 'environmentDistractionsCount: distractionCount', 'web privacy boundary');
+if (!/source\.frequency\.value\s*=\s*528/.test(web)) fail('web 528 synthesis: missing 528 Hz oscillator frequency');
+if (!/environmentDistractionsCount\s*:\s*distractionCount/.test(web)) fail('web privacy boundary: missing structured distraction count');
 forbidText(web, 'distractions:', 'web evidence privacy');
 forbidText(web, 'mirror:', 'web evidence privacy');
 
@@ -66,7 +66,8 @@ requireText(mobile, 'encryptVaultText', 'mobile vault boundary');
 requireText(mobile, 'vaultEntryRef: vaultEntry.id', 'mobile opaque vault evidence');
 
 requireText(adapter, "mode: 'first_completion'", 'practice session v2');
-requireText(adapter, "client.rpc('complete_codex_day_v2'", 'completion rpc v2');
+requireText(adapter, 'client.rpc.bind(client)', 'completion rpc v2 binding');
+if (!/rpc\(\s*['"]complete_codex_day_v2['"]/.test(adapter)) fail('completion rpc v2: missing complete_codex_day_v2 invocation');
 requireText(adapter, 'buildDay001EvidenceV2', 'evidence v2 adapter');
 requireText(adapter, 'buildDay001CompletionRequest', 'completion contract adapter');
 requireText(adapter, 'createDay001ClientCompletionId', 'completion idempotency');

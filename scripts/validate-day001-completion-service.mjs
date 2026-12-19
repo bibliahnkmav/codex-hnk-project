@@ -19,6 +19,8 @@ const completionId = completion.properties?.completion_contract_id?.const;
 const questId = quest.id;
 const sourceSha = quest.canonical?.source_sha;
 const migrationId = "20260908011647_day001_completion_contract_v2";
+const reconciliationMigration = "20261219000000_day001_canonical_source_sha_reconciliation";
+const reconciliationSql = fs.readFileSync(path.join(root, "supabase", "migrations", `${reconciliationMigration}.sql`), "utf8");
 
 if (service.quest_definition_id !== questId) fail("service quest_definition_id mismatch");
 if (service.completion_contract_id !== completionId) fail("service completion_contract_id mismatch");
@@ -35,6 +37,13 @@ if (service.day001_rules?.replay_expected_xp !== 0) fail("replay XP must be zero
 if (service.transport?.rpc !== "complete_codex_day_v2") fail("unexpected RPC name");
 if (service.transport?.deployment_state !== "LIVE") fail("Completion V2 transport must be LIVE");
 if (service.deployment?.migration !== migrationId) fail("Completion V2 migration id drift");
+if (service.deployment?.canonical_source_reconciliation_migration !== reconciliationMigration) fail("canonical source reconciliation migration drift");
+if (!reconciliationSql.includes("a01d13b43cbddb92236fc1e3b6c2a7e140d87d29")) fail("historical SHA provenance missing from guarded reconciliation");
+if (!reconciliationSql.includes("6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366")) fail("approved canonical SHA missing from reconciliation");
+if (!reconciliationSql.includes("day001_canonical_sha_reconciliation_precondition_failed")) fail("reconciliation migration must fail closed on unexpected state");
+if (!reconciliationSql.includes("day001_canonical_sha_reconciliation_postcondition_failed")) fail("reconciliation migration postconditions missing");
+if (!reconciliationSql.includes("where day = 1") || !reconciliationSql.includes("status = 'canon'")) fail("reconciliation migration must scope codex_days update to canonical Day 001");
+
 if (service.deployment?.public_rpc_security !== "INVOKER") fail("public RPC must remain SECURITY INVOKER");
 if (service.deployment?.privileged_impl_schema !== "hnk_private") fail("privileged implementation must remain private");
 if (service.deployment?.legacy_rpc_still_enabled !== true) fail("legacy rollout state drift");
