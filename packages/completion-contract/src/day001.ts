@@ -4,7 +4,7 @@ export const DAY001_COMPLETION = Object.freeze({
   day: 1,
   completionContractId: "HNK-KETHER-D001-COMP-V2",
   questDefinitionId: "HNK-KETHER-D001-V2",
-  canonicalSourceSha: "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29",
+  canonicalSourceSha: "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366",
   canonicalXp: 150,
 });
 
