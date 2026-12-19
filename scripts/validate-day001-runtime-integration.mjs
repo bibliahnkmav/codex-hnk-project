@@ -66,7 +66,8 @@ requireText(mobile, 'encryptVaultText', 'mobile vault boundary');
 requireText(mobile, 'vaultEntryRef: vaultEntry.id', 'mobile opaque vault evidence');
 
 requireText(adapter, "mode: 'first_completion'", 'practice session v2');
-requireText(adapter, "client.rpc('complete_codex_day_v2'", 'completion rpc v2');
+requireText(adapter, 'client.rpc.bind(client)', 'completion rpc v2 binding');
+if (!/rpc\\(\\s*['\"]complete_codex_day_v2['\"]/.test(adapter)) fail('completion rpc v2: missing complete_codex_day_v2 invocation');
 requireText(adapter, 'buildDay001EvidenceV2', 'evidence v2 adapter');
 requireText(adapter, 'buildDay001CompletionRequest', 'completion contract adapter');
 requireText(adapter, 'createDay001ClientCompletionId', 'completion idempotency');
