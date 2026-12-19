@@ -33,8 +33,8 @@ const daiPath = path.join(root, dai?.path ?? "");
 if (!fs.existsSync(daiPath)) fail("migrated Dai Koo Myo SVG missing");
 else {
   const actualDaiSha256 = sha256(daiPath);
-  if (actualDaiSha256 !== "25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0") {
-    fail(`Dai Koo Myo SHA-256 drift: expected 25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0, got ${actualDaiSha256}`);
+  if (actualDaiSha256 !== "642a2f4f0cfecf1854cb6812cce07c0f8edeedb954ab0a08be57aa9aa6a11158") {
+    fail(`Dai Koo Myo SHA-256 drift: expected 642a2f4f0cfecf1854cb6812cce07c0f8edeedb954ab0a08be57aa9aa6a11158, got ${actualDaiSha256}`);
   }
 }
 
