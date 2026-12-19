@@ -129,4 +129,4 @@ for (const requiredPath of ["day-001.visual.manifest.json", "day-001.art-directi
   if (!packPaths.has(requiredPath)) fail(`Quest Pack missing required artifact: ${requiredPath}`);
 }
 
-if (!process.exitCode) console.log(`DAY001 QUEST PACK PASS (${checksums.entries.length} source artifacts, runtime integrated, Theta/432 experimental and disabled, backend contract inspected, assets READY, ${pack.blockers.length} editorial blocker remains)`);
+if (!process.exitCode) console.log(`DAY001 QUEST PACK PASS (${checksums.entries.length} source artifacts, runtime integrated, Theta/432 experimental and disabled, backend contract inspected, assets READY, ${pack.blockers.length} release blocker(s) remain)`);
