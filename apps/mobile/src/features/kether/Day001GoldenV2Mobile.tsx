@@ -74,7 +74,7 @@ export function Day001GoldenV2Mobile() {
 
   useEffect(() => {
     let active = true;
-    void loadDay001Snapshot(auth.accessToken ?? undefined).then((snapshot) => {
+    void loadDay001Snapshot(auth.client).then((snapshot) => {
       if (active) setDay(snapshot);
     });
     void AccessibilityInfo.isReduceMotionEnabled().then((value) => {
@@ -85,7 +85,7 @@ export function Day001GoldenV2Mobile() {
       try { tonePlayer.current?.pause(); tonePlayer.current?.release(); } catch { /* noop */ }
       tonePlayer.current = null;
     };
-  }, [auth.accessToken]);
+  }, [auth.client]);
 
   const live = Boolean(auth.configured && auth.phase === 'signed-in' && auth.client && auth.userId);
   const current = STEPS.indexOf(step);
