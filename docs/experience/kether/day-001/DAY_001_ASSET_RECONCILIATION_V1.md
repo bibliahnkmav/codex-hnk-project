@@ -36,7 +36,7 @@ O Dai Koo Myo resolve diretamente o slot `dai-koo-myo-approved`. O Sigilo de Ket
 
 ### Dai Koo Myo
 
-A referência aprovada define o master vertical `大光明`, SVG com outlines e SHA-256 `25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0`.
+A referência aprovada define o master vertical `大光明`, SVG com outlines e SHA-256 `642a2f4f0cfecf1854cb6812cce07c0f8edeedb954ab0a08be57aa9aa6a11158`.
 
 O asset migrado possui o mesmo Git blob SHA da fonte: `973ed0e6da0bc1d48990970a9e10d7e811dc785c`.
 
