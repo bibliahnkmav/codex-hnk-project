@@ -19,6 +19,7 @@ const completionId = completion.properties?.completion_contract_id?.const;
 const questId = quest.id;
 const sourceSha = quest.canonical?.source_sha;
 const migrationId = "20260908011647_day001_completion_contract_v2";
+const reconciliationMigration = "20261219000000_day001_canonical_source_sha_reconciliation";
 
 if (service.quest_definition_id !== questId) fail("service quest_definition_id mismatch");
 if (service.completion_contract_id !== completionId) fail("service completion_contract_id mismatch");
@@ -35,6 +36,7 @@ if (service.day001_rules?.replay_expected_xp !== 0) fail("replay XP must be zero
 if (service.transport?.rpc !== "complete_codex_day_v2") fail("unexpected RPC name");
 if (service.transport?.deployment_state !== "LIVE") fail("Completion V2 transport must be LIVE");
 if (service.deployment?.migration !== migrationId) fail("Completion V2 migration id drift");
+if (service.deployment?.canonical_source_reconciliation_migration !== reconciliationMigration) fail("canonical source reconciliation migration drift");
 if (service.deployment?.public_rpc_security !== "INVOKER") fail("public RPC must remain SECURITY INVOKER");
 if (service.deployment?.privileged_impl_schema !== "hnk_private") fail("privileged implementation must remain private");
 if (service.deployment?.legacy_rpc_still_enabled !== true) fail("legacy rollout state drift");
