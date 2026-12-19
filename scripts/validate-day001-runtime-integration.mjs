@@ -47,7 +47,7 @@ for (const source of [web, mobile]) {
   requireText(source, 'toneStarted', '528 evidence gate');
   requireText(source, 'ReturnGate', 'return gate');
   requireText(source, 'safetyStop', 'safety stop');
-  if (!/\\bvoiceRecorded\\s*:\\s*false\\b/.test(source)) fail('voice privacy default: voiceRecorded must default to false');
+  if (!/\bvoiceRecorded\s*:\s*false\b/.test(source)) fail('voice privacy default: voiceRecorded must default to false');
   forbidText(source, 'completeCodexDay(', 'legacy completion path');
   forbidText(source, 'savePracticeRecord(', 'legacy practice evidence path');
 }
