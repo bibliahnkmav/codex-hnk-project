@@ -39,15 +39,15 @@
     },
     {
       "path": "day-001.completion.service.json",
-      "sha": "077abd3ddd915a0d91b7eaa8d22998d682c2490c"
+      "sha": "eefde766634555cb991396777653f8474236b66c"
     },
     {
       "path": "day-001.completion.rpc.request.schema.json",
-      "sha": "5ca1041e74a5db35d0c36e5a0cef28b19c42ab35"
+      "sha": "5923b4c3a15934194a2919c4a21f13206afa49ac"
     },
     {
       "path": "day-001.completion.rpc.response.schema.json",
-      "sha": "a290cb74bd84f4fe8f52c2dc44708dbd2b250a3b"
+      "sha": "dfe73fbadc523179a60b180a66fffb5f43cc795c"
     },
     {
       "path": "day-001.assets.manifest.json",
