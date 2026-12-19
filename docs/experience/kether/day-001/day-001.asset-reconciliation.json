@@ -18,7 +18,7 @@
       "canonical_source": "canon/references/approved/DAI_KOO_MYO_USUI_HNK_V1.md",
       "canonical_asset": "canon/references/assets/dai-koo-myo-usui-hnk-master-v1.svg",
       "source_git_blob_sha1": "973ed0e6da0bc1d48990970a9e10d7e811dc785c",
-      "sha256": "25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0",
+      "sha256": "642a2f4f0cfecf1854cb6812cce07c0f8edeedb954ab0a08be57aa9aa6a11158",
       "migrated_path": "assets/canonical/kether/dai-koo-myo-usui-hnk-master-v1.svg",
       "migrated_git_blob_sha1": "973ed0e6da0bc1d48990970a9e10d7e811dc785c",
       "byte_identical": true
@@ -74,7 +74,13 @@
     "repository": "Tehkne-Solutions/codex-hnk-app",
     "path": "apps/mobile/src/features/kether/Day001ImmersiveMobileVerticalSlice.tsx",
     "git_blob_sha1": "c5f37b1ea2ca985575f497fe4843c0c8f1db006d",
-    "components": ["OriginCosmos", "BoazAxis", "ConvergenceGeometry", "TreeField", "reflectionField styles"],
+    "components": [
+      "OriginCosmos",
+      "BoazAxis",
+      "ConvergenceGeometry",
+      "TreeField",
+      "reflectionField styles"
+    ],
     "migration_state": "VISUAL_CONTRACT_EXTRACTED"
   },
   "visual_contract": {
@@ -90,44 +96,100 @@
       "filename": "códex_cósmico_a_coroa_da_jornada.png",
       "sha256": "25fdb5f89ef5c4679a1903a1bf49d95f57dfc8641b0826e18a05a813e8f88a66",
       "state": "ARCHIVED_REFERENCE_ONLY",
-      "blocking_findings": ["embedded +50 XP conflicts with canonical +150", "Codex Lab/mission copy is not the frozen Golden Day contract"]
+      "blocking_findings": [
+        "embedded +50 XP conflicts with canonical +150",
+        "Codex Lab/mission copy is not the frozen Golden Day contract"
+      ]
     },
     {
       "filename": "codex_lab_001_a_coroa_antes_da_forma.png",
       "sha256": "c8697c92f0c5684de6c572a14f2e29652464f41b4725c1cbfc41b16612d5b0ed",
       "state": "ARCHIVED_REFERENCE_ONLY",
-      "blocking_findings": ["embedded +50 XP conflicts with canonical +150", "contains old focus-scoring language", "screen architecture predates Quest V2"]
+      "blocking_findings": [
+        "embedded +50 XP conflicts with canonical +150",
+        "contains old focus-scoring language",
+        "screen architecture predates Quest V2"
+      ]
     },
     {
       "filename": "temporizador_cósmico_da_prática_de_silêncio.png",
       "sha256": "cefd528aabbfbfce8a0c1fd2e7e7c0a71801ca65929019afc8b50fd37b4ebeb8",
       "state": "REVIEW_REFERENCE_ONLY",
-      "blocking_findings": ["+1 FOCO per return conflicts with non-scoring attention-return policy"]
+      "blocking_findings": [
+        "+1 FOCO per return conflicts with non-scoring attention-return policy"
+      ]
     },
     {
       "filename": "jornada_cósmica_antes_da_prática.png",
       "sha256": "dbd6755660e224eb23db07f5df769dd495cbaaa34380f2600c77023737fc6178",
       "state": "REVIEW_REFERENCE_ONLY",
-      "blocking_findings": ["predates canonical identity notice"]
+      "blocking_findings": [
+        "predates canonical identity notice"
+      ]
     },
     {
       "filename": "codex_lab_espelho_da_alma.png",
       "sha256": "5d0d4d0c7dc47155563f2b98b6672882188b3d65b0c33b4be24b307455c17aff",
       "state": "ARCHIVED_REFERENCE_ONLY",
-      "blocking_findings": ["embedded +50 XP conflicts with canonical +150", "achievement set is not the frozen Day 001 reward contract"]
+      "blocking_findings": [
+        "embedded +50 XP conflicts with canonical +150",
+        "achievement set is not the frozen Day 001 reward contract"
+      ]
     }
   ],
   "slots": [
-    {"key":"kether-origin-background","classification":"VISUAL_CONTRACT_READY","primitive_id":"HNK-D001-VIS-ORIGIN-COSMOS-V1"},
-    {"key":"kether-crown-symbol","classification":"APPROVED_PRODUCT_DERIVATIVE_V1","path":"assets/derived/kether/day001-crown-mark-v1.svg"},
-    {"key":"kether-tree-node","classification":"VISUAL_CONTRACT_READY","primitive_id":"HNK-D001-VIS-TREE-FIELD-V1"},
-    {"key":"day001-key-art","classification":"APPROVED_PRODUCT_KEY_ART_V1","path":"assets/derived/kether/day001-key-art-v1.svg"},
-    {"key":"dai-koo-myo-approved","classification":"APPROVED_MIGRATED","path":"assets/canonical/kether/dai-koo-myo-usui-hnk-master-v1.svg"},
-    {"key":"day001-jachin-field","classification":"VISUAL_CONTRACT_READY","primitive_id":"HNK-D001-VIS-ORIGIN-COSMOS-V1"},
-    {"key":"day001-boaz-field","classification":"VISUAL_CONTRACT_READY","primitive_id":"HNK-D001-VIS-BOAZ-AXIS-V1"},
-    {"key":"day001-middle-field","classification":"VISUAL_CONTRACT_READY","primitive_id":"HNK-D001-VIS-CONVERGENCE-V1"},
-    {"key":"soul-mirror-background","classification":"APPROVED_PRODUCT_VISUAL_V1","path":"assets/derived/kether/day001-soul-mirror-field-v1.svg","primitive_id":"HNK-D001-VIS-REFLECTION-FIELD-V1"},
-    {"key":"first-spark-animation","classification":"VISUAL_CONTRACT_READY","primitive_id":"HNK-D001-VIS-TREE-FIELD-V1","reduced_motion_fallback_required":true}
+    {
+      "key": "kether-origin-background",
+      "classification": "VISUAL_CONTRACT_READY",
+      "primitive_id": "HNK-D001-VIS-ORIGIN-COSMOS-V1"
+    },
+    {
+      "key": "kether-crown-symbol",
+      "classification": "APPROVED_PRODUCT_DERIVATIVE_V1",
+      "path": "assets/derived/kether/day001-crown-mark-v1.svg"
+    },
+    {
+      "key": "kether-tree-node",
+      "classification": "VISUAL_CONTRACT_READY",
+      "primitive_id": "HNK-D001-VIS-TREE-FIELD-V1"
+    },
+    {
+      "key": "day001-key-art",
+      "classification": "APPROVED_PRODUCT_KEY_ART_V1",
+      "path": "assets/derived/kether/day001-key-art-v1.svg"
+    },
+    {
+      "key": "dai-koo-myo-approved",
+      "classification": "APPROVED_MIGRATED",
+      "path": "assets/canonical/kether/dai-koo-myo-usui-hnk-master-v1.svg"
+    },
+    {
+      "key": "day001-jachin-field",
+      "classification": "VISUAL_CONTRACT_READY",
+      "primitive_id": "HNK-D001-VIS-ORIGIN-COSMOS-V1"
+    },
+    {
+      "key": "day001-boaz-field",
+      "classification": "VISUAL_CONTRACT_READY",
+      "primitive_id": "HNK-D001-VIS-BOAZ-AXIS-V1"
+    },
+    {
+      "key": "day001-middle-field",
+      "classification": "VISUAL_CONTRACT_READY",
+      "primitive_id": "HNK-D001-VIS-CONVERGENCE-V1"
+    },
+    {
+      "key": "soul-mirror-background",
+      "classification": "APPROVED_PRODUCT_VISUAL_V1",
+      "path": "assets/derived/kether/day001-soul-mirror-field-v1.svg",
+      "primitive_id": "HNK-D001-VIS-REFLECTION-FIELD-V1"
+    },
+    {
+      "key": "first-spark-animation",
+      "classification": "VISUAL_CONTRACT_READY",
+      "primitive_id": "HNK-D001-VIS-TREE-FIELD-V1",
+      "reduced_motion_fallback_required": true
+    }
   ],
   "summary": {
     "required_slots": 10,

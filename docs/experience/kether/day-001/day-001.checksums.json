@@ -51,7 +51,7 @@
     },
     {
       "path": "day-001.assets.manifest.json",
-      "sha": "18d933bfe3175b55bae1408230d8f96195c5900e"
+      "sha": "c7f9fe68dcf77276a3686e8d0d7b15c7026c29d3"
     },
     {
       "path": "day-001.audio.manifest.json",
@@ -75,7 +75,7 @@
     {
       "path": "assets/canonical/kether/dai-koo-myo-usui-hnk-master-v1.svg",
       "git_blob_sha1": "973ed0e6da0bc1d48990970a9e10d7e811dc785c",
-      "sha256": "25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0"
+      "sha256": "642a2f4f0cfecf1854cb6812cce07c0f8edeedb954ab0a08be57aa9aa6a11158"
     },
     {
       "path": "assets/canonical/kether/kether-sigil-v1.svg",
