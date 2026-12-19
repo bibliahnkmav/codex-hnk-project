@@ -10,7 +10,7 @@ import {
 } from 'react';
 import {
   createHnkSupabaseClient,
-  parseAuthCallbackUrl,
+  parseWebAuthCallbackUrl,
   type HnkAuthStorage,
   type HnkSupabaseClient,
 } from '@hnk/supabase-client';
@@ -73,6 +73,7 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
         autoRefreshToken: true,
         persistSession: true,
         detectSessionInUrl: false,
+        flowType: 'pkce',
       },
     });
   }, []);
@@ -115,7 +116,7 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
 
   useEffect(() => {
     if (!client || typeof window === 'undefined') return;
-    const parsedCallback = parseAuthCallbackUrl(window.location.href);
+    const parsedCallback = parseWebAuthCallbackUrl(window.location.href);
     if (!parsedCallback) return;
 
     const authClient = client;
@@ -125,16 +126,11 @@ export function WebDay001RuntimeProvider({ children, redirectPath = '/day-001' }
     async function consumeCallback() {
       try {
         if (callback.kind === 'error') throw new Error(callback.message);
-        if (callback.kind === 'tokens') {
-          const { error } = await authClient.auth.setSession({
-            access_token: callback.accessToken,
-            refresh_token: callback.refreshToken,
-          });
-          if (error) throw error;
-        } else {
-          const { error } = await authClient.auth.exchangeCodeForSession(callback.code);
-          if (error) throw error;
+        if (callback.kind !== 'code') {
+          throw new Error('auth_callback_authorization_code_required');
         }
+        const { error } = await authClient.auth.exchangeCodeForSession(callback.code);
+        if (error) throw error;
         if (active) setMessage(null);
       } catch (error) {
         if (active) {
