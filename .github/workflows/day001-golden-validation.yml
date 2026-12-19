@@ -6,6 +6,8 @@ on:
       - ".github/workflows/day001-golden-validation.yml"
       - "canon/capitulo-01-kether/dia-001.md"
       - "apps/web/app/day-001/**"
+      - "apps/mobile/src/features/kether/**"
+      - "apps/mobile/src/features/auth/**"
       - "docs/experience/kether/day-001/**"
       - "packages/completion-contract/**"
       - "packages/practice-contract/**"
@@ -15,6 +17,7 @@ on:
       - "scripts/validate-practice-contract.mjs"
       - "scripts/validate-completion-backend-v2.mjs"
       - "scripts/validate-day001-golden.mjs"
+      - "scripts/verify-day001-canon-source.mjs"
       - "supabase/migrations/*day001*"
       - "supabase/tests/day001_completion_v2_smoke.sql"
       - "package.json"
@@ -27,6 +30,8 @@ on:
       - ".github/workflows/day001-golden-validation.yml"
       - "canon/capitulo-01-kether/dia-001.md"
       - "apps/web/app/day-001/**"
+      - "apps/mobile/src/features/kether/**"
+      - "apps/mobile/src/features/auth/**"
       - "docs/experience/kether/day-001/**"
       - "packages/completion-contract/**"
       - "packages/practice-contract/**"
@@ -36,6 +41,7 @@ on:
       - "scripts/validate-practice-contract.mjs"
       - "scripts/validate-completion-backend-v2.mjs"
       - "scripts/validate-day001-golden.mjs"
+      - "scripts/verify-day001-canon-source.mjs"
       - "supabase/migrations/*day001*"
       - "supabase/tests/day001_completion_v2_smoke.sql"
       - "package.json"
@@ -58,6 +64,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Verify raw Day 001 canonical source
+        run: node scripts/verify-day001-canon-source.mjs canon/capitulo-01-kether/dia-001.md
 
       - name: Run Day 001 Golden validation suite
         run: node scripts/validate-day001-golden.mjs

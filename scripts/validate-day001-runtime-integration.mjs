@@ -47,7 +47,7 @@ for (const source of [web, mobile]) {
   requireText(source, 'toneStarted', '528 evidence gate');
   requireText(source, 'ReturnGate', 'return gate');
   requireText(source, 'safetyStop', 'safety stop');
-  requireText(source, 'voiceRecorded: false', 'voice privacy default');
+  if (!/\bvoiceRecorded\s*:\s*false\b/.test(source)) fail('voice privacy default: voiceRecorded must default to false');
   forbidText(source, 'completeCodexDay(', 'legacy completion path');
   forbidText(source, 'savePracticeRecord(', 'legacy practice evidence path');
 }
@@ -81,7 +81,7 @@ if (mobilePackage.dependencies?.['@hnk/ritual-tone'] !== 'workspace:*') fail('mo
 if (!mobilePackage.dependencies?.['expo-audio']) fail('mobile missing expo-audio dependency');
 
 if (quest.id !== 'HNK-KETHER-D001-V2') fail('quest id drift');
-if (quest.canonical?.source_sha !== 'a01d13b43cbddb92236fc1e3b6c2a7e140d87d29') fail('quest canonical SHA drift');
+if (quest.canonical?.source_sha !== '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366') fail('quest canonical SHA drift');
 const requiredPhases = ['jachin_practice','ritual_tone_528','jachin_return','boaz_practice','boaz_return','middle_voice_practice','middle_return','soul_mirror','completion'];
 const phaseIds = new Set(quest.phases?.map((phase) => phase.id));
 for (const id of requiredPhases) if (!phaseIds.has(id)) fail(`quest missing required phase ${id}`);
@@ -91,7 +91,7 @@ if (ritual528?.frequency_hz !== 528 || ritual528?.required_for_completion !== tr
   fail('528 audio manifest drift');
 }
 const theta432 = audio.profiles?.theta_432;
-if (theta432?.required_for_completion !== false || theta432?.status !== 'CANONICAL_MAPPING_PENDING' || theta432?.included_in_release_payload !== false) {
+if (theta432?.required_for_completion !== false || theta432?.status !== 'EXPERIMENTAL' || theta432?.production_enabled !== false || theta432?.included_in_release_payload !== false) {
   fail('Theta/432 pending contract drift');
 }
 

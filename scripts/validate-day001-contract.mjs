@@ -38,11 +38,12 @@ for (const required of [
   if (!phases.get(required)?.required_for_completion) fail(`${required} must be required`);
 }
 
-if (phases.get("qr_theta_432")?.audio?.production_enabled !== false) {
-  fail("Theta/432 must remain production-disabled until mapping is approved");
+const theta = phases.get("qr_theta_432")?.audio;
+if (theta?.status !== "EXPERIMENTAL" || theta?.production_enabled !== false || theta?.included_in_release_payload !== false) {
+  fail("Theta/432 must remain experimental, production-disabled and excluded from release payload");
 }
-if (phases.get("qr_theta_432")?.audio?.binaural_difference_hz !== null) {
-  fail("Theta/432 difference must remain null until approved");
+if (theta?.binaural_difference_hz !== 6 || theta?.carrier_left_hz !== 432 || theta?.carrier_right_hz !== 438) {
+  fail("approved HNK 432/438 Hz mapping with 6 Hz difference must be preserved");
 }
 if (phases.get("middle_voice_practice")?.interaction?.recording_optional !== true) {
   fail("voice recording must remain optional");

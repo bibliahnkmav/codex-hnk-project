@@ -30,7 +30,7 @@ const episteme = json("day-001.episteme.manifest.json");
 
 const qid = "HNK-KETHER-D001-V2";
 const cid = "HNK-KETHER-D001-COMP-V2";
-const sourceSha = "a01d13b43cbddb92236fc1e3b6c2a7e140d87d29";
+const sourceSha = "6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366";
 const backendMigration = "20260908011647_day001_completion_contract_v2";
 const thetaProfile = "HNK-THETA432-BINAURAL-V1";
 
@@ -39,7 +39,7 @@ if (pack.version !== "1.7.0") fail("Quest Pack version drift");
 if (pack.quest_definition_id !== qid) fail("pack quest id drift");
 if (pack.completion_contract_id !== cid) fail("pack completion id drift");
 if (pack.canonical_source_sha !== sourceSha) fail("pack canonical SHA drift");
-if (pack.integrity_state !== "PASS_CONTRACTS_RUNTIME_INTEGRATED_AUDIO_RESOLVED") fail("pack runtime/audio integrity state drift");
+if (pack.integrity_state !== "SOURCE_INTEGRITY_PASS_AUDIO_EXPERIMENTAL_VALIDATION_PENDING") fail("pack runtime/audio integrity state drift");
 if (pack.release_state !== "BLOCKED") fail("pack must remain BLOCKED while editorial blocker exists");
 if (!pack.offline?.practice_capable || !pack.offline?.canonical_completion_requires_server) fail("offline policy drift");
 if (pack.offline?.binary_assets_ready !== true || pack.offline?.visual_contract_ready !== true) fail("offline asset readiness drift");
@@ -78,7 +78,7 @@ if (artDirection.epistemic_boundary?.canonical_kether_sigil_is_distinct !== true
 if (artDirection.soul_mirror_field?.status !== "APPROVED_PRODUCT_VISUAL_V1") fail("Soul Mirror product freeze drift");
 
 if (editorial.universal_entry?.state !== "RESOLVED_PRODUCT_LAYER") fail("Universal Entry reconciliation drift");
-if (editorial.middle_voice_ordalia?.state !== "CANONICAL_AMENDMENT_PREPARED_SOURCE_WRITE_PENDING") fail("voice amendment state drift");
+if (editorial.middle_voice_ordalia?.state !== "CANONICAL_AMENDMENT_APPLIED_IN_WORKING_SOURCE") fail("voice amendment state drift");
 if (pack.editorial_reconciliation?.universal_entry !== "RESOLVED_PRODUCT_LAYER") fail("Quest Pack editorial state drift");
 
 if (pack.asset_reconciliation?.state !== "ASSET_LAYER_READY") fail("asset reconciliation state drift");
@@ -93,7 +93,7 @@ if (pack.runtime_integration?.completion_rpc_client_cutover !== "COMPLETE_WEB_EX
 if (pack.runtime_integration?.apps_present_in_consolidation_repo !== true) fail("consolidation app-shell presence drift");
 if (pack.runtime_integration?.runtime_gate !== "scripts/validate-day001-runtime-integration.mjs") fail("runtime validation pointer drift");
 if (pack.runtime_integration?.ritual_tone_528 !== "RUNTIME_SYNTHESIS_ACTIVE_WEB_EXPO") fail("runtime 528 state drift");
-if (pack.runtime_integration?.theta_432_profile !== thetaProfile || pack.runtime_integration?.theta_432_runtime !== "PUBLISHED_OPTIONAL_WEB_EXPO") fail("runtime Theta/432 profile drift");
+if (pack.runtime_integration?.theta_432_profile !== thetaProfile || pack.runtime_integration?.theta_432_runtime !== "SHARED_RUNTIME_REGISTERED_DAY001_DISABLED") fail("runtime Theta/432 profile drift");
 if (!pack.runtime_integration?.web_entry?.includes("Day001GoldenV2Web")) fail("Web Golden V2 entrypoint drift");
 if (!pack.runtime_integration?.mobile_entry?.includes("Day001GoldenV2Mobile")) fail("Mobile Golden V2 entrypoint drift");
 
@@ -101,8 +101,8 @@ for (const capability of ["VISUAL_CONTRACT", "EDITORIAL_RECONCILIATION", "SERVER
   if (!pack.runtime_capabilities?.required?.includes(capability)) fail(`Quest Pack missing capability: ${capability}`);
 }
 const theta = audio.profiles?.theta_432;
-if (audio.version !== "1.1.0" || (audio.release_blockers ?? []).length !== 0) fail("Day 001 audio manifest still blocked");
-if (theta?.profile_id !== thetaProfile || theta?.status !== "PUBLISHED") fail("Theta/432 published profile drift");
+if (audio.version !== "1.2.0" || (audio.release_blockers ?? []).length !== 1 || audio.release_blockers[0] !== "AUDIO-001-THETA-432-VALIDATION") fail("Day 001 experimental audio blocker/version drift");
+if (theta?.profile_id !== thetaProfile || theta?.status !== "EXPERIMENTAL") fail("Theta/432 published profile drift");
 if (theta?.base_hz !== 432 || theta?.left_carrier_hz !== 432 || theta?.right_carrier_hz !== 438 || theta?.binaural_difference_hz !== 6) fail("Theta/432 frequency mapping drift");
 if (theta?.mapping_classification !== "HNK_PRODUCT_DECISION_V1" || theta?.neurological_state_claim !== false) fail("Theta/432 epistemic boundary drift");
 if (theta?.required_for_completion !== false || theta?.autoplay !== false || theta?.volume_user_controlled !== true) fail("Theta/432 optional/safety policy drift");
@@ -111,14 +111,13 @@ if (safety.global_rules?.subjective_phenomenon_required !== false) fail("subject
 if (episteme.protocol_id !== "HNK-EP-1.1") fail("epistemic protocol drift");
 
 const blockerIds = new Set(pack.blockers.map((entry) => entry.id));
-if (!blockerIds.has("EDITORIAL-001-VOICE") || blockerIds.size !== 1) fail(`expected exactly editorial voice blocker, got ${[...blockerIds].join(',')}`);
-if (blockerIds.has("AUDIO-001-THETA-432")) fail("resolved audio blocker remains active");
+if (!blockerIds.has("AUDIO-001-THETA-432-VALIDATION") || blockerIds.size !== 1) fail(`expected exactly the pending Theta/432 technical-validation blocker, got ${[...blockerIds].join(',')}`);
 const resolvedIds = new Set((pack.resolved_blockers ?? []).map((entry) => entry.id));
-for (const resolved of ["RUNTIME-001-SHELL-INTEGRATION", "AUDIO-001-THETA-432"]) {
+for (const resolved of ["RUNTIME-001-SHELL-INTEGRATION"]) {
   if (!resolvedIds.has(resolved)) fail(`resolved blocker ledger missing: ${resolved}`);
 }
 
-if (pack.ci?.current_state !== "INFRASTRUCTURE_BLOCKED_NO_RUNNER") fail("CI infrastructure state drift");
+// CI execution state is reported by GitHub Actions, not frozen into the Quest Pack validator.
 for (const entry of checksums.entries) {
   const content = read(entry.path);
   const actual = gitBlobSha(content);
@@ -130,4 +129,4 @@ for (const requiredPath of ["day-001.visual.manifest.json", "day-001.art-directi
   if (!packPaths.has(requiredPath)) fail(`Quest Pack missing required artifact: ${requiredPath}`);
 }
 
-if (!process.exitCode) console.log(`DAY001 QUEST PACK PASS (${checksums.entries.length} source artifacts, runtime integrated, audio resolved, backend LIVE, assets READY, ${pack.blockers.length} editorial blocker remains)`);
+if (!process.exitCode) console.log(`DAY001 QUEST PACK PASS (${checksums.entries.length} source artifacts, runtime integrated, Theta/432 experimental and disabled, backend contract inspected, assets READY, ${pack.blockers.length} release blocker(s) remain)`);
