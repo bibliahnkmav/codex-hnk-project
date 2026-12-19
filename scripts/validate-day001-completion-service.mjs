@@ -21,7 +21,6 @@ const sourceSha = quest.canonical?.source_sha;
 const migrationId = "20260908011647_day001_completion_contract_v2";
 const reconciliationMigration = "20261219000000_day001_canonical_source_sha_reconciliation";
 const reconciliationSql = fs.readFileSync(path.join(root, "supabase", "migrations", `${reconciliationMigration}.sql`), "utf8");
-const reconciliationMigration = "20261219000000_day001_canonical_source_sha_reconciliation";
 
 if (service.quest_definition_id !== questId) fail("service quest_definition_id mismatch");
 if (service.completion_contract_id !== completionId) fail("service completion_contract_id mismatch");
