@@ -1,0 +1,63 @@
+name: Day 001 Golden validation
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/day001-golden-validation.yml"
+      - "canon/capitulo-01-kether/dia-001.md"
+      - "apps/web/app/day-001/**"
+      - "docs/experience/kether/day-001/**"
+      - "packages/completion-contract/**"
+      - "packages/practice-contract/**"
+      - "packages/quest-engine/**"
+      - "packages/supabase-client/**"
+      - "scripts/validate-day001-*.mjs"
+      - "scripts/validate-practice-contract.mjs"
+      - "scripts/validate-completion-backend-v2.mjs"
+      - "scripts/validate-day001-golden.mjs"
+      - "supabase/migrations/*day001*"
+      - "supabase/tests/day001_completion_v2_smoke.sql"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/day001-golden-validation.yml"
+      - "canon/capitulo-01-kether/dia-001.md"
+      - "apps/web/app/day-001/**"
+      - "docs/experience/kether/day-001/**"
+      - "packages/completion-contract/**"
+      - "packages/practice-contract/**"
+      - "packages/quest-engine/**"
+      - "packages/supabase-client/**"
+      - "scripts/validate-day001-*.mjs"
+      - "scripts/validate-practice-contract.mjs"
+      - "scripts/validate-completion-backend-v2.mjs"
+      - "scripts/validate-day001-golden.mjs"
+      - "supabase/migrations/*day001*"
+      - "supabase/tests/day001_completion_v2_smoke.sql"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+
+permissions:
+  contents: read
+
+jobs:
+  day001-golden:
+    name: Validate Day 001 Golden contracts
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run Day 001 Golden validation suite
+        run: node scripts/validate-day001-golden.mjs
