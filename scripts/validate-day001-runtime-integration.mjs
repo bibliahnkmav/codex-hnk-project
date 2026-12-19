@@ -53,7 +53,7 @@ for (const source of [web, mobile]) {
 }
 
 requireText(web, 'source_sha,status', 'web canon verification');
-if (!/data\\.source_sha\\s*!==\\s*DAY001_CANON_SOURCE_SHA/.test(web)) fail('web canon verification: missing source SHA comparison');
+if (!/data\.source_sha\s*!==\s*DAY001_CANON_SOURCE_SHA/.test(web)) fail('web canon verification: missing source SHA comparison');
 requireText(web, 'new AudioContext()', 'web 528 synthesis');
 requireText(web, 'source.frequency.value = 528', 'web 528 synthesis');
 requireText(web, 'environmentDistractionsCount: distractionCount', 'web privacy boundary');
