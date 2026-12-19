@@ -2,11 +2,13 @@
 
 > Kether · Chokhmah · Binah · successor canônico Atziluth 109/109
 
-## Estado executivo — 2026-09-18
+## Estado executivo — 2026-12-19
 
-O HNK CODEX já não está em “migração inicial”. O repositório atual é um monorepo Web + Mobile com runtime, progressão server-authoritative, Vault, pesquisa/evidência, Human Gates e governança formal de release/deploy/produção.
+O HNK CODEX está sendo consolidado como núcleo independente de conteúdo, regras, contratos, dados e governança. O repositório canônico de trabalho é `bibliahnkmav/codex-hnk-project`. O foco desta fase é concluir e validar esse núcleo diretamente no GitHub. Aplicativos e integrações externas serão tratados depois, como consumidores dos contratos publicados, sem se tornarem fontes de autoridade.
 
 ### Verdades de estado
+
+Os estados de domínio abaixo são o último snapshot executivo registrado em 2026-09-18. Antes de usá-los para decisões operacionais, revalidar os respectivos gates, evidências e registros atuais no repositório.
 
 - a RC1 histórica `HNK_M90_TRIADE_I_FINAL_RC1` permanece **NOT RECOVERED**; nenhum snapshot ausente é representado como recuperado;
 - o sucessor canônico em `content/canon/atziluth/` possui cobertura editorial/auditada **109/109**;
@@ -14,11 +16,13 @@ O HNK CODEX já não está em “migração inicial”. O repositório atual é 
 - Chokhmah (037–072) está estruturalmente implementada, mas a sequência permanece bloqueada por `DAY045_FINAL_QA_LOCK`;
 - Portal073 está **APPROVED_NOT_PUBLISHED**;
 - Binah runtime/progressão (074–109) ainda não está liberada;
-- Web e Mobile existem como apps reais no monorepo;
-- GitHub-hosted Actions continua sem prova confiável de execução quando apresenta `runner_id=0` / `steps=[]`;
+- Há implementações Web e Mobile existentes no monorepo, tratadas nesta fase apenas como consumidores/referências; a expansão de aplicativos fica posterior à conclusão do núcleo CODEX;
+- GitHub Actions está disponível; cada execução deve ser avaliada por seus logs e resultados reais. `runner_id=0` / `steps=[]` significa não executado, nunca PASS;
 - o estado de produção atual não é inferido de merge, build parcial, aprovação editorial ou ausência de erro.
 
-## Gargalo atual
+## Gargalo registrado no snapshot de 2026-09-18
+
+A sequência abaixo é histórica e precisa ser revalidada no registro atual de gates antes de ser tratada como gargalo vigente.
 
 ```
 DAY045 FINAL QA
@@ -50,16 +54,19 @@ DEPLOYMENT_EXECUTED ≠ PRODUCTION_ACCEPTED
 
 Decisões humanas permanecem explícitas e registradas; máquinas podem validar integridade/estado, mas não fabricar Human Gate.
 
-## Apps
+## Consumidores existentes
 
-- `apps/web` — Next.js / React / TypeScript
-- `apps/mobile` — Expo / React Native
+- `apps/web` — Next.js / React / TypeScript; implementação existente, não fonte de cânone.
+- `apps/mobile` — Expo / React Native; implementação existente, não fonte de cânone.
+- Novos aplicativos, integrações e serviços serão desenvolvidos somente após o núcleo CODEX estar concluído e seus contratos de consumo estabilizados.
 
 ## Pacotes centrais
 
 O workspace inclui contratos e runtimes compartilhados para canon, quests, áudio, progressão, Vault, evidência, pesquisa, release, deploy e produção. O `@hnk/quest-engine` atua como ponto de integração para vários desses contratos.
 
 ## QA / execução
+
+GitHub Actions pode validar contratos e integridade do repositório. Um resultado PASS não prova implantação de banco, execução de migração, aceitação de produção ou liberação editorial. A presença de um arquivo SQL no repositório não significa que ele foi aplicado a um banco.
 
 O estado correto para workflows GitHub com `runner_id=0`, `steps=[]` e ausência de log é:
 
@@ -79,4 +86,4 @@ O snapshot executivo consolidado está em:
 
 ## Regra operacional atual
 
-**Execution-first.** Prioridade: fechar Day045 → Portal073 → Binah → Atziluth Gold antes de expandir novas camadas arquiteturais.
+**CODEX-core-first.** Prioridade: concluir e estabilizar conteúdo, contratos, regras, dados, proveniência, validação e governança no repositório. Depois, aplicativos e sistemas poderão consumir interfaces versionadas. Nenhum consumidor poderá redefinir o cânone ou a lógica central.
