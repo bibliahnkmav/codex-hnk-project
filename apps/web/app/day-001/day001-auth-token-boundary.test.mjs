@@ -14,6 +14,7 @@ test('Web and Mobile auth contexts do not expose raw access tokens', () => {
     assert.doesNotMatch(source, /accessToken:\s*string\s*\|\s*null/);
     assert.doesNotMatch(source, /const \[accessToken,\s*setAccessToken\]/);
     assert.doesNotMatch(source, /setAccessToken\(/);
+    assert.doesNotMatch(source, /^\s+accessToken,\s*$/m);
   }
 });
 
