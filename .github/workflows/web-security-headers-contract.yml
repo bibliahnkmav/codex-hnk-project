@@ -1,0 +1,35 @@
+name: Web security headers contract
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/web-security-headers-contract.yml"
+      - "apps/web/vercel.json"
+      - "apps/web/security-headers-config.test.mjs"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/web-security-headers-contract.yml"
+      - "apps/web/vercel.json"
+      - "apps/web/security-headers-config.test.mjs"
+
+permissions:
+  contents: read
+
+jobs:
+  security-headers-contract:
+    name: Verify versioned security headers
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run security headers regression tests
+        working-directory: apps/web
+        run: node --test security-headers-config.test.mjs
