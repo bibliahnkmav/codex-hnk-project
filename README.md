@@ -60,9 +60,15 @@ Decisões humanas permanecem explícitas e registradas; máquinas podem validar 
 - `apps/mobile` — Expo / React Native; implementação existente, não fonte de cânone.
 - Novos aplicativos, integrações e serviços serão desenvolvidos somente após o núcleo CODEX estar concluído e seus contratos de consumo estabilizados.
 
-## Pacotes centrais
+## Contratos e arquitetura do núcleo
 
-O workspace inclui contratos e runtimes compartilhados para canon, quests, áudio, progressão, Vault, evidência, pesquisa, release, deploy e produção. O `@hnk/quest-engine` atua como ponto de integração para vários desses contratos.
+O workspace inclui contratos e runtimes compartilhados para cânone, quests, áudio, progressão, Vault, evidência, pesquisa, release, deploy e produção. O `@hnk/quest-engine` atua como ponto de integração para vários desses contratos.
+
+Referências centrais:
+
+- `docs/architecture/HNK_CANON_CONTENT_RESOLVER_V1.md` — resolução imutável de blocos canônicos;
+- `docs/architecture/HNK_COMPLETION_SERVICE_CONTRACT_V2.md` — contrato atual de conclusão V2 do Dia 001 e limites de implantação;
+- `docs/architecture/HNK_COMPLETION_SERVICE_CONTRACT_V1.md` — registro histórico do desenho inicial.
 
 ## QA / execução
 
