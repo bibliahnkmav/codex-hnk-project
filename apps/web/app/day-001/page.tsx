@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 export default function Day001Page() {
   return (
     <WebAtriumBoundary>
-        <DayChamber day="001" title="A Coroa Antes da Forma" subtitle="Primeira câmara navegável do Kether.">
-          <Day001GoldenV2Web />
-          <LucidityPanel state="LEGACY_UNCLASSIFIED" />
-        </DayChamber>
+      <DayChamber day="001" title="A Coroa Antes da Forma" subtitle="Primeira câmara navegável do Kether.">
+        <Day001GoldenV2Web />
+        <LucidityPanel state="LEGACY_UNCLASSIFIED" />
+      </DayChamber>
     </WebAtriumBoundary>
   );
 }
