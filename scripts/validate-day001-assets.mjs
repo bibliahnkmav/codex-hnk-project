@@ -31,7 +31,12 @@ if (dai?.status !== "APPROVED_MIGRATED") fail("Dai Koo Myo must remain APPROVED_
 if (dai?.must_not_be_ai_improvised !== true) fail("Dai Koo Myo AI-improvisation guard missing");
 const daiPath = path.join(root, dai?.path ?? "");
 if (!fs.existsSync(daiPath)) fail("migrated Dai Koo Myo SVG missing");
-else if (sha256(daiPath) !== "25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0") fail("Dai Koo Myo SHA-256 drift");
+else {
+  const actualDaiSha256 = sha256(daiPath);
+  if (actualDaiSha256 !== "25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0") {
+    fail(`Dai Koo Myo SHA-256 drift: expected 25d7853168b209665a66c01a83b3ebd4681b620e1ae2a98e65d74fbab6f7b4d0, got ${actualDaiSha256}`);
+  }
+}
 
 const ketherSigil = path.join(root, "assets", "canonical", "kether", "kether-sigil-v1.svg");
 if (!fs.existsSync(ketherSigil)) fail("migrated Kether sigil reference missing");
