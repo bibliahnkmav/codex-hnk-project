@@ -25,7 +25,6 @@ export interface HnkAuthState {
   configured: boolean;
   userId: string | null;
   email: string | null;
-  accessToken: string | null;
   client: HnkSupabaseClient | null;
   message: string | null;
   signIn(email: string, password: string): Promise<void>;
@@ -67,7 +66,6 @@ export function HnkAuthProvider({ children }: PropsWithChildren) {
   const [phase, setPhase] = useState<AuthPhase>(hnkSupabaseConfigured ? 'loading' : 'offline');
   const [userId, setUserId] = useState<string | null>(null);
   const [email, setEmail] = useState<string | null>(null);
-  const [accessToken, setAccessToken] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
 
   useEffect(() => registerMobileAuthLifecycle(), []);
@@ -86,7 +84,6 @@ export function HnkAuthProvider({ children }: PropsWithChildren) {
       const session = data.session;
       setUserId(session?.user.id ?? null);
       setEmail(session?.user.email ?? null);
-      setAccessToken(session?.access_token ?? null);
       setPhase(session ? 'signed-in' : 'signed-out');
     });
 
@@ -94,7 +91,6 @@ export function HnkAuthProvider({ children }: PropsWithChildren) {
       if (!active) return;
       setUserId(session?.user.id ?? null);
       setEmail(session?.user.email ?? null);
-      setAccessToken(session?.access_token ?? null);
       setPhase(session ? 'signed-in' : 'signed-out');
       if (session) setMessage(null);
     });
@@ -167,7 +163,6 @@ export function HnkAuthProvider({ children }: PropsWithChildren) {
     configured: hnkSupabaseConfigured,
     userId,
     email,
-    accessToken,
     client: hnkSupabase,
     message,
     async signIn(inputEmail, password) {
@@ -209,7 +204,7 @@ export function HnkAuthProvider({ children }: PropsWithChildren) {
       }
       setMessage(null);
     },
-  }), [phase, userId, email, accessToken, message]);
+  }), [phase, userId, email, message]);
 
   return <HnkAuthContext.Provider value={value}>{children}</HnkAuthContext.Provider>;
 }
