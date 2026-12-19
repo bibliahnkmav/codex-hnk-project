@@ -14,6 +14,8 @@ export type AuthCallbackPayload =
     }
   | null;
 
+export type WebAuthCallbackPayload = Exclude<AuthCallbackPayload, { kind: 'tokens' }>;
+
 function collectParams(url: string): URLSearchParams {
   const questionIndex = url.indexOf('?');
   const hashIndex = url.indexOf('#');
@@ -70,4 +72,20 @@ export function parseAuthCallbackUrl(url: string): AuthCallbackPayload {
   }
 
   return null;
+}
+
+/**
+ * Browser callbacks must use the authorization-code PKCE exchange.
+ * The legacy token-fragment contract remains available only to native
+ * deep-link consumers until their PKCE lifecycle is separately validated.
+ */
+export function parseWebAuthCallbackUrl(url: string): WebAuthCallbackPayload {
+  const callback = parseAuthCallbackUrl(url);
+  if (callback?.kind === 'tokens') {
+    return {
+      kind: 'error',
+      message: 'auth_callback_token_response_not_supported_on_web',
+    };
+  }
+  return callback;
 }
