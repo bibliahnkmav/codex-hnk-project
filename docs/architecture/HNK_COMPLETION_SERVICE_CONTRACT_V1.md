@@ -1,6 +1,7 @@
 # HNK COMPLETION SERVICE CONTRACT V1
 
 **Status:** approved implementation contract for the Golden Day runtime bridge  
+**Historical note:** this V1 document records the initial design contract. The current Day 001 repository implementation is documented in `HNK_COMPLETION_SERVICE_CONTRACT_V2.md`; the original V1 record is retained for provenance.  
 **Scope:** client runtime → completion service → authoritative progression backend  
 **Golden implementation:** Kether Day 001  
 **Current backend reference:** legacy `complete_codex_day(...)` in `codex-hnk-app`

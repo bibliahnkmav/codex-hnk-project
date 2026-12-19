@@ -10,13 +10,15 @@ The resolver does not paraphrase Canon and does not mix Guide/System copy into c
 
 ## Source identity
 
-Day 001 is pinned to:
+Day 001 is pinned to the current canonical repository source:
 
-- repository: `Tehkne-Solutions/hnk-codex-365`
+- repository: `bibliahnkmav/codex-hnk-project`
 - path: `canon/capitulo-01-kether/dia-001.md`
-- blob SHA: `a01d13b43cbddb92236fc1e3b6c2a7e140d87d29`
-- editorial version: `1.0`
+- blob SHA: `6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366`
+- editorial version: `1.1`
 - canonical counted core: `705` words
+
+The former source SHA `a01d13b43cbddb92236fc1e3b6c2a7e140d87d29` is retained only as historical provenance in the original completion migration and reconciliation records. It is not a current resolver pin.
 
 ## Block extraction
 
