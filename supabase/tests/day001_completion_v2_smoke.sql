@@ -37,7 +37,7 @@ select
   jsonb_build_object('attention_returns',2,'total_duration_seconds',1080),
   jsonb_build_object(
     'protocol_version','HNK-KETHER-D001-V2',
-    'source_sha','a01d13b43cbddb92236fc1e3b6c2a7e140d87d29',
+    'source_sha','6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366',
     'session_id',session_id::text,
     'mode','first_completion',
     'jachin',jsonb_build_object('started',true,'completed',true,'duration_seconds',600,'attention_returns',2,'return_confirmed',true),
@@ -59,7 +59,7 @@ select 'first', public.complete_codex_day_v2(
   (select session_id from qa_ids),
   'HNK-KETHER-D001-COMP-V2',
   'HNK-KETHER-D001-V2',
-  'a01d13b43cbddb92236fc1e3b6c2a7e140d87d29',
+  '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366',
   'qa:d001:v2:first:completion',
   null,
   now()
@@ -71,7 +71,7 @@ select 'replay_same_client_id', public.complete_codex_day_v2(
   (select session_id from qa_ids),
   'HNK-KETHER-D001-COMP-V2',
   'HNK-KETHER-D001-V2',
-  'a01d13b43cbddb92236fc1e3b6c2a7e140d87d29',
+  '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366',
   'qa:d001:v2:first:completion',
   null,
   now()
