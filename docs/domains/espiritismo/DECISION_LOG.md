@@ -17,6 +17,7 @@
 | ESP-DEC-007 | Não tratar experiências mediúnicas como prova científica automática | Política de rigor e segurança consolidada |
 | ESP-DEC-008 | Comparar variantes da primeira e quinta edições francesas de A Gênese | Trabalho obrigatório de verificação |
 | ESP-DEC-009 | Manter o domínio ESPIRITISMO em incubação, sem promoção automática a cânone | Recomendação da auditoria; aguarda confirmação do proprietário |
+| ESP-DEC-010 | Aprovar o `OWNER_DECISION_DOCKET_V1.md` como instrumento de governança e autorizar a continuidade do trabalho documental | Aprovado; não representa seleção das seis decisões substantivas |
 
 ## Propostas editoriais recuperadas
 
