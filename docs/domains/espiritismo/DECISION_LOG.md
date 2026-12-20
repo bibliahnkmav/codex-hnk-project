@@ -321,3 +321,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma edição-base foi escolhida; nenhuma hipótese de fraude/adulteração foi promovida a fato; autoria/aprovação de variantes permanece não resolvida; seis decisões substantivas do proprietário continuam pendentes.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - README atualizado para indexar o novo relatório.
+
+
+## Pesquisa dos registros de depósito legal e declarações de impressores — atualização de 2026-12-20
+
+- Criado GENESE_ARCHIVES_NATIONALES_DEPOSIT_REGISTERS_RESEARCH_V1.md.
+- Identificadas as séries dos Archives nationales F18 II (declarações de impressores de Paris, 1815–1881), F18 III (depósito legal de Paris, livros não periódicos) e F18 IX (depósitos nos departamentos).
+- Marie-Cécile Bouju (2022) informa que as séries F18 II, F18 III e F18 IX foram integralmente digitalizadas em 2020 a partir dos microfilmes e remete ao instrumento de pesquisa FranceArchives de 1994. O acesso ao instrumento e às imagens não foi concluído nesta sessão; não foi localizada a entrada individual de La Genèse.
+- Laureline Meizel (tese 2017) documenta o uso das declarações de impressores F18 II para investigar tiragens parisienses de 1867–1881 e distingue esses registros dos registros de depósito legal F18 III. A autora observa que os números de tiragem não eram transcritos nos registros parisienses de depósito legal antes de 23/07/1881.
+- Bouju descreve genericamente os registros de depósito legal como contendo data, autor, título, impressor e primeiro tiragem. O relatório registra essa diferença de descrição entre estudos e determina que ambas as séries sejam examinadas, sem resolver a divergência por suposição.
+- Não foi atribuído número de volume específico a 1868/1869 por inferência; não foram obtidas imagens, transcrições ou datas primárias novas.
+- O relatório apresenta perguntas de exame, palavras-chave, plano de consulta e matriz de datas ainda em confronto: 04/01/1868 (FEAL), 06/01/1868 (início de venda relatado na Revue Spirite), 01/02/1868 (estudo secundário) e DL 1872 da quinta edição BnF.
+- Nenhuma edição-base foi selecionada; nenhuma fraude/adulteração foi declarada; seis decisões substantivas do proprietário permanecem pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- README atualizado para indexar o novo relatório.
