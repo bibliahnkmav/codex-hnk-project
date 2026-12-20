@@ -65,14 +65,13 @@ function validateSource(source: unknown, label: string, errors: string[]): void 
     if (!nonEmpty(source[field])) errors.push(`${label}.${field} is required`);
   }
   const isHnkKodeTranslation = /HNK.?KODE.*TRANSLATION|TRANSLATION.*HNK.?KODE/i.test(String(source.content_type));
-  if (isHnkKodeTranslation) {
-    if (!source.derived_from) errors.push(`${label}.derived_from must pin the exact HNK-MAV source for an HNK-KODE translation`);
-    else {
-      if (isRecord(source.derived_from)) allowedKeys(source.derived_from, ["repository", "path", "commit", "blob_sha", "content_id", "content_version"], `${label}.derived_from`, errors);
-      if (isRecord(source.derived_from)) allowedKeys(source.derived_from, ["repository", "path", "commit", "blob_sha", "content_id", "content_version"], `${label}.derived_from`, errors);
-    validateIdentity(source.derived_from, `${label}.derived_from`, errors);
+  if (isHnkKodeTranslation && !source.derived_from) {
+    errors.push(`${label}.derived_from must pin the exact HNK-MAV source for an HNK-KODE translation`);
+  }
+  if (source.derived_from !== undefined) {
+    if (isRecord(source.derived_from)) {
+      allowedKeys(source.derived_from, ["repository", "path", "commit", "blob_sha", "content_id", "content_version"], `${label}.derived_from`, errors);
     }
-  } else if (source.derived_from !== undefined) {
     validateIdentity(source.derived_from, `${label}.derived_from`, errors);
   }
 }
