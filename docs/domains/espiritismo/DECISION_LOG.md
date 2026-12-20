@@ -699,3 +699,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, histórica e cotejo francês permanecem pendentes. As seis decisões substantivas do proprietário continuam pendentes.
 - O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - Próxima etapa: Bloco C — capítulos VI–VII, penas eternas e penas futuras segundo o Espiritismo.
+
+
+## Bloco C de O Céu e o Inferno — 2026-12-20
+
+- Estudados os capítulos VI–VII da Primeira Parte: Doutrina das penas eternas e As penas futuras segundo o Espiritismo.
+- Organizada a crítica de Kardec às penas eternas com base em justiça, misericórdia, arrependimento e progresso; registrada como posição teológica kardecista, sem resolver o debate cristão.
+- O capítulo VII foi mapeado em suas seções “A carne é fraca”, princípios doutrinários e código penal da vida futura, incluindo os 33 princípios e a síntese final em três proposições.
+- As explicações fisiológicas do século XIX foram marcadas como históricas, não médicas atuais. O “código penal” foi tratado como modelo doutrinário, não norma jurídica.
+- Incluídas salvaguardas contra inferir culpa de vida passada a partir de sofrimento, estigmatizar suicídio ou substituir saúde e justiça por explicações espirituais.
+- Publicado `CEU_E_INFERNO_BLOCO_C_V1.md` e indexado no README.
+- Revisão item a item, cotejo francês, análise teológica e verificação histórica permanecem pendentes. As seis decisões substantivas do proprietário continuam pendentes.
+- O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- Próxima etapa: Bloco D — capítulos VIII–XI, anjos, demônios, manifestações e proibição de evocar os mortos.
