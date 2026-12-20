@@ -1,47 +1,99 @@
 # ESPIRITISMO-HNK — Bibliography Register
 
-- **Version:** 0.1.0
-- **Status:** PRELIMINARY / FEB METADATA PENDING DIRECT VERIFICATION
+- **Version:** 0.2.0
+- **Status:** PARTIALLY VERIFIED / CURRENT COMMERCIAL CATALOG NOT FULLY VERIFIED
 - **Date:** 2026-12-20
 
-## 1. Corpus
+## 1. Corpus and verified FEB digital editions
 
-| ID | Obra | Publicação original (ano) | Metadados FEB / português |
-|---|---|---:|---|
-| KARDEC-LE | O Livro dos Espíritos | 1857 | Candidato: 4ª edição, 10ª impressão, 2021; tradução atribuída a Evandro Noleto Bezerra. Não confirmado em ficha FEB atual. |
-| KARDEC-LM | O Livro dos Médiuns | 1861 | Candidato: 81ª edição, 9ª impressão, 2020; tradução atribuída a Guillon Ribeiro. Não confirmado em ficha FEB atual. |
-| KARDEC-ESE | O Evangelho Segundo o Espiritismo | 1864 | Candidato: 2ª edição, 11ª impressão, 2021; tradução atribuída a Evandro Noleto Bezerra. Não confirmado em ficha FEB atual. |
-| KARDEC-CI | O Céu e o Inferno | 1865 | Referência preliminar a edição FEB de 2019 encontrada em catálogo secundário; confirmar ficha oficial, impressão e tradutor. |
-| KARDEC-G | A Gênese | 1868 | Candidato: 53ª edição, 8ª impressão, 2019; tradução atribuída a Guillon Ribeiro; base declarada na 5ª edição francesa. Não confirmado em ficha FEB atual. |
+Os dados abaixo foram conferidos nas páginas de rosto e fichas catalográficas dos PDFs disponibilizados pela FEB. Eles identificam **edições digitais específicas**, não necessariamente a edição comercial mais recente à venda em dezembro de 2026.
 
-## 2. Aviso de qualidade dos dados
+| ID | Obra | Edição FEB digital consultada | Tradução / texto-base | ISBN | Estado |
+|---|---|---|---|---|---|
+| KARDEC-LE | O Livro dos Espíritos | 93ª ed., 1ª impressão, edição histórica, 05/2013 | Guillon Ribeiro; original francês *Le Livre des esprits* (1857) | 978-85-7328-728-8 | PDF FEB verificado |
+| KARDEC-LM | O Livro dos Médiuns | 81ª ed., 9ª impressão, edição histórica, 02/2020 | Guillon Ribeiro a partir da 49ª edição francesa; original *Le Livre des médiums* (1861) | 978-85-7328-729-5 | PDF FEB verificado |
+| KARDEC-ESE | O Evangelho Segundo o Espiritismo | 131ª ed., 2ª impressão, edição histórica, 05/2013 | Guillon Ribeiro da 3ª ed. francesa revista, corrigida e modificada pelo autor em 1866; original *L’Évangile selon le spiritisme* (1864) | 978-85-7328-730-1 | PDF FEB verificado |
+| KARDEC-CI | O Céu e o Inferno | 61ª ed., 7ª impressão, edição histórica, 08/2019 | Manuel Justiniano Quintão; original *Le Ciel et l’enfer* (1865) | 978-85-7328-731-8 | PDF FEB verificado |
+| KARDEC-G | A Gênese | 53ª ed., 8ª impressão, edição histórica, 11/2019 | Guillon Ribeiro da 5ª edição francesa; original *La Genèse* (1868; 5ª edição francesa publicada em 1872) | 978-85-7328-732-5 | PDF FEB verificado |
 
-Todos os metadados de edição e impressão acima são **candidatos recuperados de discussão anterior**, não dados bibliográficos certificados. Não usar como citação bibliográfica final até conferir diretamente as fichas oficiais FEB e os exemplares correspondentes.
+## 2. Referências FEB e ressalvas de edição
 
-O ano de publicação original identifica a obra historicamente; não informa o ano da edição portuguesa listada.
+### O Livro dos Espíritos
+PDF FEB consultado: https://www.febnet.org.br/wp-content/uploads/2014/05/Livro-dos-Espiritos.pdf
 
-## 3. Campos a completar por exemplar
+A ficha catalográfica do PDF identifica a tradução de Guillon Ribeiro e a 93ª edição histórica de 2013. Também foi encontrada referência bibliográfica em publicação FEB a uma edição diferente: 4ª edição, 10ª impressão, Brasília, 2021, tradução de Evandro Noleto Bezerra. Como não foi localizada nesta verificação uma ficha catalográfica direta desse exemplar, ela permanece como registro complementar a confirmar.
 
-- ISBN;
-- edição e impressão exatas;
-- tradutor;
-- ano da edição e da impressão, separadamente;
-- editora e local de publicação;
-- texto-base francês declarado;
-- link oficial FEB;
-- data da consulta;
-- notas de variantes;
-- permissões/licença, quando houver reprodução de conteúdo.
+### O Livro dos Médiuns
+PDF FEB consultado: https://www.febnet.org.br/wp-content/uploads/2012/07/WEB-Livro-dos-Mediuns-Guillon-1.pdf
+
+A ficha identifica a 81ª edição, 9ª impressão, 2020, tradução de Guillon Ribeiro a partir da 49ª edição francesa.
+
+### O Evangelho Segundo o Espiritismo
+PDF FEB consultado: https://www.febnet.org.br/wp-content/uploads/2014/05/O-evangelho-segundo-o-espiritismo.pdf
+
+A ficha identifica a 131ª edição histórica, 2ª impressão, 2013, tradução de Guillon Ribeiro da 3ª edição francesa revista, corrigida e modificada pelo autor em 1866. Publicações FEB posteriores citam também a 2ª edição, 11ª impressão, Brasília, 2021, tradução de Evandro Noleto Bezerra. A ficha comercial direta desse exemplar ainda deve ser anexada ao registro antes de declará-lo edição corrente.
+
+### O Céu e o Inferno
+PDF FEB consultado: https://www.febnet.org.br/wp-content/uploads/2012/07/WEB-O-Ceu-e-o-inferno-Guillon.pdf
+
+A ficha identifica a 61ª edição, 7ª impressão, 2019, tradução de Manuel Justiniano Quintão.
+
+### A Gênese
+PDF FEB consultado: https://www.febnet.org.br/wp-content/uploads/2012/07/WEB-A-Genese-Guillon.pdf
+
+A ficha identifica a 53ª edição, 8ª impressão, 2019, tradução de Guillon Ribeiro da 5ª edição francesa.
+
+## 3. Edições originais e controle textual
+
+O ano entre parênteses no título do corpus refere-se à publicação original da obra, não à edição portuguesa consultada.
+
+Para cada obra, registrar e conservar:
+- fac-símile ou exemplar digital da edição francesa utilizada;
+- identificação bibliográfica completa;
+- número da edição e data;
+- diferenças relevantes em relação a outras edições;
+- tradução portuguesa e seu texto-base;
+- data da consulta e endereço da fonte.
+
+Registros da Bibliothèque nationale de France para exemplares históricos devem ser utilizados quando disponíveis. A transcrição digital de terceiros serve para localização e comparação preliminar, não substitui o fac-símile.
 
 ## 4. Trabalho especial sobre A Gênese
 
-Criar uma matriz de comparação entre a primeira e a quinta edição francesa, com:
-- capítulo e seção;
-- localização exata em cada edição;
-- transcrição mínima necessária para análise;
-- descrição da variante;
-- classificação da variante;
-- impacto interpretativo possível;
-- fonte documental e edição utilizada.
+A FEB declara oficialmente que:
+- as quatro primeiras edições francesas são idênticas;
+- a quinta edição foi publicada em 23 de dezembro de 1872;
+- a quinta edição contém revisão, correção, acréscimos e supressões;
+- a FEB entende que as alterações foram realizadas pelo próprio Kardec antes de sua morte e continua adotando a quinta edição como definitiva, até prova cabal em contrário.
 
-Não classificar diferenças de conteúdo como simples atualização ortográfica sem demonstrar isso documentalmente.
+A posição FEB e as objeções históricas devem permanecer registradas em campos separados. A existência de variantes é documentada; sua autoria é o ponto controverso.
+
+Fonte institucional FEB (manifestação de 29/01/2018, reproduzida pela FEMS): https://www.fems.org.br/r/a-genese-os-milagres-e-as-predicoes-segundo-o-espiritismo/2737
+
+A matriz comparativa deverá registrar:
+- capítulo e seção;
+- localização exata na 1ª e na 5ª edição;
+- variante textual;
+- acréscimo, supressão, deslocamento ou reescrita;
+- impacto interpretativo possível;
+- posição FEB;
+- objeções e fontes documentais concorrentes;
+- grau de certeza sobre a autoria da alteração.
+
+## 5. Direitos autorais
+
+- Não presumir que traduções modernas FEB possam ser reproduzidas integralmente.
+- Priorizar metadados, referências, sínteses originais e citações limitadas.
+- Não publicar digitalizações ou transcrições integrais de edições protegidas sem licença ou autorização.
+- A antiguidade do original francês não elimina os direitos próprios de uma tradução moderna.
+- Manter registro de licença e permissão quando houver reprodução autorizada.
+
+## 6. Campos ainda a completar
+
+- Ficha comercial FEB atual de cada título, consultada na data de fechamento da bibliografia.
+- ISBN e metadados de edições mais recentes, se diferentes das edições digitais acima.
+- Edição e impressão exatas do exemplar efetivamente adotado pelo domínio.
+- Link direto para a ficha de catálogo FEB e data da consulta.
+- Identificação da edição francesa cotejada.
+- Licença/permissão para qualquer reprodução de conteúdo.
+
+**Regra:** não declarar que uma edição é “a mais recente” apenas porque é a mais recente que foi localizada nesta auditoria.
