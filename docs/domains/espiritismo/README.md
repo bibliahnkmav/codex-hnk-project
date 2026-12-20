@@ -30,6 +30,7 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md](GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md) | Cotejo localizado do capítulo XV, seção “Superioridade da natureza de Jesus”, item 2 | Duas variantes lexicais identificadas; conferência fac-similar e revisão pendentes |
 | [GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md](GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md) | Cotejo complementar dos itens 52–67; registra variantes, numeração e divergência bibliográfica 1869/1872 | Preliminar; transcrições e exemplares requerem conferência material |
 | [GENESE_WITNESS_IDENTIFICATION_AUDIT_V1.md](GENESE_WITNESS_IDENTIFICATION_AUDIT_V1.md) | Identificação dos testemunhos de 1868, 1869 e 1872; confronto das pesquisas e limites de prova | Preliminar; cotejo independente e verificação de proveniência pendentes |
+| [GENESE_PRIMARY_RECORDS_AUDIT_V1.md](GENESE_PRIMARY_RECORDS_AUDIT_V1.md) | Auditoria do manuscrito de 1868, declaração de impressão de 1869, inventário de 1873, matrizes e registro de 1872 | Preliminar; originais administrativos e cadeia das matrizes ainda exigem verificação |
 
 ## Corpus de referência
 
@@ -53,4 +54,4 @@ A política de referência editorial prioriza edições FEB atuais em português
 
 ## Próximo gate
 
-Solicitar/obter a confirmação institucional da proveniência do exemplar de 1869, preservar e hashear as cópias digitais de 1869 e do objeto BnF NUMM-904007, reproduzir o cotejo integral entre os dois testemunhos e verificar os documentos primários de impressão e publicação. As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
+Obter diretamente da FEAL/CDOR e dos Archives nationales os documentos originais de 1868–1872; preservar imagens integrais e metadados do Inventário Geral de 1873; identificar a sexta edição mencionada no inventário; reconstituir a cadeia das matrizes por páginas e reproduzir o cotejo textual francês. As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
