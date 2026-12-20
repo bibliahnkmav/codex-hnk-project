@@ -1,19 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { getDay001SourceLabel, loadDay001Snapshot } from './day001-data.ts';
 
 const CANON_SHA = '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366';
-const markdown = [
-  'jachin-doctrine',
-  'jachin-kavanah',
-  'jachin-ordalia',
-  'boaz-doctrine',
-  'boaz-kavanah',
-  'boaz-ordalia',
-  'middle-doctrine',
-  'middle-kavanah',
-  'middle-ordalia',
-].map((id) => `<!-- HNK:COUNT START ${id} -->\nConteúdo válido de ${id}.\n<!-- HNK:COUNT END -->`).join('\n');
+const markdown = readFileSync(
+  new URL('../../../../../canon/capitulo-01-kether/dia-001.md', import.meta.url),
+  'utf8',
+);
 
 function row(overrides = {}) {
   return {
@@ -50,10 +44,11 @@ test('loader accepts a complete canonical row with matching SHA and canon status
   const result = await loadDay001Snapshot(mock.client);
   assert.equal(result.source, 'supabase');
   assert.equal(result.sourceSha, CANON_SHA);
-  assert.equal(result.jachinOrdalia, 'Conteúdo válido de jachin-ordalia.');
-  assert.equal(result.boazOrdalia, 'Conteúdo válido de boaz-ordalia.');
-  assert.equal(result.middleKavanah, 'Conteúdo válido de middle-kavanah.');
-  assert.equal(result.middleOrdalia, 'Conteúdo válido de middle-ordalia.');
+  assert.match(result.jachinDoctrine, /^No primeiro dia da sua travessia/);
+  assert.match(result.jachinOrdalia, /^Abra o aplicativo HNK/);
+  assert.match(result.boazOrdalia, /^Escreva agora no seu diário/);
+  assert.match(result.middleKavanah, /^Respire ritmadamente em quatro tempos/);
+  assert.match(result.middleOrdalia, /^Registre, se desejar/);
   assert.ok(mock.selected().split(',').includes('status'));
 });
 
@@ -66,6 +61,18 @@ test('loader rejects a row whose status is not canon even when SHA matches', asy
 
 test('loader rejects a row with an incorrect canonical SHA', async () => {
   const result = await loadDay001Snapshot(clientReturning(row({ source_sha: '0'.repeat(40) })).client);
+  assert.equal(result.source, 'offline-bundle');
+});
+
+test('loader rejects altered remote text even when the row declares the canonical SHA', async () => {
+  const alteredMarkdown = markdown.replace(
+    'sintonizamos o símbolo mestre Dai Koo Myo',
+    'adulteramos o símbolo mestre Dai Koo Myo',
+  );
+  assert.notEqual(alteredMarkdown, markdown);
+  const result = await loadDay001Snapshot(clientReturning(row({
+    content: { raw_markdown: alteredMarkdown, source_commit_sha: 'test-source-commit' },
+  })).client);
   assert.equal(result.source, 'offline-bundle');
 });
 

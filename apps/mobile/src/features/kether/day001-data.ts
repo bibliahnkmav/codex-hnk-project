@@ -142,7 +142,22 @@ function fromSupabaseRow(row: SupabaseDayRow): Day001Snapshot | null {
   const middleDoctrine = extractBlock(rawMarkdown, 'middle-doctrine');
   const middleKavanah = extractBlock(rawMarkdown, 'middle-kavanah');
   const middleOrdalia = extractBlock(rawMarkdown, 'middle-ordalia');
-  if (!jachinDoctrine || !jachinKavanah || !jachinOrdalia || !boazDoctrine || !boazKavanah || !boazOrdalia || !middleDoctrine || !middleKavanah || !middleOrdalia) return null;
+
+  // The server row's source_sha is only a claim. Verify every displayed block
+  // against the versioned offline bundle, which is the trusted local manifest.
+  // extractBlock() trims the marker-delimited payload; comparison is exact after
+  // that normalization, independent of CRLF/LF line endings around the blocks.
+  const receivedBlocks = [
+    jachinDoctrine, jachinKavanah, jachinOrdalia,
+    boazDoctrine, boazKavanah, boazOrdalia,
+    middleDoctrine, middleKavanah, middleOrdalia,
+  ];
+  const trustedBlocks = [
+    OFFLINE_DAY_001.jachinDoctrine, OFFLINE_DAY_001.jachinKavanah, OFFLINE_DAY_001.jachinOrdalia,
+    OFFLINE_DAY_001.boazDoctrine, OFFLINE_DAY_001.boazKavanah, OFFLINE_DAY_001.boazOrdalia,
+    OFFLINE_DAY_001.middleDoctrine, OFFLINE_DAY_001.middleKavanah, OFFLINE_DAY_001.middleOrdalia,
+  ];
+  if (receivedBlocks.some((block, index) => block === null || block !== trustedBlocks[index])) return null;
 
   return {
     ...OFFLINE_DAY_001,
