@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { evaluatePracticeAdmission, loadPracticeCatalog, validatePracticeCatalogEntry } from "../.test-build/src/index.js";
+import { assertQuestRendererCoverage } from "../../quest-engine/.test-build/renderer-registry.js";
 
 const sha = "a".repeat(40);
 const source = (content_id) => ({
@@ -52,6 +53,7 @@ const context = () => ({
   verifySource: () => true,
   verifyApproval: () => true,
   verifyRights: () => true,
+  assertRendererCoverage: assertQuestRendererCoverage,
   verifyRendererCoverage: () => true,
   verifySafety: () => true,
   verifyRuntimeDefinition: () => ({
