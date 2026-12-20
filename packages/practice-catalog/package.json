@@ -1,0 +1,19 @@
+{
+  "name": "@hnk/practice-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "pnpm exec tsc -p tsconfig.test.json && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@hnk/quest-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}
