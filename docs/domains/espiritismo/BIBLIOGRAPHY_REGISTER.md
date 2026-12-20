@@ -111,3 +111,27 @@ Fontes:
 - Segunda edição francesa de 1860, sumário: https://fr.wikisource.org/wiki/Le_Livre_des_Esprits
 
 A nota não declara que a tradução FEB se baseia especificamente na segunda ou terceira edição francesa; isso depende de comprovação bibliográfica adicional.
+
+
+## Adendo — conferência direta da edição FEB de O Livro dos Médiuns (2026-12-20)
+
+A leitura direta do PDF institucional FEB confirmou os dados da edição de referência:
+
+- 81ª edição, 9ª impressão, Edição Histórica, fevereiro de 2020;
+- tradução de Guillon Ribeiro;
+- 446 páginas;
+- ISBN 978-85-7328-729-5;
+- título original *Le Livre des médiums ou Guide des médiums et des évocateurs*;
+- data de publicação original indicada: Paris, 15 de janeiro de 1861;
+- texto-base declarado pela ficha: tradução a partir da 49ª edição francesa.
+
+**Ressalva:** o ano 1861 identifica a publicação original da obra. A ficha consultada não informa o ano ou exemplar material da 49ª edição francesa utilizada como base. Não atribuir 1861 à 49ª edição sem prova adicional.
+
+A edição FEB consultada apresenta Introdução, Primeira Parte com quatro capítulos e Segunda Parte com 32 capítulos. A Introdução declara que a segunda edição foi substancialmente ampliada em relação à primeira, com inclusão de notas, instruções e capítulos inteiros e supressão de duplicações. A história editorial francesa precisa ser colacionada por exemplares; o catálogo KardecPedia registra a primeira edição em 1861, segunda/terceira/quarta em 1862, sexta em 1863, nona em 1865, décima em 1867 e décima primeira em 1869.
+
+Fontes:
+- PDF FEB, folha de rosto, ficha catalográfica, sumário e Introdução: https://www.febnet.org.br/wp-content/uploads/2012/07/WEB-Livro-dos-Mediuns-Guillon-1.pdf
+- KardecPedia, catálogo de edições francesas: https://www.kardecpedia.com/fr/obra/48
+- Revue Spirite, janeiro de 1861, anúncio da obra: https://kardecpedia.com/fr/guide-d-etude/895/revue-spirite-journal-detudes-psychologiques-1861/6933/janvier/le-livre-des-mediums
+
+O estudo estrutural correspondente é `LIVRO_DOS_MEDIUNS_ESTUDO_ESTRUTURAL_V1.md`. A referência bibliográfica não declara que a edição FEB seja a edição francesa mais recente, nem resolve variantes entre edições.
