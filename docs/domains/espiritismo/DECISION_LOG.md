@@ -494,3 +494,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma prática mediúnica foi autorizada ou ensinada. O escopo segue documental, histórico, textual e crítico. A decisão do proprietário sobre eventual prática supervisionada permanece pendente.
 - As seis decisões substantivas do proprietário continuam pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco A — Introdução e Primeira Parte, capítulos I–IV, de `O Livro dos Médiuns`.
+
+
+## Bloco A de O Livro dos Médiuns — 2026-12-20
+
+- Estudadas a Introdução e a Primeira Parte, capítulos I–IV, itens numerados 1–51, com base no PDF FEB de referência.
+- Organizados os temas: existência dos Espíritos e premissas sobre alma/sobrevivência/perispírito; maravilhoso e sobrenatural; método; sistemas de negação e afirmação.
+- Separadas as afirmações de Kardec, a estrutura argumentativa, a avaliação crítica e a síntese pedagógica HNK. Registrado que a premissa da alma e a interpretação espiritual dos fenômenos não são demonstradas apenas pela coerência interna do argumento.
+- Preservada a advertência da Introdução contra receitas universais e experiências levianas. Nenhuma instrução operacional ou prática mediúnica foi oferecida.
+- Publicado `LIVRO_DOS_MEDIUNS_BLOCO_A_V1.md` e indexado no README.
+- Revisão item a item e cotejo francês-português permanecem pendentes. A edição-base francesa declarada pela FEB (49ª edição) ainda não foi identificada materialmente.
+- As seis decisões substantivas do proprietário permanecem pendentes, inclusive a decisão sobre eventual prática mediúnica supervisionada. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco B — Segunda Parte, capítulos I–XIII, manifestações e comunicações.
