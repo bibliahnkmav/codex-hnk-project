@@ -209,7 +209,7 @@ Rationale:
 
 Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. This is possible but requires a stronger package boundary so generic entries cannot accidentally pass through Day loaders.
 
-**Implementation:** `packages/practice-catalog` has been created with the versioned type contract, structural validator, evidence-driven admission evaluator and focused tests.
+**Implementation:** `packages/practice-catalog` has been created with the versioned type contract, strict structural validator, in-memory catalog loader, evidence-driven admission evaluator and focused tests.
 
 ## 10. Validation plan before content release
 
