@@ -61,9 +61,37 @@ forbidText(web, 'distractions:', 'web evidence privacy');
 forbidText(web, 'mirror:', 'web evidence privacy');
 
 requireText(mobile, 'createDay001RitualTone528WavBase64', 'mobile 528 synthesis');
-requireText(mobile, 'saveEncryptedVaultEntry', 'mobile vault boundary');
-requireText(mobile, 'encryptVaultText', 'mobile vault boundary');
-requireText(mobile, 'vaultEntryRef: vaultEntry.id', 'mobile opaque vault evidence');
+forbidText(mobile, 'saveEncryptedVaultEntry', 'mobile private reflection persistence');
+forbidText(mobile, 'encryptVaultText', 'mobile private reflection persistence');
+forbidText(mobile, 'vaultEntryRef', 'mobile private reflection evidence');
+forbidText(mobile, 'localRecordHash', 'mobile private reflection evidence');
+requireText(mobile, 'soulMirror: {},', 'mobile empty private reflection receipt');
+requireText(mobile, 'Reflexão opcional e temporária', 'mobile ephemeral reflection warning');
+requireText(mobile, 'Não são cifrados, salvos ou enviados ao servidor', 'mobile ephemeral reflection warning');
+
+const extractSealGate = (source, label) => {
+  const match = source.match(/const canSeal\\s*=\\s*Boolean\\(([^;]*?)\\);/s);
+  if (!match) fail(`${label}: missing canSeal gate`);
+  return match[1].replace(/\\s+/g, '');
+};
+const webSealGate = extractSealGate(web, 'web completion gate');
+const mobileSealGate = extractSealGate(mobile, 'mobile completion gate');
+for (const requirement of [
+  'live',
+  'toneStarted',
+  'returns.jachin',
+  'returns.boaz',
+  'returns.middle',
+  'durations.jachin>0',
+  'durations.boaz>0',
+  'durations.middle>0',
+  'distractionCount>=3',
+  'voluntary',
+]) {
+  if (!webSealGate.includes(requirement)) fail(`web completion gate: missing ${requirement}`);
+  if (!mobileSealGate.includes(requirement)) fail(`mobile completion gate: missing ${requirement}`);
+}
+if (/mirror\\.trim|intention\\.trim/.test(mobileSealGate)) fail('mobile completion gate: private reflection must be optional');
 
 requireText(adapter, "mode: 'first_completion'", 'practice session v2');
 requireText(adapter, 'client.rpc.bind(client)', 'completion rpc v2 binding');
