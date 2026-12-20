@@ -481,3 +481,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Publicado `LIVRO_DOS_ESPIRITOS_CONSOLIDACAO_INTEGRAL_V1.md` e indexado no README. A consolidação não substitui os Blocos A–D e não promove o estudo a cânone.
 - As seis decisões substantivas reservadas ao proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa da sequência principal: estudo estrutural de `O Livro dos Médiuns`. A revisão fina de `O Livro dos Espíritos` continua como pendência paralela e não será declarada concluída antes de cotejo específico.
+
+
+## Estudo estrutural de O Livro dos Médiuns — 2026-12-20
+
+- Conferido diretamente o PDF FEB da 81ª edição, 9ª impressão, Edição Histórica, fevereiro de 2020, tradução de Guillon Ribeiro, ISBN 978-85-7328-729-5, 446 páginas.
+- A ficha declara que Guillon Ribeiro traduziu a partir da 49ª edição francesa. O ano e o exemplar material dessa 49ª edição não foram identificados; 1861 permanece a data de publicação original da obra, não a data comprovada da 49ª edição.
+- Conferida a estrutura da edição FEB: Introdução, Primeira Parte com quatro capítulos, Segunda Parte com 32 capítulos, Nota Explicativa e Índice Geral.
+- Registrada a afirmação da Introdução de Kardec de que a segunda edição foi ampliada com notas, instruções e capítulos inteiros e teve duplicações removidas. A história textual precisa de cotejo material entre testemunhos franceses.
+- Criado `LIVRO_DOS_MEDIUNS_ESTUDO_ESTRUTURAL_V1.md`, com sumário completo, páginas iniciais da edição FEB, mapa pedagógico, eixos conceituais, pendências e salvaguardas HNK.
+- Atualizado `BIBLIOGRAPHY_REGISTER.md` com adendo de metadados conferidos e ressalva sobre a 49ª edição francesa. Atualizado README para indexar o estudo.
+- Nenhuma prática mediúnica foi autorizada ou ensinada. O escopo segue documental, histórico, textual e crítico. A decisão do proprietário sobre eventual prática supervisionada permanece pendente.
+- As seis decisões substantivas do proprietário continuam pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco A — Introdução e Primeira Parte, capítulos I–IV, de `O Livro dos Médiuns`.
