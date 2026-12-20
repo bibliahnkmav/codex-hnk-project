@@ -281,3 +281,19 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - O dossiê preserva a conclusão metodológica: participação de Kardec em revisão é sustentada por documentos já identificados, mas a autoria e aprovação de cada variante exigem a ligação documental entre manuscritos, provas, composição, matrizes e exemplares.
 - Nenhuma edição-base foi selecionada; nenhuma fraude/adulteração foi declarada; seis decisões substantivas permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - README atualizado para indexar o dossiê ampliado.
+
+
+## Reavaliação do testemunho da primeira edição e da cronologia de 1869 — atualização de 2026-12-20
+
+- Criado `GENESE_FIRST_EDITION_WITNESS_AND_1869_CHRONOLOGY_REASSESSMENT_V1.md`.
+- O registro Google Books `ehc-AAAAcAAJ` apresenta La Genèse, Allan Kardec, Librairie Internationale, 1868, 459 páginas, com página de título e índice. A página não foi aberta diretamente nesta sessão e o trecho de metadados não informa o número ordinal da edição; permanece candidato forte, não autenticação isolada.
+- O PDF editorial da FEAL (2021) reproduz um frontispício identificado como fac-símile da primeira edição de 1868, atribuído a exemplar da Biblioteca Nacional de Florença. A folha reproduzida apresenta Librairie Internationale, 15 Boulevard Montmartre, A. Lacroix, Verboeckhoven et Cie e o ano 1868. O objeto acessado é a edição brasileira de 2021, não o exemplar francês original.
+- A Biblioteca do Séminaire de Tournai possui registro de exemplar de 1868, 459 páginas, 18,5 cm, publicado por A. Lacroix, Verboeckhoven et Cie, com cota XIII-B.7. A ficha não o classifica expressamente como primeira edição e o exemplar não foi inspecionado.
+- A FEB Editora descreve sua edição histórica de 2021 como tradução baseada na primeira edição francesa e informa que a quarta edição foi impressa em 1869, embora mantivesse 1868 na capa e na folha de rosto. Essa informação converge com estudos posteriores sobre a discrepância entre ano impresso e impressão efetiva, mas ainda requer exame dos documentos administrativos originais.
+- O estudo de Ribeiro Jr., Bastos e Farias (2020) apresenta uma tese documental segundo a qual a quinta edição com folha de rosto de 1869 teria sido preparada/impressa no período final da vida de Kardec e provavelmente publicada entre abril e maio de 1869, sob responsabilidade de Amélie Boudet. O estudo associa à quinta edição a declaração de impressão de 05/02/1869 e referências publicadas em abril/junho de 1869.
+- A existência de uma revisão em andamento por Kardec e a presença de referências a conteúdo da quinta edição em publicações próximas a abril de 1869 são relevantes, mas não autenticam automaticamente a aprovação autoral de cada variante da edição impressa.
+- A cronologia da quarta edição foi qualificada: “quarta edição, folha de rosto 1868” descreve o testemunho consultado; a impressão efetiva em 1869 é uma hipótese apoiada por estudos e indícios comerciais, ainda sujeita à inspeção primária.
+- A primeira edição passa de “sem testemunho identificado” para “fortemente sustentada bibliograficamente; autenticação material integral pendente”. Não foi declarado que o HNK inspecionou o exemplar original integral.
+- Nenhuma edição foi escolhida como base canônica; nenhuma fraude/adulteração foi declarada; autoria integral de todas as variantes não foi estabelecida; seis decisões substantivas do proprietário continuam pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- README atualizado para indexar o novo dossiê.
