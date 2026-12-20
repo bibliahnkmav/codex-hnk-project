@@ -662,3 +662,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Publicado `EVANGELHO_SEGUNDO_ESPIRITISMO_CONSOLIDACAO_INTEGRAL_V1.md` e indexado no README. O documento não promove o estudo a cânone.
 - As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
 - Próxima etapa: estudo estrutural de `O Céu e o Inferno`; revisão fina de ESE permanece paralela.
+
+
+## Estudo estrutural de O Céu e o Inferno — 2026-12-20
+
+- Conferido diretamente o PDF FEB da 61ª edição, 7ª impressão, Edição Histórica, agosto de 2019, tradução de Manuel Justiniano Quintão, 407 páginas, ISBN 978-85-7328-731-8.
+- Conferida a arquitetura FEB: Primeira Parte com 11 capítulos doutrinários e Segunda Parte com oito capítulos de exemplos.
+- Registrada a divergência editorial: comparação de sumários indica 12 capítulos doutrinários na primeira edição francesa de 1865 e 11 na quarta edição de 1869. Uma nota no PDF FEB cita a quarta edição de 1869, mas a ficha não declara expressamente que ela seja a base integral da tradução; identificação permanece pendente.
+- Criado `CEU_E_INFERNO_ESTUDO_ESTRUTURAL_V1.md`, com arquitetura, função das duas partes, matriz conceitual preliminar, limites de relatos e salvaguardas sobre suicídio, sofrimento e expiação.
+- Atualizado `BIBLIOGRAPHY_REGISTER.md` com metadados FEB e ressalva sobre a base francesa. README indexado.
+- Nenhuma conclusão doutrinária foi promovida a posição constitucional. As seis decisões substantivas do proprietário permanecem pendentes.
+- O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- Próxima etapa: Bloco A — Primeira Parte, capítulos I–II, O porvir e o nada; Temor da morte.
