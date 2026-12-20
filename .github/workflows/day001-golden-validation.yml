@@ -74,3 +74,6 @@ jobs:
 
       - name: Run Day 001 Golden validation suite
         run: node scripts/validate-day001-golden.mjs
+
+      - name: Run Day 001 Mobile privacy and parity tests
+        run: node --test apps/mobile/src/features/kether/Day001GoldenV2Mobile.test.mjs

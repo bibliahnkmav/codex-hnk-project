@@ -13,13 +13,11 @@ import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 import * as FileSystem from 'expo-file-system/legacy';
 import { createDay001RitualTone528WavBase64 } from '@hnk/ritual-tone';
 import {
-  saveEncryptedVaultEntry,
   sealDay001V2,
   startDay001PracticeSessionV2,
 } from '@hnk/supabase-client';
 import { ketherTokens } from '@hnk/ui';
 import { useHnkAuth } from '../auth/AuthContext';
-import { encryptVaultText } from '../vault/vault-crypto';
 import { loadDay001Snapshot, type Day001Snapshot } from './day001-data';
 import { KetherOriginRelicNative } from './KetherOriginRelicNative';
 
@@ -93,9 +91,9 @@ export function Day001GoldenV2Mobile() {
   const totalDuration = durations.jachin + durations.boaz + durations.middle;
   const canonicalVerified = Boolean(day?.source === 'supabase' && day.sourceSha === '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366');
   const canSeal = Boolean(
-    canonicalVerified && session && toneStarted && returns.jachin && returns.boaz && returns.middle &&
+    live && canonicalVerified && session && toneStarted && returns.jachin && returns.boaz && returns.middle &&
     durations.jachin > 0 && durations.boaz > 0 && durations.middle > 0 &&
-    distractionCount >= 3 && mirror.trim() && voluntary,
+    distractionCount >= 3 && voluntary,
   );
 
   async function ensureSession(): Promise<Session | null> {
@@ -157,20 +155,6 @@ export function Day001GoldenV2Mobile() {
       try { tonePlayer.current?.pause(); } catch { /* noop */ }
       setTonePlaying(false);
 
-      const privatePayload = await encryptVaultText({
-        userId: auth.userId,
-        day: 1,
-        kind: 'journal',
-        plaintext: JSON.stringify({
-          schema: 'hnk-day001-private-v4',
-          intention: intention.trim(),
-          mirror: mirror.trim(),
-          distractions: distractions.map((value) => value.trim()),
-          meaning_anchor: anchor,
-        }),
-      });
-      const vaultEntry = await saveEncryptedVaultEntry(auth.client, { day: 1, payload: privatePayload });
-
       const result = await sealDay001V2(auth.client, {
         evidence: {
           sessionId: session.id,
@@ -180,17 +164,15 @@ export function Day001GoldenV2Mobile() {
           boaz: {
             durationSeconds: durations.boaz,
             environmentDistractionsCount: distractionCount,
-            vaultEntryRef: vaultEntry.id,
           },
           middle: {
             durationSeconds: durations.middle,
             voiceRecorded: false,
           },
-          soulMirror: { vaultEntryRef: vaultEntry.id },
+          soulMirror: {},
         },
         totalDurationSeconds: totalDuration,
         attentionReturns,
-        localRecordHash: privatePayload.checksumSha256,
       });
 
       if (!result.ok) throw new Error(result.code);
@@ -288,9 +270,9 @@ export function Day001GoldenV2Mobile() {
           <TextInput value={intention} onChangeText={setIntention} multiline placeholder="Intenção privada…" placeholderTextColor="#756e83" style={[styles.input, styles.area]} />
           <Text style={styles.title}>No silêncio eu percebi…</Text>
           <TextInput value={mirror} onChangeText={setMirror} multiline placeholder="Registro privado…" placeholderTextColor="#756e83" style={[styles.input, styles.area]} />
-          <Text style={styles.system}>Estes textos e as três distrações são cifrados localmente antes do sync. O servidor recebe apenas ciphertext e evidence estruturada.</Text>
+          <Text style={styles.system}>Reflexão opcional e temporária: estes textos ficam somente na memória desta tela. Não são cifrados, salvos ou enviados ao servidor. Fechar ou recarregar o aplicativo pode apagá-los sem recuperação. Apenas a contagem das três distrações entra na Evidence; o conteúdo delas permanece local.</Text>
           <Choice label="CONFIRMO A CONCLUSÃO VOLUNTÁRIA" active={voluntary} onPress={() => setVoluntary((v) => !v)} />
-          <Action label={busy ? 'CIFRANDO E SELANDO…' : 'SELAR DIA 001'} disabled={!canSeal || busy || !live} onPress={() => void seal()} />
+          <Action label={busy ? 'SELANDO…' : 'SELAR DIA 001'} disabled={!canSeal || busy || !live} onPress={() => void seal()} />
           {!live ? <Text style={styles.system}>Modo offline/demo: pratique livremente; o selo canônico será habilitado após autenticação e sync.</Text> : null}
         </Card> : null}
 
