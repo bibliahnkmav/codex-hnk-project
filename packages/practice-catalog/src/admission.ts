@@ -36,8 +36,6 @@ export function evaluatePracticeAdmission(
 
   for (const source of entry.source_refs) {
     if (!context.verifySource(source)) blockers.push(`source not immutably verified: ${source.content_id}`);
-    if (!context.verifyApproval(source, source.approval_ref)) blockers.push(`editorial approval not verified: ${source.content_id}`);
-    else evidence.add(source.approval_ref);
   }
 
   const previewRights = rightsForUse(entry.rights_decisions, "preview");
@@ -47,26 +45,33 @@ export function evaluatePracticeAdmission(
 
   if (blockers.length) return { level: "LISTED", blockers, evidence_refs: [...evidence] };
 
+  const executionBlockers: string[] = [];
+  for (const source of entry.source_refs) {
+    if (!context.verifyApproval(source, source.approval_ref)) {
+      executionBlockers.push(`editorial approval not verified: ${source.content_id}`);
+    } else evidence.add(source.approval_ref);
+  }
+
   const runtimeDefinition = context.verifyRuntimeDefinition(entry.runtime_definition_ref);
   if (!runtimeDefinition) {
-    blockers.push("immutable runtime definition could not be verified");
+    executionBlockers.push("immutable runtime definition could not be verified");
   } else {
     try {
       assertQuestRendererCoverage(runtimeDefinition, context.rendererRegistry);
-      if (!entry.renderer_coverage_ref) blockers.push("renderer coverage evidence reference is missing");
+      if (!entry.renderer_coverage_ref) executionBlockers.push("renderer coverage evidence reference is missing");
       else evidence.add(entry.renderer_coverage_ref);
     } catch (error) {
-      blockers.push(error instanceof Error ? error.message : "renderer coverage failed");
+      executionBlockers.push(error instanceof Error ? error.message : "renderer coverage failed");
     }
   }
 
   const executeRights = rightsForUse(entry.rights_decisions, "execute");
   if (!executeRights.some((decision) => context.verifyRights(decision, "execute"))) {
-    blockers.push("explicit execution permission is missing or unverified");
+    executionBlockers.push("explicit execution permission is missing or unverified");
   } else executeRights.forEach((decision) => evidence.add(decision.evidence_ref));
 
   if (!entry.safety_review_ref || !context.verifySafety(entry.safety_review_ref)) {
-    blockers.push("safety/privacy review is missing or unverified");
+    executionBlockers.push("safety/privacy review is missing or unverified");
   } else evidence.add(entry.safety_review_ref);
 
   if (entry.domain === "BIBLICAL_CHRISTIAN") {
@@ -74,24 +79,24 @@ export function evaluatePracticeAdmission(
     for (const required of REQUIRED_BIBLICAL_MODELS) {
       const model = models.find((item) => item.model === required);
       if (!model) {
-        blockers.push(`required HNK-MAV study model is missing: ${required}`);
+        executionBlockers.push(`required HNK-MAV study model is missing: ${required}`);
         continue;
       }
       if (!context.verifySource(model.source) || !context.verifyApproval(model.source, model.approval_ref)) {
-        blockers.push(`HNK-MAV study model approval/source not verified: ${required}`);
+        executionBlockers.push(`HNK-MAV study model approval/source not verified: ${required}`);
       } else evidence.add(model.approval_ref);
     }
     const foundational = models.find((item) => item.model === "TEOLOGICO_ESPIRITUAL");
-    if (foundational && foundational.role !== "FOUNDATIONAL") blockers.push("TEOLOGICO_ESPIRITUAL must be FOUNDATIONAL");
+    if (foundational && foundational.role !== "FOUNDATIONAL") executionBlockers.push("TEOLOGICO_ESPIRITUAL must be FOUNDATIONAL");
     for (const derivedName of ["TERAPEUTICO_DEVOCIONAL", "FOCADO_ESPIRITUALIDADE"] as const) {
       const derived = models.find((item) => item.model === derivedName);
       if (derived && (derived.role !== "DERIVED" || derived.derived_from !== "TEOLOGICO_ESPIRITUAL")) {
-        blockers.push(`${derivedName} must identify TEOLOGICO_ESPIRITUAL as its foundation`);
+        executionBlockers.push(`${derivedName} must identify TEOLOGICO_ESPIRITUAL as its foundation`);
       }
     }
   }
 
-  return blockers.length
-    ? { level: "PREVIEWABLE", blockers, evidence_refs: [...evidence] }
+  return executionBlockers.length
+    ? { level: "PREVIEWABLE", blockers: executionBlockers, evidence_refs: [...evidence] }
     : { level: "EXECUTABLE", blockers: [], evidence_refs: [...evidence] };
 }
