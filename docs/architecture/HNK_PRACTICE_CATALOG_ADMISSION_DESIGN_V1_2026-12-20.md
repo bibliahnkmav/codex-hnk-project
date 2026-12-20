@@ -78,6 +78,7 @@ interface ImmutableSourceRef {
   content_type: string;
   editorial_status: string;
   approval_ref: string;
+  derived_from?: { repository: string; path: string; commit: string; blob_sha: string; content_id: string; content_version: string };
 }
 
 interface RightsDecisionRef {
@@ -96,6 +97,7 @@ interface BiblicalStudyModelRef {
 }
 
 interface PracticeCatalogEntry {
+  schema_version: "1.0.0";
   practice_id: string;       // stable identity; no version embedded
   catalog_version: string;   // catalog record version
   lifecycle: CatalogLifecycle;
@@ -106,7 +108,7 @@ interface PracticeCatalogEntry {
   source_refs: ImmutableSourceRef[];
   rights_decisions: RightsDecisionRef[];
   study_models?: BiblicalStudyModelRef[];
-  runtime_definition_ref: string;
+  runtime_definition_ref: { repository: string; path: string; commit: string; blob_sha: string; definition_id: string; definition_version: string };
   renderer_coverage_ref?: string;
   safety_review_ref?: string;
   admission: {
@@ -117,7 +119,7 @@ interface PracticeCatalogEntry {
 }
 ```
 
-The owner-approved implementation uses the package contract in `packages/practice-catalog`. Field names and runtime validation are defined in code; any incompatible schema change requires a new catalog schema version.
+The owner-approved implementation uses the package contract in `packages/practice-catalog`. Field names and runtime validation are defined in code; unknown fields are rejected, including unrecognized extension fields that could carry user data. Any incompatible schema change requires a new catalog schema version.
 
 ## 5. Biblical source and study-model requirements
 
@@ -130,7 +132,7 @@ For a biblical practice:
    - **TERAPEUTICO_DEVOCIONAL** — derived model;
    - **FOCADO_ESPIRITUALIDADE** — derived concise preacher-support model.
 4. A catalog record must reference the exact approved versions and approval evidence of each model used by that practice. It must not synthesize missing models or treat one model as a substitute for another.
-5. HNK-KODE translation, when used, is a derived translation and must reference the exact HNK-MAV source version/content identity from which it was translated.
+5. HNK-KODE translation, when used, is a derived translation and must reference the exact HNK-MAV source version/content identity from which it was translated through `derived_from`; the validator rejects a translation record without this immutable linkage.
 6. Source text, translation, textual/translation notes, interpretation, study and application must remain distinguishable.
 7. CODEX-HNK stores references and admission metadata by default, not copied source text. Reproduction or distribution requires a separate explicit rights decision.
 
@@ -148,7 +150,7 @@ An entry may be listed when:
 - source/tradition classification is explicit;
 - it has no malformed or contradictory metadata.
 
-Listing does not authorize display of source text or execution.
+Listing does not authorize display of source text or execution. The stored `admission.level` is descriptive metadata only; consumers must use the result of `evaluatePracticeAdmission` and must never trust a declared level without reevaluating its evidence.
 
 ### 6.2 PREVIEWABLE
 
@@ -174,7 +176,7 @@ An entry may be executable only when all applicable gates pass:
 - biblical practices reference the approved HNK-MAV source and the required distinct study models;
 - no private reflection persistence, generic rewards, Day progression or agent behavior is introduced without separate authorization.
 
-Missing, expired, contradictory or unverified evidence means **BLOCKED**. No best-effort execution.
+Missing, expired, contradictory or unverified evidence means **BLOCKED**. No best-effort execution. The evaluator returns the highest verified level and explicit blockers; a declared `EXECUTABLE` value cannot override failed gates.
 
 ## 7. Runtime boundary
 
