@@ -73,6 +73,7 @@ type SupabaseDayRow = {
   xp?: unknown;
   tracks?: unknown;
   source_sha?: unknown;
+  status?: unknown;
   content?: unknown;
 };
 
@@ -93,6 +94,7 @@ function isStringArray(value: unknown): value is string[] {
 
 function fromSupabaseRow(row: SupabaseDayRow): Day001Snapshot | null {
   if (
+    row.status !== 'canon' ||
     row.source_sha !== '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366' ||
     row.day !== 1 ||
     row.chapter !== 1 ||
@@ -144,7 +146,7 @@ export async function loadDay001Snapshot(client?: HnkSupabaseClient | null): Pro
   try {
     const { data, error } = await client
       .from('codex_days')
-      .select('day,chapter,sephira,world,angel,level,xp,tracks,source_sha,content')
+      .select('day,chapter,sephira,world,angel,level,xp,tracks,source_sha,status,content')
       .eq('day', 1)
       .maybeSingle();
 
