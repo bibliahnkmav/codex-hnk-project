@@ -101,7 +101,7 @@ Record this relationship precisely:
 - The Bible HNK-MAV's autonomy is editorial autonomy; it does not mean its text is merely an optional reference. Its approved biblical text is the HNK's official biblical source.
 - This authority relationship does not itself grant CODEX-HNK or HNK-KODE permission to copy or redistribute HNK-MAV content. Rights/permission and exact-version gates remain separate.
 
-**Repository gap:** current CODEX documentation recognizes HNK-MAV as an independent editorial source and requires immutable references/rights clearance, but the available documents do not explicitly encode the owner's later clarification that the approved HNK-MAV biblical text is the official biblical source text of HNK and the source for HNK-KODE biblical translation. This section records the decision; the ecosystem authority map, system hierarchy, HNK-MAV integration contract and HNK-KODE translation contract should be reconciled in a subsequent focused documentation change.
+**Historical audit finding — resolved in the follow-up recorded below:** at the time of the initial audit, the authority map and system hierarchy did not explicitly encode the official HNK-MAV source / HNK-KODE derived translation relationship. The focused CODEX-HNK integration contract and cross-references have now been published; corresponding contracts in the independent HNK-MAV and HNK-KODE repositories remain separate follow-up work.
 
 ## 4. Chat-derived work and findings requiring careful classification
 
@@ -155,7 +155,7 @@ Available project context records:
 1. **ADR status wording:** ADR-001 through ADR-004 display `Status: ACCEPTED` and owner approval, but their decision sections are titled `Decision proposed`. ADR-001 additionally says “Before marking this ADR ACCEPTED” in its implementation gates. This is internally inconsistent wording. The approved decision and its implementation gates must be preserved; the wording should be reconciled without changing the decision.
 2. **Product status:** Product Brief and First Journey explicitly say `Draft for product review`. Do not present them as formally approved product specifications.
 3. **Kardecist incubation:** ESP-DEC-009 remains an audit recommendation awaiting owner confirmation, even though the domain charter itself states incubation/proposed. Keep these states visible until explicitly resolved.
-4. **HNK-MAV source authority:** the source audit correctly preserves HNK-MAV's editorial source-of-truth role and rights restrictions, but it does not yet state the later official-HNK-biblical-source / HNK-KODE-derived-translation relationship from §3.
+4. **HNK-MAV source authority:** the initial audit identified a missing explicit statement of the official-HNK-biblical-source / HNK-KODE-derived-translation relationship. This CODEX-HNK documentation gap is resolved by the focused contract and updates recorded in §10; separate repository-side integration remains pending.
 5. **Chat synchronization:** `docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md` already says material decisions must not remain only in chat. The existing `PROJECT_CHAT_SYNC_GATE_2026-09-29.md` is a dated checkpoint, not a complete ongoing register/process for the December 2026 project decisions.
 
 ## 6. Audit coverage and limitations
@@ -171,7 +171,7 @@ No source file in the independent HNK-MAV or HNK-KODE repositories was changed b
 
 ## 7. Required follow-up records
 
-1. Reconcile `HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md`, `HNK_SYSTEM_HIERARCHY_V1.md` and the relevant HNK-MAV/HNK-KODE integration contracts with §3, preserving HNK-MAV editorial autonomy and HNK-KODE translation traceability.
+1. [PARTIALLY COMPLETED] Reconcile the CODEX-HNK `HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md` and `HNK_SYSTEM_HIERARCHY_V1.md` with §3. The HNK-MAV and HNK-KODE repository-side contracts remain separate follow-up work.
 2. Publish the Architecture, Capabilities and Gaps Matrix V1 as a dated audit artifact after revalidating each finding against current code.
 3. Publish a CODEX-HNK project roadmap/status record that separates approved direction, proposals, implementation, test evidence and unresolved gates.
 4. Add the E2E/lockfile incident history and merge-governance anomalies to the execution ledger with run/PR links and exact status.
@@ -208,3 +208,21 @@ The project owner has directed that the default workflow should avoid pull reque
 
 This workflow preference changes the default publication method; it does not change project authority boundaries, source ownership, review requirements, or the distinction between proposed, approved, implemented and tested content.
 
+
+
+## 10. Follow-up execution — HNK-MAV source authority alignment
+
+**Execution date:** 2026-12-20  
+**Status:** CODEX-HNK DOCUMENTATION PUBLISHED / CROSS-REPOSITORY FOLLOW-UP PENDING
+
+The owner-approved relationship in §3 has been incorporated into the CODEX-HNK canonical architecture documentation.
+
+Files published directly to `main`:
+- `docs/architecture/HNK_BIBLICAL_SOURCE_AND_TRANSLATION_BOUNDARY_V1.md` — focused source/translation boundary contract;
+- `docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md` — clarified CODEX-HNK integration authority and added the biblical source relationship;
+- `docs/architecture/HNK_SYSTEM_HIERARCHY_V1.md` — added the official biblical source and derived translation boundary;
+- this register — updated the initial audit finding and follow-up status.
+
+The changes preserve HNK-MAV's independent editorial authority, define HNK-KODE as a derived translation from the exact approved source version, require unit-level provenance, and keep reproduction/distribution rights separate from authority.
+
+**Validation performed:** all four files were read from the repository after publication. This is a documentation consistency check only; no HNK-MAV or HNK-KODE repository contract was changed, and no translation implementation or rights clearance is claimed.
