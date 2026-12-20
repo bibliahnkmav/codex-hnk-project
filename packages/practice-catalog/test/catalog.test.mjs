@@ -16,7 +16,7 @@ const source = (content_id) => ({
   approval_ref: `approval:${content_id}`,
 });
 const entry = () => ({
-  schema_version: "1.0.0",
+  schema_version: "2.0.0",
   practice_id: "hnk.practice.example",
   catalog_version: "1.0.0",
   lifecycle: "READY",
@@ -34,7 +34,7 @@ const entry = () => ({
   study_models: [
     { model: "TEOLOGICO_ESPIRITUAL", source: source("psalm-23-te"), approval_ref: "approval:te", role: "FOUNDATIONAL" },
     { model: "TERAPEUTICO_DEVOCIONAL", source: source("psalm-23-td"), approval_ref: "approval:td", role: "DERIVED", derived_from: "TEOLOGICO_ESPIRITUAL" },
-    { model: "FOCADO_ESPIRITUALIDADE", source: source("psalm-23-fe"), approval_ref: "approval:fe", role: "DERIVED", derived_from: "TEOLOGICO_ESPIRITUAL" },
+    { model: "FOCADO_ESPIRITUALIDADE", source: source("psalm-23-fe"), approval_ref: "approval:fe", role: "DERIVED", derived_from: "TERAPEUTICO_DEVOCIONAL" },
   ],
   runtime_definition_ref: {
     repository: "bibliahnkmav/codex-hnk-project",
@@ -199,9 +199,16 @@ test("rejects a biblical entry when any HNK-MAV study model lacks approval evide
   assert.ok(result.blockers.some((item) => item.includes("TERAPEUTICO_DEVOCIONAL")));
 });
 
-test("rejects derived study models that do not identify the theological-spiritual foundation", () => {
+test("rejects TD when it does not derive from the theological-spiritual foundation", () => {
   const item = entry();
   item.study_models[1].derived_from = "FOCADO_ESPIRITUALIDADE";
   const errors = validatePracticeCatalogEntry(item);
-  assert.ok(errors.some((error) => error.includes("TERAPEUTICO_DEVOCIONAL must be DERIVED")));
+  assert.ok(errors.some((error) => error.includes("TERAPEUTICO_DEVOCIONAL must be DERIVED from TEOLOGICO_ESPIRITUAL")));
+});
+
+test("requires official FE to derive from TD, retaining TE lineage", () => {
+  const item = entry();
+  item.study_models[2].derived_from = "TEOLOGICO_ESPIRITUAL";
+  const errors = validatePracticeCatalogEntry(item);
+  assert.ok(errors.some((error) => error.includes("FOCADO_ESPIRITUALIDADE (official FE) must be DERIVED from TERAPEUTICO_DEVOCIONAL")));
 });
