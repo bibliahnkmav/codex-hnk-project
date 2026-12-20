@@ -207,4 +207,13 @@ O Bloco D está publicado em `CEU_E_INFERNO_BLOCO_D_V1.md`. Abrange angelologia,
 
 **Correção metodológica registrada:** Kardec interpreta a proibição mosaica como ligada especialmente à adivinhação e aos abusos mágico-religiosos. A leitura textual confirma que Deuteronômio 18 inclui explicitamente quem consulta *ʾōb*, *yiddeʿōnî* e quem busca os mortos, no conjunto de práticas proibidas. A conclusão de que a proibição não alcançaria comunicações alegadamente morais/caridosas é interpretação de Kardec, não afirmação expressa do texto hebraico. A aplicação cristã da legislação mosaica permanece questão hermenêutica distinta.
 
-A estrutura editorial registrada neste documento permanece a mesma. A base francesa integral da tradução FEB não foi identificada materialmente e a comparação entre sumários de 1865 e 1869 continua pendente. A próxima etapa é a consolidação integral inicial dos quatro blocos, sem declarar revisão item a item concluída.
+A estrutura editorial registrada neste documento permanece a mesma. A base francesa integral da tradução FEB não foi identificada materialmente e a comparação entre sumários de 1865 e 1869 continua pendente. Conforme o plano original de desenvolvimento, a próxima etapa é o Bloco E — Segunda Parte, capítulos I–IV; depois virá o Bloco F — capítulos V–VIII. A consolidação integral de toda a obra será feita somente após os seis blocos.
+
+
+## Adendo — Bloco E e correção do encadeamento (2026-12-20)
+
+- Publicado `CEU_E_INFERNO_BLOCO_E_V1.md`, cobrindo a Segunda Parte, capítulos I–IV: O passamento (itens 1–15), Espíritos felizes (17 exemplos), Espíritos em condições medianas (6 exemplos) e Espíritos sofredores (10 exemplos).
+- A nota de Kardec sobre seleção e edição dos relatos foi incorporada à avaliação metodológica: o autor informa ter escolhido casos contemporâneos e ordinários, suprimido detalhes considerados supérfluos e preservado o essencial. Isso significa que o corpus publicado é selecionado e editado, não transcrição bruta nem amostra aleatória.
+- Foram incluídas salvaguardas contra culpabilização por circunstâncias da morte, estigma de suicídio, julgamento de pessoas falecidas e substituição de cuidados de saúde por explicações espirituais.
+- **Correção de sequência:** a consolidação integral da obra não deve ocorrer após apenas os capítulos I–XI da Primeira Parte. O plano original prevê Bloco E (Segunda Parte I–IV), Bloco F (Segunda Parte V–VIII) e só então Bloco G (consolidação). A próxima etapa é o Bloco F.
+- O inventário dos exemplos foi conferido em fonte auxiliar; verificação das fontes históricas e cotejo com o exemplar FEB e o francês permanecem pendentes.
