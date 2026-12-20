@@ -1,0 +1,326 @@
+{
+  "map_id": "ESP-CROSS-REFERENCE-MAP",
+  "version": "0.2.0-reconstructed",
+  "status": "WORKING_DRAFT_PENDING_SOURCE_VERIFICATION",
+  "authority": "CODEX-HNK",
+  "domain": "ESPIRITISMO",
+  "reconstruction_notice": "Reconstrução editorial. Relações preservadas do histórico disponível; não constituem referências verificadas.",
+  "corpus": [
+    {
+      "id": "KARDEC-LE",
+      "title": "O Livro dos Espíritos"
+    },
+    {
+      "id": "KARDEC-LM",
+      "title": "O Livro dos Médiuns"
+    },
+    {
+      "id": "KARDEC-ESE",
+      "title": "O Evangelho Segundo o Espiritismo"
+    },
+    {
+      "id": "KARDEC-CI",
+      "title": "O Céu e o Inferno"
+    },
+    {
+      "id": "KARDEC-G",
+      "title": "A Gênese"
+    }
+  ],
+  "relation_types": [
+    "FOUNDATIONAL",
+    "RELATED",
+    "MORAL_APPLICATION",
+    "HISTORICAL_CONTEXT",
+    "COMPLEMENTARY",
+    "CONTRASTING"
+  ],
+  "mappings": [
+    {
+      "concept_id": "ESP-001",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-002",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-G",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-003",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-LM",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-004",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-G",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-005",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-LM",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-G",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-006",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-CI",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-007",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-CI",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-ESE",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-008",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-ESE",
+          "relation": "MORAL_APPLICATION",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-009",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-ESE",
+          "relation": "MORAL_APPLICATION",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-010",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-ESE",
+          "relation": "MORAL_APPLICATION",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-CI",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-011",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-ESE",
+          "relation": "MORAL_APPLICATION",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-CI",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-012",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-ESE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-013",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LM",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-014",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LM",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "RELATED",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    },
+    {
+      "concept_id": "ESP-015",
+      "relations": [
+        {
+          "corpus_id": "KARDEC-LE",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        },
+        {
+          "corpus_id": "KARDEC-CI",
+          "relation": "FOUNDATIONAL",
+          "verification": "PENDING",
+          "exact_reference": null
+        }
+      ]
+    }
+  ],
+  "verification_policy": {
+    "required_fields": [
+      "edition",
+      "translator",
+      "part",
+      "chapter",
+      "section_or_question",
+      "page_if_applicable"
+    ],
+    "unverified_references_allowed_as_final": false,
+    "genesis_edition_comparison_required": true,
+    "note": "Relação temática não equivale a prova textual nem a identidade conceitual."
+  }
+}

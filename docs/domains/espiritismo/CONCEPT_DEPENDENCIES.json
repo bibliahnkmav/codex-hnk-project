@@ -1,0 +1,134 @@
+{
+  "dependency_map_id": "ESP-CONCEPT-DEPENDENCIES",
+  "version": "0.1.0",
+  "status": "NEW_PROPOSAL_PENDING_DOCTRINAL_REVIEW",
+  "authority": "CODEX-HNK",
+  "domain": "ESPIRITISMO",
+  "purpose": "Propor uma sequência pedagógica para apresentação dos quinze conceitos. Não afirma dependência ontológica, causal ou doutrinária definitiva.",
+  "reconstruction_notice": "Este documento não foi produzido no histórico anterior; foi criado agora como complemento novo, conforme autorização para completar o conjunto.",
+  "dependency_semantics": {
+    "prerequisite": "O conceito indicado deve ser introduzido antes, por conveniência didática.",
+    "supports": "O conceito indicado pode oferecer contexto para estudar o conceito-alvo.",
+    "not_claimed": "A relação não significa que um conceito cause, prove ou defina o outro."
+  },
+  "dependencies": [
+    {
+      "concept_id": "ESP-002",
+      "prerequisites": [
+        "ESP-001"
+      ],
+      "relation": "prerequisite",
+      "rationale": "Apresentar o conceito de Deus antes de estudar a criação como sequência introdutória proposta."
+    },
+    {
+      "concept_id": "ESP-003",
+      "prerequisites": [
+        "ESP-001",
+        "ESP-002"
+      ],
+      "relation": "supports",
+      "rationale": "Contextualização inicial do conceito de espírito no quadro geral da obra."
+    },
+    {
+      "concept_id": "ESP-004",
+      "prerequisites": [
+        "ESP-002"
+      ],
+      "relation": "supports",
+      "rationale": "Estudar matéria em relação ao tema mais amplo da criação."
+    },
+    {
+      "concept_id": "ESP-005",
+      "prerequisites": [
+        "ESP-003",
+        "ESP-004"
+      ],
+      "relation": "prerequisite",
+      "rationale": "Introdução pedagógica do perispírito após os conceitos de espírito e matéria."
+    },
+    {
+      "concept_id": "ESP-006",
+      "prerequisites": [
+        "ESP-003"
+      ],
+      "relation": "supports",
+      "rationale": "Relacionar o estudo da imortalidade à compreensão inicial do conceito de espírito."
+    },
+    {
+      "concept_id": "ESP-007",
+      "prerequisites": [
+        "ESP-003",
+        "ESP-006"
+      ],
+      "relation": "supports",
+      "rationale": "Apresentar reencarnação após espírito e imortalidade, sem pressupor equivalência entre conceitos."
+    },
+    {
+      "concept_id": "ESP-008",
+      "prerequisites": [
+        "ESP-009"
+      ],
+      "relation": "supports",
+      "rationale": "Estudar livre-arbítrio no contexto da lei moral, sujeito à confirmação textual."
+    },
+    {
+      "concept_id": "ESP-011",
+      "prerequisites": [
+        "ESP-008",
+        "ESP-009"
+      ],
+      "relation": "supports",
+      "rationale": "Organizar responsabilidade como tema associado a escolha e lei moral."
+    },
+    {
+      "concept_id": "ESP-010",
+      "prerequisites": [
+        "ESP-003",
+        "ESP-011"
+      ],
+      "relation": "supports",
+      "rationale": "Estudar progresso espiritual após introdução a espírito e responsabilidade."
+    },
+    {
+      "concept_id": "ESP-012",
+      "prerequisites": [
+        "ESP-009",
+        "ESP-011"
+      ],
+      "relation": "supports",
+      "rationale": "Apresentar caridade como aplicação moral, a confirmar na leitura das fontes."
+    },
+    {
+      "concept_id": "ESP-013",
+      "prerequisites": [
+        "ESP-003",
+        "ESP-005"
+      ],
+      "relation": "supports",
+      "rationale": "Introduzir mediunidade após os conceitos preliminares de espírito e perispírito."
+    },
+    {
+      "concept_id": "ESP-014",
+      "prerequisites": [
+        "ESP-013"
+      ],
+      "relation": "supports",
+      "rationale": "Estudar obsessão no contexto do estudo da mediunidade, sem reduzir o tema a explicação clínica."
+    },
+    {
+      "concept_id": "ESP-015",
+      "prerequisites": [
+        "ESP-009",
+        "ESP-011"
+      ],
+      "relation": "supports",
+      "rationale": "Introduzir justiça divina após lei moral e responsabilidade."
+    }
+  ],
+  "review_requirements": [
+    "Validar cada sequência contra a organização efetiva das cinco obras.",
+    "Não converter sequência didática em hierarquia ontológica.",
+    "Registrar dependências concorrentes e caminhos alternativos.",
+    "Revisão doutrinária e aprovação humana antes de usar como currículo oficial."
+  ]
+}

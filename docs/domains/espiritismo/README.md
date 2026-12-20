@@ -1,0 +1,49 @@
+# Vertente Espírita/Kardecista HNK — documentação de domínio
+
+- **Identificador de trabalho:** `ESPIRITISMO`
+- **Nome de exibição:** Vertente Espírita/Kardecista HNK (provisório)
+- **Versão documental:** 0.2.0-reconstructed
+- **Estado:** INCUBATION / WORKING DRAFT / PENDING HUMAN AND DOCTRINAL REVIEW
+- **Autoridade estrutural:** CODEX-HNK
+- **Repositório oficial:** `bibliahnkmav/codex-hnk-project`
+
+## Aviso de proveniência
+
+Este conjunto foi reconstruído editorialmente a partir das decisões e dos elementos recuperáveis do histórico de conversas. Não deve ser confundido com a reprodução literal dos cinco documentos originais que foram exibidos anteriormente. Os drafts integrais originais não estavam disponíveis para recuperação nesta sessão.
+
+## Conteúdo
+
+| Documento | Função | Estado |
+|---|---|---|
+| [DOMAIN_CHARTER.md](DOMAIN_CHARTER.md) | Escopo, identidade, limites e governança do domínio | Reconstruído; revisão pendente |
+| [SOURCE_POLICY.md](SOURCE_POLICY.md) | Corpus, política bibliográfica, textual e autoral | Reconstruído; verificação pendente |
+| [DOCTRINAL_MAP.md](DOCTRINAL_MAP.md) | Mapa inicial dos cinco livros e dos temas doutrinários | Reconstruído; revisão doutrinária pendente |
+| [CONCEPT_REGISTRY.json](CONCEPT_REGISTRY.json) | Registro dos quinze conceitos prioritários | Reconstruído; revisão doutrinária pendente |
+| [CROSS_REFERENCE_MAP.json](CROSS_REFERENCE_MAP.json) | Relações preliminares entre conceitos e obras | Reconstruído; referências não verificadas |
+| [CONCEPT_DEPENDENCIES.json](CONCEPT_DEPENDENCIES.json) | Dependências pedagógicas propostas entre conceitos | NOVO documento; proposta inicial |
+| [PRACTICE_FRAMEWORK.md](PRACTICE_FRAMEWORK.md) | Núcleos de prática, limites e segurança | Consolidação das decisões recuperadas |
+| [BIBLIOGRAPHY_REGISTER.md](BIBLIOGRAPHY_REGISTER.md) | Registro bibliográfico e pendências FEB/originais | Metadados candidatos, não confirmados |
+| [DECISION_LOG.md](DECISION_LOG.md) | Decisões, propostas e questões em aberto | Consolidação do histórico |
+
+## Corpus de referência
+
+1. *O Livro dos Espíritos* (1857).
+2. *O Livro dos Médiuns* (1861).
+3. *O Evangelho Segundo o Espiritismo* (1864).
+4. *O Céu e o Inferno* (1865).
+5. *A Gênese* (1868).
+
+A política de referência editorial prioriza edições FEB atuais em português, comparadas, quando necessário, com o texto original francês de Allan Kardec. Edição, impressão, tradutor, ano, ISBN e texto-base precisam ser confirmados diretamente nas fichas oficiais.
+
+## Princípios de trabalho
+
+- Uma fonte não é automaticamente uma conclusão doutrinária HNK.
+- Uma relação temática não equivale a identidade conceitual.
+- Experiência relatada, interpretação tradicional, hipótese e evidência instrumental devem permanecer distintas.
+- Referências exatas não verificadas não podem ser apresentadas como finais.
+- Nenhum conteúdo deste domínio deve ser publicado na Bíblia HNK-MAV.
+- Nenhum conteúdo é promovido a cânone por ter sido incluído neste diretório.
+
+## Próximo gate
+
+Concluir revisão humana, bibliográfica, doutrinária e constitucional antes de qualquer proposta de promoção canônica.

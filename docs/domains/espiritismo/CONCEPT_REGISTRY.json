@@ -1,0 +1,158 @@
+{
+  "registry_id": "ESP-CONCEPT-REGISTRY",
+  "name": "Espiritismo HNK - Concept Registry",
+  "version": "0.2.0-reconstructed",
+  "status": "PROPOSED_PENDING_DOCTRINAL_REVIEW",
+  "reconstruction_notice": "Reconstrução editorial nova. O JSON original integral não foi recuperado; identificadores e estrutura abaixo preservam os elementos conhecidos do histórico.",
+  "authority": "CODEX-HNK",
+  "domain": "ESPIRITISMO",
+  "primary_corpus": "KARDEC_FIVE_BOOKS",
+  "reference_edition_policy": "FEB como referência editorial principal em português, sujeita a verificação bibliográfica direta.",
+  "original_text_comparison": true,
+  "automatic_doctrinal_equivalence": false,
+  "unverified_references_allowed_as_final": false,
+  "concepts": [
+    {
+      "id": "ESP-001",
+      "label": "Deus",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-002",
+      "label": "Criação",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-G",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-003",
+      "label": "Espírito",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-LM",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-004",
+      "label": "Matéria",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-G",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-005",
+      "label": "Perispírito",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-LM;KARDEC-G",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-006",
+      "label": "Imortalidade",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-CI",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-007",
+      "label": "Reencarnação",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-CI;KARDEC-ESE",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-008",
+      "label": "Livre-arbítrio",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-ESE",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-009",
+      "label": "Lei moral",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-ESE",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-010",
+      "label": "Progresso espiritual",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-ESE;KARDEC-CI",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-011",
+      "label": "Responsabilidade",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-ESE;KARDEC-CI",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-012",
+      "label": "Caridade",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-ESE",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-013",
+      "label": "Mediunidade",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LM;KARDEC-LE",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-014",
+      "label": "Obsessão",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LM;KARDEC-LE",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    },
+    {
+      "id": "ESP-015",
+      "label": "Justiça divina",
+      "status": "PENDING_DOCTRINAL_REVIEW",
+      "source_mapping": "KARDEC-LE;KARDEC-CI",
+      "source_mapping_status": "PENDING_VERIFICATION",
+      "definition_status": "NOT_FINAL",
+      "references": []
+    }
+  ],
+  "review_criteria": [
+    "Definição fundamentada em fonte primária identificada.",
+    "Referência por obra, edição, parte, capítulo e item/questão; página quando aplicável.",
+    "Variantes editoriais registradas.",
+    "Interpretações posteriores identificadas como tais.",
+    "Aprovação humana explícita antes de promoção de estado."
+  ]
+}
