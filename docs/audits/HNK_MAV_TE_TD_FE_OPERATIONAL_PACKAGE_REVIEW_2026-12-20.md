@@ -106,3 +106,6 @@ The current package has no biblical catalog entries, so no existing content reco
 ## 7. Owner response and disposition — 2026-12-20
 
 The project owner approved the CODEX-HNK correction proposal with the response **SIM**. The accepted catalog dependency chain is TE → TD → official FE; FE-NA remains a separate optional contextual modality and is not a fourth mandatory base model. CODEX-HNK schema version 2.0.0 is selected because the dependency validation semantics change incompatibly. This approval does not approve HNK-MAV SPEC-ESTUDOS-HNK-001, which remains EM_REVISAO, and does not modify HNK-MAV files or grant content rights.
+
+
+**Implementation-level lineage clarification:** in the CODEX-HNK schema 2.0.0 representation, official FE records both `derived_from: TERAPEUTICO_DEVOCIONAL` and `foundation_ref: TEOLOGICO_ESPIRITUAL`. The separate fields preserve immediate derivation and explicit foundational lineage without conflating them.
