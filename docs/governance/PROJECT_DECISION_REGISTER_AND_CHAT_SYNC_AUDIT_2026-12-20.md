@@ -342,3 +342,16 @@ The review found that approved DEC-2026-12-20-005 establishes the official depen
 The CODEX-HNK catalog V1 currently encodes FE as derived from TE. This is now a proposed correction, not an implementation change. Owner approval is required before updating the accepted catalog contract, validator, tests and schema version. The review also records the open FE-NA metadata classification and content_id/version mapping questions.
 
 The CODEX-HNK catalog remains empty for biblical content. The HNK-MAV operational package must be formally approved before any official TE begins; no source text, study or rights grant is inferred.
+
+
+## 17. Owner approval — HNK-MAV TE/TD/FE dependency correction — 2026-12-20
+
+**Owner response:** SIM. The correction proposal in `docs/audits/HNK_MAV_TE_TD_FE_OPERATIONAL_PACKAGE_REVIEW_2026-12-20.md` is APPROVED for the CODEX-HNK catalog contract.
+
+**Accepted rule:** TE is FOUNDATIONAL; TD is DERIVED from TE; official FE is DERIVED from TD while retaining explicit TE lineage. FE-NA remains a separate optional contextual modality derived from TE and may dialogue with TD; it is not a fourth mandatory model and does not replace official FE.
+
+**Versioning decision:** increment `@hnk/practice-catalog` schema from 1.0.0 to 2.0.0. The data shape remains the same, but accepted validation semantics change incompatibly, so a major version prevents silent reinterpretation of old records. The Portal catalog data remains empty; no record migration is needed.
+
+**Scope boundary:** approval applies only to CODEX-HNK catalog contract. HNK-MAV `SPEC-ESTUDOS-HNK-001` remains EM_REVISAO. No HNK-MAV repository file, biblical text or study was changed or approved; no reproduction/distribution rights, preview admission or executable practice is granted.
+
+**Implementation:** `packages/practice-catalog/src/types.ts`, `validation.ts` and `test/catalog.test.mjs` updated. Validator requires all three model references, TE foundational, TD derived from TE, and official FE derived from TD. Admission continues to verify source and approval evidence for each required model. CI validation pending at the time of this record.
