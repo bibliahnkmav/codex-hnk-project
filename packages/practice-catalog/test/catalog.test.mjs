@@ -1,0 +1,113 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { evaluatePracticeAdmission, validatePracticeCatalogEntry } from "../.test-build/src/index.js";
+
+const sha = "a".repeat(40);
+const source = (content_id) => ({
+  repository: "bibliahnkmav/biblia-hnk-mav",
+  path: "content/example.md",
+  commit: sha,
+  blob_sha: sha,
+  content_id,
+  content_version: "1.0.0",
+  content_type: "BIBLICAL_TEXT",
+  editorial_status: "APROVADO",
+  approval_ref: `approval:${content_id}`,
+});
+const entry = () => ({
+  schema_version: "1.0.0",
+  practice_id: "hnk.practice.example",
+  catalog_version: "1.0.0",
+  lifecycle: "READY",
+  domain: "BIBLICAL_CHRISTIAN",
+  title: "Estudo bíblico de exemplo",
+  summary: "Entrada de teste sem texto-fonte copiado.",
+  duration: { mode: "FLEXIBLE", suggested_minutes: [5, 10] },
+  source_refs: [source("psalm-23")],
+  rights_decisions: [{
+    status: "GRANTED",
+    evidence_ref: "rights:example",
+    permitted_uses: ["preview", "execute"],
+    scope: "Uso neste fluxo de teste",
+  }],
+  study_models: [
+    { model: "TEOLOGICO_ESPIRITUAL", source: source("psalm-23-te"), approval_ref: "approval:te", role: "FOUNDATIONAL" },
+    { model: "TERAPEUTICO_DEVOCIONAL", source: source("psalm-23-td"), approval_ref: "approval:td", role: "DERIVED", derived_from: "TEOLOGICO_ESPIRITUAL" },
+    { model: "FOCADO_ESPIRITUALIDADE", source: source("psalm-23-fe"), approval_ref: "approval:fe", role: "DERIVED", derived_from: "TEOLOGICO_ESPIRITUAL" },
+  ],
+  runtime_definition_ref: {
+    repository: "bibliahnkmav/codex-hnk-project",
+    path: "packages/example/runtime.json",
+    commit: sha,
+    blob_sha: sha,
+    definition_id: "example.runtime",
+    definition_version: "1.0.0",
+  },
+  renderer_coverage_ref: "renderer-coverage:example",
+  safety_review_ref: "safety:example",
+  admission: { level: "LISTED", blockers: [], evidence_refs: [] },
+});
+
+const context = () => ({
+  verifySource: () => true,
+  verifyApproval: () => true,
+  verifyRights: () => true,
+  verifySafety: () => true,
+  verifyRuntimeDefinition: () => ({
+    id: "example.runtime",
+    kind: "hnk.practice_definition",
+    phases: [{
+      id: "intro",
+      type: "NARRATIVE",
+      source: { kind: "PLATFORM_EXPERIENCE" },
+      required_for_completion: true,
+    }],
+  }),
+  rendererRegistry: { NARRATIVE: () => null },
+});
+
+test("accepts a structurally valid catalog entry", () => {
+  assert.deepEqual(validatePracticeCatalogEntry(entry()), []);
+});
+
+test("rejects unknown domain and mutable source identity", () => {
+  const invalid = entry();
+  invalid.domain = "MIXED_SPIRITUALITY";
+  invalid.source_refs[0].commit = "main";
+  const errors = validatePracticeCatalogEntry(invalid);
+  assert.ok(errors.includes("unknown domain"));
+  assert.ok(errors.some((error) => error.includes("source_refs[0].commit")));
+});
+
+test("rejects private reflection payloads", () => {
+  const invalid = { ...entry(), privateReflection: "texto privado" };
+  assert.ok(validatePracticeCatalogEntry(invalid).some((error) => error.includes("private")));
+});
+
+test("admits a fully verified biblical entry as EXECUTABLE", () => {
+  assert.equal(evaluatePracticeAdmission(entry(), context()).level, "EXECUTABLE");
+});
+
+test("blocks execution when any renderer is missing", () => {
+  const ctx = context();
+  ctx.rendererRegistry = {};
+  const result = evaluatePracticeAdmission(entry(), ctx);
+  assert.equal(result.level, "PREVIEWABLE");
+  assert.ok(result.blockers.some((item) => item.includes("No QuestRenderer")));
+});
+
+test("does not preview without explicit preview rights", () => {
+  const item = entry();
+  item.rights_decisions[0].permitted_uses = ["execute"];
+  const result = evaluatePracticeAdmission(item, context());
+  assert.equal(result.level, "LISTED");
+  assert.ok(result.blockers.some((item) => item.includes("preview permission")));
+});
+
+test("requires all three distinct HNK-MAV study models", () => {
+  const item = entry();
+  item.study_models = item.study_models.filter((model) => model.model !== "FOCADO_ESPIRITUALIDADE");
+  const result = evaluatePracticeAdmission(item, context());
+  assert.equal(result.level, "PREVIEWABLE");
+  assert.ok(result.blockers.some((item) => item.includes("FOCADO_ESPIRITUALIDADE")));
+});
