@@ -674,3 +674,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma conclusão doutrinária foi promovida a posição constitucional. As seis decisões substantivas do proprietário permanecem pendentes.
 - O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - Próxima etapa: Bloco A — Primeira Parte, capítulos I–II, O porvir e o nada; Temor da morte.
+
+
+## Bloco A de O Céu e o Inferno — 2026-12-20
+
+- Estudados os capítulos I–II da Primeira Parte: O porvir e o nada; Temor da morte.
+- Organizados os argumentos de Kardec sobre niilismo, absorção no Todo, panteísmo, individualidade da alma, livre-arbítrio, responsabilidade e vida futura.
+- Registrada a crítica ao argumento de que o niilismo necessariamente produziria egoísmo ou dissolução social: é uma tese retórica/moral de Kardec, não demonstração de que não religiosos sejam menos éticos.
+- O capítulo II foi analisado distinguindo medo natural, apego à vida, representações religiosas, luto e a tese kardecista de que comunicações tornam a vida futura observável. A alegação de observação não foi convertida em consenso científico.
+- Publicado `CEU_E_INFERNO_BLOCO_A_V1.md` e indexado no README.
+- Revisão item a item e cotejo francês-português permanecem pendentes. As seis decisões substantivas do proprietário permanecem pendentes.
+- O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- Próxima etapa: Bloco B — Primeira Parte, capítulos III–V, céu, inferno e purgatório.
