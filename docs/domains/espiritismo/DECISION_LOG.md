@@ -1,6 +1,6 @@
 # ESPIRITISMO-HNK — Decision Log
 
-- **Version:** 0.3.0
+- **Version:** 0.4.0
 - **Status:** CONSOLIDATED WORKING RECORD
 - **Date:** 2026-12-20
 
@@ -19,6 +19,7 @@
 | ESP-DEC-009 | Manter o domínio ESPIRITISMO em incubação, sem promoção automática a cânone | Recomendação da auditoria; aguarda confirmação do proprietário |
 | ESP-DEC-010 | Aprovar o `OWNER_DECISION_DOCKET_V1.md` como instrumento de governança e autorizar a continuidade do trabalho documental | Aprovado; não representa seleção das seis decisões substantivas |
 | ESP-DEC-011 | Prosseguir com a identificação e comparação documental dos testemunhos de 1868, 1869 e 1872 | Continuidade autorizada; nenhuma edição-base escolhida |
+| ESP-DEC-012 | Prosseguir com a auditoria dos documentos primários relativos à revisão, impressão, inventário e matrizes de A Gênese | Continuidade autorizada; autoria integral de variantes permanece não resolvida |
 
 ## Propostas editoriais recuperadas
 
@@ -29,7 +30,7 @@
 - Quinze conceitos prioritários identificados como ESP-001 a ESP-015.
 - Relações entre conceitos e obras registradas como preliminares, com verificação pendente.
 
-## Pesquisa textual de A Gênese — cotejo inicial
+## Pesquisa textual de A Gênese — cotejo inicial e complementar
 
 - Criado `GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md`, cotejo localizado entre a primeira edição francesa (1868) e a quinta edição consultada, capítulo XV, seção “Superioridade da natureza de Jesus”, item 2.
 - Variantes identificadas: “en ne le considérant” / “on ne le considérant”; “en vue de sa puissance personnelle” / “en vertu de sa puissance personnelle”.
@@ -44,12 +45,27 @@
 - Criado `GENESE_WITNESS_IDENTIFICATION_AUDIT_V1.md`, distinguindo a primeira edição de 1868, a quinta edição com folha de rosto de 1869 e a quinta edição registrada pela BnF com depósito legal de 1872.
 - A ficha BnF FRBNF30010935 identifica o objeto digital Gallica NUMM-904007 e três localizações adicionais (microfichas e exemplar físico).
 - A reprodução digital KardecPedia da quinta edição exibe 1869 na folha de rosto e identifica Librairie Spirite et des Sciences Psychologiques e Typ. Rouge Frères, Dunon et Fresné.
-- Ribeiro Jr., Bastos e Farias (Jornal de Estudos Espíritas, 2020) relatam que o exemplar de 1869 veio da Bibliothèque de PAM7 / Université de Neuchâtel e que foi comparado página a página com a cópia da quinta edição de 1872, com resultado de identidade textual. O relatório HNK classifica isso como resultado de pesquisa publicado, ainda pendente de replicação independente.
-- Kempf e Buffet (Juventude Espírita, 2023) relatam exame físico de exemplares da 1ª, 2ª, 3ª, 5ª sem data e 7ª edições; o exemplar de 1869 de Neuchâtel não aparece entre os cinco volumes que dizem ter manuseado. Sua pesquisa, portanto, não refuta diretamente a existência desse testemunho.
+- Ribeiro Jr., Bastos e Farias (2020) relatam que o exemplar de 1869 veio da Bibliothèque de PAM7 / Université de Neuchâtel e que foi comparado página a página com a cópia da quinta edição de 1872, com resultado de identidade textual. O relatório HNK classifica isso como resultado de pesquisa publicado, ainda pendente de replicação independente.
+- Kempf e Buffet (2023) relatam exame físico de exemplares da 1ª, 2ª, 3ª, 5ª sem data e 7ª edições; o exemplar de 1869 de Neuchâtel não aparece entre os cinco volumes que dizem ter manuseado.
 - A posição institucional FEB/FEMS de 2018 situa a publicação da quinta edição em 23/12/1872; a BnF registra depósito legal em 1872. Esses dados não eliminam, por si, a folha de rosto de 1869.
-- Formulação provisória adotada: há um testemunho da quinta edição com data impressa de 1869 e um testemunho catalogado pela BnF com depósito legal em 1872; a relação material entre eles e a autoria das alterações ainda exigem verificação primária independente.
+- Formulação provisória: há um testemunho da quinta edição com data impressa de 1869 e um testemunho catalogado pela BnF com depósito legal em 1872; a relação material entre eles e a autoria das alterações ainda exigem verificação primária independente.
 - Não declarar fraude, autoria definitiva ou equivalência material de tiragens. Não selecionar edição-base. A decisão ESP-OWNER-006 permanece reservada ao proprietário.
-- README atualizado para indexar o novo dossiê e corrigir as quebras literais de linha que prejudicavam a tabela documental.
+
+## Auditoria complementar de documentos primários — atualização de 2026-12-20
+
+- Criado `GENESE_PRIMARY_RECORDS_AUDIT_V1.md`.
+- Localizada ficha do Projeto Allan Kardec/UFJF para o `Inventário Geral [01/06/1873]`, item #216, proveniência indicada como Acervo AKOL. A ficha oferece imagens e transcrição/tradução.
+- A análise publicada de Ribeiro Jr., Bastos e Farias (2023) transcreve do inventário estoque de 195 exemplares da quinta edição em cadernos, 900 exemplares em folhas e 1.000 exemplares da sexta edição em folhas; registra ainda retificação de custo que associa quinta e sexta edições a impressão de 2.200 unidades em 1869 e menciona matrizes de A Gênese atribuídas a Rousset.
+- O registro de 1873 reforça a existência administrativa de estoque da quinta edição associado a 1869, mas não prova sozinho que cada variante textual foi aprovada por Kardec.
+- A menção a uma sexta edição em estoque é uma nova pendência bibliográfica: identificar exemplar, texto, estado de impressão e relação com a quinta edição; não presumir erro ou identidade.
+- O manuscrito de 25/09/1868, conforme reprodução/transcrição e estudo publicados, sustenta que Kardec trabalhava em uma nova edição com correções e acréscimos importantes e que folhas estavam sendo impressas. A fonte primária original pertence, segundo os pesquisadores, à coleção CDOR/FEAL; a ficha institucional e a imagem de alta resolução ainda precisam ser obtidas diretamente.
+- A declaração de impressão de 04/02/1869 é associada pelos pesquisadores à tiragem atualizada de 2.000 exemplares. A análise crítica de 11/12/2026 observa que a descrição conhecida não identifica número de edição nem redação das páginas. A imagem integral da declaração nº 979 ainda não foi autenticada diretamente pelo HNK.
+- O registro BnF de 1872 continua sendo evidência bibliográfica válida, mas não elimina por si o inventário que identifica estoque de 1869.
+- A cadeia das matrizes de Rousset exige demonstração por página; declarações retrospectivas de 1884–1885 devem ser cotejadas com as composições concretas, especialmente no bloco de páginas 186–189.
+- O artigo crítico “Revisitando a questão de A Gênese” (11/12/2026) reconhece a revisão em andamento por Kardec, mas questiona a inferência de que todas as variantes da quinta edição conhecida tenham sido aprovadas por ele. Também destaca possíveis efeitos doutrinários de variantes e supressões. Suas alegações exigem cotejo francês independente.
+- Formulação HNK atualizada: participação de Kardec numa revisão é fortemente sustentada; autenticação de todas as variantes da quinta edição conhecida exige demonstrar a ligação entre manuscrito, provas corrigidas, composição, matrizes e exemplares impressos.
+- Nenhuma edição foi escolhida como base canônica; não declarar fraude ou autoria integral definitiva; a decisão ESP-OWNER-006 permanece reservada ao proprietário.
+- README atualizado para indexar o novo dossiê.
 
 ## Itens novos criados na reconstrução
 
@@ -69,12 +85,13 @@ Conclusão registrada: **coexistência documental condicionada; integração con
 1. Aprovar nome final e identificador público do domínio.
 2. Definir, por decisão humana, a relação doutrinária da vertente com a Constituição de Lucidez V1.
 3. Confirmar metadados comerciais atuais nas fichas oficiais FEB; os PDFs históricos verificados não demonstram que sejam os produtos mais recentes.
-4. Comparar as edições francesas de A Gênese, preservando as posições FEB e as objeções históricas.
-5. Validar definições e referências exatas dos quinze conceitos.
-6. Revisar o mapa de relações e as dependências pedagógicas.
-7. Aprovar ou revisar os seis núcleos de prática e seus critérios de segurança.
-8. Decidir se os identificadores KARDEC-SOURCE, HNK-STUDY e HNK-PRACTICE devem tornar-se convenções formais.
-9. Responder às seis decisões reservadas ao proprietário na seção 10 da auditoria.
+4. Identificar a sexta edição de A Gênese mencionada no inventário de 1873.
+5. Obter diretamente o manuscrito de 25/09/1868 e as declarações de impressão nº 979 (1869) e nº 10.769 (1872).
+6. Reconstituir a cadeia das matrizes de Rousset por página e comparar os testemunhos quinto e sétimo.
+7. Executar cotejo textual francês integral dos capítulos em que foram apontadas mudanças de sentido.
+8. Validar definições e referências exatas dos quinze conceitos.
+9. Revisar o mapa de relações, as dependências pedagógicas e os seis núcleos de prática.
+10. Responder às seis decisões reservadas ao proprietário na seção 10 da auditoria constitucional.
 
 ## Regra de alteração
 
