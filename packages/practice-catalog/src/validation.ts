@@ -171,6 +171,29 @@ export function validatePracticeCatalogEntry(input: unknown): string[] {
     }
   }
 
+  if (input.domain === "BIBLICAL_CHRISTIAN") {
+    if (!Array.isArray(input.study_models)) {
+      errors.push("BIBLICAL_CHRISTIAN entries require all three approved HNK-MAV study model references");
+    } else {
+      const models = input.study_models.filter(isRecord);
+      for (const required of ["TEOLOGICO_ESPIRITUAL", "TERAPEUTICO_DEVOCIONAL", "FOCADO_ESPIRITUALIDADE"]) {
+        if (!models.some((model) => model.model === required)) {
+          errors.push(`BIBLICAL_CHRISTIAN entries require study model: ${required}`);
+        }
+      }
+      const foundational = models.find((model) => model.model === "TEOLOGICO_ESPIRITUAL");
+      if (foundational && foundational.role !== "FOUNDATIONAL") {
+        errors.push("TEOLOGICO_ESPIRITUAL must be FOUNDATIONAL");
+      }
+      for (const derivedName of ["TERAPEUTICO_DEVOCIONAL", "FOCADO_ESPIRITUALIDADE"]) {
+        const derived = models.find((model) => model.model === derivedName);
+        if (derived && (derived.role !== "DERIVED" || derived.derived_from !== "TEOLOGICO_ESPIRITUAL")) {
+          errors.push(`${derivedName} must be DERIVED from TEOLOGICO_ESPIRITUAL`);
+        }
+      }
+    }
+  }
+
   if (input.renderer_coverage_ref !== undefined && !nonEmpty(input.renderer_coverage_ref)) errors.push("renderer_coverage_ref must be non-empty when present");
   if (input.safety_review_ref !== undefined && !nonEmpty(input.safety_review_ref)) errors.push("safety_review_ref must be non-empty when present");
   if (hasPrivatePayload(input)) errors.push("catalog entries must not contain private reflection, prayer, dream, health, transcript or intimate narrative payloads");
