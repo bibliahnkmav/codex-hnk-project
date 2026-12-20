@@ -46,3 +46,23 @@ test('Day 001 mobile and web use the same completion requirements', () => {
   assert.doesNotMatch(mobileGate, /mirror\.trim/);
   assert.doesNotMatch(webGate, /mirror\.trim/);
 });
+
+
+test('Day 001 mobile presents every canonical block in Web sequence', () => {
+  for (const field of [
+    'day.jachinDoctrine', 'day.jachinKavanah', 'day.jachinOrdalia',
+    'day.boazDoctrine', 'day.boazKavanah', 'day.boazOrdalia',
+    'day.middleDoctrine', 'day.middleKavanah', 'day.middleOrdalia',
+  ]) assert.ok(mobile.includes(field), 'mobile presentation missing ' + field);
+  assert.match(mobile, /Ordália · Reconciliação editorial/);
+});
+
+test('Day 001 mobile source status does not equate authenticated session with canonical verification', () => {
+  assert.match(mobile, /getDay001SourceLabel\(live, day\.source, canonicalVerified\)/);
+  assert.doesNotMatch(mobile, /CANON LIVE/);
+});
+
+test('Day 001 mobile anchor copy makes no future-use promise', () => {
+  assert.match(mobile, /Esta escolha permanece local e não altera XP, Grade, protocolo, atributo ou acesso/);
+  assert.doesNotMatch(mobile, /mediação futura/);
+});
