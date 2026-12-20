@@ -38,8 +38,8 @@ test('Day 001 mobile and web use the same completion requirements', () => {
     'distractionCount >= 3',
     'voluntary',
   ]) {
-    assert.ok(mobileGate.includes(requirement), \`mobile gate missing \${requirement}\`);
-    assert.ok(webGate.includes(requirement), \`web gate missing \${requirement}\`);
+    assert.ok(mobileGate.includes(requirement), 'mobile gate missing ' + requirement);
+    assert.ok(webGate.includes(requirement), 'web gate missing ' + requirement);
   }
   assert.match(mobileGate, /live/);
   assert.match(webGate, /live/);
