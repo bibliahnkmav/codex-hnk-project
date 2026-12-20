@@ -686,3 +686,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item e cotejo francês-português permanecem pendentes. As seis decisões substantivas do proprietário permanecem pendentes.
 - O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - Próxima etapa: Bloco B — Primeira Parte, capítulos III–V, céu, inferno e purgatório.
+
+
+## Bloco B de O Céu e o Inferno — 2026-12-20
+
+- Estudados os capítulos III–V da Primeira Parte: O céu, O inferno e O purgatório.
+- Registrada a concepção kardecista do céu como condição de felicidade/progresso, a crítica ao inferno material e eterno e a interpretação do purgatório como processo de expiação e progresso.
+- A cosmologia de mundos habitados espiritualmente foi separada das descobertas astronômicas; a origem pagã do inferno cristão foi marcada como tese histórica de Kardec que exige verificação.
+- A data de 593 para a admissão do purgatório foi registrada como afirmação de Kardec pendente de auditoria histórica.
+- Incluídas salvaguardas contra culpabilização de vítimas por supostas faltas de vidas anteriores e contra o uso de sofrimento como diagnóstico moral.
+- Publicado `CEU_E_INFERNO_BLOCO_B_V1.md` e indexado no README.
+- Revisão item a item, histórica e cotejo francês permanecem pendentes. As seis decisões substantivas do proprietário continuam pendentes.
+- O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- Próxima etapa: Bloco C — capítulos VI–VII, penas eternas e penas futuras segundo o Espiritismo.
