@@ -18,6 +18,7 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [DOMAIN_CHARTER.md](DOMAIN_CHARTER.md) | Escopo, identidade, limites e governança do domínio | Reconstruído; revisão pendente |
 | [SOURCE_POLICY.md](SOURCE_POLICY.md) | Corpus, política bibliográfica, textual e autoral | Reconstruído; verificação pendente |
 | [DOCTRINAL_MAP.md](DOCTRINAL_MAP.md) | Mapa inicial dos cinco livros e dos temas doutrinários | Reconstruído; revisão doutrinária pendente |
+| [LIVRO_DOS_ESPIRITOS_STRUCTURAL_STUDY_V1.md](LIVRO_DOS_ESPIRITOS_STRUCTURAL_STUDY_V1.md) | Estrutura integral da edição FEB consultada, distinção entre a primeira edição francesa de 1857 e a arquitetura ampliada, matriz inicial de conceitos e plano de estudo por blocos | Estrutura conferida; análise doutrinária em desenvolvimento |
 | [CONCEPT_REGISTRY.json](CONCEPT_REGISTRY.json) | Registro dos quinze conceitos prioritários | Reconstruído; revisão doutrinária pendente |
 | [CROSS_REFERENCE_MAP.json](CROSS_REFERENCE_MAP.json) | Relações preliminares entre conceitos e obras | Reconstruído; referências não verificadas |
 | [CONCEPT_DEPENDENCIES.json](CONCEPT_DEPENDENCIES.json) | Dependências pedagógicas propostas entre conceitos | NOVO documento; proposta inicial |
@@ -76,6 +77,9 @@ A política de referência editorial prioriza edições FEB atuais em português
 - Nenhum conteúdo é promovido a cânone por ter sido incluído neste diretório.
 - A Constituição de Lucidez V1 permanece inalterada; integração doutrinária depende de decisão humana expressa.
 
-## Próximo gate
+## Próximo ciclo de desenvolvimento
 
-Autenticar materialmente o testemunho integral da primeira edição (Google Books/Florence e exemplar Tournai); obter diretamente da FEAL/CDOR e dos Archives nationales os documentos originais de 1868–1872; preservar imagens integrais e metadados do Inventário Geral de 1873; examinar as brochuras Les Fluides (1878) e Esquisses géologiques; obter o exemplar da sexta edição da Basileia; reconstituir a cadeia das matrizes por páginas e executar cotejo diplomático francês. As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
+- Frente principal: desenvolver O Livro dos Espíritos por blocos, começando por Introdução, Prolegômenos e Parte Primeira, conforme LIVRO_DOS_ESPIRITOS_STRUCTURAL_STUDY_V1.md.
+- Frente documental paralela: manter as pendências de proveniência de A Gênese em seus dossiês, sem bloquear o estudo dos outros livros.
+- Sequência do corpus: após o panorama e estudo de O Livro dos Espíritos, avançar para O Livro dos Médiuns, O Evangelho Segundo o Espiritismo e O Céu e o Inferno.
+- As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
