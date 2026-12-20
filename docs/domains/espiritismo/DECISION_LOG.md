@@ -172,3 +172,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - A brochura separada de 1878 permanece testemunho distinto, catalogado pela BnF como pp. 148–189. Não foi substituída pelas edições integrais nem foi afirmada identidade textual.
 - Próximo gate: obter reprodução integral da brochura de 1878 e cotejar por imagens, alinhando parágrafos e itens, não apenas números de página.
 - Nenhuma edição foi escolhida como canônica; nenhuma decisão substantiva do proprietário foi tomada.
+
+
+## Cotejo limitado do capítulo VII — atualização de 2026-12-20
+
+- Criado `GENESE_CHAPTER_VII_LIMITED_COLLATION_V1.md` como novo relatório preliminar.
+- A etapa estabelece alinhamento estrutural do capítulo VII (*Esquisse géologique de la terre*): seções e numeração até o item 49 nas transcrições consultadas.
+- Foi registrada concordância textual no início do item 1 entre a transcrição atribuída à primeira edição de 1868 e a transcrição da quinta edição consultada. Trata-se de concordância entre transcrições digitais, não de cotejo fac-similar integral.
+- A quarta edição digital de 1868 e a quinta edição digital com folha de rosto de 1869 haviam sido identificadas em etapas anteriores. Nesta etapa, os arquivos PDF não puderam ser reabertos para inspeção visual lado a lado; por isso, não se declarou cotejo diplomático completo.
+- Paginação preliminar: capítulo VII inicia aproximadamente em pp. 151–152 no testemunho digital da quarta edição e p. 149 no testemunho digital da quinta; o capítulo VIII aparece a partir de p. 183 nos dados de consulta anteriores. Diferença de paginação não foi tratada como variante textual.
+- Nenhuma variante substantiva foi demonstrada; a ausência de variantes não está demonstrada. A inspeção de imagens, item a item, permanece pendente.
+- A brochura independente *Esquisse géologique de la terre* (1878), BnF FRBNF31711367, continua sendo testemunho separado e não foi usada como substituta das edições integrais.
+- Próximo passo: obter imagens de alta resolução dos dois testemunhos, cotejar os itens 1–49 por parágrafo e registrar variantes lexicais, acréscimos, supressões, notas, erros tipográficos e diferenças de composição em categorias distintas.
+- Nenhuma edição foi escolhida como base canônica; autoria de eventuais variantes e as decisões substantivas reservadas ao proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE não foram alterados.
