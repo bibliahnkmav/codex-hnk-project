@@ -55,4 +55,4 @@ jobs:
         run: pnpm --filter @hnk/practice-catalog test
 
       - name: Typecheck Portal integration
-        run: pnpm --filter @hnk/web typecheck
+        run: pnpm --filter @hnk/web exec tsc --noEmit -p tsconfig.practice.json
