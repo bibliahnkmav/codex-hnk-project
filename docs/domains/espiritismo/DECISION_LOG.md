@@ -28,7 +28,7 @@
 - Quinze conceitos prioritários identificados como ESP-001 a ESP-015.
 - Relações entre conceitos e obras registradas como preliminares, com verificação pendente.
 
-## Itens novos criados na reconstrução
+## Pesquisa textual de A Gênese — atualização de 2026-12-20\n\n- Criado `GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md`, cotejo localizado entre a primeira edição francesa (1868) e a quinta edição (exemplar catalogado pela BnF com depósito legal de 1872), capítulo XV, seção “Superioridade da natureza de Jesus”, item 2.\n- Variantes identificadas: “en ne le considérant” / “on ne le considérant”; “en vue de sa puissance personnelle” / “en vertu de sa puissance personnelle”.\n- Resultado provisório: núcleo do parágrafo preservado; segunda variante altera nuance semântica, mas não demonstra isoladamente mudança cristológica; autoria e intenção permanecem indeterminadas.\n- A conferência visual das páginas e a ampliação do cotejo para o restante dos capítulos XIV e XV continuam pendentes.\n- Nenhuma decisão cristológica ou escolha de edição-base foi tomada; a decisão ESP-OWNER-006 permanece reservada ao proprietário.\n\n## Itens novos criados na reconstrução
 
 - CONCEPT_DEPENDENCIES.json: proposta pedagógica nova.
 - PRACTICE_FRAMEWORK.md: consolidação editorial dos seis núcleos recuperados.
