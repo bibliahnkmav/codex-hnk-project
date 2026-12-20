@@ -305,3 +305,6 @@ The proposal distinguishes LISTED, PREVIEWABLE and EXECUTABLE; requires immutabl
 - `packages/practice-catalog/test/catalog.test.mjs`
 
 **Status discipline:** files are IMPLEMENTED in the repository. Test execution and package integration are pending; no TESTED, RELEASED or OPERATIONAL status is claimed until evidence is recorded.
+
+
+**Validation status update:** the new package and governance files were read back from `main`. Ten focused unit tests are present in `packages/practice-catalog/test/catalog.test.mjs`, covering structural validation, immutable source pins, strict/private-field rejection, admission levels, renderer coverage, rights and HNK-KODE-to-HNK-MAV provenance. **They have not yet been executed.** No GitHub Actions run or commit status was returned for the implementation push. The current execution environment has Node 22 and a global TypeScript 5.8.3, but does not have pnpm 12.1.0; Corepack could not obtain pnpm because registry network access was unavailable. Therefore package typecheck and tests remain **PENDING**, not PASS. The repository's existing lockfile/CI limitations remain a separate prerequisite to reliable workspace validation.
