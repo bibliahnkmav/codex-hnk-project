@@ -178,3 +178,23 @@ Fontes:
 - Comparação dos sumários franceses: https://www.kardecpedia.com/fr/obras-de-kardec/la-genese/em-respeito-a-kardec-a-genese-investigada/download/477
 
 O estudo estrutural correspondente é `CEU_E_INFERNO_ESTUDO_ESTRUTURAL_V1.md`. Não declarar a quarta edição como base confirmada sem documentação editorial direta e colação dos exemplares.
+
+
+## Adendo — fontes para O Céu e o Inferno, Primeira Parte, capítulos VIII–XI (2026-12-20)
+
+Fontes de consulta utilizadas no Bloco D:
+
+- CEMA, capítulo VIII — Os anjos: https://cemanet.org.br/o-ceu-e-o-inferno/primeira-parte/capitulo-viii
+- CEMA, capítulo IX — Os demônios: https://cemanet.org.br/o-ceu-e-o-inferno/primeira-parte/capitulo-ix
+- CEMA, capítulo X — Intervenção dos demônios nas modernas manifestações: https://cemanet.org.br/o-ceu-e-o-inferno/primeira-parte/capitulo-x
+- CEMA, capítulo XI — Da proibição de evocar os mortos: https://cemanet.org.br/o-ceu-e-o-inferno/primeira-parte/capitulo-xi
+- NET Bible, Deuteronômio 18:9–14 e notas lexicais: https://classic.net.bible.org/passage.php?passage=Deu+18%3A9-14
+- Bible Gateway, Levítico 19:31; 20:27; Deuteronômio 18:10–12; 1 Crônicas 10:13–14, traduções paralelas e notas: https://www.biblegateway.com/passage/?search=Leviticus+19%3A31%2CLeviticus+20%3A27%2CDeuteronomy+18%3A10-Deuteronomy+18%3A12%2C2+Kings+21%3A6%2C1+Chronicles+10%3A13-1+Chronicles+10%3A14%2CActs+16%3A16&version=NABRE%3BNIV%3BNKJV
+- Shaul Bar, “Inquiring of the Dead”, *Jewish Bible Quarterly* 49:3 (2021), pp. 171–179: https://www.jewishbible.org/articles/inquiring-of-the-dead/
+- David Villar Vegas, “Necromancy in the Hebrew Bible and Its Ancient near Eastern Context: Composition, Ritual Knowledge, and Religious Authority”, *Religions* 17(11) (31 October 2026), 1285: https://www.mdpi.com/2077-1444/17/11/1285
+
+A pesquisa lexical identifica *šōʾēl ʾōb* (“quem consulta um ʾōb”) e *dōrēš ʾel-hammētîm* (“quem busca/consulta os mortos”) em Deuteronômio 18:11. As nuances de *ʾōb* e *yiddeʿōnî* continuam debatidas; não se deve fixar uma única equivalência portuguesa como se fosse consenso absoluto.
+
+**Nota crítica:** a leitura de Kardec de que a proibição mosaica se restringiria a práticas divinatórias abusivas é uma interpretação do autor. O texto de Deuteronômio coloca a consulta dos mortos na lista de práticas proibidas; a aplicação dessa legislação aos cristãos é uma questão hermenêutica distinta e não deve ser resolvida por uma afirmação simplificada de que “os Evangelhos nada dizem”.
+
+O estudo correspondente é `CEU_E_INFERNO_BLOCO_D_V1.md`. As fontes auxiliares não substituem a edição FEB de controle nem o cotejo com o francês.
