@@ -267,3 +267,16 @@ Corrections:
 No technical decision, scope, rejected alternative, acceptance criterion or implementation gate was removed or weakened. No source code or product content was changed.
 
 The central register's historical findings and follow-up status were updated to reflect this completed documentation correction.
+
+
+## 13. Follow-up — HNK Practice catalog/admission design proposal
+
+**Date:** 2026-12-20  
+**Status:** PROPOSED / AWAITING OWNER DISPOSITION
+
+Published `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md` as a proposal derived from the accepted boundaries in ADR-003 and the existing proposed V0 content-catalog contract. The proposal records the current source baseline and specifies a thin, versioned, fail-closed catalog/admission boundary without implementing code.
+
+The proposal distinguishes LISTED, PREVIEWABLE and EXECUTABLE; requires immutable source/version provenance and separate rights evidence; preserves HNK-MAV as the official biblical source and HNK-KODE as a derived translation; keeps the three HNK-MAV study models distinct; requires renderer coverage before execution; and avoids reusing Day-specific Quest Library/Quest Pack/Practice Contract structures for generic practices.
+
+**No implementation was performed.** No package was created. The design remains PROPOSED pending explicit owner decisions on package placement, admission levels, biblical study-model requirements, immutable source identity fields and runtime-definition storage.
+
