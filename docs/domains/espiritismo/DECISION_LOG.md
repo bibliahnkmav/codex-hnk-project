@@ -649,3 +649,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, exegética e cotejo francês-português permanecem pendentes.
 - As seis decisões substantivas do proprietário permanecem pendentes. Bíblia HNK-MAV permanece autônoma e exclusivamente cristã; o domínio ESPIRITISMO continua em incubação.
 - Próxima etapa: consolidação integral de `O Evangelho Segundo o Espiritismo`.
+
+
+## Consolidação integral inicial de O Evangelho Segundo o Espiritismo — 2026-12-20
+
+- Consolidada a estrutura de 28 capítulos, Nota da Editora, Explicação, Prefácio atribuído, Introdução I–IV e coletânea de preces.
+- Integrados os Blocos A–E e criada matriz de quinze conceitos ESP com referências de entrada na obra; definições permanecem não finais.
+- Organizadas as quatro camadas de leitura: citações evangélicas da tradução de Sacy, seleção/organização editorial de Kardec, comentários de Kardec e instruções atribuídas a Espíritos. O capítulo XXVIII foi separado como coletânea de preces espíritas, não texto bíblico.
+- Consolidado o mapa de dependências pedagógicas e a revisão transversal de três revelações, vida futura, reencarnação, sofrimento, caridade, família, riqueza, fé, discernimento e oração.
+- A fronteira com a Bíblia HNK-MAV foi reforçada: nenhuma interpretação, mensagem mediúnica ou prece espírita foi transferida ao texto bíblico. A Bíblia permanece autônoma e exclusivamente cristã.
+- Preservadas pendências de análise grega, história das edições 1864–1866, verificação histórica e revisão item a item.
+- Publicado `EVANGELHO_SEGUNDO_ESPIRITISMO_CONSOLIDACAO_INTEGRAL_V1.md` e indexado no README. O documento não promove o estudo a cânone.
+- As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
+- Próxima etapa: estudo estrutural de `O Céu e o Inferno`; revisão fina de ESE permanece paralela.
