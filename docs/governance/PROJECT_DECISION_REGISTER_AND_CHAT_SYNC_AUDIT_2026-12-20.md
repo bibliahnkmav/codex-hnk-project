@@ -331,3 +331,14 @@ Findings: Salmo 23 and Salmo 91 have approved biblical text files, but TE, TD an
 The audit recommends Salmo 23 as the first biblical candidate, subject to owner confirmation. This is a sequencing recommendation only; it does not initiate studies or approve the HNK-MAV operational package. HNK-MAV editorial authority remains independent.
 
 **Validator correction:** the catalog now rejects any BIBLICAL_CHRISTIAN entry missing one of the three distinct study-model references or their required foundational/derived relationship. The evaluator verifies immutable source and approval evidence for all three models before PREVIEWABLE or EXECUTABLE. CI run [50695649381](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695649381) passed: renderer-contract compilation, catalog typecheck, 18/18 tests and focused Portal-route typecheck.
+
+
+## 16. HNK-MAV operational package cross-project review — 2026-12-20
+
+Published `docs/audits/HNK_MAV_TE_TD_FE_OPERATIONAL_PACKAGE_REVIEW_2026-12-20.md` as a read-only review. No HNK-MAV repository files were modified.
+
+The review found that approved DEC-2026-12-20-005 establishes the official dependency chain TE → TD → FE (official), while FE-NA is a separate optional contextual modality derived from TE and may dialogue with TD. The detailed HNK-MAV specification still says FE derives directly from TE in its main table and prerequisite, although the FE template/checklist already require TD approval. The specification remains EM_REVISAO.
+
+The CODEX-HNK catalog V1 currently encodes FE as derived from TE. This is now a proposed correction, not an implementation change. Owner approval is required before updating the accepted catalog contract, validator, tests and schema version. The review also records the open FE-NA metadata classification and content_id/version mapping questions.
+
+The CODEX-HNK catalog remains empty for biblical content. The HNK-MAV operational package must be formally approved before any official TE begins; no source text, study or rights grant is inferred.
