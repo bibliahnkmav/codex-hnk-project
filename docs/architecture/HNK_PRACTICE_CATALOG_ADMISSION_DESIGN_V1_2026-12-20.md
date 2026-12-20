@@ -235,3 +235,10 @@ Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. Th
 5. **Accepted:** the catalog references a separately versioned runtime definition by repository, path, commit SHA, blob SHA, definition ID and definition version; it does not inline or duplicate runtime definitions.
 
 These owner decisions are accepted. The catalog package implementation is authorized. Content admission remains independently gated by exact source approval, rights, renderer coverage and safety/privacy evidence.
+
+
+## 12. Implementation and validation evidence — 2026-12-20
+
+The approved package implementation is in `packages/practice-catalog`. The focused CI run [50695077032](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695077032) completed successfully on commit `9763ebaea6d99436daac4dd50152fd4869d3ec23`: Node 22.24.0, pnpm 12.1.0, selected workspace dependency installation, renderer contract compilation, catalog typecheck and all 15 unit tests passed (15 passed, 0 failed).
+
+The Portal read-only integration is in `apps/web/app/practice`; its current CI run is [50695126609](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695126609). Catalog typecheck and tests passed in that run; the web Portal typecheck is still running. No production build, browser E2E, content admission or executable practice is claimed.
