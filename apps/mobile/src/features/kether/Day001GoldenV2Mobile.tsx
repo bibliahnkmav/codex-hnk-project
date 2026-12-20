@@ -144,7 +144,7 @@ export function Day001GoldenV2Mobile() {
   function safetyStop() {
     try { tonePlayer.current?.pause(); } catch { /* noop */ }
     setTonePlaying(false);
-    setError('Prática interrompida com segurança. Seu progresso local foi preservado; retome quando desejar.');
+    setError('Prática interrompida com segurança. O progresso permanece apenas na memória enquanto esta tela estiver aberta; fechar ou recarregar o app pode apagá-lo.');
   }
 
   async function seal() {
