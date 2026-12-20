@@ -1,7 +1,7 @@
 # HNK Practice — Catalog and Admission Design V1
 
 **Date:** 2026-12-20  
-**Status:** ACCEPTED — approved by the project owner via AS on 2026-12-20; implementation authorized within this scope  
+**Status:** ACCEPTED — original V1 design approved via AS on 2026-12-20; dependency correction approved by owner via SIM on 2026-12-20; schema 2.0.0 implementation authorized  
 **Scope:** Versioned, cross-domain discovery and execution admission for HNK Practice  
 **Related accepted decision:** ADR-003 — Portal HNK and Existing Quest Runtime Integration  
 **Related proposals:** `HNK_PRACTICE_CONTENT_CATALOG_CONTRACT_V0.md`  
@@ -129,8 +129,8 @@ For a biblical practice:
 2. Each source reference must pin repository, path, commit, blob SHA, content identity and source version. If the source repository does not expose a blob SHA or equivalent immutable identity, the entry remains blocked until a verifiable immutable reference is supplied.
 3. The three HNK-MAV study models remain distinct:
    - **TEOLOGICO_ESPIRITUAL** — foundational;
-   - **TERAPEUTICO_DEVOCIONAL** — derived model;
-   - **FOCADO_ESPIRITUALIDADE** — derived concise preacher-support model.
+   - **TERAPEUTICO_DEVOCIONAL** — derived directly from the approved TE;
+   - **FOCADO_ESPIRITUALIDADE (official FE)** — derived directly from the approved TD, retaining an explicit lineage link to the approved TE.
 4. A catalog record must reference the exact approved versions and approval evidence of each model used by that practice. It must not synthesize missing models or treat one model as a substitute for another.
 5. HNK-KODE translation, when used, is a derived translation and must reference the exact HNK-MAV source version/content identity from which it was translated through `derived_from`; the validator requires the official `bibliahnkmav/biblia-hnk-mav` repository and rejects missing or non-canonical linkage.
 6. Source text, translation, textual/translation notes, interpretation, study and application must remain distinguishable.
@@ -236,6 +236,10 @@ Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. Th
 
 These owner decisions are accepted. The catalog package implementation is authorized. Content admission remains independently gated by exact source approval, rights, renderer coverage and safety/privacy evidence.
 
+**Correction approved 2026-12-20 (owner response: SIM):** the official dependency chain is TE → TD → FE. TE is FOUNDATIONAL; TD is DERIVED from TE; official FE is DERIVED from TD and retains explicit TE lineage. FE-NA is a separate optional contextual modality derived from TE and may dialogue with TD; it is not a fourth mandatory base model and is not represented as the official FE. The earlier V1 statement that both TD and FE derive directly from TE is superseded.
+
+**Schema version decision:** increment the catalog schema from 1.0.0 to **2.0.0**. Although the JSON field shape is unchanged, the validation semantics change incompatibly: a record with official FE derived directly from TE was accepted under 1.0.0 and is invalid under the approved rule. A major version makes that incompatibility explicit. There are currently no catalog records in the Portal data source, so no record migration is required. Consumers must reject 1.0.0 records rather than silently reinterpret them.
+
 
 ## 12. Implementation and validation evidence — 2026-12-20
 
@@ -260,6 +264,23 @@ The focused Practice-route TypeScript check passed in GitHub Actions run [506952
 The catalog test suite was extended to cover the non-authoritative nature of stored admission metadata and the mandatory safety/privacy review gate. GitHub Actions run [50695422931](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695422931), commit `d272bf3d03c54f75492f12552f0758ea78634690`, passed renderer-contract compilation, catalog typecheck, all 16 unit tests and the focused `/practice` route typecheck. No preview or executable practice was admitted; the web catalog data source remains empty.
 
 
-## 15. Biblical study-model gate correction — 2026-12-20
+## 15. Biblical study-model gate correction — 2026-12-20 (historical V1 rule, superseded by schema 2.0.0)
 
-The structural validator now enforces the owner-approved rule that every BIBLICAL_CHRISTIAN catalog entry must reference all three distinct HNK-MAV models: TEOLOGICO_ESPIRITUAL (FOUNDATIONAL), TERAPEUTICO_DEVOCIONAL (DERIVED from TE), and FOCADO_ESPIRITUALIDADE (DERIVED from TE). The admission evaluator verifies immutable source and approval evidence for each model before preview admission. The corrected implementation passed CI run [50695649381](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695649381): 18/18 unit tests and focused Portal-route typecheck.
+Historical V1 implementation enforced TE (FOUNDATIONAL), TD (DERIVED from TE), and FE (DERIVED from TE). This relationship was superseded by the owner-approved correction recorded below. CI run [50695649381](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695649381) validates the historical V1 contract only; it is not evidence for schema 2.0.0.
+
+
+## 16. Owner-approved dependency correction and schema 2.0.0 — 2026-12-20
+
+**Owner disposition:** SIM — approved the correction proposal. This is an approval of the CODEX-HNK catalog contract only; it does not approve SPEC-ESTUDOS-HNK-001 or alter HNK-MAV editorial authority.
+
+**Normative dependency chain:**
+- TEOLOGICO_ESPIRITUAL (TE): FOUNDATIONAL.
+- TERAPEUTICO_DEVOCIONAL (TD): DERIVED directly from the approved TE.
+- FOCADO_ESPIRITUALIDADE (official FE): DERIVED directly from the approved TD, with explicit TE lineage retained in its approved source/model record.
+- FE-NA: optional contextual modality, separate from the three mandatory base models; not a fourth mandatory model and not a substitute for official FE.
+
+**Compatibility:** catalog schema is now 2.0.0. The major bump is intentional because the accepted validation semantics changed incompatibly even though the field shape did not. Schema 1.0.0 records are not silently reinterpreted. The current Portal catalog remains empty, so no catalog data migration is necessary.
+
+**Authority and scope:** no HNK-MAV repository files were changed. SPEC-ESTUDOS-HNK-001 remains EM_REVISAO; no TE/TD/FE study is initiated or approved by this CODEX-HNK decision. Rights, preview and execution remain independently gated.
+
+**Implementation status:** validator and tests updated for the new relationship. CI validation is pending and must be recorded separately.
