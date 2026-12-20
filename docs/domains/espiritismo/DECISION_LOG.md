@@ -136,3 +136,11 @@ Auditoria bibliográfica da brochura Esquisses géologiques — atualização de
 - Resultado: existência da brochura em 1878 tem forte suporte bibliográfico; o vínculo com o trecho de *A Gênese* tem testemunho documental retrospectivo; identidade textual exata com edição específica e aprovação autoral de cada variante não estão demonstradas.
 - Próxima etapa: obter reproduções integrais dos dois exemplares BnF, cotejar diplomaticamente com as páginas correspondentes dos testemunhos de *A Gênese* e documentar proveniência, composição, paginação e diferenças.
 - Nenhuma decisão substantiva do proprietário foi tomada; nenhuma edição foi escolhida como base canônica; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+
+
+Correção crítica da atribuição das páginas das brochuras — atualização de 2026-12-20
+
+- Criado `GENESE_BROCHURE_PAGE_RANGE_CORRECTION_V1.md` após cotejo direto do testemunho de Rousset (1884), dos registros BnF e dos testemunhos digitais da quarta e quinta edições.
+- Correção: Rousset associa conjuntamente as páginas 186–189 e 285–288 à impressão em brochura de *Les Fluides* e *Esquisses géologiques*, mas não atribui inequivocamente cada intervalo a um título. A formulação anterior que associava especificamente pp. 285–288 a *Esquisses géologiques* excedia o que a fonte permite afirmar.
+- A BnF cataloga *Esquisse géologique de la terre* (1878) como brochura paginada 148–189; cataloga também *Les Fluides* (1878), in-18. O testemunho digital da quinta edição posiciona *Esquisse géologique* em pp. 149–189 e *Les Fluides* a partir de p. 303. As diferenças de paginação e de testemunhos exigem exame material antes de atribuir intervalos.
+- A correção preserva os documentos anteriores para manter o histórico, mas restringe a conclusão. Não altera decisões substantivas, não escolhe edição-base e não promove conteúdo a cânone.
