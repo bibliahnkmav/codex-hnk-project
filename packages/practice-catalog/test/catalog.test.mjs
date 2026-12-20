@@ -111,3 +111,29 @@ test("requires all three distinct HNK-MAV study models", () => {
   assert.equal(result.level, "PREVIEWABLE");
   assert.ok(result.blockers.some((item) => item.includes("FOCADO_ESPIRITUALIDADE")));
 });
+
+test("rejects HNK-KODE translation without exact HNK-MAV source linkage", () => {
+  const item = entry();
+  item.source_refs[0].content_type = "HNK_KODE_TRANSLATION";
+  const errors = validatePracticeCatalogEntry(item);
+  assert.ok(errors.some((error) => error.includes("derived_from")));
+});
+
+test("rejects unknown fields that could carry ungoverned user data", () => {
+  const item = { ...entry(), userNotes: "conteúdo não previsto no contrato" };
+  assert.ok(validatePracticeCatalogEntry(item).some((error) => error.includes("unsupported field")));
+});
+
+test("allows translation provenance only when immutable HNK-MAV identity is pinned", () => {
+  const item = entry();
+  item.source_refs[0].content_type = "HNK_KODE_TRANSLATION";
+  item.source_refs[0].derived_from = {
+    repository: "bibliahnkmav/biblia-hnk-mav",
+    path: "salmos/salmo-023.md",
+    commit: sha,
+    blob_sha: sha,
+    content_id: "psalm-23",
+    content_version: "1.0.0",
+  };
+  assert.deepEqual(validatePracticeCatalogEntry(item), []);
+});
