@@ -469,3 +469,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Publicado `LIVRO_DOS_ESPIRITOS_BLOCO_D_V1.md` e indexado no README. As três alterações serão verificadas por leitura posterior.
 - Próxima fase: consolidação integral de `O Livro dos Espíritos`, com matriz de conceitos, dependências e revisão transversal; em seguida, estudo estrutural de `O Livro dos Médiuns`.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+
+
+## Consolidação integral inicial de O Livro dos Espíritos — 2026-12-20
+
+- Consolidada a arquitetura da Introdução, Prolegômenos, quatro partes e Conclusão com base nos estudos estruturais e Blocos A–D já publicados.
+- Criada a matriz de quinze conceitos do registro existente, com localizações de entrada em O Livro dos Espíritos e ressalvas de escopo. As definições continuam não finais e as referências às demais quatro obras permanecem sujeitas a verificação.
+- Reorganizado o mapa de dependências como sequência pedagógica, explicitando que relações são didáticas, não ontológicas ou causais. Mediunidade e obsessão permanecem apenas preliminares/correlatas em O Livro dos Espíritos; o estudo principal seguirá em O Livro dos Médiuns.
+- Consolidada revisão transversal sobre método e evidência, ontologia, reencarnação, lei moral, livre-arbítrio, responsabilidade, justiça, sofrimento, saúde mental, luto, suicídio, Jesus e referências bíblicas.
+- Preservadas pendências editoriais, incluindo a base francesa imediata da tradução FEB e a divergência de numeração final 1018/1019.
+- Publicado `LIVRO_DOS_ESPIRITOS_CONSOLIDACAO_INTEGRAL_V1.md` e indexado no README. A consolidação não substitui os Blocos A–D e não promove o estudo a cânone.
+- As seis decisões substantivas reservadas ao proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa da sequência principal: estudo estrutural de `O Livro dos Médiuns`. A revisão fina de `O Livro dos Espíritos` continua como pendência paralela e não será declarada concluída antes de cotejo específico.
