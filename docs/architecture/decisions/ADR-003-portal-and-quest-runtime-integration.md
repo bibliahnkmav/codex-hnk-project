@@ -92,4 +92,9 @@ The source audit found a reusable quest engine:
 - `docs/product/HNK_PRACTICE_PRODUCT_BRIEF_V0.md`
 - `docs/product/HNK_PRACTICE_FIRST_JOURNEY_V0.md`
 - Technical feasibility audit from branch `product/hnk-practice-brief-v0` (source inspection only).
-- Proposed catalog/admission design V1: `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md` (proposal only; not accepted).
+- Accepted catalog/admission design V1: `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md` (owner-approved via AS on 2026-12-20; implementation contract for the separate `@hnk/practice-catalog` package).
+
+
+## Accepted implementation follow-up — HNK Practice catalog
+
+The owner accepted the catalog/admission design V1 via AS on 2026-12-20. The separate package `@hnk/practice-catalog` is the approved boundary; it references immutable source and runtime artifacts, validates metadata, and evaluates LISTED / PREVIEWABLE / EXECUTABLE admission. This implementation does not replace QuestRuntime, alter Day contracts, approve any source content, grant distribution rights, or publish an executable practice.
