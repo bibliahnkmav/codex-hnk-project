@@ -1,7 +1,7 @@
 # HNK Practice — Catalog and Admission Design V1
 
 **Date:** 2026-12-20  
-**Status:** PROPOSED — owner review required; not an approved implementation contract  
+**Status:** ACCEPTED — approved by the project owner via AS on 2026-12-20; implementation authorized within this scope  
 **Scope:** Versioned, cross-domain discovery and execution admission for HNK Practice  
 **Related accepted decision:** ADR-003 — Portal HNK and Existing Quest Runtime Integration  
 **Related proposals:** `HNK_PRACTICE_CONTENT_CATALOG_CONTRACT_V0.md`  
@@ -19,7 +19,7 @@ The catalog is a **discovery and admission layer**. It is not:
 - a mechanism for awarding XP, rank, seals or spiritual status;
 - an automatic rights or approval grant.
 
-This document is a proposal. It does not authorize code implementation or content publication until the owner accepts the design and the relevant source/rights gates pass.
+The owner accepted this design via AS on 2026-12-20. This authorizes implementation of the catalog contract and admission validator only. It does not approve any content for preview/execution, clear rights, publish a practice, or waive source/safety/privacy gates.
 
 ## 2. Current repository baseline
 
@@ -224,12 +224,12 @@ Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. Th
 - Verify source text is not copied unless rights explicitly permit it.
 - Run unit, package, web, regression and browser tests only after a concrete implementation exists; record exact commit, command, environment and exit status.
 
-## 11. Open owner decisions
+## 11. Owner decisions recorded on approval
 
-1. Accept the separate package proposal `@hnk/practice-catalog`, or choose a non-Day extension inside `@hnk/quest-library`.
-2. Accept the three-level admission model LISTED / PREVIEWABLE / EXECUTABLE.
-3. Confirm whether each biblical catalog entry must reference all three approved HNK-MAV study models, or only those required by the specific experience while preserving the foundational model as the source of derived materials.
-4. Confirm the required immutable source identity fields (commit + blob SHA + content ID/version), subject to what HNK-MAV actually publishes.
-5. Confirm whether the catalog stores runtime definitions inline or references versioned definition files by immutable path/digest.
+1. **Accepted:** create the separate package `@hnk/practice-catalog`; keep Day-oriented `@hnk/quest-library` contracts unchanged.
+2. **Accepted:** use the three-level admission model LISTED / PREVIEWABLE / EXECUTABLE, with fail-closed transitions.
+3. **Accepted:** each biblical catalog entry must reference all three distinct approved HNK-MAV study models. TEOLOGICO_ESPIRITUAL is FOUNDATIONAL; TERAPEUTICO_DEVOCIONAL and FOCADO_ESPIRITUALIDADE are DERIVED from it.
+4. **Accepted:** immutable source identity requires repository, path, commit SHA, blob SHA, content ID, content version, content type, editorial status and approval reference. If a source cannot provide a verifiable immutable identity, the item remains blocked.
+5. **Accepted:** the catalog references a separately versioned runtime definition by repository, path, commit SHA, blob SHA, definition ID and definition version; it does not inline or duplicate runtime definitions.
 
-Until these decisions are explicitly approved, this proposal remains **PROPOSED** and must not be implemented as an accepted schema.
+These owner decisions are accepted. The catalog package implementation is authorized. Content admission remains independently gated by exact source approval, rights, renderer coverage and safety/privacy evidence.
