@@ -518,3 +518,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, cotejo francês-português e validação independente de alegações permanecem pendentes. Nenhuma prática mediúnica foi autorizada ou ensinada.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco C — Segunda Parte, capítulos XIV–XXII, médiuns, formação, influência e riscos.
+
+
+## Bloco C de O Livro dos Médiuns — 2026-12-20
+
+- Estudados os capítulos XIV–XXII, itens 159–236: tipos de médiuns, psicografia, aptidões especiais, formação, inconvenientes e perigos, papel do médium, influência moral, influência do meio e mediunidade nos animais.
+- Intervalos conferidos pelo índice CEMA da tradução de Guillon Ribeiro, 81ª edição, 14ª impressão, abril de 2026; paginação controlada pelo sumário FEB de 2020.
+- O capítulo XVIII foi examinado também nos oito quesitos do item 221 e no item 222. Foram contextualizadas as expressões médicas históricas e reforçada a proteção de crianças, pessoas vulneráveis e pessoas em sofrimento.
+- O capítulo XVII contém instruções históricas de desenvolvimento; não foram reproduzidas nem convertidas em procedimentos HNK. Nenhuma prática mediúnica foi autorizada ou ensinada.
+- Separadas taxonomia doutrinária, alegações da obra, avaliação crítica e síntese HNK. Virtude moral não foi tratada como prova de identidade; relatos subjetivos não foram convertidos em diagnóstico ou evidência.
+- Publicado `LIVRO_DOS_MEDIUNS_BLOCO_C_V1.md` e indexado no README.
+- Revisão item a item, cotejo francês-português e revisão histórica/clínica permanecem pendentes.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco D — capítulos XXIII–XXVIII, obsessão, identidade, evocações, perguntas, contradições, mistificações e fraude.
