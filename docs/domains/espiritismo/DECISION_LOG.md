@@ -254,3 +254,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Próximas ações: obter T72 via Gallica; inspecionar as imagens IPEAK e o PDF CSLAK; resolver a divergência dos metadados Google Books; se necessário, solicitar reprodução à instituição custodiante.
 - Nenhuma edição foi escolhida como base canônica; não se atribuiu autoria de variantes nem se declarou fraude/adulteração. As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - README atualizado para indexar o novo dossiê.
+
+
+## Acompanhamento de acesso aos testemunhos digitais IPEAK — atualização de 2026-12-20
+
+- Criado `GENESE_IPEAK_DIGITAL_ACCESS_FOLLOWUP_V1.md`.
+- A página IPEAK de *A Gênese* foi aberta e seus links individualizados foram identificados: arquivo de 1868 apresentado como edição inicial, segunda, terceira e quarta edições de 1868, quinta edição de 1869 e quinta edição BnF.
+- O PDF do link “Segunda edição — 1868” foi efetivamente aberto: 473 páginas; folha de rosto identifica “DEUXIÈME ÉDITION”, Paris, Librairie Internationale, A. Lacroix, Verboeckhoven et Cie, 1868. Este testemunho está identificado como segunda edição, não primeira.
+- O primeiro link IPEAK aponta para arquivo cujo nome sugere digitalização bibliográfica de 1868, mas o PDF não abriu nesta sessão. Nome do arquivo e rótulo do índice não autenticam edição ou proveniência; primeira edição continua sem confirmação material.
+- Os links IPEAK da terceira, quarta, quinta edição de 1869 e quinta BnF foram localizados, mas não inspecionados nesta sessão. A ficha Gallica T72 permanece identificada, porém o PDF não foi obtido.
+- Google Books continua catalogando `fMQ5AAAAcAAJ` e `IMSHjXVCQ9MC` como segunda edição e `DQUqTvm_tOUC` como terceira; a atribuição secundária de `fMQ5AAAAcAAJ` à primeira edição permanece em conflito e não será aceita sem conferência da folha de rosto.
+- Resultado: novo testemunho da segunda edição identificado diretamente; nenhuma primeira edição materialmente autenticada; nenhum cotejo diplomático novo realizado.
+- Próximo passo: obter o primeiro PDF IPEAK ou reprodução institucional, conferir folha de rosto/colofão/proveniência, e obter o T72 BnF para cotejo. Nenhuma edição-base foi escolhida; autoria de variantes, hipótese de fraude e as seis decisões substantivas permanecem em aberto.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
