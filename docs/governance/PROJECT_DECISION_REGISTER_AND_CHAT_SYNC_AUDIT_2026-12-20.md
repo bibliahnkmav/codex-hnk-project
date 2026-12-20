@@ -53,7 +53,7 @@ This applies to:
 - HNK-MAV retains independent editorial authority over its Christian Bible project.
 - No project acquires another project's editorial or domain authority merely through integration.
 
-**Repository coverage:** substantially recorded in `docs/architecture/HNK_SYSTEM_HIERARCHY_V1.md`, `docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md`, and `docs/governance/CODEX_HNK_REPOSITORY_GOVERNANCE_V1.md`. The specific biblical-source relationship in §3 below is a later clarification not yet explicitly recorded in those documents.
+**Repository coverage:** recorded in `docs/architecture/HNK_SYSTEM_HIERARCHY_V1.md`, `docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md`, and `docs/governance/CODEX_HNK_REPOSITORY_GOVERNANCE_V1.md`; the specific biblical-source relationship is now explicit in the focused contract referenced in §10.
 
 ### 2.3 Constitution of Lucidity
 
@@ -152,7 +152,7 @@ Available project context records:
 
 ## 5. Repository inconsistencies and documentation quality findings
 
-1. **ADR status wording:** ADR-001 through ADR-004 display `Status: ACCEPTED` and owner approval, but their decision sections are titled `Decision proposed`. ADR-001 additionally says “Before marking this ADR ACCEPTED” in its implementation gates. This is internally inconsistent wording. The approved decision and its implementation gates must be preserved; the wording should be reconciled without changing the decision.
+1. **ADR status wording — resolved in §12:** ADR-001 through ADR-004 were marked ACCEPTED by the owner, but their decision sections still said `Decision proposed`; ADR-001 also said “Before marking this ADR ACCEPTED” in its implementation gates. The headings and gate wording have been corrected without changing the accepted decisions or removing any implementation requirements.
 2. **Product status:** Product Brief and First Journey explicitly say `Draft for product review`. Do not present them as formally approved product specifications.
 3. **Kardecist incubation:** ESP-DEC-009 remains an audit recommendation awaiting owner confirmation, even though the domain charter itself states incubation/proposed. Keep these states visible until explicitly resolved.
 4. **HNK-MAV source authority:** the initial audit identified a missing explicit statement of the official-HNK-biblical-source / HNK-KODE-derived-translation relationship. This CODEX-HNK documentation gap is resolved by the focused contract and updates recorded in §10; separate repository-side integration remains pending.
@@ -175,7 +175,7 @@ No source file in the independent HNK-MAV or HNK-KODE repositories was changed b
 2. [COMPLETED AS STATIC AUDIT] Publish the Architecture, Capabilities and Gaps Matrix V1 after revalidating findings against current source. Runtime/build/browser/security/offline execution validation remains pending.
 3. Publish a CODEX-HNK project roadmap/status record that separates approved direction, proposals, implementation, test evidence and unresolved gates.
 4. Add the E2E/lockfile incident history and merge-governance anomalies to the execution ledger with run/PR links and exact status.
-5. Correct ADR wording inconsistencies without altering approved technical decisions or implementation gates.
+5. [COMPLETED] Correct ADR wording inconsistencies without altering approved technical decisions or implementation gates.
 6. Establish a central decision index linking ADRs, domain decision logs, product decisions and editorial source decisions.
 7. Continue historical-chat reconciliation if a complete project chat export becomes available; do not infer missing decisions from summaries.
 
@@ -183,7 +183,7 @@ No source file in the independent HNK-MAV or HNK-KODE repositories was changed b
 
 The repository already contains substantial governance and technical documentation, and several important decisions are correctly recorded. However, the repository is **not yet a complete, reliable mirror of all material decisions recoverable from project conversations**.
 
-The clearest confirmed chat-only decision identified in this pass is the explicit HNK-MAV → official HNK biblical source → HNK-KODE derived translation relationship. The new synchronization policy itself also requires durable registration and ongoing enforcement. Other chat-derived material is listed above with its correct proposal/assessment/execution status rather than being promoted without approval.
+The clearest confirmed chat-only decision identified in the initial pass was the explicit HNK-MAV → official HNK biblical source → HNK-KODE derived translation relationship; this CODEX-HNK documentation gap has since been addressed in §10. The synchronization policy and direct-publication workflow are now recorded in §1 and §9. Ongoing compliance requires each future material decision to be registered with its correct approval, implementation and evidence status.
 
 ## 9. Repository write and integration workflow — owner decision, 2026-12-20
 
@@ -244,3 +244,26 @@ The matrix confirms that the prior high-level gap assessment was directionally c
 
 **Validation performed:** static source/document inspection and file-path/tree verification. No package scripts, browser E2E, accessibility, privacy/security, offline or Supabase remote tests were executed in this audit. No PASS status is claimed.
 
+
+
+## 12. Follow-up execution — ADR wording reconciliation
+
+**Execution date:** 2026-12-20  
+**Status:** DOCUMENTATION WORDING CORRECTED / ACCEPTED DECISIONS PRESERVED
+
+The following files were updated directly on `main`:
+- `docs/architecture/decisions/ADR-001-local-first-practice-progress.md`
+- `docs/architecture/decisions/ADR-002-private-reflection-and-vault-boundary.md`
+- `docs/architecture/decisions/ADR-003-portal-and-quest-runtime-integration.md`
+- `docs/architecture/decisions/ADR-004-technical-evidence-and-hnk-ontology.md`
+- `docs/architecture/decisions/README.md`
+
+Corrections:
+1. Replaced the misleading `Decision proposed` heading with `Decision` in all four owner-accepted ADRs.
+2. Reworded ADR-001's gate so it no longer implies that an already accepted ADR is awaiting approval. All listed implementation tests and gates remain mandatory.
+3. Clarified in ADR-002 that the accepted security boundary is binding while the Product Brief/First Journey require a separate product-documentation revision; their Draft for product review status is unchanged.
+4. Clarified in the ADR index that ACCEPTED is an owner-decision status, not evidence of implementation, test, release or operational readiness.
+
+No technical decision, scope, rejected alternative, acceptance criterion or implementation gate was removed or weakened. No source code or product content was changed.
+
+The central register's historical findings and follow-up status were updated to reflect this completed documentation correction.
