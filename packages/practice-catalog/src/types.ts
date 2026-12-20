@@ -1,6 +1,6 @@
 import type { QuestRendererRegistry, QuestRuntimeDefinition } from "@hnk/quest-engine";
 
-export const PRACTICE_CATALOG_SCHEMA_VERSION = "1.0.0" as const;
+export const PRACTICE_CATALOG_SCHEMA_VERSION = "2.0.0" as const;
 
 export type CatalogLifecycle = "DRAFT" | "IN_REVIEW" | "BLOCKED" | "READY" | "RETIRED";
 export type AdmissionLevel = "LISTED" | "PREVIEWABLE" | "EXECUTABLE";
