@@ -6,9 +6,9 @@ const mobile = await readFile(new URL('./Day001GoldenV2Mobile.tsx', import.meta.
 const web = await readFile(new URL('../../../../web/app/day-001/Day001GoldenV2Web.tsx', import.meta.url), 'utf8');
 
 function sealGate(source) {
-  const match = source.match(/const canSeal = Boolean\(([\s\S]*?)\n\s*\);/);
+  const match = source.match(/const canSeal\s*=\s*Boolean\(([^;]*?)\);/s);
   assert.ok(match, 'canSeal gate must exist');
-  return match[1];
+  return match[1].replace(/\s+/g, '');
 }
 
 test('Day 001 mobile never persists private reflection to the remote Vault', () => {
@@ -32,10 +32,10 @@ test('Day 001 mobile and web use the same completion requirements', () => {
     'returns.jachin',
     'returns.boaz',
     'returns.middle',
-    'durations.jachin > 0',
-    'durations.boaz > 0',
-    'durations.middle > 0',
-    'distractionCount >= 3',
+    'durations.jachin>0',
+    'durations.boaz>0',
+    'durations.middle>0',
+    'distractionCount>=3',
     'voluntary',
   ]) {
     assert.ok(mobileGate.includes(requirement), 'mobile gate missing ' + requirement);
