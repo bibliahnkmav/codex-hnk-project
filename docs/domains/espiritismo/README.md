@@ -25,6 +25,8 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [BIBLIOGRAPHY_REGISTER.md](BIBLIOGRAPHY_REGISTER.md) | Registro bibliográfico e pendências FEB/originais | Metadados candidatos; consultar adendo de auditoria |
 | [DECISION_LOG.md](DECISION_LOG.md) | Decisões, propostas e questões em aberto | Consolidação do histórico |
 | [CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md](CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md) | Auditoria comparativa da Constituição de Lucidez com os cinco livros | Pesquisa preliminar; decisões reservadas ao proprietário |
+| [OWNER_DECISION_DOCKET_V1.md](OWNER_DECISION_DOCKET_V1.md) | Dossiê das seis deliberações reservadas ao proprietário | Instrumento aprovado para organizar respostas; deliberações substantivas ainda pendentes |
+| [GENESE_TEXTUAL_PROVENANCE_DOSSIER_V1.md](GENESE_TEXTUAL_PROVENANCE_DOSSIER_V1.md) | Pesquisa sobre a história editorial e variantes da primeira à quinta edição francesa de A Gênese | Pesquisa preliminar; autoria das alterações não resolvida |
 
 ## Corpus de referência
 
