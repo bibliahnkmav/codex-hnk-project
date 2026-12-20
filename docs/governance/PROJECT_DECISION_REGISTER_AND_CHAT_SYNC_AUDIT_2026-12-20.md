@@ -184,3 +184,27 @@ No source file in the independent HNK-MAV or HNK-KODE repositories was changed b
 The repository already contains substantial governance and technical documentation, and several important decisions are correctly recorded. However, the repository is **not yet a complete, reliable mirror of all material decisions recoverable from project conversations**.
 
 The clearest confirmed chat-only decision identified in this pass is the explicit HNK-MAV → official HNK biblical source → HNK-KODE derived translation relationship. The new synchronization policy itself also requires durable registration and ongoing enforcement. Other chat-derived material is listed above with its correct proposal/assessment/execution status rather than being promoted without approval.
+
+## 9. Repository write and integration workflow — owner decision, 2026-12-20
+
+The project owner has directed that the default workflow should avoid pull requests and publish authorized project changes directly to the official repository.
+
+### Default procedure
+
+1. Work against the official repository `bibliahnkmav/codex-hnk-project`.
+2. For an explicitly authorized change, inspect the current `main` state and relevant files before editing.
+3. Commit the scoped change directly to `main`, with a descriptive commit message and provenance/status in the affected document.
+4. Verify the resulting commit and read back the changed file from `main`.
+5. Report the exact files, commit SHA, validation performed, and any remaining limitations.
+6. Keep changes minimal and scoped. Do not bundle unrelated decisions or implementation work into one commit.
+
+### Approval boundaries
+
+- **AS** continues to mean that the current stage is approved and work may advance. It is not a blanket approval for unrelated or irreversible changes.
+- When the owner explicitly requests direct publication to the repository, that instruction authorizes the direct-commit path for the scoped work; a pull request is not required by default.
+- **MS** remains the explicit merge instruction if a pull request is exceptionally necessary or requested. It is not required for a direct commit to `main` that the owner has expressly authorized.
+- If branch protection or repository policy prevents a direct commit, stop and report the blocker rather than silently opening a pull request or merging one.
+- No automated or implicit merge is to be treated as owner approval. Verify and report repository state after every write.
+
+This workflow preference changes the default publication method; it does not change project authority boundaries, source ownership, review requirements, or the distinction between proposed, approved, implemented and tested content.
+
