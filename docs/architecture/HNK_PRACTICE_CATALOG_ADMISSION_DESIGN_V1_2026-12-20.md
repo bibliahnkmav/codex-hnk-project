@@ -132,7 +132,7 @@ For a biblical practice:
    - **TERAPEUTICO_DEVOCIONAL** — derived model;
    - **FOCADO_ESPIRITUALIDADE** — derived concise preacher-support model.
 4. A catalog record must reference the exact approved versions and approval evidence of each model used by that practice. It must not synthesize missing models or treat one model as a substitute for another.
-5. HNK-KODE translation, when used, is a derived translation and must reference the exact HNK-MAV source version/content identity from which it was translated through `derived_from`; the validator rejects a translation record without this immutable linkage.
+5. HNK-KODE translation, when used, is a derived translation and must reference the exact HNK-MAV source version/content identity from which it was translated through `derived_from`; the validator requires the official `bibliahnkmav/biblia-hnk-mav` repository and rejects missing or non-canonical linkage.
 6. Source text, translation, textual/translation notes, interpretation, study and application must remain distinguishable.
 7. CODEX-HNK stores references and admission metadata by default, not copied source text. Reproduction or distribution requires a separate explicit rights decision.
 
@@ -182,7 +182,7 @@ Missing, expired, contradictory or unverified evidence means **BLOCKED**. No bes
 
 - Catalog entries reference a Day-independent `QuestRuntimeDefinition` or a separately validated runtime definition artifact.
 - Runtime execution uses existing `QuestRuntime`, `ExperienceDirector` and `QuestRendererRegistry`.
-- `assertQuestRendererCoverage` must run at the admission boundary before an entry is marked EXECUTABLE.
+- `assertQuestRendererCoverage` must run at the admission boundary before an entry is marked EXECUTABLE, and the linked renderer-coverage evidence reference must also pass its verifier.
 - Every reachable phase, including optional phases, must have a renderer; optionality does not imply a silent skip.
 - The catalog does not own phase transitions, snapshots or session state.
 - Generic practices do not enter `QuestRegistry`, `QuestCatalog`, `@hnk/practice-contract` Day session semantics, or `@hnk/journey-contract` Day progression.
