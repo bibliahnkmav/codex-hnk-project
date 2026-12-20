@@ -366,3 +366,25 @@ The CODEX-HNK catalog remains empty for biblical content. The HNK-MAV operationa
 ## 18. HNK-MAV operational specification follow-up — 2026-12-20
 
 Owner response **AS** authorized continuation of the next stage: reconcile the HNK-MAV operational study specification with approved DEC-2026-12-20-005. HNK-MAV `02_ESTUDOS/ESPECIFICACAO_OPERACIONAL_TE_TD_FE.md` revised to version 0.1.2 and committed as `127c71ebf09631e99da5006ea94263f0ee6441be`; document status remains **EM_REVISAO**. Corrections: TE → TD → official FE; official FE derives from approved TD and preserves explicit TE lineage; FE-NA remains optional/contextual, derived from TE with independent identity/approval; production flow and pilot table updated. This AS did not approve the HNK-MAV specification, initiate any biblical study, alter approved biblical text or grant rights. Separate template/checklist artifacts remain to be located and checked; no update to them is claimed.
+
+
+## 19. HNK-MAV operational package — templates/checklist/protocol alignment — 2026-12-20
+
+**Owner response:** AS authorized continuation of the template/checklist audit and document regularization. It did not approve the HNK-MAV operational specification.
+
+The recursive HNK-MAV repository tree was inspected and the exact TE, TD, FE and FE-NA templates, production checklist, production protocol, README, legacy production flow and three reference-model documents were read. Five inconsistencies were corrected directly on HNK-MAV `main`:
+
+- Checklist: official FE now explicitly requires approved TD and identified TE lineage.
+- Production protocol: FE official is described as deriving immediately from TD, with TE retained as theological foundation; cross-review checks both links.
+- Studies README: documents TE → TD → FE official, distinguishes optional FE-NA and links its template/decision.
+- Legacy production flow: removes text adaptation from study workflow; text changes require a separate editorial process.
+- Reference FE model: defines the official general-audience FE, direct TD dependency and 20-minute limit.
+
+HNK-MAV commits:
+- checklist: `ca2811ec1547c61e96e6aeef56d0197e085dbc9e`
+- protocol: `7a7db03becca61041e550af919a084b1c4e4c783`
+- README: `6d8d20d7cecf413d0777acfc70747f31f06ecb2e`
+- production flow: `207bea876638dd045f995883fbaedc9239a0d705`
+- FE reference model: `fca32367bf50ed99ab356d70ec47c15a0f3b9250`
+
+The TE, TD, FE and FE-NA templates themselves were audited and did not require changes for this dependency correction. The HNK-MAV specification remains version 0.1.2 and **EM_REVISAO**. No study was initiated, no biblical text was altered, and no rights were granted. The next step is to present the consolidated operational package for the owner's explicit editorial decision; the earlier recorded gap about locating templates/checklists is superseded by this completed audit.
