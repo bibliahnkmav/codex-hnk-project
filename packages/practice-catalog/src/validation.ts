@@ -68,6 +68,10 @@ function validateSource(source: unknown, label: string, errors: string[]): void 
   if (isHnkKodeTranslation && !source.derived_from) {
     errors.push(`${label}.derived_from must pin the exact HNK-MAV source for an HNK-KODE translation`);
   }
+  if (isHnkKodeTranslation && isRecord(source.derived_from) &&
+    String(source.derived_from.repository).toLowerCase() !== "bibliahnkmav/biblia-hnk-mav") {
+    errors.push(`${label}.derived_from.repository must identify the official HNK-MAV source repository`);
+  }
   if (source.derived_from !== undefined) {
     if (isRecord(source.derived_from)) {
       allowedKeys(source.derived_from, ["repository", "path", "commit", "blob_sha", "content_id", "content_version"], `${label}.derived_from`, errors);
