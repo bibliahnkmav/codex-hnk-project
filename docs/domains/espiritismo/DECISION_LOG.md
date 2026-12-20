@@ -1,6 +1,6 @@
 # ESPIRITISMO-HNK — Decision Log
 
-- **Version:** 0.1.0
+- **Version:** 0.2.0
 - **Status:** CONSOLIDATED WORKING RECORD
 - **Date:** 2026-12-20
 
@@ -10,12 +10,13 @@
 |---|---|---|
 | ESP-DEC-001 | Desenvolver uma vertente Espírita, especialmente Kardecista, dentro do ecossistema HNK, com organização pedagógica e práticas | Registrada; escopo doutrinário pendente |
 | ESP-DEC-002 | Usar os cinco livros da Codificação como corpus principal | Registrada |
-| ESP-DEC-003 | Priorizar edições FEB atuais em português e comparar com os originais franceses | Registrada; metadados pendentes de confirmação |
+| ESP-DEC-003 | Priorizar edições FEB atuais em português e comparar com os originais franceses | Registrada; metadados pendentes de confirmação comercial |
 | ESP-DEC-004 | Manter a Bíblia HNK-MAV autônoma e exclusivamente cristã | Decisão estrutural vinculante |
 | ESP-DEC-005 | Registrar a vertente no CODEX-HNK, respeitando arquitetura e governança | Registrada |
 | ESP-DEC-006 | Não transferir automaticamente conteúdo, autoridade ou decisões entre projetos | Decisão estrutural vinculante |
 | ESP-DEC-007 | Não tratar experiências mediúnicas como prova científica automática | Política de rigor e segurança consolidada |
 | ESP-DEC-008 | Comparar variantes da primeira e quinta edições francesas de A Gênese | Trabalho obrigatório de verificação |
+| ESP-DEC-009 | Manter o domínio ESPIRITISMO em incubação, sem promoção automática a cânone | Recomendação da auditoria; aguarda confirmação do proprietário |
 
 ## Propostas editoriais recuperadas
 
@@ -26,22 +27,30 @@
 - Quinze conceitos prioritários identificados como ESP-001 a ESP-015.
 - Relações entre conceitos e obras registradas como preliminares, com verificação pendente.
 
-## Itens novos criados nesta reconstrução
+## Itens novos criados na reconstrução
 
-- CONCEPT_DEPENDENCIES.json: não foi efetivamente produzido no histórico anterior; criado agora como proposta pedagógica inicial.
+- CONCEPT_DEPENDENCIES.json: proposta pedagógica nova.
 - PRACTICE_FRAMEWORK.md: consolidação editorial dos seis núcleos recuperados.
-- BIBLIOGRAPHY_REGISTER.md: organização dos metadados candidatos e pendências.
+- BIBLIOGRAPHY_REGISTER.md: organização de metadados candidatos e pendências.
+- CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md: análise comparativa entre a Constituição de Lucidez V1 e os cinco livros da Codificação, com fontes e questões reservadas ao proprietário.
+
+## Resultado preliminar da auditoria constitucional
+
+A auditoria encontrou convergência ética em Deus como fundamento, Jesus como referência moral, amor/caridade e responsabilidade; convergência metodológica parcial em crítica e discernimento; diferenças doutrinárias sobre reencarnação, ontologia espiritual, mediunidade e escatologia; e tensão direta entre o controle universal do ensino dos Espíritos e a autoridade constitucional/ROOT do CODEX-HNK.
+
+Conclusão registrada: **coexistência documental condicionada; integração constitucional e doutrinária não demonstrada**. A Constituição permanece inalterada. As decisões centrais estão reservadas ao proprietário e detalhadas na seção 10 de `CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md`.
 
 ## Questões em aberto
 
 1. Aprovar nome final e identificador público do domínio.
 2. Definir, por decisão humana, a relação doutrinária da vertente com a Constituição de Lucidez V1.
-3. Confirmar metadados atuais nas fichas oficiais FEB.
-4. Comparar as edições francesas de A Gênese.
+3. Confirmar metadados comerciais atuais nas fichas oficiais FEB; os PDFs históricos verificados não demonstram que sejam os produtos mais recentes.
+4. Comparar as edições francesas de A Gênese, preservando as posições FEB e as objeções históricas.
 5. Validar definições e referências exatas dos quinze conceitos.
 6. Revisar o mapa de relações e as dependências pedagógicas.
 7. Aprovar ou revisar os seis núcleos de prática e seus critérios de segurança.
 8. Decidir se os identificadores KARDEC-SOURCE, HNK-STUDY e HNK-PRACTICE devem tornar-se convenções formais.
+9. Responder às seis decisões reservadas ao proprietário na seção 10 da auditoria.
 
 ## Regra de alteração
 

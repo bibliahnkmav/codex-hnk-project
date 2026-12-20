@@ -22,8 +22,9 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [CROSS_REFERENCE_MAP.json](CROSS_REFERENCE_MAP.json) | Relações preliminares entre conceitos e obras | Reconstruído; referências não verificadas |
 | [CONCEPT_DEPENDENCIES.json](CONCEPT_DEPENDENCIES.json) | Dependências pedagógicas propostas entre conceitos | NOVO documento; proposta inicial |
 | [PRACTICE_FRAMEWORK.md](PRACTICE_FRAMEWORK.md) | Núcleos de prática, limites e segurança | Consolidação das decisões recuperadas |
-| [BIBLIOGRAPHY_REGISTER.md](BIBLIOGRAPHY_REGISTER.md) | Registro bibliográfico e pendências FEB/originais | Metadados candidatos, não confirmados |
+| [BIBLIOGRAPHY_REGISTER.md](BIBLIOGRAPHY_REGISTER.md) | Registro bibliográfico e pendências FEB/originais | Metadados candidatos; consultar adendo de auditoria |
 | [DECISION_LOG.md](DECISION_LOG.md) | Decisões, propostas e questões em aberto | Consolidação do histórico |
+| [CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md](CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md) | Auditoria comparativa da Constituição de Lucidez com os cinco livros | Pesquisa preliminar; decisões reservadas ao proprietário |
 
 ## Corpus de referência
 
@@ -43,7 +44,8 @@ A política de referência editorial prioriza edições FEB atuais em português
 - Referências exatas não verificadas não podem ser apresentadas como finais.
 - Nenhum conteúdo deste domínio deve ser publicado na Bíblia HNK-MAV.
 - Nenhum conteúdo é promovido a cânone por ter sido incluído neste diretório.
+- A Constituição de Lucidez V1 permanece inalterada; integração doutrinária depende de decisão humana expressa.
 
 ## Próximo gate
 
-Concluir revisão humana, bibliográfica, doutrinária e constitucional antes de qualquer proposta de promoção canônica.
+Decisão do proprietário sobre os pontos da seção 10 da auditoria constitucional e doutrinária, seguida de revisão bibliográfica, doutrinária e humana antes de qualquer proposta de promoção canônica.
