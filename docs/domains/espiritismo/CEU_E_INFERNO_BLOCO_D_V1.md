@@ -236,7 +236,7 @@ As seguintes salvaguardas são editoriais do HNK e não citações literais de K
 - A auditoria de Deuteronômio 18 identificou que o texto inclui expressamente consulta aos mortos em uma lista de práticas proibidas; a tese de Kardec de que a proibição se restringiria à adivinhação abusiva é interpretação, não afirmação explícita do texto hebraico.
 - O estudo lexical de *ʾōb*, *yiddeʿōnî* e *dōrēš ʾel-hammētîm* é preliminar; nuances semânticas e história redacional permanecem abertas.
 - A identificação da edição francesa-base da tradução FEB permanece pendente.
-- Próxima etapa: **consolidação integral inicial de O Céu e o Inferno**, reunindo os Blocos A–D, arquitetura, matriz de conceitos, revisão transversal e pendências.
+- Próxima etapa: **Bloco E — Segunda Parte, capítulos I–IV: O passamento, Espíritos felizes, condições medianas e sofredores**.
 - As seis decisões substantivas do proprietário permanecem pendentes.
 - O domínio ESPIRITISMO permanece em incubação.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
