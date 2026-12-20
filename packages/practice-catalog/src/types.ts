@@ -93,6 +93,7 @@ export interface AdmissionEvidenceContext {
   verifySource: (source: ImmutableSourceRef) => boolean;
   verifyApproval: (source: ImmutableSourceRef, approvalRef: string) => boolean;
   verifyRights: (decision: RightsDecisionRef, use: "preview" | "execute") => boolean;
+  assertRendererCoverage: (definition: QuestRuntimeDefinition, registry: QuestRendererRegistry) => void;
   verifyRendererCoverage: (evidenceRef: string, definition: QuestRuntimeDefinition) => boolean;
   verifySafety: (reviewRef: string) => boolean;
   verifyRuntimeDefinition: (ref: ImmutableRuntimeDefinitionRef) => QuestRuntimeDefinition | undefined;
