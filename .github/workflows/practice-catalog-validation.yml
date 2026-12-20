@@ -1,0 +1,49 @@
+name: HNK Practice catalog validation
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/practice-catalog-validation.yml"
+      - "packages/practice-catalog/**"
+      - "packages/quest-engine/src/types.ts"
+      - "packages/quest-engine/src/renderer-registry.ts"
+      - "packages/quest-engine/src/experience-director.ts"
+      - "packages/quest-engine/package.json"
+      - "pnpm-workspace.yaml"
+      - "pnpm-lock.yaml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  practice-catalog:
+    name: Typecheck and test practice catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Enable pnpm 12.1.0
+        run: |
+          corepack enable
+          corepack prepare pnpm@12.1.0 --activate
+          node --version
+          pnpm --version
+
+      - name: Install only the catalog dependency closure
+        run: pnpm install --filter @hnk/practice-catalog... --no-frozen-lockfile --ignore-scripts
+
+      - name: Typecheck catalog source
+        run: pnpm --filter @hnk/practice-catalog typecheck
+
+      - name: Run catalog unit tests
+        run: pnpm --filter @hnk/practice-catalog test
