@@ -9,7 +9,7 @@ This directory records architecture decisions for HNK Practice.
 - **SUPERSEDED** — replaced by a later accepted ADR.
 - **REJECTED** — reviewed and not adopted.
 
-A merged pull request does not by itself change an ADR's status to ACCEPTED. Approval must be explicit and recorded.
+An ADR marked ACCEPTED records an owner-approved decision. Its implementation gates remain mandatory and are not evidence that the capability is implemented, tested, released, or operational. A commit or merge does not by itself change an ADR's approval status.
 
 ## Decisions
 
