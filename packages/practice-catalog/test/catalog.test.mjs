@@ -101,6 +101,7 @@ test("blocks execution when any renderer is missing", () => {
 
 test("does not preview without explicit preview rights", () => {
   const item = entry();
+  item.admission.level = "EXECUTABLE";
   item.rights_decisions[0].permitted_uses = ["execute"];
   const result = evaluatePracticeAdmission(item, context());
   assert.equal(result.level, "LISTED");
@@ -179,4 +180,12 @@ test("rejects HNK-KODE linkage to a non-canonical repository", () => {
     content_version: "1.0.0",
   };
   assert.ok(validatePracticeCatalogEntry(item).some((error) => error.includes("official HNK-MAV")));
+});
+
+test("requires a verified safety review before execution", () => {
+  const ctx = context();
+  ctx.verifySafety = () => false;
+  const result = evaluatePracticeAdmission(entry(), ctx);
+  assert.equal(result.level, "PREVIEWABLE");
+  assert.ok(result.blockers.some((item) => item.includes("safety/privacy review")));
 });
