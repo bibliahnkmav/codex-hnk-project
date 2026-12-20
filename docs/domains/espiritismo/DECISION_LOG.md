@@ -435,3 +435,14 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Registradas cautelas sobre método e alegações mediúnicas, categorias metafísicas, fluido universal/princípio vital, cosmologia histórica, seção sobre diversidade humana e interpretação kardecista de passagens bíblicas.
 - Publicado LIVRO_DOS_ESPIRITOS_BLOCO_A_V1.md; síntese estrutural concluída, revisão fina questão a questão ainda pendente.
 - Próximo passo: Parte Segunda. A pesquisa de A Gênese permanece paralela; nenhuma decisão substantiva reservada ao proprietário foi presumida; Bíblia HNK-MAV, Constituição de Lucidez e HNK-KODE permanecem fora do escopo.
+
+
+## Bloco B de O Livro dos Espíritos — 2026-12-20
+
+- Desenvolvido o estudo da Parte Segunda, capítulos I–XI, questões 76–613, com conferência do sumário FEB e controle estrutural da segunda edição francesa de 1860.
+- Organizados os onze capítulos: natureza e escala dos Espíritos; encarnação; retorno à vida espiritual; pluralidade das existências; vida espírita; retorno à vida corporal; emancipação da alma; intervenção no mundo corporal; ocupações e missões; e três reinos.
+- Separadas as afirmações doutrinárias da obra, a síntese pedagógica HNK e as cautelas críticas sobre ciência, saúde mental, deficiência, sofrimento, reencarnação, alegada influência espiritual e autoridade de comunicações.
+- Registrado expressamente que a exposição da reencarnação documenta a doutrina kardecista e não decide a posição constitucional HNK; as seis deliberações substantivas do proprietário permanecem pendentes.
+- Publicado `LIVRO_DOS_ESPIRITOS_BLOCO_B_V1.md` e indexado no README. A publicação e as atualizações serão verificadas por nova leitura dos três arquivos.
+- Próximo passo: Bloco C — Parte Terceira, Das leis morais (questões 614–919). A pesquisa controlada de A Gênese continua paralela e não bloqueia o avanço.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
