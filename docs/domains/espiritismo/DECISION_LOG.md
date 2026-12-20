@@ -19,7 +19,7 @@
 | ESP-DEC-009 | Manter o domínio ESPIRITISMO em incubação, sem promoção automática a cânone | Recomendação da auditoria; aguarda confirmação do proprietário |
 | ESP-DEC-010 | Aprovar o `OWNER_DECISION_DOCKET_V1.md` como instrumento de governança e autorizar a continuidade do trabalho documental | Aprovado; não representa seleção das seis decisões substantivas |
 | ESP-DEC-011 | Prosseguir com a identificação e comparação documental dos testemunhos de 1868, 1869 e 1872 | Continuidade autorizada; nenhuma edição-base escolhida |
-| ESP-DEC-012 | Prosseguir com a auditoria dos documentos primários relativos à revisão, impressão, inventário e matrizes de A Gênese | Continuidade autorizada; autoria integral de variantes permanece não resolvida |
+| ESP-DEC-012 | Prosseguir com a auditoria dos documentos primários relativos à revisão, impressão, inventário e matrizes de A Gênese | Continuidade autorizada; autoria integral de variantes permanece não resolvida |\n| ESP-DEC-013 | Prosseguir com a identificação bibliográfica/material da sexta edição e a reconstituição da cadeia das matrizes de Rousset | Continuidade autorizada; identidade textual, cronologia e aprovação autoral de todas as variantes permanecem pendentes |
 
 ## Propostas editoriais recuperadas
 
@@ -96,3 +96,18 @@ Conclusão registrada: **coexistência documental condicionada; integração con
 ## Regra de alteração
 
 Toda mudança material deve indicar autor, data, motivo, fonte, estado anterior, estado proposto e aprovação aplicável. A existência de um item neste log não significa aprovação final.
+
+
+## Auditoria da sexta edição e da cadeia das matrizes — atualização de 2026-12-20
+
+- Criado `GENESE_SIXTH_EDITION_AND_MATRIX_CHAIN_AUDIT_V1.md`.
+- Localizado anúncio reproduzido do periódico francês *Feuilleton du Journal Général de l’Imprimerie et de la Librairie*, datado de 04/12/1869, que lista *La Genèse* como sexta edição. É evidência contemporânea de anúncio, mas precisa de conferência direta do fascículo original.
+- A pesquisa *Em respeito a Kardec, A Gênese investigada* reproduz referência da *Schaff-Herzog Encyclopedia of Religious Knowledge* (1888) que cita “6e édit. 1868”. A referência é retrospectiva e sua fonte bibliográfica ainda precisa ser verificada.
+- A mesma pesquisa apresenta imagens de exemplar sem data identificado como sexta edição, atribuído à Biblioteca da Universidade da Basileia, com seção “Notes préliminaires de la sixième édition”; afirma que falhas tipográficas das duas testemunhas da quinta edição se repetem no exemplar. Não houve exame HNK do volume físico nem cotejo diplomático integral.
+- O inventário de 1873, conforme transcrição publicada, registra 1.000 exemplares da sexta edição em folhas, além dos estoques da quinta edição. Isso confirma que a designação sexta edição aparece no registro administrativo, mas não identifica por si o texto ou a data de impressão de cada exemplar.
+- Localizada reprodução digital de *La Lumière*, tomo III, nº 54 (1884), que transcreve declaração de Rouge de 04/12/1884: uma segunda tiragem de agosto de 1868 a março de 1869 teria originado as quarta, quinta e sexta edições; o impressor afirma que as duas tiragens foram feitas com tipos móveis e que Kardec mandou fazer matrizes após as correções das três últimas edições.
+- A mesma publicação transcreve declaração de Rousset: matrizes de *La Genèse* faturadas a Rivail no fim de 1868, mantidas até abril de 1883; fundições parciais em 1877 (pp. 289–360), 1878 (pp. 186–189 e 285–288) e complemento em abril de 1883.
+- A declaração de Rousset fornece uma cronologia material verificável, mas não identifica quais páginas pertencem à quinta ou à sexta edição nem demonstra que cada variante foi aprovada por Kardec. A referência a uma quarta edição revista continua problemática porque as quatro primeiras edições conhecidas são textualmente coincidentes.
+- Resultado HNK: a existência bibliográfica/material de uma sexta edição está mais bem sustentada; a relação entre quinta e sexta, a cronologia exata do exemplar da Basileia e a ligação entre matrizes, provas corrigidas e texto impresso continuam pendentes.
+- Nenhuma edição foi escolhida como base canônica; não declarar fraude nem autoria integral definitiva; decisão ESP-OWNER-006 permanece reservada ao proprietário.
+- README atualizado para indexar o novo dossiê.
