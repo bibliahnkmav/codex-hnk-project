@@ -297,3 +297,14 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma edição foi escolhida como base canônica; nenhuma fraude/adulteração foi declarada; autoria integral de todas as variantes não foi estabelecida; seis decisões substantivas do proprietário continuam pendentes.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - README atualizado para indexar o novo dossiê.
+
+
+## Correção de identificação dos testemunhos digitais de 1868 — 2026-12-20
+
+- Auditoria posterior corrigiu a classificação do registro Google Books `ehc-AAAAcAAJ`: a ficha informa explicitamente 2ª edição, Universidade de Lausanne, 1868, 459 páginas. Não é candidato à primeira edição.
+- Os registros `fMQ5AAAAcAAJ` e `IMSHjXVCQ9MC` também são explicitamente 2ª edição; `DQUqTvm_tOUC` é 3ª edição; `DIErB97VOk8C`, embora proveniente da Biblioteca Nacional Central de Florença, aparece catalogado como 10ª edição. Nenhum desses identificadores autentica a primeira edição.
+- O PDF FEAL 2021 contém fac-símile do frontispício que a publicação identifica como primeira edição e atribui a exemplar da Biblioteca Nacional de Florença. A ligação entre esse frontispício e o registro Google Books de Florença não foi demonstrada; não fundir os dois objetos.
+- A ficha oficial da Bibliothèque du Séminaire de Tournai confirma exemplar físico de 1868, 459 páginas, 18,5 cm, cota XIII-B.7, mas não indica o ordinal da edição. Exame físico ainda pendente.
+- Foi identificada divergência de datas para o depósito legal da primeira edição: FEAL indica 04/01/1868; estudo de depósitos legais indica 01/02/1868; FEMS informa venda em 06/01/1868. Depósito legal e início de venda são eventos distintos; a divergência 04/01 versus 01/02 permanece aberta.
+- Classificação corrigida: PRIMEIRA EDIÇÃO — EVIDÊNCIA BIBLIOGRÁFICA E FAC-SIMILAR PUBLICADA; IDENTIFICAÇÃO DO EXEMPLAR INTEGRAL E AUTENTICAÇÃO MATERIAL INDEPENDENTE PENDENTES.
+- O dossiê `GENESE_FIRST_EDITION_WITNESS_AND_1869_CHRONOLOGY_REASSESSMENT_V1.md` recebeu o adendo 11 com a matriz corrigida, limites e fontes. Não houve seleção de edição-base nem decisão doutrinária.
