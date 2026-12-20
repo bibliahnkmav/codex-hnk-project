@@ -12,7 +12,7 @@ However, the existing `WebVaultTextPort` requires a `userId`, the audited capabi
 
 The product promise of privacy must not be implemented by inventing a user ID, silently storing intimate prose in ordinary progress storage, or claiming encryption/recovery that the application does not provide.
 
-## Decision proposed
+## Decision
 
 1. Reuse and extend the existing Vault contracts and cryptographic implementation where appropriate; do not create a parallel encryption system without a documented technical reason.
 2. Before persisting private reflection, define a stable **anonymous local principal** and its relationship to the Vault's required `userId`. Do not fabricate, hardcode, or derive an unstable identifier merely to satisfy the current API.
@@ -69,12 +69,12 @@ Before private reflection persistence is enabled:
 
 ## Product-spec alignment note
 
-The First Journey V0 currently describes private reflection as locally stored in the MVP. This ADR proposes a stricter implementation gate: the first technical slice must not persist such text until the Vault identity/encryption/recovery design is complete. The product specification should be updated to distinguish:
+The First Journey V0 currently describes private reflection as locally stored in the MVP. This accepted ADR establishes the stricter technical implementation gate: the first technical slice must not persist such text until the Vault identity/encryption/recovery design is complete. This ADR does not silently amend the product specification; a separate product-spec revision should distinguish:
 - optional reflection as a user experience;
 - ephemeral reflection before Vault readiness;
 - encrypted persisted reflection only after the Vault gates pass.
 
-This is a proposed clarification, not a silent change to an approved product decision.
+This is a required product-documentation follow-up, not an automatic change to the Product Brief or First Journey approval status.
 
 ## Open questions
 
