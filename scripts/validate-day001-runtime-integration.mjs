@@ -70,7 +70,7 @@ requireText(mobile, 'Reflexão opcional e temporária', 'mobile ephemeral reflec
 requireText(mobile, 'Não são cifrados, salvos ou enviados ao servidor', 'mobile ephemeral reflection warning');
 
 const extractSealGate = (source, label) => {
-  const match = source.match(/const canSeal\s*=\s*Boolean\\(([^;]*?)\\);/s);
+  const match = source.match(/const canSeal\s*=\s*Boolean\(([^;]*?)\);/s);
   if (!match) fail(`${label}: missing canSeal gate`);
   return match[1].replace(/\s+/g, '');
 };
