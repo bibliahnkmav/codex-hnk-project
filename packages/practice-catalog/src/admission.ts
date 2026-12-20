@@ -58,8 +58,9 @@ export function evaluatePracticeAdmission(
   } else {
     try {
       assertQuestRendererCoverage(runtimeDefinition, context.rendererRegistry);
-      if (!entry.renderer_coverage_ref) executionBlockers.push("renderer coverage evidence reference is missing");
-      else evidence.add(entry.renderer_coverage_ref);
+      if (!entry.renderer_coverage_ref || !context.verifyRendererCoverage(entry.renderer_coverage_ref, runtimeDefinition)) {
+        executionBlockers.push("renderer coverage evidence reference is missing or unverified");
+      } else evidence.add(entry.renderer_coverage_ref);
     } catch (error) {
       executionBlockers.push(error instanceof Error ? error.message : "renderer coverage failed");
     }
