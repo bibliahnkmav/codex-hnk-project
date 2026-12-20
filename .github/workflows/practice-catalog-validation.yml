@@ -42,6 +42,9 @@ jobs:
       - name: Install only the catalog dependency closure
         run: pnpm install --filter @hnk/practice-catalog... --no-frozen-lockfile --ignore-scripts
 
+      - name: Compile and test the Quest Engine renderer contract
+        run: pnpm --filter @hnk/quest-engine test
+
       - name: Typecheck catalog source
         run: pnpm --filter @hnk/practice-catalog typecheck
 
