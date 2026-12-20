@@ -635,3 +635,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item e cotejo francês-português permanecem pendentes. Nenhuma interpretação foi transferida à Bíblia HNK-MAV.
 - As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
 - Próxima etapa: Bloco E — capítulos XXII–XXVIII.
+
+
+## Bloco E de O Evangelho Segundo o Espiritismo — 2026-12-20
+
+- Estudados os capítulos XXII–XXVIII: casamento/divórcio, moral difícil, candeia e missão, busca e providência, gratuidade, oração e coletânea de preces.
+- Separadas passagens evangélicas, comentários de Kardec, instruções atribuídas e preces espíritas.
+- O capítulo XXIII foi tratado com atenção à linguagem retórica sobre “odiar” a família, sem autorizar abandono ou coerção. O capítulo XXII recebeu salvaguarda contra uso da indissolubilidade para manter vítimas em relações abusivas.
+- A posição de Kardec sobre gratuidade de dons e mediunidade foi distinguida de remuneração legítima por trabalho profissional e custos institucionais.
+- O capítulo XXVII foi analisado distinguindo oração devocional de afirmações metafísicas sobre transmissão do pensamento.
+- O capítulo XXVIII foi organizado em cinco grupos e itens 1–84; a coletânea foi identificada como prece espírita, não texto bíblico. Nenhuma prece foi transferida à Bíblia HNK-MAV.
+- Publicado `EVANGELHO_SEGUNDO_ESPIRITISMO_BLOCO_E_V1.md` e indexado no README.
+- Revisão item a item, exegética e cotejo francês-português permanecem pendentes.
+- As seis decisões substantivas do proprietário permanecem pendentes. Bíblia HNK-MAV permanece autônoma e exclusivamente cristã; o domínio ESPIRITISMO continua em incubação.
+- Próxima etapa: consolidação integral de `O Evangelho Segundo o Espiritismo`.
