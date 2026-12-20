@@ -69,7 +69,7 @@ For every migration, maintain these distinct states:
 | Schema effect verified | Live schema/function/policy matches intended SQL | Read-only catalog inspection and targeted tests |
 | Missing historical artifact | Baseline names a migration whose SQL is not mirrored | Provenance entry; no reconstruction by guess |
 
-The 19 historical entries above predate or include the initial Day 001 V2 migration. Their SQL definitions are not present in the consolidated migration directory as a complete historical chain. In particular, the original definitions and security policies for `practice_sessions` and Vault-related tables cannot be certified from the current repository snapshot alone.
+The 20 historical entries above predate or include the initial Day 001 V2 migration. Their SQL definitions are not present in the consolidated migration directory as a complete historical chain. In particular, the original definitions and security policies for `practice_sessions` and Vault-related tables cannot be certified from the current repository snapshot alone.
 
 ## Related audit
 
