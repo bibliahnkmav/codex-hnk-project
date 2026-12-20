@@ -161,3 +161,14 @@ Correção factual — disponibilidade de fotografia da brochura *Esquisse géol
 
 - A inspeção do controle de imagem da página comercial citada revelou apenas um placeholder com a mensagem “Photograph upon request”; não havia fotografia efetiva do exemplar disponível na página consultada.
 - O documento `GENESE_1878_BROCHURES_ACCESS_AND_REPRODUCTION_PLAN_V1.md` foi corrigido: a página comercial é tratada apenas como pista bibliográfica, não como evidência visual do exemplar.
+
+
+Testemunhos digitais e texto-base preliminar do capítulo VII — atualização de 2026-12-20
+
+- Criado `GENESE_DIGITAL_WITNESSES_AND_CHAPTER_VII_BASELINE_V1.md`.
+- Localizada digitalização da quarta edição (1868), com folha de rosto e marca institucional da Maison Saint-Augustin/Enghien, via IPEAK/Google Books.
+- Localizadas digitalizações da quinta edição com folha de rosto explicitamente datada de 1869, hospedadas em Allan Kardec Online e IPEAK. Não se presume que sejam exemplares físicos independentes sem proveniência da digitalização.
+- Capítulo VII (*Esquisse géologique de la terre*) aparece por volta de pp. 151–152 no testemunho digital da quarta edição e p. 149 no testemunho digital da quinta; capítulo VIII inicia em p. 183 nas camadas de texto consultadas. A OCR das páginas em duas colunas está intercalada e não serve sozinha para cotejo diplomático.
+- A brochura separada de 1878 permanece testemunho distinto, catalogado pela BnF como pp. 148–189. Não foi substituída pelas edições integrais nem foi afirmada identidade textual.
+- Próximo gate: obter reprodução integral da brochura de 1878 e cotejar por imagens, alinhando parágrafos e itens, não apenas números de página.
+- Nenhuma edição foi escolhida como canônica; nenhuma decisão substantiva do proprietário foi tomada.
