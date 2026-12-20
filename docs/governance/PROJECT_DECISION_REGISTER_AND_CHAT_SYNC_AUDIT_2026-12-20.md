@@ -269,18 +269,12 @@ No technical decision, scope, rejected alternative, acceptance criterion or impl
 The central register's historical findings and follow-up status were updated to reflect this completed documentation correction.
 
 
-## 13. Follow-up — HNK Practice catalog/admission design proposal
+## 13. HNK Practice catalog/admission design — proposal accepted
 
 **Date:** 2026-12-20  
-**Status:** ACCEPTED BY OWNER VIA AS / IMPLEMENTATION IN PROGRESS
+**Status:** ACCEPTED BY OWNER VIA AS; implementation and validation tracked in §14.
 
-Published `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md` as a proposal derived from the accepted boundaries in ADR-003 and the existing proposed V0 content-catalog contract. The proposal records the current source baseline and specifies a thin, versioned, fail-closed catalog/admission boundary without implementing code.
-
-The proposal distinguishes LISTED, PREVIEWABLE and EXECUTABLE; requires immutable source/version provenance and separate rights evidence; preserves HNK-MAV as the official biblical source and HNK-KODE as a derived translation; keeps the three HNK-MAV study models distinct; requires renderer coverage before execution; and avoids reusing Day-specific Quest Library/Quest Pack/Practice Contract structures for generic practices.
-
-**No implementation was performed.** No package was created. The design remains PROPOSED pending explicit owner decisions on package placement, admission levels, biblical study-model requirements, immutable source identity fields and runtime-definition storage.
-
-
+The design was first published as a proposal. The owner subsequently approved it via AS, resolving all five open design decisions. The earlier proposal-only wording is historical and is superseded by §14; it must not be read as the current status. The accepted contract is `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md`.
 
 ## 14. Owner approval and catalog implementation — 2026-12-20
 
@@ -305,10 +299,15 @@ The proposal distinguishes LISTED, PREVIEWABLE and EXECUTABLE; requires immutabl
 - `packages/practice-catalog/src/loader.ts`
 - `packages/practice-catalog/test/catalog.test.mjs`
 
-**Status discipline:** files are IMPLEMENTED in the repository. Test execution and package integration are pending; no TESTED, RELEASED or OPERATIONAL status is claimed until evidence is recorded.
+**Status discipline:** the package typecheck and 15 focused unit tests passed in GitHub Actions run [50695077032](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695077032), commit `9763ebaea6d99436daac4dd50152fd4869d3ec23`. The `/practice` read-only integration is published on `main`; its Portal typecheck is running in GitHub Actions run [50695126609](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695126609). No production build, browser E2E, preview admission, executable practice or release is claimed.
 
 
 **Validation status update:** the new package and governance files were read back from `main`. Ten focused unit tests are present in `packages/practice-catalog/test/catalog.test.mjs`, covering structural validation, immutable source pins, strict/private-field rejection, admission levels, renderer coverage, rights and HNK-KODE-to-HNK-MAV provenance. **They have not yet been executed.** No GitHub Actions run or commit status was returned for the implementation push. The current execution environment has Node 22 and a global TypeScript 5.8.3, but does not have pnpm 12.1.0; Corepack could not obtain pnpm because registry network access was unavailable. Therefore package typecheck and tests remain **PENDING**, not PASS. The repository's existing lockfile/CI limitations remain a separate prerequisite to reliable workspace validation.
 
 
 **Implementation follow-up:** added `loadPracticeCatalog` as a side-effect-free in-memory loader. It validates each record, rejects duplicate stable `practice_id` identities, reports per-entry errors, and never treats the stored admission level as authority. The public package index exports the loader. The focused test suite now contains 15 tests. Additional cases cover verified renderer evidence and rejection of HNK-KODE translation links that do not identify the official HNK-MAV repository. Execution remains pending for the environment/tooling reasons recorded above.
+
+
+**Portal integration files published:** `apps/web/package.json`, `apps/web/next.config.ts`, `apps/web/app/practice/catalog-data.ts`, `apps/web/app/practice/page.tsx`, and `apps/web/app/practice/page.module.css`. The page uses the catalog loader and exposes six separate domains. The source array is intentionally empty; only structurally valid metadata can be rendered, and the page provides no preview or execution action. HNK-MAV Christian content and Kardecist study remain distinct domains.
+
+**Focused CI workflow:** `.github/workflows/practice-catalog-validation.yml` installs pnpm 12.1.0, resolves only the selected dependency closure, compiles the Quest Engine renderer-coverage contract, typechecks the catalog, runs its 15 tests and typechecks the Portal integration. The catalog-specific validation passed; Portal typecheck remains in progress at the time of this register update.
