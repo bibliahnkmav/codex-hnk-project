@@ -242,3 +242,164 @@ As regras abaixo são salvaguardas editoriais HNK, não citações literais de K
 - A distinção entre relato, interpretação e comprovação foi preservada.
 - Revisão fina, cotejo francês-português e validação doutrinária permanecem pendentes.
 - O domínio ESPIRITISMO permanece em incubação.
+
+
+## Adendo 1 — desenvolvimento crítico por capítulo
+
+Este adendo amplia a síntese inicial, mantendo a separação entre o que a obra afirma, a leitura crítica e a síntese editorial HNK. Os itens abaixo são resumos próprios, não transcrição da tradução FEB.
+
+### Capítulo I — Da ação dos Espíritos sobre a matéria (itens 52–59)
+
+**Exposição da obra:** Kardec pergunta como a alma, depois da morte, poderia manifestar-se aos vivos. Retoma o Espírito como individualidade e o perispírito como envoltório semimaterial. A explicação da ação sobre a matéria depende da hipótese de que o perispírito serve de instrumento ou agente para o Espírito.
+
+**Análise:** a existência e as propriedades do perispírito são premissas doutrinárias. A analogia com fluidos ou matéria sutil não demonstra uma substância física correspondente. Não equiparar perispírito a campo eletromagnético, energia, plasma ou qualquer conceito atual sem evidência específica.
+
+**Síntese HNK:** registrar o papel central do perispírito na explicação kardecista, sem o apresentar como entidade científica reconhecida.
+
+### Capítulo II — Das manifestações físicas. Das mesas girantes (itens 60–64)
+
+**Exposição da obra:** manifestações físicas são efeitos sensíveis, como ruídos, movimentos e deslocamentos de corpos. Kardec diferencia ocorrências espontâneas e provocadas e apresenta as mesas girantes como fenômeno histórico de grande difusão.
+
+**Análise:** movimento de objeto é descrição; sua atribuição a Espíritos é hipótese causal. Devem ser consideradas ação muscular, movimentos ideomotores, expectativa, fraude, vibração, inclinação, contato e outros fatores ambientais. A popularidade do fenômeno não comprova sua explicação.
+
+**Síntese HNK:** preservar o contexto histórico das mesas girantes, sem convertê-las em prova conclusiva nem sugerir sua reprodução.
+
+### Capítulo III — Das manifestações inteligentes (itens 65–71)
+
+**Exposição da obra:** Kardec distingue efeitos físicos de efeitos que parecem responder a perguntas ou demonstrar intenção. A passagem de movimentos simples a respostas convencionadas é apresentada como indício de inteligência.
+
+**Análise:** a aparência de conteúdo inteligente não determina sua origem. Devem ser examinadas pistas involuntárias, expectativa, informação prévia, seleção de acertos, memória, sugestão, fraude e inferência do participante. Uma resposta correta não identifica automaticamente sua fonte.
+
+**Síntese HNK:** distinguir “efeito interpretado como inteligente” de “comunicação comprovadamente originada por Espírito”.
+
+### Capítulo IV — Da teoria das manifestações físicas (itens 72–81)
+
+**Exposição da obra:** a teoria kardecista procura explicar movimentos, suspensões, ruídos e alterações aparentes de peso por ação do perispírito e de agentes fluídicos.
+
+**Análise:** trata-se de um modelo doutrinário e histórico, não de física experimental contemporânea. Alegações de alteração de peso exigiriam instrumentos calibrados, controles, repetição independente e exclusão de forças de contato, apoios, manipulação e erro de leitura. A declaração de que uma teoria teria vindo de fonte espiritual não autentica essa origem.
+
+**Síntese HNK:** apresentar a teoria como explicação interna do sistema, separada da comprovação do fenômeno.
+
+### Capítulo V — Das manifestações físicas espontâneas (itens 82–99)
+
+**Exposição da obra:** reúne relatos de ruídos, pancadas, perturbações, arremesso de objetos e transportes, além de uma dissertação atribuída a um Espírito sobre os transportes.
+
+**Análise:** espontaneidade percebida não elimina causas ambientais, falhas de memória, erro de observação, ação involuntária, fraude ou coincidência. A investigação exigiria registro contínuo, testemunhas independentes, preservação do local, cadeia de custódia dos objetos e documentação dos casos negativos, não apenas dos relatos marcantes.
+
+**Síntese HNK:** valorizar registro e verificação crítica, sem assumir origem espiritual e sem orientar a produção desses fenômenos.
+
+### Capítulo VI — Das manifestações visuais (itens 100–113)
+
+**Exposição da obra:** aborda aparições, questões sobre visibilidade, formas luminosas/globulares e uma teoria das aparições, incluindo discussão sobre alucinação.
+
+**Análise:** experiências visuais podem ter causas relacionadas ao sono, percepção, memória, ambiente, neurologia, psicologia e cultura. Vividez e convicção subjetiva não demonstram presença externa. Não se deve estigmatizar nem diagnosticar pessoas por relatos incomuns.
+
+**Síntese HNK:** estudar as categorias históricas e a hipótese kardecista sem confirmar origem espiritual a partir de uma experiência individual. Se houver sofrimento, risco ou alterações persistentes, priorizar avaliação profissional adequada.
+
+### Capítulo VII — Da bicorporeidade e da transfiguração (itens 114–125)
+
+**Exposição da obra:** examina aparições atribuídas a pessoas vivas, “homens duplos”, relatos históricos, transfiguração e invisibilidade. Kardec relaciona esses fenômenos ao perispírito e à emancipação do Espírito.
+
+**Análise:** relatos históricos não estabelecem deslocamento extracorporal ou duplicação física. É preciso verificar fonte, data, independência das testemunhas, cronologia, identificação, memória e explicações alternativas. A interpretação perispiritual permanece doutrinária.
+
+**Síntese HNK:** registrar bicorporeidade e transfiguração como categorias kardecistas, não como fenômenos cientificamente demonstrados.
+
+### Capítulo VIII — Do laboratório do Mundo Invisível (itens 126–131)
+
+**Exposição da obra:** trata do vestuário atribuído aos Espíritos, formação de objetos tangíveis, modificações de propriedades da matéria e ação magnética curadora.
+
+**Análise:** alegações de materialização e transformação material requerem documentação física, cadeia de custódia, análise de materiais e exclusão de fabricação ou introdução ordinária. A chamada ação magnética curadora não deve ser apresentada como eficácia médica comprovada nem substituir diagnóstico ou tratamento.
+
+**Síntese HNK:** manter o capítulo no plano da história das ideias e das alegações de fenômenos. Não promover promessa de cura por fluidos ou magnetismo.
+
+### Capítulo IX — Dos lugares assombrados (item 132)
+
+**Exposição da obra:** aborda a crença em lugares assombrados e a possibilidade de Espíritos permanecerem ligados a localidades ou objetos.
+
+**Análise:** acústica, vibração, iluminação, correntes de ar, animais, condições estruturais, expectativa, medo e memória podem contribuir para experiências interpretadas como assombração. A sensação de presença não identifica sua causa.
+
+**Síntese HNK:** tratar “lugar assombrado” como categoria cultural e doutrinária, sem validar locais específicos ou incentivar investigações perigosas.
+
+### Capítulo X — Da natureza das comunicações (itens 133–138)
+
+**Exposição da obra:** distingue manifestações inteligentes de comunicações regulares e classifica estas como grosseiras, frívolas, sérias e instrutivas. A classificação considera linguagem, conteúdo e valor moral ou intelectual segundo os critérios da doutrina.
+
+**Análise:** conteúdo sério, moral ou instrutivo não autentica identidade ou origem espiritual. Uma mensagem pode ser útil e ter origem humana; também pode parecer elevada e conter erro. Qualidade do conteúdo e proveniência são questões distintas.
+
+**Síntese HNK:** preservar a tipologia como ferramenta histórica de avaliação interna, sem tratá-la como certificado de autenticidade.
+
+### Capítulo XI — Da sematologia e da tiptologia (itens 139–145)
+
+**Exposição da obra:** apresenta sinais e pancadas como meios iniciais de comunicação, incluindo códigos convencionados e tiptologia alfabética.
+
+**Análise:** sistemas de sinais são vulneráveis a pistas involuntárias, movimentos ideomotores, expectativa, interpretação seletiva e fraude. Uma sequência coerente não comprova por si uma inteligência exterior.
+
+**Síntese HNK:** estudar a história desses sistemas sem ensinar ou sugerir sua prática.
+
+### Capítulo XII — Da pneumatografia ou escrita direta. Da pneumatofonia (itens 146–151)
+
+**Exposição da obra:** distingue a escrita direta atribuída ao Espírito, sem intermediário, da psicografia. Também aborda sons e vozes atribuídos a Espíritos. O próprio texto reconhece a possibilidade de imitação e fraude.
+
+**Análise:** escrita aparentemente direta exige controle dos materiais, inspeção prévia e contínua, cadeia de custódia, análise técnica e exclusão de acesso ou substituição. Experiências auditivas têm diversas causas possíveis e não são prova de origem espiritual.
+
+**Síntese HNK:** distinguir nomenclatura histórica e alegação de autenticidade. Não validar escrita ou voz pela aparência.
+
+### Capítulo XIII — Da psicografia (itens 152–158)
+
+**Exposição da obra:** descreve a escrita indireta por cestas e pranchetas e a escrita direta ou manual pela mão do médium. A escrita é apresentada como forma de comunicação mais extensa e duradoura.
+
+**Análise:** a existência de um texto não demonstra sua autoria espiritual. Devem ser consideradas informação prévia, memória, automatismos motores, influência consciente ou inconsciente, autoria humana, edição posterior e fraude. Estilo ou conteúdo não identificam a fonte.
+
+**Síntese HNK:** estudar psicografia como categoria histórica e doutrinária; separar produção do texto, interpretação e alegação de autoria. Nenhuma mensagem psicografada recebe autoridade canônica, constitucional ou doutrinária automática.
+
+## Adendo 2 — matriz conceitual e epistemológica
+
+| Eixo | Capítulos | Contribuição textual | Limite que deve acompanhar a síntese |
+|---|---|---|---|
+| Ação espiritual sobre matéria | I e IV | Perispírito e agentes fluídicos como explicação | Modelo doutrinário não equivale a mecanismo científico demonstrado |
+| Fenômenos físicos | II e V | Movimentos, ruídos, perturbações e transportes | Descrição de evento não prova causa espiritual |
+| Inteligência e percepção | III, VI e VII | Respostas, aparições, bicorporeidade e transfiguração | Conteúdo inteligente ou experiência vívida não autentica fonte |
+| Objetos e ambientes | VIII e IX | Objetos tangíveis, propriedades da matéria, cura magnética e lugares assombrados | Alegações exigem verificação; não substituir cuidados de saúde |
+| Classificação de comunicações | X | Grosseiras, frívolas, sérias e instrutivas | Qualidade moral não prova proveniência |
+| Sinais e escrita/voz | XI–XIII | Sematologia, tiptologia, pneumatografia, pneumatofonia e psicografia | Comunicação alegada não equivale a autoria espiritual comprovada |
+
+### Relação com o registro ESP
+
+- **ESP-003 — Espírito:** pressuposto explicativo dos fenômenos descritos.
+- **ESP-005 — Perispírito:** mecanismo doutrinário central nos capítulos I, IV e VI–VIII.
+- **ESP-013 — Mediunidade:** contexto geral; tipologias e desenvolvimento serão tratados nos capítulos XIV–XXII.
+- **ESP-014 — Obsessão:** não é o tema deste bloco; não atribuir manifestações a obsessão sem base textual específica.
+- **ESP-011 — Responsabilidade:** relevante para fraude, credulidade, autoria, consentimento e consequências de alegações.
+- **ESP-008 — Livre-arbítrio:** não é desenvolvido como eixo central neste bloco; evitar associação forçada.
+- **ESP-015 — Justiça divina:** não é eixo principal dos capítulos I–XIII.
+
+## Adendo 3 — salvaguardas e pendências editoriais
+
+As seguintes salvaguardas são decisões editoriais propostas para o HNK, não citações literais de Kardec:
+
+1. Não fornecer procedimentos para provocar movimentos, ruídos, aparições, materializações, escrita direta, psicografia ou comunicação por sinais.
+2. Não recomendar evocação ou comunicação em casa, em grupos informais ou com pessoas vulneráveis.
+3. Não diagnosticar assombração, obsessão ou presença espiritual.
+4. Não interpretar sonhos, alucinações ou experiências visuais/auditivas como prova de presença espiritual.
+5. Não substituir tratamento médico, psicológico ou psiquiátrico por magnetismo ou explicação espiritual.
+6. Não promover cura magnética como alternativa a tratamento clínico.
+7. Não considerar reputação, linguagem moral, assinatura ou conteúdo instrutivo como autenticação de identidade.
+8. Registrar relatos como relatos, distinguindo observação, interpretação, hipótese e evidência.
+9. A decisão sobre eventual prática mediúnica supervisionada permanece reservada ao proprietário; este bloco não a resolve.
+
+Pendências:
+- cotejar os capítulos com o texto francês e com o exemplar FEB;
+- identificar materialmente a 49ª edição francesa declarada pela ficha FEB;
+- verificar notas e todos os itens 52–158 no exemplar FEB, pois o índice auxiliar não substitui a revisão direta;
+- comparar terminologia com a tradução Ery Lopes baseada na 10ª edição francesa de 1867;
+- verificar documentalmente os relatos históricos citados por Kardec;
+- manter as seis decisões substantivas do proprietário em aberto.
+
+## Adendo 4 — fontes e limites de uso
+
+1. FEB, *O Livro dos Médiuns*, tradução de Guillon Ribeiro, 81ª edição, 9ª impressão, 2020, ISBN 978-85-7328-729-5. PDF institucional: https://www.febnet.org.br/wp-content/uploads/2012/07/WEB-Livro-dos-Mediuns-Guillon-1.pdf. Fonte de controle para sumário, paginação e metadados.
+2. KardecPedia, índice dos capítulos e itens numerados: https://kardecpedia.com.br/roteiro-de-estudos/884/o-livro-dos-mediuns-ou-guia-dos-mediuns-e-dos-evocadores/946/primeira-parte-nocoes-preliminares. Auxiliar para conferir intervalos e títulos.
+3. Portal Luz Espírita / Instituto Espírita Espiritismo Global, tradução Ery Lopes baseada na 10ª edição francesa (1867), versão digital revisada em 2025: https://casadivulgadora.com.br/o-livro-dos-mediuns-allan-kardec-pdf/. Testemunho auxiliar; não confundir com a tradução FEB.
+4. Google Books, exemplar francês de 1861, Didier et Cie, proveniente da Royal Library of Belgium: https://books.google.com/books?id=bVCIp3qa1_wC. Controle bibliográfico da publicação original, não colação integral.
+
+A ficha FEB declara a tradução de Guillon Ribeiro a partir da 49ª edição francesa. O ano e o exemplar material dessa 49ª edição não foram identificados neste bloco. Não presumir equivalência textual com a 10ª edição de 1867 usada pela tradução auxiliar.
