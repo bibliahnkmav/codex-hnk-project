@@ -317,3 +317,58 @@ A diferença entre F18* III 33–261 e 33–241, bem como a referência F18 III 
 - Nenhuma edição-base foi escolhida; nenhuma fraude foi declarada; autoria e aprovação das variantes permanecem em aberto.
 - As seis decisões substantivas do proprietário continuam pendentes.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+
+
+## Adendo 5 — tentativa de recuperação dos CSVs e limites de acesso ao inventário (2026-12-20)
+
+### 1. Tentativa de obtenção dos arquivos tabulares
+
+Foram reabertas as páginas oficiais dos dois conjuntos de dados e identificados os respectivos recursos:
+
+- `liste_inventaires_Archives_nationales_SLV.csv`, recurso `c486d8ae-30ca-4084-8ac4-b5f0ff8d172d`, atualizado em 09/11/2026;
+- `AN_corpus_numerisés.csv`, recurso `944d7b79-46a6-437d-8af4-24cc99484ba9`, atualizado em 28/07/2026.
+
+Foram tentados os endereços de consulta tabular e de recuperação direta dos recursos, além da abertura do instrumento FranceArchives de 1994. Nesta sessão, esses endereços não forneceram o conteúdo CSV/XML nem permitiram abrir o instrumento. A tentativa, portanto, **não produziu filtragem dos registros** e não autoriza afirmar que qualquer artigo F18 específico foi encontrado ou descartado.
+
+### 2. Confirmação adicional da infraestrutura oficial
+
+A página metodológica oficial das Archives nationales confirma que a Salle de lecture virtuelle permite:
+
+- pesquisar mais de 31.300 inventários;
+- consultar 14 milhões de imagens digitalizadas;
+- consultar e baixar inventários e documentos digitalizados livremente comunicáveis;
+- salvar pesquisas e solicitar ajuda à pesquisa;
+- solicitar reprodução de documentos.
+
+A instituição também informa que a cota é o identificador único indispensável para localizar, reservar e solicitar uma unidade arquivística. Logo, não é metodologicamente aceitável converter o número “753” da reprodução de *La Idea* em cota sem confirmação no inventário.
+
+### 3. Resultado desta continuação
+
+| Questão | Resultado |
+|---|---|
+| CSV de inventários | Recurso e metadados confirmados; conteúdo não recuperado nesta sessão |
+| CSV de imagens digitalizadas | Recurso e metadados confirmados; conteúdo não recuperado nesta sessão |
+| Instrumento F18 de 1994 | Referência bibliográfica confirmada; página não acessível nesta sessão |
+| Cota formal do registro nº 61 de 1868 | Continua não identificada |
+| Cota da declaração de impressor nº 9.460 | Continua não identificada |
+| Cota da declaração de impressor nº 10.769 | Continua não identificada |
+| Imagens primárias dos três documentos | Não obtidas |
+| Pedido às Archives nationales | Não enviado |
+
+### 4. Próxima via documental
+
+A próxima etapa não deve repetir tentativas de inferência por numeração. É necessário consultar a Salle de lecture virtuelle das Archives nationales, pesquisar pelo instrumento *Intérieur ; Dépôt légal. Registres du dépôt légal de Paris et des départements (1810-1925)* e solicitar ajuda institucional caso o inventário não exponha os artigos individuais. Após obter as cotas, a pesquisa deverá cruzá-las com o catálogo de documentos digitalizados e verificar as imagens, inclusive o cabeçalho e as folhas adjacentes.
+
+Nenhuma solicitação foi enviada em nome do usuário. A consulta institucional ou pedido de reprodução permanece dependente de autorização específica.
+
+### 5. Fontes
+
+- Ministère de la Culture, *Liste des inventaires des Archives nationales publiés en ligne*, atualizado em 09/11/2026. https://www.data.gouv.fr/datasets/liste-des-inventaires-des-archives-nationales-publies-en-ligne
+- Ministère de la Culture, *Corpus de documents numérisés des Archives nationales*, atualizado em 28/07/2026. https://www.data.gouv.fr/datasets/corpus-de-documents-numerises-des-archives-nationales
+- Archives nationales, *Méthodologie de recherche en salle de lecture virtuelle*. https://www.archives-nationales.culture.gouv.fr/methodologie-de-recherche-en-salle-de-lecture-virtuelle
+- Archives nationales, *Contact*. https://www.archives-nationales.culture.gouv.fr/contact
+- Marie-Cécile Bouju, “La Destruction des archives du dépôt légal” (2022), nota 57. https://bibliopiaf.ebsi.umontreal.ca/bibliographie/H3R38A9R/download/KZHNEICD/Bouju%20-%202022%20-%20La%20Destruction%20des%20archives%20du%20d%C3%A9p%C3%B4t%20l%C3%A9gal.pdf
+
+### 6. Governança
+
+Este adendo não identifica nova cota nem altera a cronologia documental. Nenhuma edição-base foi escolhida; nenhuma fraude ou adulteração foi declarada; autoria e aprovação das variantes continuam em aberto. As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
