@@ -83,9 +83,8 @@ The source audit found a reusable quest engine:
 
 ## Open questions
 
-- Package location is resolved: the owner approved the separate `@hnk/practice-catalog` package; Day-oriented `@hnk/quest-library` remains unchanged.
-- Which first practice has complete renderer coverage and the smallest privacy risk?
-- Which existing navigation component should expose `/practice` after validation?
+- Which first practice has complete renderer coverage, approved sources/rights and the smallest privacy risk?
+- Which existing navigation component should expose `/practice` after product review?
 
 ## References
 
