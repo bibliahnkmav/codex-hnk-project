@@ -19,7 +19,8 @@
 | ESP-DEC-009 | Manter o domínio ESPIRITISMO em incubação, sem promoção automática a cânone | Recomendação da auditoria; aguarda confirmação do proprietário |
 | ESP-DEC-010 | Aprovar o `OWNER_DECISION_DOCKET_V1.md` como instrumento de governança e autorizar a continuidade do trabalho documental | Aprovado; não representa seleção das seis decisões substantivas |
 | ESP-DEC-011 | Prosseguir com a identificação e comparação documental dos testemunhos de 1868, 1869 e 1872 | Continuidade autorizada; nenhuma edição-base escolhida |
-| ESP-DEC-012 | Prosseguir com a auditoria dos documentos primários relativos à revisão, impressão, inventário e matrizes de A Gênese | Continuidade autorizada; autoria integral de variantes permanece não resolvida |\n| ESP-DEC-013 | Prosseguir com a identificação bibliográfica/material da sexta edição e a reconstituição da cadeia das matrizes de Rousset | Continuidade autorizada; identidade textual, cronologia e aprovação autoral de todas as variantes permanecem pendentes |
+| ESP-DEC-012 | Prosseguir com a auditoria dos documentos primários relativos à revisão, impressão, inventário e matrizes de A Gênese | Continuidade autorizada; autoria integral de variantes permanece não resolvida |
+| ESP-DEC-013 | Prosseguir com a identificação bibliográfica/material da sexta edição e a reconstituição da cadeia das matrizes de Rousset | Continuidade autorizada; identidade textual, cronologia e aprovação autoral de todas as variantes permanecem pendentes |
 
 ## Propostas editoriais recuperadas
 
