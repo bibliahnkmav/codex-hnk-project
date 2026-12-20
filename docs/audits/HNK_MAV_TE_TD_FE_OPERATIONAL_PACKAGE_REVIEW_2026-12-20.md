@@ -1,7 +1,7 @@
 # HNK-MAV TE/TD/FE Operational Package — Cross-Project Review
 
 **Date:** 2026-12-20  
-**Status:** REVIEW COMPLETE — CORRECTION PROPOSAL AWAITS OWNER APPROVAL  
+**Status:** REVIEW COMPLETE — CORRECTION APPROVED BY OWNER (SIM, 2026-12-20); IMPLEMENTATION TRACKED IN CODEX-HNK  
 **Scope:** Read-only review of SPEC-ESTUDOS-HNK-001 v0.1.1, its templates/checklist, DEC-2026-12-20-005 and the accepted CODEX-HNK catalog contract. No HNK-MAV files were modified.
 
 ## 1. Executive finding
@@ -101,3 +101,8 @@ The current package has no biblical catalog entries, so no existing content reco
 3. Confirm whether Salmo 23 should be the first passage prioritized after formal approval of SPEC-ESTUDOS-HNK-001.
 
 **No implementation change is authorized by this review memo.** The current catalog contract and validator remain as-is until the owner approves the proposed correction. No HNK-MAV file was changed.
+
+
+## 7. Owner response and disposition — 2026-12-20
+
+The project owner approved the CODEX-HNK correction proposal with the response **SIM**. The accepted catalog dependency chain is TE → TD → official FE; FE-NA remains a separate optional contextual modality and is not a fourth mandatory base model. CODEX-HNK schema version 2.0.0 is selected because the dependency validation semantics change incompatibly. This approval does not approve HNK-MAV SPEC-ESTUDOS-HNK-001, which remains EM_REVISAO, and does not modify HNK-MAV files or grant content rights.
