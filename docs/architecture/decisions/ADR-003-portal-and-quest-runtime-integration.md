@@ -46,7 +46,7 @@ The source audit found a reusable quest engine:
 - Preserves source provenance and distinctions among study traditions.
 
 **Costs and risks**
-- A catalog/loader integration gap remains and needs an explicit implementation design.
+- The catalog package and read-only `/practice` loader integration are implemented; live approved content feed and evidence-backed admission remain pending.
 - The first practice must be chosen to fit currently supported phase/renderers.
 - Navigation and visual integration require product review.
 - Some practice types may need renderer work, but not a new engine.
@@ -83,7 +83,7 @@ The source audit found a reusable quest engine:
 
 ## Open questions
 
-- Should the thin catalog live in `@hnk/quest-library` as a governed extension or in a dedicated product package?
+- Package location is resolved: the owner approved the separate `@hnk/practice-catalog` package; Day-oriented `@hnk/quest-library` remains unchanged.
 - Which first practice has complete renderer coverage and the smallest privacy risk?
 - Which existing navigation component should expose `/practice` after validation?
 
@@ -98,3 +98,14 @@ The source audit found a reusable quest engine:
 ## Accepted implementation follow-up — HNK Practice catalog
 
 The owner accepted the catalog/admission design V1 via AS on 2026-12-20. The separate package `@hnk/practice-catalog` is the approved boundary; it references immutable source and runtime artifacts, validates metadata, and evaluates LISTED / PREVIEWABLE / EXECUTABLE admission. This implementation does not replace QuestRuntime, alter Day contracts, approve any source content, grant distribution rights, or publish an executable practice.
+
+
+## Catalog implementation and Portal integration status — 2026-12-20
+
+The owner approved the separate `@hnk/practice-catalog` package via AS. The package now contains a versioned contract, strict structural validator, in-memory loader, evidence-driven admission evaluator and 15 focused tests. The evaluator delegates renderer-coverage assertion to the existing Quest Engine boundary; it does not create a second runtime.
+
+The catalog-specific CI run [50695077032](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695077032) passed: Quest renderer contract compilation, catalog typecheck and all 15 tests passed. The Portal integration is published in `apps/web/app/practice`; its focused route typecheck passed in CI run [50695243013](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695243013).
+
+The Portal catalog record source is deliberately empty. It renders no source text, offers no preview or execution action, and does not admit any practice. The full web-app typecheck remains blocked by two unrelated existing TS7016 errors in `LivingBook.tsx` and `HnkGlyph.tsx`; no changes to those files were made.
+
+Remaining acceptance gates: choose a first practice; verify its immutable source, editorial approval and rights; validate safety/privacy; confirm renderer coverage and runtime definition; then perform full build, browser E2E, accessibility and operational verification. No practice is RELEASED or EXECUTABLE.
