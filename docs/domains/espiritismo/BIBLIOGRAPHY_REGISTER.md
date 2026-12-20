@@ -158,3 +158,23 @@ Fontes:
 - Revue Spirite, novembro de 1865: https://www.bibleoftheway.com/ocaminho/TKF/Re65/Nov/Re65NovA07.html
 
 O estudo estrutural correspondente é `EVANGELHO_SEGUNDO_ESPIRITISMO_ESTUDO_ESTRUTURAL_V1.md`. As variantes entre as três primeiras edições ainda exigem colação integral.
+
+
+## Adendo — identificação da edição FEB de O Céu e o Inferno (2026-12-20)
+
+A leitura direta do PDF FEB confirmou:
+
+- 61ª edição, 7ª impressão, Edição Histórica, agosto de 2019;
+- tradução de Manuel Justiniano Quintão;
+- 407 páginas;
+- ISBN 978-85-7328-731-8;
+- título original *Le Ciel et l’enfer ou La Justice divine selon le spiritisme*.
+
+A estrutura FEB contém Primeira Parte com 11 capítulos e Segunda Parte com oito capítulos de exemplos. A comparação bibliográfica dos sumários franceses registra 12 capítulos doutrinários na primeira edição de 1865 e 11 na quarta edição de 1869. Uma nota editorial no PDF FEB cita a quarta edição de 1869, mas a ficha catalográfica consultada não declara expressamente que ela seja a base integral da tradução de Manuel Justiniano Quintão. Essa identificação permanece pendente.
+
+Fontes:
+- PDF FEB: https://www.febnet.org.br/wp-content/uploads/2012/07/WEB-O-Ceu-e-o-inferno-Guillon.pdf
+- Registro da primeira edição francesa de 1865: https://books.google.com/books/about/Le_ciel_et_l_enfer_ou_la_justice_divine.html?id=MsQ5AAAAcAAJ
+- Comparação dos sumários franceses: https://www.kardecpedia.com/fr/obras-de-kardec/la-genese/em-respeito-a-kardec-a-genese-investigada/download/477
+
+O estudo estrutural correspondente é `CEU_E_INFERNO_ESTUDO_ESTRUTURAL_V1.md`. Não declarar a quarta edição como base confirmada sem documentação editorial direta e colação dos exemplares.
