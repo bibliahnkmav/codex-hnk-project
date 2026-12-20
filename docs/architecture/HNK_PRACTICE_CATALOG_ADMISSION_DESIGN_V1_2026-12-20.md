@@ -258,3 +258,8 @@ The focused Practice-route TypeScript check passed in GitHub Actions run [506952
 ## 14. Latest focused regression result — 2026-12-20
 
 The catalog test suite was extended to cover the non-authoritative nature of stored admission metadata and the mandatory safety/privacy review gate. GitHub Actions run [50695422931](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695422931), commit `d272bf3d03c54f75492f12552f0758ea78634690`, passed renderer-contract compilation, catalog typecheck, all 16 unit tests and the focused `/practice` route typecheck. No preview or executable practice was admitted; the web catalog data source remains empty.
+
+
+## 15. Biblical study-model gate correction — 2026-12-20
+
+The structural validator now enforces the owner-approved rule that every BIBLICAL_CHRISTIAN catalog entry must reference all three distinct HNK-MAV models: TEOLOGICO_ESPIRITUAL (FOUNDATIONAL), TERAPEUTICO_DEVOCIONAL (DERIVED from TE), and FOCADO_ESPIRITUALIDADE (DERIVED from TE). The admission evaluator verifies immutable source and approval evidence for each model before preview admission. The corrected implementation passed CI run [50695649381](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695649381): 18/18 unit tests and focused Portal-route typecheck.
