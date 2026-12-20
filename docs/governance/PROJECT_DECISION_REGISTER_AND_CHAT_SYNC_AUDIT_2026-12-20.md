@@ -354,4 +354,7 @@ The CODEX-HNK catalog remains empty for biblical content. The HNK-MAV operationa
 
 **Scope boundary:** approval applies only to CODEX-HNK catalog contract. HNK-MAV `SPEC-ESTUDOS-HNK-001` remains EM_REVISAO. No HNK-MAV repository file, biblical text or study was changed or approved; no reproduction/distribution rights, preview admission or executable practice is granted.
 
-**Implementation:** `packages/practice-catalog/src/types.ts`, `validation.ts` and `test/catalog.test.mjs` updated. Validator requires all three model references, TE foundational, TD derived from TE, and official FE derived from TD. Admission continues to verify source and approval evidence for each required model. CI validation pending at the time of this record.
+**Implementation:** `packages/practice-catalog/src/types.ts`, `validation.ts` and `test/catalog.test.mjs` updated. Validator requires all three model references, TE foundational, TD derived from TE, and official FE derived from TD with a separate `foundation_ref` to TE. Admission continues to verify source and approval evidence for each required model. CI validation pending at the time of this record.
+
+
+**Linhagem explícita da FE:** a referência do modelo FE registra `derived_from: TERAPEUTICO_DEVOCIONAL` e, em campo separado, `foundation_ref: TEOLOGICO_ESPIRITUAL`. Isso evita comprimir duas relações distintas em um único campo e permite validar a dependência imediata e a matriz teológica de origem.
