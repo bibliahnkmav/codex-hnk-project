@@ -1,0 +1,186 @@
+# CODEX-HNK — Project Decision Register and Chat Synchronization Audit
+
+**Record date:** 2026-12-20  
+**Repository:** `bibliahnkmav/codex-hnk-project`  
+**Audited base:** `main` at `1f87d87023daf4ad7388ff8b02e2f691f925c3f0`  
+**Record status:** AUDIT RECORD / OWNER-DIRECTED SYNCHRONIZATION POLICY  
+**Authority:** Project owner  
+**Important:** This record distinguishes confirmed decisions, proposals, implementation facts, and unresolved questions. It does not promote drafts or technical findings into owner-approved decisions.
+
+## 1. Binding synchronization policy
+
+The project owner has directed that **all material CODEX-HNK decisions and project conclusions must be recorded in the official repository; none may remain exclusively in ChatGPT conversations**.
+
+This applies to:
+- project purpose, scope, principles, architecture, authority boundaries and governance;
+- owner decisions, approvals, rejected alternatives and explicit deferrals;
+- product decisions, UX flows, requirements and non-goals;
+- technical architecture decisions, contracts, schemas and security/privacy boundaries;
+- domain and doctrinal decisions, source policies and editorial boundaries;
+- milestones, implementation state, test evidence, failures, blockers and release decisions.
+
+### Required record discipline
+
+1. A chat discussion is an input and collaboration history, not the durable project record.
+2. Every material item must be classified as one of:
+   - **DECIDED / APPROVED** — explicitly approved by the project owner;
+   - **PROPOSED / IN REVIEW** — a candidate that has not been approved;
+   - **IMPLEMENTED** — present in code or repository content;
+   - **TESTED** — supported by identified test evidence;
+   - **RELEASED / OPERATIONAL** — only when the corresponding release or operational evidence exists;
+   - **DEFERRED / REJECTED / UNRESOLVED** — retain the reason and decision authority.
+3. Never infer approval from discussion, assistant recommendation, file presence, a commit, CI success, or PR merge.
+4. Preserve provenance: date, decision owner, source conversation or issue/PR where available, affected files/contracts, alternatives, rationale, status and follow-up gates.
+5. When a decision changes, append a superseding record or update the relevant decision log with history preserved. Do not silently overwrite the prior decision.
+6. A material decision must be recorded in the relevant canonical document and indexed from a central decision register. The register is an index, not a replacement for domain-specific ADRs or editorial records.
+7. No merge is authorized by this policy. Existing project approval convention remains in force: **AS** approves a stage/advancement; **MS** explicitly authorizes merge.
+
+## 2. Confirmed owner decisions recovered from available project context
+
+### 2.1 Official CODEX-HNK repository
+
+- Operational repository: `bibliahnkmav/codex-hnk-project`.
+- The former `tehknesolutions/codex-hnk` repository is not the operational write target.
+- New CODEX-HNK changes are to be authored, reviewed, versioned and validated in the official repository above.
+
+**Repository coverage:** already recorded in `docs/governance/CODEX_HNK_REPOSITORY_GOVERNANCE_V1.md`.
+
+### 2.2 Ecosystem boundaries
+
+- CODEX-HNK, HNK-KODE, HNK-VERSE, SIGILKODE and SimpleWay have distinct responsibilities and must not be collapsed into one another.
+- CODEX-HNK is the HNK system's registry/governance/knowledge environment.
+- HNK-KODE is an independent connected language/computational project; it does not replace CODEX-HNK.
+- HNK-MAV retains independent editorial authority over its Christian Bible project.
+- No project acquires another project's editorial or domain authority merely through integration.
+
+**Repository coverage:** substantially recorded in `docs/architecture/HNK_SYSTEM_HIERARCHY_V1.md`, `docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md`, and `docs/governance/CODEX_HNK_REPOSITORY_GOVERNANCE_V1.md`. The specific biblical-source relationship in §3 below is a later clarification not yet explicitly recorded in those documents.
+
+### 2.3 Constitution of Lucidity
+
+The Constitution of Lucidity V1 remains a foundational HNK document. Its principles include Love, Truth, privacy distinct from deception, the epistemic triad BELIEVE/DOUBT/PROVE, evidence-bounded conclusions, unresolved uncertainty, provenance, correction without erasing history, and the distinction between authority, knowledge, experience, competence and evidence.
+
+**Repository coverage:** recorded in `docs/governance/HNK_CONSTITUICAO_LUCIDEZ_V1.md`. The constitutional text is not amended by this audit.
+
+### 2.4 HNK Practice direction
+
+Recovered direction:
+- HNK Practice is a native CODEX-HNK experience, not dependent on an external practice app.
+- Portal HNK is the proposed primary entry.
+- Flexible duration; no compulsory streaks, penalties or forced completion.
+- Christian biblical study and Kardecist study remain distinct; comparison must be explicit.
+- HNK-MAV's three biblical study models must remain distinct, with Teológico-Espiritual grounding the other two.
+- Private reflection is excluded from generic progress storage and is not to be persisted until the separate Vault identity/encryption/recovery gates pass.
+- The existing QuestRuntime should be reused; no second practice engine or fake numbered Day model should be introduced.
+- IndexedDB is the approved direction for generic local progress; browser storage is not a durable backup, and offline capability must be tested rather than inferred.
+
+**Repository coverage:** Product Brief and First Journey exist as **Draft for product review**. ADR-001 through ADR-004 are marked accepted in the repository. The specific approval status of the Product Brief and First Journey remains draft/review, not owner-approved merely by their presence.
+
+### 2.5 Kardecist domain
+
+- The Kardecist domain is separate from the Christian Bible and has its own source corpus and provenance.
+- The Bible HNK-MAV is not an authority or repository for Kardecist material.
+- No automatic doctrinal harmonization or transfer of content/authority is permitted.
+- Six substantive doctrinal questions remain reserved for explicit owner decisions, as recorded in the doctrinal audit and owner decision docket.
+
+**Repository coverage:** `docs/domains/espiritismo/` contains the charter, decision log, source policy, doctrinal map, bibliography, concept registries and audits. The domain charter remains proposed/pending human approval. The decision log records ESP-DEC-009 (incubation without automatic canon promotion) as an audit recommendation awaiting owner confirmation; do not silently upgrade it to a final owner decision.
+
+## 3. Newly clarified biblical-source relationship — owner decision from 2026-12-20
+
+The project owner explicitly clarified:
+
+> The biblical text of HNK-MAV is the official biblical text of HNK and will subsequently be translated into HNK-KODE.
+
+Record this relationship precisely:
+
+- **Bíblia HNK-MAV:** the official biblical source text for HNK (**BIBLICAL SOURCE CANON**), with independent editorial authority and an exclusively Christian scope.
+- **CODEX-HNK:** recognizes and references that official source in its biblical domain and practice architecture. CODEX-HNK does not acquire editorial authority over HNK-MAV.
+- **HNK-KODE:** receives a derived biblical-language translation (**BIBLICAL LANGUAGE TRANSLATION**) from the approved HNK-MAV source text. It does not redefine, replace or silently amend the source text.
+- Each HNK-KODE biblical translation must be traceable to the exact HNK-MAV content identity, version and source reference from which it was translated.
+- Translation must preserve the source meaning, context, depth, promises and spiritual force. Translation review may identify issues or propose improvements, but cannot automatically alter the HNK-MAV source.
+- Any source-text change remains under HNK-MAV's independent editorial governance. Any translation change remains under the applicable HNK-KODE language governance, while preserving source traceability.
+- The Bible HNK-MAV's autonomy is editorial autonomy; it does not mean its text is merely an optional reference. Its approved biblical text is the HNK's official biblical source.
+- This authority relationship does not itself grant CODEX-HNK or HNK-KODE permission to copy or redistribute HNK-MAV content. Rights/permission and exact-version gates remain separate.
+
+**Repository gap:** current CODEX documentation recognizes HNK-MAV as an independent editorial source and requires immutable references/rights clearance, but the available documents do not explicitly encode the owner's later clarification that the approved HNK-MAV biblical text is the official biblical source text of HNK and the source for HNK-KODE biblical translation. This section records the decision; the ecosystem authority map, system hierarchy, HNK-MAV integration contract and HNK-KODE translation contract should be reconciled in a subsequent focused documentation change.
+
+## 4. Chat-derived work and findings requiring careful classification
+
+### 4.1 Architecture, Capabilities and Gaps Matrix V1
+
+A matrix was produced in project conversation as an assessment of:
+- Constitution of Lucidity;
+- epistemology contract;
+- Lucidity Bridge;
+- Quest Engine and Quest Library;
+- Practice Contract;
+- Vault;
+- Evidence Ledger;
+- HNK Practice;
+- Portal;
+- IndexedDB progress;
+- export/import;
+- offline readiness.
+
+Its conclusion was that several foundations/contracts exist, while Portal, general catalog, generic persistence adapter, continuity, backup, privacy integration, offline proof and broad integration remain incomplete or require validation.
+
+**Status:** chat-derived assessment; not found as a single corresponding V1 matrix in the inspected repository tree. It is an assessment, not a new owner-approved architecture decision. Its findings should be reconciled with current source before being adopted as a canonical audit.
+
+### 4.2 HNK Practice phase sequence
+
+A phased work sequence was discussed:
+1. audit contracts, Quest Engine, library, renderers, persistence and interface;
+2. define the experience;
+3. implement IndexedDB adapter;
+4. integrate the portal/catalog/runtime;
+5. execute and test a real first journey;
+6. expand after validation.
+
+**Status:** working plan from project conversation. Related requirements and technical decisions exist in repository documents, but this consolidated sequence was not identified as a central approved roadmap in the inspected tree.
+
+### 4.3 E2E and lockfile execution history
+
+Available project context records:
+- workflow `.github/workflows/day001-web-e2e.yml` exists;
+- run `50684448055` failed at setup-node because pnpm cache setup preceded Corepack bootstrap;
+- PRs #54 and #55 appeared merged without an explicit **MS** in the conversation and without a merge action performed by the assistant;
+- after PR #55, run `50685838564` failed because `pnpm install --frozen-lockfile` returned `ERR_PNPM_NO_LOCKFILE`;
+- the main-branch `pnpm-lock.yaml` was found to be only a minimal stub, not a complete workspace lockfile;
+- lockfile regeneration diagnostic run `50686195447` failed structural validation and produced no usable artifact;
+- PR #56 also appeared merged without an explicit **MS** in the conversation and without a merge action performed by the assistant.
+
+**Status:** execution history recovered from project context; workflow definitions are in the repository, but this consolidated operational incident record was not identified in the inspected documentation. These events must not be described as a successful E2E run or as merges performed by the assistant. E2E and remote Supabase validation remain unproven in the recovered context.
+
+## 5. Repository inconsistencies and documentation quality findings
+
+1. **ADR status wording:** ADR-001 through ADR-004 display `Status: ACCEPTED` and owner approval, but their decision sections are titled `Decision proposed`. ADR-001 additionally says “Before marking this ADR ACCEPTED” in its implementation gates. This is internally inconsistent wording. The approved decision and its implementation gates must be preserved; the wording should be reconciled without changing the decision.
+2. **Product status:** Product Brief and First Journey explicitly say `Draft for product review`. Do not present them as formally approved product specifications.
+3. **Kardecist incubation:** ESP-DEC-009 remains an audit recommendation awaiting owner confirmation, even though the domain charter itself states incubation/proposed. Keep these states visible until explicitly resolved.
+4. **HNK-MAV source authority:** the source audit correctly preserves HNK-MAV's editorial source-of-truth role and rights restrictions, but it does not yet state the later official-HNK-biblical-source / HNK-KODE-derived-translation relationship from §3.
+5. **Chat synchronization:** `docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md` already says material decisions must not remain only in chat. The existing `PROJECT_CHAT_SYNC_GATE_2026-09-29.md` is a dated checkpoint, not a complete ongoing register/process for the December 2026 project decisions.
+
+## 6. Audit coverage and limitations
+
+This audit used:
+- project conversation context and retrievable prior-project summaries available in this session;
+- the official repository's current `main` tree and relevant source documents;
+- direct inspection of governance, architecture, ADR, product, HNK-MAV integration and Kardecist-domain records.
+
+It does **not** claim to have enumerated or read every historical ChatGPT conversation transcript. The current interface did not provide a complete export/list of all project chats for exhaustive transcript-by-transcript comparison. Accordingly, this is a verified audit of the recoverable project context and inspected repository sources, not a certification that no other historical chat-only decision exists.
+
+No source file in the independent HNK-MAV or HNK-KODE repositories was changed by this audit.
+
+## 7. Required follow-up records
+
+1. Reconcile `HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md`, `HNK_SYSTEM_HIERARCHY_V1.md` and the relevant HNK-MAV/HNK-KODE integration contracts with §3, preserving HNK-MAV editorial autonomy and HNK-KODE translation traceability.
+2. Publish the Architecture, Capabilities and Gaps Matrix V1 as a dated audit artifact after revalidating each finding against current code.
+3. Publish a CODEX-HNK project roadmap/status record that separates approved direction, proposals, implementation, test evidence and unresolved gates.
+4. Add the E2E/lockfile incident history and merge-governance anomalies to the execution ledger with run/PR links and exact status.
+5. Correct ADR wording inconsistencies without altering approved technical decisions or implementation gates.
+6. Establish a central decision index linking ADRs, domain decision logs, product decisions and editorial source decisions.
+7. Continue historical-chat reconciliation if a complete project chat export becomes available; do not infer missing decisions from summaries.
+
+## 8. Audit conclusion
+
+The repository already contains substantial governance and technical documentation, and several important decisions are correctly recorded. However, the repository is **not yet a complete, reliable mirror of all material decisions recoverable from project conversations**.
+
+The clearest confirmed chat-only decision identified in this pass is the explicit HNK-MAV → official HNK biblical source → HNK-KODE derived translation relationship. The new synchronization policy itself also requires durable registration and ongoing enforcement. Other chat-derived material is listed above with its correct proposal/assessment/execution status rather than being promoted without approval.
