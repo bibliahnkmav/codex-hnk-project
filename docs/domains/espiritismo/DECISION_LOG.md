@@ -144,3 +144,14 @@ Correção crítica da atribuição das páginas das brochuras — atualização
 - Correção: Rousset associa conjuntamente as páginas 186–189 e 285–288 à impressão em brochura de *Les Fluides* e *Esquisses géologiques*, mas não atribui inequivocamente cada intervalo a um título. A formulação anterior que associava especificamente pp. 285–288 a *Esquisses géologiques* excedia o que a fonte permite afirmar.
 - A BnF cataloga *Esquisse géologique de la terre* (1878) como brochura paginada 148–189; cataloga também *Les Fluides* (1878), in-18. O testemunho digital da quinta edição posiciona *Esquisse géologique* em pp. 149–189 e *Les Fluides* a partir de p. 303. As diferenças de paginação e de testemunhos exigem exame material antes de atribuir intervalos.
 - A correção preserva os documentos anteriores para manter o histórico, mas restringe a conclusão. Não altera decisões substantivas, não escolhe edição-base e não promove conteúdo a cânone.
+
+
+Auditoria de acesso e plano de reprodução das brochuras de 1878 — atualização de 2026-12-20
+
+- Criado `GENESE_1878_BROCHURES_ACCESS_AND_REPRODUCTION_PLAN_V1.md`.
+- BnF FRBNF31711367: *Esquisse géologique de la terre* (1878), exemplares físicos 8-S PIECE-1350 (Tolbiac) e BR-46999 (Arsenal); registro oferece opção de reprodução, sem objeto digital integral identificado.
+- BnF FRBNF30010932: *Les Fluides* (1878), livros físicos 8-R-1963 (Tolbiac) e 8-NF-3418 (Arsenal), além de microfichas S1132 e MFICHE 8-R-1963; registro oferece reprodução, sem scan integral identificado.
+- BnF distingue também *Les Fluides* de 1881, 10ª edição, FRBNF30010933; esse testemunho não deve ser confundido com a brochura de 1878.
+- A lista de resultados BnF marca explicitamente outros títulos de Kardec como consultáveis na Gallica, mas não assinala assim as duas brochuras de 1878. Achado negativo delimitado à consulta realizada em 20/12/2026; não prova inexistência de qualquer cópia privada ou não indexada.
+- O relatório contém especificações para pedido integral e dois modelos de solicitação em francês. Nenhum pedido foi enviado, pagamento realizado ou reprodução recebida.
+- Próximo gate: obter autorização/custo e receber reproduções; depois descrever os exemplares e realizar transcrição diplomática e cotejo. Nenhuma decisão de cânone ou doutrina foi tomada.
