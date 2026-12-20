@@ -1,6 +1,6 @@
 # ESPIRITISMO-HNK — Decision Log
 
-- **Version:** 0.2.0
+- **Version:** 0.3.0
 - **Status:** CONSOLIDATED WORKING RECORD
 - **Date:** 2026-12-20
 
@@ -18,6 +18,7 @@
 | ESP-DEC-008 | Comparar variantes da primeira e quinta edições francesas de A Gênese | Trabalho obrigatório de verificação |
 | ESP-DEC-009 | Manter o domínio ESPIRITISMO em incubação, sem promoção automática a cânone | Recomendação da auditoria; aguarda confirmação do proprietário |
 | ESP-DEC-010 | Aprovar o `OWNER_DECISION_DOCKET_V1.md` como instrumento de governança e autorizar a continuidade do trabalho documental | Aprovado; não representa seleção das seis decisões substantivas |
+| ESP-DEC-011 | Prosseguir com a identificação e comparação documental dos testemunhos de 1868, 1869 e 1872 | Continuidade autorizada; nenhuma edição-base escolhida |
 
 ## Propostas editoriais recuperadas
 
@@ -28,7 +29,29 @@
 - Quinze conceitos prioritários identificados como ESP-001 a ESP-015.
 - Relações entre conceitos e obras registradas como preliminares, com verificação pendente.
 
-## Pesquisa textual de A Gênese — atualização de 2026-12-20\n\n- Criado `GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md`, cotejo localizado entre a primeira edição francesa (1868) e a quinta edição (exemplar catalogado pela BnF com depósito legal de 1872), capítulo XV, seção “Superioridade da natureza de Jesus”, item 2.\n- Variantes identificadas: “en ne le considérant” / “on ne le considérant”; “en vue de sa puissance personnelle” / “en vertu de sa puissance personnelle”.\n- Resultado provisório: núcleo do parágrafo preservado; segunda variante altera nuance semântica, mas não demonstra isoladamente mudança cristológica; autoria e intenção permanecem indeterminadas.\n- A conferência visual das páginas e a ampliação do cotejo para o restante dos capítulos XIV e XV continuam pendentes.\n- Nenhuma decisão cristológica ou escolha de edição-base foi tomada; a decisão ESP-OWNER-006 permanece reservada ao proprietário.\n\n## Cotejo complementar do capítulo XV de A Gênese — atualização de 2026-12-20\n\n- Criado `GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md`, abrangendo itens 52–67: tentação, prodígios à morte, aparições e desaparecimento do corpo de Jesus.\n- Nas transcrições consultadas, não foram identificadas mudanças doutrinárias substanciais nesses trechos; a diferença material clara foi a regularização da numeração do início de “Desaparecimento do corpo” (item 61 na reprodução da primeira edição; item 64 na quinta edição consultada).\n- Achado bibliográfico: a cópia digital da quinta edição da KardecPedia traz folha de rosto com o ano 1869; o catálogo BnF registra quinta edição com depósito legal 1872; a FEB atribui publicação a 23/12/1872. Os dados não devem ser fundidos sem identificação e exame dos exemplares.\n- Corrigida a descrição metodológica da testemunha usada no primeiro cotejo: a cópia consultada da quinta edição tem folha de rosto 1869; o registro BnF 1872 é referência catalográfica distinta.\n- A conferência visual das páginas, proveniência dos exemplares e cadeia de custódia digital permanecem pendentes. Nenhuma edição foi escolhida como cânone e nenhuma decisão cristológica foi tomada.\n\n## Itens novos criados na reconstrução
+## Pesquisa textual de A Gênese — cotejo inicial
+
+- Criado `GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md`, cotejo localizado entre a primeira edição francesa (1868) e a quinta edição consultada, capítulo XV, seção “Superioridade da natureza de Jesus”, item 2.
+- Variantes identificadas: “en ne le considérant” / “on ne le considérant”; “en vue de sa puissance personnelle” / “en vertu de sa puissance personnelle”.
+- Resultado provisório: núcleo do parágrafo preservado; segunda variante altera nuance semântica, mas não demonstra isoladamente mudança cristológica; autoria e intenção permanecem indeterminadas.
+- A cópia digital utilizada para a quinta edição tem folha de rosto com o ano 1869; o registro BnF com depósito legal de 1872 é uma referência bibliográfica distinta.
+- Criado `GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md`, abrangendo itens 52–67: tentação, prodígios à morte, aparições e desaparecimento do corpo de Jesus.
+- Nas transcrições consultadas, não foram identificadas mudanças doutrinárias substanciais nesses trechos; a diferença material clara foi a regularização da numeração do início de “Desaparecimento do corpo” (item 61 na reprodução da primeira edição; item 64 na quinta edição consultada).
+- A conferência visual das páginas, proveniência dos exemplares e cadeia de custódia digital permanecem pendentes.
+
+## Auditoria de identificação dos testemunhos — atualização de 2026-12-20
+
+- Criado `GENESE_WITNESS_IDENTIFICATION_AUDIT_V1.md`, distinguindo a primeira edição de 1868, a quinta edição com folha de rosto de 1869 e a quinta edição registrada pela BnF com depósito legal de 1872.
+- A ficha BnF FRBNF30010935 identifica o objeto digital Gallica NUMM-904007 e três localizações adicionais (microfichas e exemplar físico).
+- A reprodução digital KardecPedia da quinta edição exibe 1869 na folha de rosto e identifica Librairie Spirite et des Sciences Psychologiques e Typ. Rouge Frères, Dunon et Fresné.
+- Ribeiro Jr., Bastos e Farias (Jornal de Estudos Espíritas, 2020) relatam que o exemplar de 1869 veio da Bibliothèque de PAM7 / Université de Neuchâtel e que foi comparado página a página com a cópia da quinta edição de 1872, com resultado de identidade textual. O relatório HNK classifica isso como resultado de pesquisa publicado, ainda pendente de replicação independente.
+- Kempf e Buffet (Juventude Espírita, 2023) relatam exame físico de exemplares da 1ª, 2ª, 3ª, 5ª sem data e 7ª edições; o exemplar de 1869 de Neuchâtel não aparece entre os cinco volumes que dizem ter manuseado. Sua pesquisa, portanto, não refuta diretamente a existência desse testemunho.
+- A posição institucional FEB/FEMS de 2018 situa a publicação da quinta edição em 23/12/1872; a BnF registra depósito legal em 1872. Esses dados não eliminam, por si, a folha de rosto de 1869.
+- Formulação provisória adotada: há um testemunho da quinta edição com data impressa de 1869 e um testemunho catalogado pela BnF com depósito legal em 1872; a relação material entre eles e a autoria das alterações ainda exigem verificação primária independente.
+- Não declarar fraude, autoria definitiva ou equivalência material de tiragens. Não selecionar edição-base. A decisão ESP-OWNER-006 permanece reservada ao proprietário.
+- README atualizado para indexar o novo dossiê e corrigir as quebras literais de linha que prejudicavam a tabela documental.
+
+## Itens novos criados na reconstrução
 
 - CONCEPT_DEPENDENCIES.json: proposta pedagógica nova.
 - PRACTICE_FRAMEWORK.md: consolidação editorial dos seis núcleos recuperados.
