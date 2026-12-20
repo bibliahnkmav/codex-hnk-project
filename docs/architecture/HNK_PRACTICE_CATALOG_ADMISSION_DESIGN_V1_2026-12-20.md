@@ -1,0 +1,235 @@
+# HNK Practice — Catalog and Admission Design V1
+
+**Date:** 2026-12-20  
+**Status:** PROPOSED — owner review required; not an approved implementation contract  
+**Scope:** Versioned, cross-domain discovery and execution admission for HNK Practice  
+**Related accepted decision:** ADR-003 — Portal HNK and Existing Quest Runtime Integration  
+**Related proposals:** `HNK_PRACTICE_CONTENT_CATALOG_CONTRACT_V0.md`  
+**Source authority:** HNK-MAV and other source owners retain their independent editorial/domain authority.
+
+## 1. Purpose
+
+Define the smallest governed boundary that allows HNK Practice to discover and present practices across distinct domains while executing eligible phase-based practices through the existing `@hnk/quest-engine`.
+
+The catalog is a **discovery and admission layer**. It is not:
+- a second Quest Engine or runtime state machine;
+- an editorial authority;
+- a content repository that silently duplicates source material;
+- a Day registry or progression contract;
+- a mechanism for awarding XP, rank, seals or spiritual status;
+- an automatic rights or approval grant.
+
+This document is a proposal. It does not authorize code implementation or content publication until the owner accepts the design and the relevant source/rights gates pass.
+
+## 2. Current repository baseline
+
+Static inspection of `main` found:
+
+- `apps/web/app/practice/page.tsx` is a presentation/catalog shell and currently states that no practice is executable.
+- `@hnk/quest-engine` already supports Day-independent `QuestRuntimeDefinition` execution and renderer coverage checks.
+- `@hnk/quest-library` currently exposes Day-oriented bundle structures and imports numbered Day quest/canon/pack files.
+- `@hnk/quest-pack` is Day-shaped: its manifest requires `day`, `completion_contract_id` and `canonical_source_sha`.
+- `@hnk/practice-contract` and `@hnk/journey-contract` retain Day-specific semantics.
+- `HNK_PRACTICE_CONTENT_CATALOG_CONTRACT_V0.md` already describes a thin versioned catalog, provenance and fail-closed admission, but remains proposed and has not become a production schema.
+
+**Design implication:** do not force generic Portal entries into `RuntimeQuestBundle`, Day quest packs, or Day-specific session/evidence types. A separate small catalog contract is preferable to widening those existing Day contracts.
+
+## 3. Proposed domain vocabulary
+
+Initial controlled domains:
+
+- `BIBLICAL_CHRISTIAN`
+- `KARDECIST_STUDY`
+- `REFLECTION`
+- `INTELLECTUAL_DEVELOPMENT`
+- `PROFESSIONAL_DEVELOPMENT`
+- `HNK_CREATION`
+
+Domain classification describes the practice's source/tradition. It does not assert theological equivalence. Christian/Biblical and Kardecist content remain separately sourced and labeled. Comparative study must be an explicit, separately described activity with both source frameworks visible.
+
+## 4. Proposed record model
+
+Conceptual TypeScript only; not yet a production schema:
+
+```ts
+type CatalogLifecycle = "DRAFT" | "IN_REVIEW" | "BLOCKED" | "READY" | "RETIRED";
+type AdmissionLevel = "LISTED" | "PREVIEWABLE" | "EXECUTABLE";
+
+type PracticeDomain =
+  | "BIBLICAL_CHRISTIAN"
+  | "KARDECIST_STUDY"
+  | "REFLECTION"
+  | "INTELLECTUAL_DEVELOPMENT"
+  | "PROFESSIONAL_DEVELOPMENT"
+  | "HNK_CREATION";
+
+type StudyModel =
+  | "TEOLOGICO_ESPIRITUAL"
+  | "TERAPEUTICO_DEVOCIONAL"
+  | "FOCADO_ESPIRITUALIDADE";
+
+interface ImmutableSourceRef {
+  repository: string;
+  path: string;
+  commit: string;
+  blob_sha: string;
+  content_id: string;
+  content_version: string;
+  content_type: string;
+  editorial_status: string;
+  approval_ref: string;
+}
+
+interface RightsDecisionRef {
+  status: "GRANTED" | "DENIED" | "PENDING" | "NOT_REQUIRED";
+  evidence_ref: string;
+  permitted_uses: string[];
+  scope: string;
+}
+
+interface BiblicalStudyModelRef {
+  model: StudyModel;
+  source: ImmutableSourceRef;
+  approval_ref: string;
+  role: "FOUNDATIONAL" | "DERIVED";
+  derived_from?: string;
+}
+
+interface PracticeCatalogEntry {
+  practice_id: string;       // stable identity; no version embedded
+  catalog_version: string;   // catalog record version
+  lifecycle: CatalogLifecycle;
+  domain: PracticeDomain;
+  title: string;
+  summary: string;
+  duration: { mode: "FLEXIBLE"; suggested_minutes?: number[] };
+  source_refs: ImmutableSourceRef[];
+  rights_decisions: RightsDecisionRef[];
+  study_models?: BiblicalStudyModelRef[];
+  runtime_definition_ref: string;
+  renderer_coverage_ref?: string;
+  safety_review_ref?: string;
+  admission: {
+    level: AdmissionLevel;
+    blockers: string[];
+    evidence_refs: string[];
+  };
+}
+```
+
+This is deliberately a proposal. Exact TypeScript names, schema format, package ownership and validation library remain open for owner review.
+
+## 5. Biblical source and study-model requirements
+
+For a biblical practice:
+
+1. HNK-MAV's approved biblical text is the official HNK biblical source (BIBLICAL SOURCE CANON).
+2. Each source reference must pin repository, path, commit, blob SHA, content identity and source version. If the source repository does not expose a blob SHA or equivalent immutable identity, the entry remains blocked until a verifiable immutable reference is supplied.
+3. The three HNK-MAV study models remain distinct:
+   - **TEOLOGICO_ESPIRITUAL** — foundational;
+   - **TERAPEUTICO_DEVOCIONAL** — derived model;
+   - **FOCADO_ESPIRITUALIDADE** — derived concise preacher-support model.
+4. A catalog record must reference the exact approved versions and approval evidence of each model used by that practice. It must not synthesize missing models or treat one model as a substitute for another.
+5. HNK-KODE translation, when used, is a derived translation and must reference the exact HNK-MAV source version/content identity from which it was translated.
+6. Source text, translation, textual/translation notes, interpretation, study and application must remain distinguishable.
+7. CODEX-HNK stores references and admission metadata by default, not copied source text. Reproduction or distribution requires a separate explicit rights decision.
+
+The catalog cannot approve HNK-MAV text or alter HNK-MAV's editorial decisions.
+
+## 6. Three admission levels
+
+Admission must be fail-closed and distinguish discovery from execution.
+
+### 6.1 LISTED
+
+An entry may be listed when:
+- its catalog schema/version is valid;
+- stable identity, domain, title and summary are present;
+- source/tradition classification is explicit;
+- it has no malformed or contradictory metadata.
+
+Listing does not authorize display of source text or execution.
+
+### 6.2 PREVIEWABLE
+
+An entry may be previewed only when:
+- all source references are immutable and verified;
+- the exact content version is identified;
+- the preview payload is permitted for CODEX display/distribution;
+- the relevant rights/permission evidence explicitly covers preview;
+- the source authority and status are visible.
+
+A public repository or readable URL is not permission.
+
+### 6.3 EXECUTABLE
+
+An entry may be executable only when all applicable gates pass:
+- source and exact version are verified;
+- editorial approval for that exact source version is recorded;
+- rights/permission explicitly covers the intended use and delivery;
+- source/tradition labels and provenance are visible;
+- all required Quest phases have registered renderers;
+- safety/privacy review is complete;
+- required content packages and runtime references validate;
+- biblical practices reference the approved HNK-MAV source and the required distinct study models;
+- no private reflection persistence, generic rewards, Day progression or agent behavior is introduced without separate authorization.
+
+Missing, expired, contradictory or unverified evidence means **BLOCKED**. No best-effort execution.
+
+## 7. Runtime boundary
+
+- Catalog entries reference a Day-independent `QuestRuntimeDefinition` or a separately validated runtime definition artifact.
+- Runtime execution uses existing `QuestRuntime`, `ExperienceDirector` and `QuestRendererRegistry`.
+- `assertQuestRendererCoverage` must run at the admission boundary before an entry is marked EXECUTABLE.
+- Every reachable phase, including optional phases, must have a renderer; optionality does not imply a silent skip.
+- The catalog does not own phase transitions, snapshots or session state.
+- Generic practices do not enter `QuestRegistry`, `QuestCatalog`, `@hnk/practice-contract` Day session semantics, or `@hnk/journey-contract` Day progression.
+- No fake `day` or `canonical` fields.
+- No XP, canonical seal, rank, spiritual status or Day completion.
+
+## 8. Privacy and data boundaries
+
+- Catalog metadata contains no private user reflection, prayer, dreams, health information, voice transcripts or intimate personal narrative.
+- User progress and runtime snapshots are stored outside the content catalog.
+- Generic progress persistence remains governed by ADR-001.
+- Private reflection persistence remains blocked by ADR-002 until anonymous identity, key lifecycle, recovery/loss, deletion and security gates pass.
+- No telemetry or analytics is added by this catalog proposal.
+
+## 9. Proposed package placement
+
+**Preferred proposal:** a small, independent catalog contract/loader in a new package (candidate name: `@hnk/practice-catalog`) that depends on `@hnk/quest-engine` types and references approved source/runtime artifacts.
+
+Rationale:
+- avoids changing the Day-specific `@hnk/quest-library` bundle interfaces;
+- avoids changing `@hnk/quest-pack` Day requirements;
+- keeps catalog discovery/admission separate from runtime execution;
+- gives the schema its own versioning and tests.
+
+Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. This is possible but requires a stronger package boundary so generic entries cannot accidentally pass through Day loaders.
+
+**No package has been created by this proposal.**
+
+## 10. Validation plan before implementation
+
+- Schema validation for all required and optional fields.
+- Reject unknown domain, lifecycle, study-model and admission values.
+- Reject mutable or unverifiable source references.
+- Reject source version mismatch, missing approval evidence and missing rights scope.
+- Reject biblical entries without the required distinct HNK-MAV study-model references.
+- Reject HNK-KODE translation entries without exact HNK-MAV source linkage.
+- Reject executable entries with any missing renderer.
+- Verify optional phases also have renderers; no implicit skip.
+- Verify catalog cannot call Day completion, award XP/seals or mutate Day progression.
+- Verify no private user data can enter catalog records.
+- Verify source text is not copied unless rights explicitly permit it.
+- Run unit, package, web, regression and browser tests only after a concrete implementation exists; record exact commit, command, environment and exit status.
+
+## 11. Open owner decisions
+
+1. Accept the separate package proposal `@hnk/practice-catalog`, or choose a non-Day extension inside `@hnk/quest-library`.
+2. Accept the three-level admission model LISTED / PREVIEWABLE / EXECUTABLE.
+3. Confirm whether each biblical catalog entry must reference all three approved HNK-MAV study models, or only those required by the specific experience while preserving the foundational model as the source of derived materials.
+4. Confirm the required immutable source identity fields (commit + blob SHA + content ID/version), subject to what HNK-MAV actually publishes.
+5. Confirm whether the catalog stores runtime definitions inline or references versioned definition files by immutable path/digest.
+
+Until these decisions are explicitly approved, this proposal remains **PROPOSED** and must not be implemented as an accepted schema.
