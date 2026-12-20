@@ -252,3 +252,68 @@ A página identifica o arquivo de dados `AN_corpus_numérisés.csv`, com 719 ent
 ### 7. Governança
 
 Este adendo não escolhe edição canônica, não atribui variantes, não conclui fraude ou adulteração e não resolve as seis decisões substantivas reservadas ao proprietário. O domínio ESPIRITISMO permanece em incubação. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+
+
+## Adendo 4 — distinção entre o catálogo de inventários e o catálogo de imagens digitalizadas (2026-12-20)
+
+### 1. Dois conjuntos oficiais diferentes foram identificados
+
+A pesquisa distinguiu dois conjuntos de dados do Ministério da Cultura francês que não devem ser confundidos:
+
+**A. Corpus de documentos digitalizados das Archives nationales**
+- Página: https://www.data.gouv.fr/datasets/corpus-de-documents-numerises-des-archives-nationales
+- Arquivo CSV: `AN_corpus_numerisés.csv`, atualizado em 28/07/2026, com 719 entradas.
+- Campos descritos oficialmente: título do corpus, URL da Salle de lecture virtuelle, suporte da digitalização, quantidade aproximada de imagens, cotas abrangidas, período, pessoas e link para inventário XML.
+- Finalidade: identificar conjuntos que já possuem reproduções digitais acessíveis.
+
+**B. Lista de inventários das Archives nationales publicados online**
+- Página: https://www.data.gouv.fr/datasets/liste-des-inventaires-des-archives-nationales-publies-en-ligne
+- Arquivo CSV: `liste_inventaires_Archives_nationales_SLV.csv`, atualizado em 09/11/2026, com mais de 31.000 inventários.
+- Campos descritos oficialmente: identificador FRAN_IR, título, cotas extremas, datas, produtor, indicador de documentos digitalizados, URL da Salle de lecture virtuelle e link para XML-EAD.
+- Finalidade: localizar o instrumento de pesquisa e as cotas formais, mesmo quando o inventário não significa que todos os documentos estejam digitalizados.
+
+A distinção é essencial: o catálogo de inventários é a rota para descobrir a cota e o instrumento de pesquisa; o catálogo de corpus digitalizados permite verificar se existem imagens digitais associadas. A presença de um inventário na primeira lista não comprova a existência de imagens do registro de 1868.
+
+### 2. Resultado efetivo da consulta nesta etapa
+
+As páginas oficiais dos dois conjuntos e a descrição de seus campos foram abertas e examinadas. Os arquivos CSV foram identificados, mas o conteúdo integral dos arquivos e os XML-EAD específicos ainda não foram baixados nem filtrados nesta sessão. Portanto, não se afirma que F18* III ou F18* II tenham sido localizados nesses arquivos, nem que o registro de 1868 esteja digitalizado.
+
+A documentação oficial informa que os inventários XML-EAD podem ser baixados individualmente pela Salle de lecture virtuelle e que o catálogo geral permite localizar mais de 31.000 instrumentos. Isso confirma a existência de uma via de pesquisa estruturada, mas não resolve a cota individual.
+
+### 3. Releitura da tese de Meizel — alcance real das séries examinadas
+
+O texto indexado da tese de Laureline Meizel (2017) confirma:
+- F18* III 33–261 como faixa geral dos registros de depósito de obras não periódicas de Paris (1842–1925), em uma passagem;
+- F18* III 33–241 (1842–1913), em outra descrição;
+- os registros que a autora declara ter consultado para sua pesquisa foram F18* III 173–180, 184–197 e 199–214, com datas iniciais em 1881, 1885 e 1890;
+- para as declarações dos impressores, a autora informa a série F18* II 1–182 e o conjunto de microfilmes MICF18* II 116–182, cobrindo 07/11/1866 a 23/07/1881.
+
+Assim, a tese sustenta a pertinência das famílias arquivísticas, mas não demonstra que a pesquisadora tenha examinado o registro de depósito parisiense de 1868. A faixa de microfilmes F18* II é cronologicamente pertinente às declarações de impressão de 1867 e 1872, mas a unidade individual dessas declarações ainda não foi identificada.
+
+### 4. Nova cautela sobre a faixa F18* III
+
+A diferença entre F18* III 33–261 e 33–241, bem como a referência F18 III 1–241 transcrita por Bouju (2022), permanece sem solução. Não se deve inferir que a ausência de F18* III em um resultado de busca textual simples signifique ausência do arquivo na série ou inexistência do documento. A resolução depende do catálogo oficial, da descrição do inventário e, se necessário, de consulta institucional.
+
+### 5. Próxima sequência objetiva
+
+1. Obter o CSV `liste_inventaires_Archives_nationales_SLV.csv` e filtrar os campos de título, cotas e datas por `F18`, `dépôt légal` e `Intérieur`.
+2. Examinar o resultado correspondente ao instrumento de 1994, se presente, e obter seu XML-EAD.
+3. No XML, procurar artigos individuais F18* III que cubram 1868, sem assumir que a numeração do artigo coincide com o número “753” da reprodução de *La Idea*.
+4. Consultar o CSV `AN_corpus_numerisés.csv` separadamente para verificar se o inventário/cota identificados possuem imagens digitais e qual é o suporte de digitalização.
+5. Se o volume não estiver digitalizado ou não houver imagem pública, registrar a cota e preparar pedido de consulta/reprodução às Archives nationales, sem enviar solicitação sem autorização específica.
+
+### 6. Fontes oficiais e bibliográficas
+
+- Ministère de la Culture, *Corpus de documents numérisés des Archives nationales*, atualizado em 28/07/2026. https://www.data.gouv.fr/datasets/corpus-de-documents-numerises-des-archives-nationales
+- Ministère de la Culture, *Liste des inventaires des Archives nationales publiés en ligne*, atualizado em 09/11/2026. https://www.data.gouv.fr/datasets/liste-des-inventaires-des-archives-nationales-publies-en-ligne
+- Archives nationales, *Ouverture des données des Archives nationales*. https://www.archives-nationales.culture.gouv.fr/ouverture-des-donnees-des-archives-nationales
+- Laureline Meizel, *Inventer le livre illustré par la photographie en France : 1867–1897* (2017). https://www.academia.edu/34861694/Inventer_le_livre_illustr%C3%A9_par_la_photographie_en_France_1867_1897_Th%C3%A8se_2017_
+
+### 7. Estado e governança
+
+- Os dois catálogos oficiais foram identificados e distinguidos; seus CSVs e o XML específico ainda não foram examinados.
+- Nenhuma cota de 1868 foi identificada nesta etapa.
+- Nenhuma imagem original do registro nº 61 foi obtida.
+- Nenhuma edição-base foi escolhida; nenhuma fraude foi declarada; autoria e aprovação das variantes permanecem em aberto.
+- As seis decisões substantivas do proprietário continuam pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
