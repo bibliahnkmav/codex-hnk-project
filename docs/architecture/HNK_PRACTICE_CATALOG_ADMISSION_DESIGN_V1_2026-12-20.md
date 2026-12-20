@@ -34,7 +34,7 @@ Static inspection of `main` found:
 
 **Design implication:** do not force generic Portal entries into `RuntimeQuestBundle`, Day quest packs, or Day-specific session/evidence types. A separate small catalog contract is preferable to widening those existing Day contracts.
 
-## 3. Proposed domain vocabulary
+## 3. Controlled domain vocabulary
 
 Initial controlled domains:
 
@@ -47,9 +47,9 @@ Initial controlled domains:
 
 Domain classification describes the practice's source/tradition. It does not assert theological equivalence. Christian/Biblical and Kardecist content remain separately sourced and labeled. Comparative study must be an explicit, separately described activity with both source frameworks visible.
 
-## 4. Proposed record model
+## 4. Record model
 
-Conceptual TypeScript only; not yet a production schema:
+The approved TypeScript contract is implemented in `packages/practice-catalog/src/types.ts`; the following shape remains the conceptual model for the fields and relationships:
 
 ```ts
 type CatalogLifecycle = "DRAFT" | "IN_REVIEW" | "BLOCKED" | "READY" | "RETIRED";
@@ -117,7 +117,7 @@ interface PracticeCatalogEntry {
 }
 ```
 
-This is deliberately a proposal. Exact TypeScript names, schema format, package ownership and validation library remain open for owner review.
+The owner-approved implementation uses the package contract in `packages/practice-catalog`. Field names and runtime validation are defined in code; any incompatible schema change requires a new catalog schema version.
 
 ## 5. Biblical source and study-model requirements
 
@@ -193,11 +193,11 @@ Missing, expired, contradictory or unverified evidence means **BLOCKED**. No bes
 - User progress and runtime snapshots are stored outside the content catalog.
 - Generic progress persistence remains governed by ADR-001.
 - Private reflection persistence remains blocked by ADR-002 until anonymous identity, key lifecycle, recovery/loss, deletion and security gates pass.
-- No telemetry or analytics is added by this catalog proposal.
+- No telemetry or analytics is added by the catalog.
 
-## 9. Proposed package placement
+## 9. Approved package placement
 
-**Preferred proposal:** a small, independent catalog contract/loader in a new package (candidate name: `@hnk/practice-catalog`) that depends on `@hnk/quest-engine` types and references approved source/runtime artifacts.
+**Approved:** a small, independent catalog contract and admission package, `@hnk/practice-catalog`, which depends on `@hnk/quest-engine` types and references approved source/runtime artifacts.
 
 Rationale:
 - avoids changing the Day-specific `@hnk/quest-library` bundle interfaces;
@@ -207,9 +207,9 @@ Rationale:
 
 Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. This is possible but requires a stronger package boundary so generic entries cannot accidentally pass through Day loaders.
 
-**No package has been created by this proposal.**
+**Implementation:** `packages/practice-catalog` has been created with the versioned type contract, structural validator, evidence-driven admission evaluator and focused tests.
 
-## 10. Validation plan before implementation
+## 10. Validation plan before content release
 
 - Schema validation for all required and optional fields.
 - Reject unknown domain, lifecycle, study-model and admission values.
@@ -222,7 +222,7 @@ Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. Th
 - Verify catalog cannot call Day completion, award XP/seals or mutate Day progression.
 - Verify no private user data can enter catalog records.
 - Verify source text is not copied unless rights explicitly permit it.
-- Run unit, package, web, regression and browser tests only after a concrete implementation exists; record exact commit, command, environment and exit status.
+- Run package typecheck and unit tests, then web, regression and browser tests before enabling any executable practice; record exact commit, command, environment and exit status.
 
 ## 11. Owner decisions recorded on approval
 
