@@ -18,7 +18,7 @@ The repository audit found:
 
 This is a source-level feasibility finding, not a build, browser, quota, migration, or persistence test.
 
-## Decision proposed
+## Decision
 
 1. Use **IndexedDB** as the local persistence technology for generic HNK Practice progress and resumable session metadata.
 2. Implement an IndexedDB-backed adapter for the existing `QuestSnapshotStore` interface, preserving `QuestRuntime` as the owner of quest phase/state transitions.
@@ -58,7 +58,7 @@ Private reflection persistence is governed separately by ADR-002.
 
 ## Required implementation gates
 
-Before marking this ADR ACCEPTED or implementing against it, define and test:
+Before claiming implementation readiness or enabling this capability, define and test:
 
 - object-store names, key strategy, indexes, and schema version;
 - migration behavior for older/unknown versions;
