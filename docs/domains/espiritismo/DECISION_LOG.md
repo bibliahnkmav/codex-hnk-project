@@ -335,3 +335,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma edição-base foi selecionada; nenhuma fraude/adulteração foi declarada; seis decisões substantivas do proprietário permanecem pendentes.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - README atualizado para indexar o novo relatório.
+
+
+## Registro de depósito legal nº 61 e reconciliação das datas de 1868 — atualização de 2026-12-20
+
+- Criado GENESE_DEPOSIT_RECORD_61_AND_DATE_RECONCILIATION_V1.md.
+- Localizada na revista La Idea nº 645 (2018), da Confederación Espiritista Argentina, reprodução visual do registro manuscrito de 1868, com cabeçalho “DÉPÔT LÉGAL (Ouvrages non-périodiques)”, número de registro/livro visível 753 e linha nº 61 atribuída a La Genèse, Allan Kardec, em 04/01/1868.
+- A evidência é uma reprodução publicada e atribuída aos Archives nationales, não inspeção direta do original pelo HNK. A cota arquivística formal, o microfilme e a leitura paleográfica independente permanecem pendentes.
+- O estudo Estudo referente aos Depósitos Legais (AllanKardec.online, 2020) relaciona 01/02/1868 como data da referência na Bibliographie de la France; a data não deve ser tratada automaticamente como segunda data de depósito ministerial.
+- Laureline Meizel (tese 2017) distingue data bibliográfica, data de depósito e data de publicação, e descreve as séries F18* II, F18* III e F18* IX. A distinção explica por que 04/01, 06/01 e 01/02 podem referir-se a eventos/sistemas diferentes.
+- Mantém-se 06/01/1868 como anúncio/início de venda relatado na Revue Spirite; é evento distinto do depósito e da referência bibliográfica.
+- A divergência 04/01 versus 01/02 foi reclassificada: 04/01 = data atribuída à entrada administrativa nº 61 na reprodução; 01/02 = data bibliográfica indicada pelo estudo para a Bibliographie, com fascículo/página original ainda a conferir.
+- Nenhuma cota formal foi inferida; nenhuma solicitação foi enviada; nenhuma edição-base foi selecionada; nenhuma fraude/adulteração foi declarada; seis decisões substantivas do proprietário permanecem pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- README atualizado para indexar o relatório.
