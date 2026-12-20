@@ -610,3 +610,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma interpretação foi transferida à Bíblia HNK-MAV, que permanece autônoma e exclusivamente cristã.
 - As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
 - Próxima etapa: Bloco C — capítulos VII–XIV.
+
+
+## Bloco C de O Evangelho Segundo o Espiritismo — 2026-12-20
+
+- Estudados os capítulos VII–XIV: humildade, pureza, mansidão, misericórdia, amor ao próximo, amor aos inimigos, beneficência e família.
+- Separadas as citações evangélicas, os comentários de Kardec e as instruções atribuídas a Espíritos.
+- Registradas leituras kardecistas sobre humildade, pureza interior, mansidão, perdão, caridade, beneficência e parentela espiritual.
+- Incluídas salvaguardas: humildade não significa rejeitar conhecimento; perdão não é impunidade; resignação não é tolerância a violência; caridade não é paternalismo; honrar pais não elimina limites e proteção; deficiência não deve ser espiritualizada.
+- Publicado `EVANGELHO_SEGUNDO_ESPIRITISMO_BLOCO_C_V1.md` e indexado no README.
+- Revisão item a item e cotejo francês-português permanecem pendentes. Nenhuma interpretação foi transferida à Bíblia HNK-MAV.
+- As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
+- Próxima etapa: Bloco D — capítulos XV–XXI.
