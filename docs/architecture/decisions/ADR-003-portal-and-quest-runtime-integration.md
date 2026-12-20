@@ -108,3 +108,6 @@ The catalog-specific CI run [50695077032](https://github.com/bibliahnkmav/codex-
 The Portal catalog record source is deliberately empty. It renders no source text, offers no preview or execution action, and does not admit any practice. The full web-app typecheck remains blocked by two unrelated existing TS7016 errors in `LivingBook.tsx` and `HnkGlyph.tsx`; no changes to those files were made.
 
 Remaining acceptance gates: choose a first practice; verify its immutable source, editorial approval and rights; validate safety/privacy; confirm renderer coverage and runtime definition; then perform full build, browser E2E, accessibility and operational verification. No practice is RELEASED or EXECUTABLE.
+
+
+**Latest verification update:** the focused CI workflow passed on commit `d272bf3d03c54f75492f12552f0758ea78634690` (run [50695422931](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695422931)): Quest renderer contract compilation, catalog typecheck, 16/16 catalog unit tests and focused `/practice` route typecheck. Tests explicitly verify that a stored EXECUTABLE label cannot bypass rights evidence and that missing safety/privacy review blocks execution.
