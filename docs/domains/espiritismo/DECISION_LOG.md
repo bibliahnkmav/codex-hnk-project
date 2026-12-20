@@ -622,3 +622,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item e cotejo francês-português permanecem pendentes. Nenhuma interpretação foi transferida à Bíblia HNK-MAV.
 - As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
 - Próxima etapa: Bloco D — capítulos XV–XXI.
+
+
+## Bloco D de O Evangelho Segundo o Espiritismo — 2026-12-20
+
+- Estudados os capítulos XV–XXI: caridade, riqueza, perfeição, chamados/escolhidos, fé, trabalhadores da última hora e falsos cristos/profetas.
+- Separadas passagens evangélicas, comentários de Kardec e instruções atribuídas a Espíritos.
+- Registrada a interpretação kardecista de caridade como critério moral universal, sem resolver as diferenças cristãs sobre fé, graça, obras e salvação.
+- Riqueza e miséria foram tratadas sem culpabilização dos pobres ou naturalização de desigualdade; fé não foi apresentada como magia ou substituto de ação.
+- O capítulo XXI foi destacado como núcleo de discernimento: prodígios não provam missão divina; “não creiais em todos os Espíritos” é citação de 1 João 4:1, cuja aplicação à mediunidade é extensão kardecista. Frutos morais não autenticam, por si, origem sobrenatural.
+- Publicado `EVANGELHO_SEGUNDO_ESPIRITISMO_BLOCO_D_V1.md` e indexado no README.
+- Revisão item a item e cotejo francês-português permanecem pendentes. Nenhuma interpretação foi transferida à Bíblia HNK-MAV.
+- As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
+- Próxima etapa: Bloco E — capítulos XXII–XXVIII.
