@@ -95,3 +95,17 @@ HNK-KODE participates wherever language, spiritual language or MAGIC manifestati
 4. HNK-KODE owns its language/spiritual-language domain under HNK governance.
 5. HNK-VERSE manifests HNK digitally/astrally/mentally and does not self-promote runtime output into canon.
 6. Source, evidence, implementation, generated content, approval and canon remain distinct states.
+
+
+## Official biblical source and derived HNK-KODE translation
+
+The HNK biblical source relationship is governed by `docs/architecture/HNK_BIBLICAL_SOURCE_AND_TRANSLATION_BOUNDARY_V1.md`.
+
+- The approved biblical text of **Bíblia HNK-MAV is the official biblical source text of HNK** (BIBLICAL SOURCE CANON).
+- HNK-MAV retains independent editorial authority over its Christian Bible. Its source text is not editorially governed by CODEX-HNK or HNK-KODE.
+- CODEX-HNK registers and integrates the approved HNK-MAV source through versioned references, provenance and contracts; it does not amend the source.
+- HNK-KODE produces the derived biblical-language translation (BIBLICAL LANGUAGE TRANSLATION), traceable to the exact HNK-MAV source version and content identity.
+- Source changes remain under HNK-MAV editorial governance; translation changes remain under HNK-KODE language governance.
+- Editorial/source authority does not by itself grant copying or redistribution rights.
+
+This is a domain-specific authority boundary and does not displace the broader HNK hierarchy or CODEX-HNK's registry and integration role.
