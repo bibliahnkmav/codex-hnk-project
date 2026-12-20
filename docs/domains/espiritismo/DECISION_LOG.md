@@ -185,3 +185,18 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - A brochura independente *Esquisse géologique de la terre* (1878), BnF FRBNF31711367, continua sendo testemunho separado e não foi usada como substituta das edições integrais.
 - Próximo passo: obter imagens de alta resolução dos dois testemunhos, cotejar os itens 1–49 por parágrafo e registrar variantes lexicais, acréscimos, supressões, notas, erros tipográficos e diferenças de composição em categorias distintas.
 - Nenhuma edição foi escolhida como base canônica; autoria de eventuais variantes e as decisões substantivas reservadas ao proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE não foram alterados.
+
+
+## Variantes localizadas no capítulo VII, itens 1–11 — atualização de 2026-12-20
+
+- Criado `GENESE_CHAPTER_VII_VARIANTS_ITEMS_1_11_V1.md`, relatório novo de cotejo OCR-assistido entre a quarta edição de 1868 e a quinta edição com folha de rosto de 1869.
+- Foram registradas três variantes candidatas:
+  1. Item 10: acréscimo de `longtemps` em “des eaux longtemps ou violemment agitées”.
+  2. Item 11: “conditions de vitalité” / “conditions d’aptitude à l’entretien de la vie”.
+  3. Nota do item 7: reformulação da definição de `pétrification`, retirando a frase que explicava a substituição terminológica por `fossile`.
+- O início do item 1 e a sequência geral dos itens 2–9 apresentam concordância substancial nas camadas textuais consultadas; isso não prova identidade integral.
+- A camada OCR da quinta edição intercala colunas e contém erros. As três variantes são candidatas, não transcrições diplomáticas autenticadas; a inspeção visual de alta resolução continua pendente.
+- A avaliação provisória não identifica alteração doutrinária central nas três diferenças, mas reconhece nuances temporais, explicativas e terminológicas.
+- A presença de variantes na quinta edição datada de 1869 não demonstra, por si, quem as redigiu ou aprovou. A cadeia entre manuscrito, provas corrigidas, composição e exemplar impresso continua necessária.
+- Próximo passo: confirmar as três variantes no fac-símile, comparar com a quinta edição de 1872 e completar o cotejo dos itens 1–49. A brochura de 1878 permanece testemunho independente.
+- Nenhuma edição foi escolhida como base canônica; decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE não foram alterados.
