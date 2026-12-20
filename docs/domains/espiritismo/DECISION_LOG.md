@@ -126,3 +126,13 @@ Toda mudança material deve indicar autor, data, motivo, fonte, estado anterior,
 - Resultado HNK: a existência das brochuras e a cronologia de fundição são documentadas; a correspondência página a página entre matrizes, brochuras e edições ainda não foi demonstrada. Não inferir autoria de cada variante apenas da identidade textual quinta/sétima.
 - O relatório explicita que esta etapa é cotejo documental, não inspeção física independente dos exemplares. Próximos passos: solicitar à BnF *Les Fluides* de 1878, localizar *Esquisses géologiques*, obter o exemplar da sexta edição da Basileia, comparar os testemunhos de quinta 1869/1872 e sétima 1883 e localizar os recibos de Rousset.
 - Nenhuma edição foi escolhida como base canônica; decisão ESP-OWNER-006 permanece reservada ao proprietário. A Constituição de Lucidez, a Bíblia HNK-MAV e o HNK-KODE permanecem inalterados.
+
+
+Auditoria bibliográfica da brochura Esquisses géologiques — atualização de 2026-12-20
+
+- Criado `GENESE_ESQUISSES_GEOLOGIQUES_BROCHURE_AUDIT_V1.md` como novo documento preliminar, sem alegação de recuperação literal de rascunho anterior.
+- A BnF identifica *Esquisse géologique de la terre. Chapitre extrait de la Genèse par Allan Kardec*, Paris, Librairie des sciences psychologiques, 1878, in-12, pp. 148–189, com dois exemplares localizados (Tolbiac 8-S PIECE-1350; Arsenal BR-46999), registro FRBNF31711367.
+- A declaração Rousset reproduzida em *La Lumière* (1884) associa a brochura *Esquisses géologiques* à fundição em 1878 das pp. 285–288 de *A Gênese*. A paginação 148–189 da brochura e 285–288 do volume-base são tratadas como sistemas distintos, cuja correspondência precisa ser verificada materialmente.
+- Resultado: existência da brochura em 1878 tem forte suporte bibliográfico; o vínculo com o trecho de *A Gênese* tem testemunho documental retrospectivo; identidade textual exata com edição específica e aprovação autoral de cada variante não estão demonstradas.
+- Próxima etapa: obter reproduções integrais dos dois exemplares BnF, cotejar diplomaticamente com as páginas correspondentes dos testemunhos de *A Gênese* e documentar proveniência, composição, paginação e diferenças.
+- Nenhuma decisão substantiva do proprietário foi tomada; nenhuma edição foi escolhida como base canônica; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
