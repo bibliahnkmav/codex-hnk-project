@@ -1,0 +1,105 @@
+# AUDITORIA DAS SÉRIES F18 E DA DATAÇÃO BIBLIOGRÁFICA DE A GÊNESE — V1
+
+**Data:** 2026-12-20  
+**Domínio:** ESPIRITISMO — proveniência editorial de *La Genèse*  
+**Status:** identificação da série arquivística avançada; unidade exata de 1868 ainda não identificada  
+**Natureza:** relatório documental e metodológico; não é decisão editorial ou doutrinária
+
+## 1. Resultado principal
+
+A pesquisa localizou na tese de doutorado de Laureline Meizel, *Inventer le livre illustré par la photographie en France : 1867–1897* (Université Paris 1 Panthéon-Sorbonne, 2017), uma descrição mais precisa dos instrumentos arquivísticos pertinentes:
+
+- **AN F18* II 1–182** — declarações dos impressores de Paris, 1815–1881; registros microfilmados.
+- **AN F18* III 33–241** — depósito de livros de Paris, obras não periódicas, 1842–1913.
+- **AN F18* III 33–261** — faixa mais ampla indicada em outra passagem da tese para os registros de depósito de livros não periódicos de Paris, 1842–1925.
+- **AN F18* IX 139–312** — depósito legal nos departamentos, obras não periódicas, 1865–1912.
+
+A tese indica que a série F18* III é a família arquivística correta para procurar o registro ministerial de Paris de 1868 reproduzido em *La Idea*. A unidade específica que contém o volume manuscrito identificado na reprodução como “753”, porém, **não foi identificada**. Não converter “753” em cota formal nem presumir que seja número de caixa, microfilme ou artigo.
+
+## 2. Distinção entre os conjuntos documentais
+
+A pesquisa confirma a necessidade de manter duas séries separadas:
+
+| Série | Função | O que pode esclarecer |
+|---|---|---|
+| F18* II | Declarações de impressores de Paris | Declarações relativas à impressão e dados de tiragem, quando registrados |
+| F18* III | Depósito legal de livros de Paris, não periódicos | Registro administrativo de depósito, identificação bibliográfica e data |
+
+Meizel explica que, para o período anterior a 23/07/1881, os registros parisienses de depósito legal não transcreviam os números de tiragem. Por isso, a investigação de tiragens deve recorrer às declarações dos impressores F18* II, sem confundir uma declaração com prova automática de que a tiragem declarada foi integralmente concluída ou distribuída.
+
+A mesma tese descreve os registros F18* II como fonte para estudar tiragens parisienses entre 1867 e 1881. Isso torna pertinente procurar ali as declarações nº 9460 (1867), nº 979 (1869) e nº 10769 (1872), mas nenhuma dessas três peças foi diretamente localizada ou examinada nesta etapa.
+
+## 3. Reconciliação das datas: correção metodológica sustentada
+
+Meizel explica que a data de depósito, a data de inscrição ou menção na *Bibliographie de la France* e a data de publicação/venda não são equivalentes. Os atrasos entre depósito e registro bibliográfico podem variar; em certos casos, a data da notícia bibliográfica pode até anteceder a data de depósito.
+
+Aplicação ao caso de *La Genèse*:
+
+- **04/01/1868:** data atribuída à entrada administrativa nº 61 na reprodução publicada em *La Idea* nº 645 (2018).
+- **06/01/1868:** início de venda anunciado na *Revue Spirite*, conforme a documentação contemporânea já identificada.
+- **01/02/1868:** data que o estudo compilatório de AllanKardec.online associa à primeira edição na *Bibliographie de la France*. O fascículo e a página originais ainda precisam ser conferidos.
+
+Portanto, a diferença entre 04/01 e 01/02 não deve continuar descrita como conflito entre duas datas do mesmo depósito. A hipótese de trabalho mais consistente é que se trata de eventos ou sistemas documentais distintos. A identificação exata da referência de 01/02 ainda depende da consulta ao exemplar original da *Bibliographie de la France*.
+
+## 4. O que foi e o que não foi confirmado
+
+### Confirmado por fonte publicada ou instrumento de pesquisa
+1. A tese de Meizel identifica as séries e faixas F18* II, F18* III e F18* IX.
+2. A série F18* III é a família arquivística pertinente ao depósito de livros não periódicos em Paris.
+3. A série F18* II é distinta e pertinente às declarações dos impressores.
+4. A reprodução publicada em *La Idea* atribui a entrada 61 de 04/01/1868 a *La Genèse*.
+5. A literatura metodológica distingue depósito legal, inscrição na *Bibliographie* e data de publicação/venda.
+
+### Ainda não confirmado diretamente pelo HNK
+1. A cota formal do volume de 1868 e a relação do número visível “753” com essa cota.
+2. A folha exata do registro e a leitura paleográfica independente da entrada nº 61.
+3. A imagem oficial do volume ou microfilme dos Archives nationales.
+4. O fascículo, a página e a transcrição original da *Bibliographie de la France* de 01/02/1868.
+5. As declarações de impressor nº 9460, nº 979 e nº 10769.
+6. A relação material entre a entrada administrativa nº 61 e o exemplar físico hoje conservado na BnF.
+
+## 5. Próxima sequência de pesquisa
+
+1. Consultar o instrumento de pesquisa oficial dos Archives nationales para F18* III e localizar a unidade cronológica que cobre 1868.
+2. Verificar se “753” aparece como número interno do registro, número de volume, microfilme ou referência de reprodução.
+3. Obter a cota completa e a imagem oficial da página, incluindo cabeçalho e linhas adjacentes.
+4. Consultar o fascículo original da *Bibliographie de la France* datado de 01/02/1868 e registrar volume, número, página e redação da notícia.
+5. Localizar na F18* II as declarações nº 9460 (07/10/1867), nº 979 (04/02/1869) e nº 10769 (19/12/1872), confirmando primeiro se a numeração e as datas citadas nas fontes secundárias correspondem às peças arquivísticas.
+6. Comparar cada declaração com os exemplares, folhas de rosto, inventário de 1873 e cadeia das matrizes, sem inferir autoria textual apenas da declaração de impressão.
+
+Nenhum pedido foi enviado aos Archives nationales, à BnF, à autora ou a qualquer instituição.
+
+## 6. Fontes consultadas
+
+### Laureline Meizel, tese de doutorado (2017)
+*Inventer le livre illustré par la photographie en France : 1867–1897*, Université Paris 1 Panthéon-Sorbonne.  
+https://www.academia.edu/34861694/Inventer_le_livre_illustr%C3%A9_par_la_photographie_en_France_1867_1897_Th%C3%A8se_2017_
+
+Sustenta a identificação das séries F18* II, F18* III e F18* IX, as faixas cronológicas, o uso das declarações de impressores para estudar tiragens e a distinção entre data de depósito e data bibliográfica.
+
+### *La Idea*, nº 645 (2018)
+Confederación Espiritista Argentina.  
+https://ceanet.com.ar/wp-content/uploads/2019/03/La-Idea-645-1.pdf
+
+Reproduz o registro manuscrito atribuído aos Archives nationales, com cabeçalho de 1868, número visível 753 e entrada 61 atribuída a *La Genèse*, datada de 04/01/1868. A reprodução não substitui a consulta direta ao original.
+
+### *Estudo referente aos Depósitos Legais* (2020)
+AllanKardec.online.  
+https://allankardec.online/wp-content/uploads/2020/07/20200720DEPOLEG.pdf
+
+Associa 01/02/1868 à primeira edição de *La Genèse* e declara utilizar páginas da *Bibliographie de la France*. O fascículo/página original deve ser conferido antes de tratar a data como plenamente estabelecida.
+
+### Archives nationales — metodologia de pesquisa
+https://www.archives-nationales.culture.gouv.fr/methodologie-de-recherche-en-salle-de-lecture-virtuelle
+
+As Archives nationales explicam que a cota é a referência identificadora indispensável para localizar e solicitar uma unidade arquivística. Isso reforça que o número “753”, isoladamente, não pode ser apresentado como cota formal sem confirmação no instrumento de pesquisa.
+
+## 7. Governança e limites
+
+- Nenhuma edição foi escolhida como base canônica.
+- Nenhuma hipótese de fraude ou adulteração foi promovida a fato.
+- Nenhuma variante foi atribuída individualmente a Kardec ou a terceiros sem cadeia documental suficiente.
+- As seis decisões substantivas reservadas ao proprietário permanecem pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- Nenhum conteúdo deste domínio foi transferido à Bíblia HNK-MAV.
+- O domínio ESPIRITISMO permanece em incubação; este relatório é documental e não altera seu estatuto.
