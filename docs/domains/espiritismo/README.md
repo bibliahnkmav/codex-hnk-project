@@ -54,6 +54,8 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 
 | [GENESE_DEPOSIT_RECORD_61_AND_DATE_RECONCILIATION_V1.md](GENESE_DEPOSIT_RECORD_61_AND_DATE_RECONCILIATION_V1.md) | Reprodução publicada do registro administrativo nº 61, atribuído ao depósito de 04/01/1868, e distinção entre depósito, venda em 06/01 e referência na Bibliographie em 01/02 | Evidência visual publicada; cota e original dos Archives nationales ainda pendentes |
 
+| [GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md](GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md) | Auditoria das séries F18* II/III/IX, distinção entre declaração de impressor e depósito legal, e reconciliação da data bibliográfica de 01/02/1868 | Série pertinente identificada; volume exato 1868, cota formal, fascículo da Bibliographie e declarações individuais ainda pendentes |
+
 ## Corpus de referência
 
 1. *O Livro dos Espíritos* (1857).
