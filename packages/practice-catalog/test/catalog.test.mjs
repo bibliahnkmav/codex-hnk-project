@@ -34,7 +34,7 @@ const entry = () => ({
   study_models: [
     { model: "TEOLOGICO_ESPIRITUAL", source: source("psalm-23-te"), approval_ref: "approval:te", role: "FOUNDATIONAL" },
     { model: "TERAPEUTICO_DEVOCIONAL", source: source("psalm-23-td"), approval_ref: "approval:td", role: "DERIVED", derived_from: "TEOLOGICO_ESPIRITUAL" },
-    { model: "FOCADO_ESPIRITUALIDADE", source: source("psalm-23-fe"), approval_ref: "approval:fe", role: "DERIVED", derived_from: "TERAPEUTICO_DEVOCIONAL" },
+    { model: "FOCADO_ESPIRITUALIDADE", source: source("psalm-23-fe"), approval_ref: "approval:fe", role: "DERIVED", derived_from: "TERAPEUTICO_DEVOCIONAL", foundation_ref: "TEOLOGICO_ESPIRITUAL" },
   ],
   runtime_definition_ref: {
     repository: "bibliahnkmav/codex-hnk-project",
@@ -211,4 +211,11 @@ test("requires official FE to derive from TD, retaining TE lineage", () => {
   item.study_models[2].derived_from = "TEOLOGICO_ESPIRITUAL";
   const errors = validatePracticeCatalogEntry(item);
   assert.ok(errors.some((error) => error.includes("FOCADO_ESPIRITUALIDADE (official FE) must be DERIVED from TERAPEUTICO_DEVOCIONAL")));
+});
+
+test("requires official FE to retain explicit TE foundation lineage", () => {
+  const item = entry();
+  delete item.study_models[2].foundation_ref;
+  const errors = validatePracticeCatalogEntry(item);
+  assert.ok(errors.some((error) => error.includes("foundation_ref to TEOLOGICO_ESPIRITUAL")));
 });
