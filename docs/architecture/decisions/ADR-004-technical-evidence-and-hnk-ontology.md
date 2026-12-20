@@ -20,7 +20,7 @@ The HNK project requires a clear distinction between:
 
 A limited instrumentation boundary must not be written as a denial or adjudication of the full HNK ontology. Equally, this correction must not falsely claim that the software has technically verified every phenomenon or capability described by HNK.
 
-## Decision proposed
+## Decision
 
 Replace the final sentence with:
 
