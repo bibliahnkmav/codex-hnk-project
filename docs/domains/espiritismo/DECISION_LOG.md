@@ -724,3 +724,25 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma instrução operacional de mesas girantes, evocação, tiptologia, pneumatografia, pneumatofonia ou psicografia foi fornecida. Nenhuma prática mediúnica foi autorizada.
 - As seis decisões substantivas do proprietário permanecem pendentes, inclusive a possibilidade de eventual prática mediúnica supervisionada. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco C — capítulos XIV–XXII, médiuns, classificações, formação, influência e riscos.
+
+
+## Bloco D de O Céu e o Inferno — 2026-12-20
+
+- Estudados os capítulos VIII–XI da Primeira Parte: Os anjos; Os demônios; Intervenção dos demônios nas modernas manifestações; Da proibição de evocar os mortos.
+- Separadas a exposição kardecista, a pastoral católica de Reims citada por Kardec (1864–1865), a crítica do autor e a leitura bíblica/histórico-crítica.
+- No capítulo VIII, registrada a diferença central: Kardec identifica anjos como Espíritos humanos que alcançaram a perfeição; a angelologia cristã clássica os entende como seres espirituais distintos da humanidade. A fonte eclesiástica usada por Kardec é específica e não deve ser generalizada a todas as tradições cristãs.
+- No capítulo IX, estudada a tese kardecista de que “demônios” são Espíritos inferiores e regeneráveis, em contraste com a concepção de anjos decaídos. Isaías 14 foi situado no oráculo contra o rei da Babilônia; Ezequiel 28 no oráculo contra o governante de Tiro, preservando a distinção entre sentido histórico-literário e recepção teológica posterior.
+- No capítulo X, registrada a resposta de Kardec à hipótese de que toda manifestação moderna seria obra demoníaca. A crítica a uma explicação exclusiva não foi tratada como prova automática da hipótese espírita; conteúdo moral de uma mensagem não autentica sua origem.
+- No capítulo XI, auditados Levítico 19:31; 20:6,27; Deuteronômio 18:9–14; 1 Samuel 28 e 1 Crônicas 10:13–14. O texto hebraico de Deuteronômio inclui explicitamente quem consulta um `ʾōb`, um `yiddeʿōnî` e quem busca os mortos, no conjunto de práticas proibidas. A tese de Kardec de que a proibição se restringiria à adivinhação abusiva é interpretação, não declaração explícita do texto. A aplicação cristã da Lei mosaica permanece questão hermenêutica distinta.
+- Fontes lexicais e acadêmicas incluídas: NET Bible, Shaul Bar (2021), David Villar Vegas (2026), além do texto CEMA dos capítulos VIII–XI.
+- Publicado `CEU_E_INFERNO_BLOCO_D_V1.md`; README, estudo estrutural e registro bibliográfico atualizados.
+- Revisão item a item, cotejo francês-português e avaliação teológica integral permanecem pendentes. Nenhuma posição foi promovida a cânone.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: consolidação integral inicial de `O Céu e o Inferno`, reunindo os Blocos A–D, arquitetura, matriz conceitual, temas transversais e pendências.
+
+## Correção de sequência após auditoria do estado do repositório — 2026-12-20
+
+- A conferência do README mostrou que `O Livro dos Médiuns` já possuía Blocos A–E e consolidação integral publicados antes desta continuação. O estado real do repositório estava mais avançado do que o resumo de contexto usado inicialmente.
+- O arquivo `LIVRO_DOS_MEDIUNS_BLOCO_B_V1.md` foi ampliado com um adendo crítico por capítulo e salvaguardas. Essa ampliação é complementar e não representa uma nova etapa da sequência principal nem substitui os Blocos C–E já existentes.
+- Removida uma linha duplicada de índice de Bloco B no README. O índice foi reconciliado com a sequência real de `O Céu e o Inferno`.
+- A sequência principal permanece: Blocos A–D de `O Céu e o Inferno` → consolidação integral inicial → revisão fina pendente. Não alterar decisões doutrinárias ou canônicas com base nesta correção administrativa.
