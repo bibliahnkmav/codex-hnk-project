@@ -583,3 +583,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Bíblia HNK-MAV permanece autônoma e exclusivamente cristã. Nenhum conteúdo foi transferido ou incorporado ao texto bíblico.
 - As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
 - Próxima etapa: Bloco A — Nota da Editora, Explicação, Prefácio e Introdução I–IV.
+
+
+## Bloco A de O Evangelho Segundo o Espiritismo — 2026-12-20
+
+- Estudados Nota da Editora, Explicação, Prefácio atribuído ao Espírito de Verdade e Introdução I–IV, com base no PDF FEB 131ª edição, 2ª impressão, 2013.
+- Separadas quatro camadas: citações evangélicas (tradução de Sacy declarada por Kardec), seleção/organização temática, comentários de Kardec e instruções atribuídas a Espíritos.
+- Registrado o método de seleção: recortes por tema, sem ordem cronológica, com versículos preservados e comentários/aplicações adicionados.
+- O “controle universal do ensino dos Espíritos” foi descrito como critério metodológico interno da Codificação; examinadas suas condições alegadas e limites de independência, seleção e validação. Não substitui governança CODEX-HNK nem aprovação humana.
+- As notícias históricas sobre grupos judaicos foram marcadas como enquadramento do século XIX que exige verificação historiográfica. A comparação com Sócrates e Platão foi identificada como leitura retrospectiva de Kardec, sem presumir identidade doutrinária.
+- Publicado `EVANGELHO_SEGUNDO_ESPIRITISMO_BLOCO_A_V1.md` e indexado no README.
+- Nenhuma interpretação foi transferida à Bíblia HNK-MAV; a Bíblia permanece autônoma e exclusivamente cristã.
+- As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
+- Próxima etapa: Bloco B — capítulos I–VI.
