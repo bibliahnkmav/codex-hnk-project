@@ -272,7 +272,7 @@ The central register's historical findings and follow-up status were updated to 
 ## 13. Follow-up — HNK Practice catalog/admission design proposal
 
 **Date:** 2026-12-20  
-**Status:** PROPOSED / AWAITING OWNER DISPOSITION
+**Status:** ACCEPTED BY OWNER VIA AS / IMPLEMENTATION IN PROGRESS
 
 Published `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md` as a proposal derived from the accepted boundaries in ADR-003 and the existing proposed V0 content-catalog contract. The proposal records the current source baseline and specifies a thin, versioned, fail-closed catalog/admission boundary without implementing code.
 
@@ -280,3 +280,28 @@ The proposal distinguishes LISTED, PREVIEWABLE and EXECUTABLE; requires immutabl
 
 **No implementation was performed.** No package was created. The design remains PROPOSED pending explicit owner decisions on package placement, admission levels, biblical study-model requirements, immutable source identity fields and runtime-definition storage.
 
+
+
+## 14. Owner approval and catalog implementation — 2026-12-20
+
+**Owner disposition:** AS — approved the complete V1 catalog/admission design and authorized advancement to implementation. The approval resolves all five owner decisions in §13:
+
+1. A separate `@hnk/practice-catalog` package is the approved boundary; Day-oriented `@hnk/quest-library` contracts remain unchanged.
+2. LISTED / PREVIEWABLE / EXECUTABLE is the accepted fail-closed admission model.
+3. Every biblical entry must reference all three distinct approved HNK-MAV study models. TEOLOGICO_ESPIRITUAL is foundational; the other two are derived from it.
+4. Immutable source identity requires repository, path, commit SHA, blob SHA, content ID/version, content type, editorial status and approval reference.
+5. Runtime definitions are referenced as separately versioned immutable artifacts (repository, path, commit SHA, blob SHA, definition ID/version), not inlined in catalog records.
+
+**Implementation scope:** create the independent catalog package, structural validator and evidence-driven admission evaluator using the existing Quest Engine renderer-coverage assertion. This approval does not grant rights, approve source content, clear HNK-MAV publication, make any entry previewable/executable by default, or authorize private reflection persistence, XP, Day progression, agents or a second runtime.
+
+**Initial implementation files:**
+- `packages/practice-catalog/package.json`
+- `packages/practice-catalog/tsconfig.json`
+- `packages/practice-catalog/tsconfig.test.json`
+- `packages/practice-catalog/src/types.ts`
+- `packages/practice-catalog/src/validation.ts`
+- `packages/practice-catalog/src/admission.ts`
+- `packages/practice-catalog/src/index.ts`
+- `packages/practice-catalog/test/catalog.test.mjs`
+
+**Status discipline:** files are IMPLEMENTED in the repository. Test execution and package integration are pending; no TESTED, RELEASED or OPERATIONAL status is claimed until evidence is recorded.
