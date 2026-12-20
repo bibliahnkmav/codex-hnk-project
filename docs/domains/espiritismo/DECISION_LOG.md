@@ -746,3 +746,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - O arquivo `LIVRO_DOS_MEDIUNS_BLOCO_B_V1.md` foi ampliado com um adendo crítico por capítulo e salvaguardas. Essa ampliação é complementar e não representa uma nova etapa da sequência principal nem substitui os Blocos C–E já existentes.
 - Removida uma linha duplicada de índice de Bloco B no README. O índice foi reconciliado com a sequência real de `O Céu e o Inferno`.
 - A sequência principal permanece: Blocos A–D de `O Céu e o Inferno` → consolidação integral inicial → revisão fina pendente. Não alterar decisões doutrinárias ou canônicas com base nesta correção administrativa.
+
+
+## Bloco E de O Céu e o Inferno — 2026-12-20
+
+- Estudada a Segunda Parte, capítulos I–IV: O passamento (15 itens), Espíritos felizes (17 exemplos), Espíritos em condições medianas (6 exemplos) e Espíritos sofredores (10 exemplos).
+- Registrado o modelo kardecista de desprendimento do perispírito e perturbação após a morte, sempre como doutrina, não fisiologia comprovada. Circunstâncias da morte e agonia não foram usadas como indicadores de caráter moral.
+- Inventariados os 33 exemplos dos capítulos II–IV. A nota de Kardec informa que selecionou casos contemporâneos e ordinários, suprimiu detalhes considerados supérfluos e conservou o essencial; portanto, o corpus publicado é selecionado e editado, não uma amostra aleatória nem transcrição bruta integral.
+- Incluídas salvaguardas específicas para suicídio, sofrimento, luto, doença, morte violenta e culpa presumida. Nenhuma condição espiritual foi atribuída a pessoa falecida.
+- Publicado `CEU_E_INFERNO_BLOCO_E_V1.md`; README e estudo estrutural atualizados.
+- Revisão item a item, cotejo francês-português e verificação das fontes históricas dos 33 relatos permanecem pendentes.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco F — Segunda Parte, capítulos V–VIII: suicidas, criminosos arrependidos, Espíritos endurecidos e expiações terrestres. A consolidação integral da obra virá depois dos Blocos E e F.
