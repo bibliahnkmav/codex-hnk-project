@@ -92,3 +92,4 @@ The source audit found a reusable quest engine:
 - `docs/product/HNK_PRACTICE_PRODUCT_BRIEF_V0.md`
 - `docs/product/HNK_PRACTICE_FIRST_JOURNEY_V0.md`
 - Technical feasibility audit from branch `product/hnk-practice-brief-v0` (source inspection only).
+- Proposed catalog/admission design V1: `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md` (proposal only; not accepted).
