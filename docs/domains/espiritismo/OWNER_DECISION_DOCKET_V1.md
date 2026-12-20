@@ -3,14 +3,14 @@
 - **Document ID:** HNK-ESP-OWNER-DECISIONS-001
 - **Version:** 1.0.0
 - **Date:** 2026-12-20
-- **Status:** OPEN — NO OWNER DECISIONS RECORDED
+- **Status:** APPROVED AS GOVERNANCE INSTRUMENT / SUBSTANTIVE OWNER DECISIONS PENDING
 - **Authority:** CODEX-HNK
 - **Related document:** `CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md`
 - **Domain status:** INCUBATION / HUMAN REVIEW REQUIRED
 
 ## Finalidade
 
-Este documento organiza as seis deliberações que a auditoria constitucional e doutrinária reservou expressamente ao proprietário do HNK. Ele não escolhe opções, não interpreta silêncio como concordância e não altera a Constituição de Lucidez V1.
+Este documento foi aprovado pelo proprietário como instrumento de organização e acompanhamento das seis deliberações reservadas. Essa aprovação valida o dossiê e autoriza a continuidade do trabalho documental; não seleciona automaticamente nenhuma alternativa substantiva, não interpreta silêncio como concordância e não altera a Constituição de Lucidez V1.
 
 As alternativas abaixo são formulações para tornar o alcance de cada decisão compreensível. Não são recomendações nem opções exaustivas. O proprietário pode formular outra posição.
 
