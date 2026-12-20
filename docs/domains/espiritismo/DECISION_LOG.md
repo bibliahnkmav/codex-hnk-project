@@ -545,3 +545,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item e cotejo francês-português permanecem pendentes.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco E — capítulos XXIX–XXXII, reuniões, sociedades, regulamento, dissertações e vocabulário.
+
+
+## Bloco E de O Livro dos Médiuns — 2026-12-20
+
+- Estudados os capítulos XXIX–XXXII: reuniões e sociedades (itens 324–350), Regulamento da Sociedade Parisiense de Estudos Espíritas (29 artigos), 34 dissertações em quatro grupos e 25 verbetes do Vocabulário Espírita.
+- O Regulamento foi analisado como documento histórico de 1858; a nota de Kardec afirma expressamente que não é lei absoluta e que deve ser adaptado às circunstâncias. Não foi transplantado para governança HNK.
+- As 34 dissertações foram organizadas em: I–IX (Espiritismo), X–XV (médiuns), XVI–XXVIII (Sociedades) e XXIX–XXXIV (comunicações apócrifas). A atribuição de autoria não foi tratada como prova independente.
+- Os 25 verbetes foram mapeados, com destaque para as distinções entre espírita/espiritualista, mediunidade/medianimidade e para o sentido histórico específico de “estereótipo”.
+- Publicado `LIVRO_DOS_MEDIUNS_BLOCO_E_V1.md` e indexado no README.
+- Revisão item a item, cotejo francês-português e análise de proveniência das dissertações permanecem pendentes.
+- Nenhuma prática mediúnica foi autorizada ou ensinada. As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: consolidação integral de `O Livro dos Médiuns`, com matriz de conceitos, dependências, temas transversais e auditoria de salvaguardas.
