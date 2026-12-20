@@ -569,3 +569,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Publicado `LIVRO_DOS_MEDIUNS_CONSOLIDACAO_INTEGRAL_V1.md` e indexado no README. O documento não substitui os Blocos A–E e não promove o estudo a cânone.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa da sequência principal: estudo estrutural de `O Evangelho Segundo o Espiritismo`. A revisão fina de `O Livro dos Médiuns` permanece como pendência paralela.
+
+
+## Estudo estrutural de O Evangelho Segundo o Espiritismo — 2026-12-20
+
+- Conferido diretamente o PDF FEB da 131ª edição, 2ª impressão, Edição Histórica, maio de 2013, tradução de Guillon Ribeiro, 410 páginas, ISBN 978-85-7328-730-1.
+- Confirmado que a tradução FEB parte da terceira edição francesa, revista, corrigida e modificada pelo autor em 1866.
+- Registrada a nuance de título: a primeira edição de 1864 foi intitulada `Imitation de l’Évangile selon le Spiritisme`; a sequência catalogada registra segunda edição em 1865, terceira em 1866 e quarta em 1868. A ficha FEB usa o título consolidado e a própria seção “Explicação” informa a alteração de título.
+- Conferido o sumário de 28 capítulos, a Introdução em quatro seções e os elementos preliminares/finais.
+- Registrada a natureza editorial da obra: seleção temática de passagens evangélicas, baseada na tradução de Sacy e reorganizada por assunto, com comentários de Kardec e instruções atribuídas a Espíritos. Não é tradução bíblica independente.
+- Criado `EVANGELHO_SEGUNDO_ESPIRITISMO_ESTUDO_ESTRUTURAL_V1.md`, com arquitetura integral, camadas de fonte, mapa temático, relações conceituais e salvaguardas de fronteira com a Bíblia HNK-MAV.
+- Atualizado `BIBLIOGRAPHY_REGISTER.md` com adendo de metadados e cronologia; README indexado.
+- Bíblia HNK-MAV permanece autônoma e exclusivamente cristã. Nenhum conteúdo foi transferido ou incorporado ao texto bíblico.
+- As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
+- Próxima etapa: Bloco A — Nota da Editora, Explicação, Prefácio e Introdução I–IV.
