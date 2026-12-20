@@ -242,3 +242,14 @@ These owner decisions are accepted. The catalog package implementation is author
 The approved package implementation is in `packages/practice-catalog`. The focused CI run [50695077032](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695077032) completed successfully on commit `9763ebaea6d99436daac4dd50152fd4869d3ec23`: Node 22.24.0, pnpm 12.1.0, selected workspace dependency installation, renderer contract compilation, catalog typecheck and all 15 unit tests passed (15 passed, 0 failed).
 
 The Portal read-only integration is in `apps/web/app/practice`; its current CI run is [50695126609](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695126609). Catalog typecheck and tests passed in that run; the web Portal typecheck is still running. No production build, browser E2E, content admission or executable practice is claimed.
+
+
+## 13. Verified implementation and Portal integration status — 2026-12-20
+
+**Catalog package validation:** GitHub Actions run [50695077032](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695077032) passed on commit `9763ebaea6d99436daac4dd50152fd4869d3ec23`. Node 22.24.0 and pnpm 12.1.0 were used. Renderer contract compilation, catalog TypeScript typecheck and all 15 unit tests passed (15/15, zero failures).
+
+**Portal integration:** `apps/web` now depends on `@hnk/practice-catalog`; Next.js transpiles the package. `/practice` loads its catalog through `loadPracticeCatalog`, exposes the six separate domains and renders only structurally valid metadata. `apps/web/app/practice/catalog-data.ts` intentionally supplies an empty record array. No content text, preview action or execution action is exposed. Christian/Biblical and Kardecist domains remain distinct.
+
+The focused Practice-route TypeScript check passed in GitHub Actions run [50695243013](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695243013), commit `4a2e90e338ea612d35336e56ba4ecb076d94bc03`. The full web-app typecheck still fails on two unrelated pre-existing TS7016 errors for imported `.mjs` modules in `LivingBook.tsx` and `HnkGlyph.tsx`; those files were not modified.
+
+**Not claimed:** full web build, browser E2E, accessibility audit, live HNK-MAV/HNK-KODE source verification, rights clearance, preview admission, executable practice, release or operational readiness. Each remains a separate gate.
