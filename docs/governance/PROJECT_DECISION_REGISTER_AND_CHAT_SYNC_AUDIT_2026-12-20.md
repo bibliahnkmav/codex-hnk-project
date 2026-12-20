@@ -305,7 +305,7 @@ The design was first published as a proposal. The owner subsequently approved it
 **Historical validation attempt (superseded):** the first local/tooling attempt could not obtain pnpm 12.1.0, and the first CI attempt exposed a Node ESM import issue. A focused GitHub Actions workflow was then added. Its successful results are recorded below; the earlier PENDING status is no longer current.
 
 
-**Implementation follow-up:** added `loadPracticeCatalog` as a side-effect-free in-memory loader. It validates each record, rejects duplicate stable `practice_id` identities, reports per-entry errors, and never treats the stored admission level as authority. The public package index exports the loader. The focused test suite now contains 16 tests. Additional cases cover verified renderer evidence and rejection of HNK-KODE translation links that do not identify the official HNK-MAV repository. Execution subsequently passed in CI run [50695077032](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695077032): 15 tests passed, 0 failed.
+**Implementation follow-up:** added `loadPracticeCatalog` as a side-effect-free in-memory loader. It validates each record, rejects duplicate stable `practice_id` identities, reports per-entry errors, and never treats the stored admission level as authority. The public package index exports the loader. The focused test suite now contains 18 tests. Additional cases cover verified renderer evidence and rejection of HNK-KODE translation links that do not identify the official HNK-MAV repository. Execution subsequently passed in CI run [50695077032](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695077032): 15 tests passed, 0 failed.
 
 
 **Portal integration files published:** `apps/web/package.json`, `apps/web/next.config.ts`, `apps/web/app/practice/catalog-data.ts`, `apps/web/app/practice/page.tsx`, and `apps/web/app/practice/page.module.css`. The page uses the catalog loader and exposes six separate domains. The source array is intentionally empty; only structurally valid metadata can be rendered, and the page provides no preview or execution action. HNK-MAV Christian content and Kardecist study remain distinct domains.
@@ -316,7 +316,18 @@ The design was first published as a proposal. The owner subsequently approved it
 **Portal typecheck scope note:** the repository-wide web typecheck is currently blocked by two unrelated pre-existing missing declaration files for imported `.mjs` modules. The focused Practice-route project configuration includes only `app/practice/**/*.ts(x)` and `next-env.d.ts`, so it validates the changed integration without hiding or altering those unrelated failures. Its CI result passed in run [50695243013](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695243013).
 
 
-**Final status for this approval slice:** catalog package typecheck PASS; renderer-contract compilation PASS; 16/16 catalog unit tests PASS; focused `/practice` route typecheck PASS. The broader web typecheck remains blocked only by the two pre-existing unrelated TS7016 errors noted above. Production build, browser E2E, live source-evidence integration and executable practice admission remain NOT RUN / NOT APPROVED.
+**Final status for this approval slice:** catalog package typecheck PASS; renderer-contract compilation PASS; 18/18 catalog unit tests PASS; focused `/practice` route typecheck PASS. The broader web typecheck remains blocked only by the two pre-existing unrelated TS7016 errors noted above. Production build, browser E2E, live source-evidence integration and executable practice admission remain NOT RUN / NOT APPROVED.
 
 
 **Latest verification:** GitHub Actions run [50695422931](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695422931), commit `d272bf3d03c54f75492f12552f0758ea78634690`, completed successfully. Renderer-contract compilation, catalog typecheck, 16/16 unit tests and focused Portal-route typecheck all passed. The added tests confirm that stored `admission.level = EXECUTABLE` cannot bypass rights gates and that missing safety review blocks execution.
+
+
+## 15. First biblical content readiness audit — 2026-12-20
+
+Published `docs/audits/HNK_PRACTICE_FIRST_BIBLICAL_CONTENT_READINESS_2026-12-20.md` after read-only inspection of the official HNK-MAV repository at commit `cd6c6ad67577fa2da8988ec9b9d0ccff0053eb41`.
+
+Findings: Salmo 23 and Salmo 91 have approved biblical text files, but TE, TD and FE remain NOT_INICIADO. The detailed HNK-MAV operational package SPEC-ESTUDOS-HNK-001 v0.1.1 remains EM_REVISAO, and the source records inspected do not expose individual content_id/version for the canonical text. No CODEX-HNK reproduction/distribution rights evidence was identified. The catalog must remain empty for biblical entries until these gates are resolved.
+
+The audit recommends Salmo 23 as the first biblical candidate, subject to owner confirmation. This is a sequencing recommendation only; it does not initiate studies or approve the HNK-MAV operational package. HNK-MAV editorial authority remains independent.
+
+**Validator correction:** the catalog now rejects any BIBLICAL_CHRISTIAN entry missing one of the three distinct study-model references or their required foundational/derived relationship. The evaluator verifies immutable source and approval evidence for all three models before PREVIEWABLE or EXECUTABLE. CI run [50695649381](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695649381) passed: renderer-contract compilation, catalog typecheck, 18/18 tests and focused Portal-route typecheck.
