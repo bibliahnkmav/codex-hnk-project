@@ -18,7 +18,7 @@ import {
 } from '@hnk/supabase-client';
 import { ketherTokens } from '@hnk/ui';
 import { useHnkAuth } from '../auth/AuthContext';
-import { loadDay001Snapshot, type Day001Snapshot } from './day001-data';
+import { getDay001SourceLabel, loadDay001Snapshot, type Day001Snapshot } from './day001-data';
 import { KetherOriginRelicNative } from './KetherOriginRelicNative';
 
 type Step = 'portal' | 'anchor' | 'kether' | 'jachin' | 'boaz' | 'middle' | 'mirror' | 'seal';
@@ -195,7 +195,7 @@ export function Day001GoldenV2Mobile() {
       <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
         <View style={styles.header}>
           <View><Text style={styles.eyebrow}>HNK CODEX · DIA 001</Text><Text style={styles.logo}>KETHER</Text></View>
-          <Text style={styles.live}>{live ? 'CANON LIVE' : 'OFFLINE / DEMO'}</Text>
+          <Text style={styles.live}>{getDay001SourceLabel(live, day.source, canonicalVerified)}</Text>
         </View>
         <View style={styles.progress}>{STEPS.map((id, index) => <View key={id} style={[styles.dot, index <= current && styles.dotOn]} />)}</View>
         {error ? <Notice text={error} /> : null}
@@ -212,7 +212,7 @@ export function Day001GoldenV2Mobile() {
           <Text style={styles.eyebrow}>ÂNCORA DE SIGNIFICADO · PRIVADA</Text>
           <Text style={styles.title}>Existe algo que represente para você aquilo que é maior, verdadeiro ou sagrado?</Text>
           {ANCHORS.map((choice) => <Choice key={choice} label={choice} active={anchor === choice} onPress={() => setAnchor(choice)} />)}
-          <Text style={styles.system}>Isto não altera XP, Grade, protocolo ou acesso. Serve apenas para mediação futura.</Text>
+          <Text style={styles.system}>Esta escolha permanece local e não altera XP, Grade, protocolo, atributo ou acesso.</Text>
           <Action label="CONTINUAR" disabled={!anchor} onPress={() => void advance('kether')} />
         </Card> : null}
 
@@ -229,6 +229,7 @@ export function Day001GoldenV2Mobile() {
           <Text style={styles.eyebrow}>JACHIN · EXPANSÃO</Text>
           <Text style={styles.title}>Doutrina</Text><Text style={styles.canon}>{day.jachinDoctrine}</Text>
           <Text style={styles.title}>Kavanah</Text><Text style={styles.canon}>{day.jachinKavanah}</Text>
+          <Text style={styles.title}>Ordália</Text><Text style={styles.canon}>{day.jachinOrdalia}</Text>
           <View style={styles.instrument}>
             <Text style={styles.title}>Tom ritual · 528 Hz</Text>
             <Text style={styles.system}>Início manual, volume baixo e controlado. Theta/432 não é usado enquanto o mapeamento canônico estiver pendente.</Text>
@@ -245,6 +246,8 @@ export function Day001GoldenV2Mobile() {
         {step === 'boaz' ? <Card>
           <Text style={styles.eyebrow}>BOAZ · ESTRUTURA</Text>
           <Text style={styles.title}>Doutrina</Text><Text style={styles.canon}>{day.boazDoctrine}</Text>
+          <Text style={styles.title}>Kavanah</Text><Text style={styles.canon}>{day.boazKavanah}</Text>
+          <Text style={styles.title}>Ordália</Text><Text style={styles.canon}>{day.boazOrdalia}</Text>
           <Text style={styles.system}>Prática voluntária de relaxamento e atenção. Não force os olhos nem tente provar incapacidade de abri-los.</Text>
           <PracticeTimer target={300} label="RELAXAMENTO · 5 MIN" onCommit={(seconds) => setDurations((v) => ({ ...v, boaz: seconds }))} />
           <Text style={styles.title}>Três distrações para retirar do ambiente</Text>
@@ -256,7 +259,10 @@ export function Day001GoldenV2Mobile() {
 
         {step === 'middle' ? <Card>
           <Text style={styles.eyebrow}>PILAR DO MEIO · CONVERGÊNCIA</Text>
-          <Text style={styles.title}>Integração</Text><Text style={styles.canon}>{day.middleDoctrine}</Text>
+          <Text style={styles.title}>Doutrina</Text><Text style={styles.canon}>{day.middleDoctrine}</Text>
+          <Text style={styles.title}>Kavanah</Text><Text style={styles.canon}>{day.middleKavanah}</Text>
+          <Text style={styles.title}>Ordália · Reconciliação editorial</Text><Text style={styles.canon}>{day.middleOrdalia}</Text>
+          <Text style={styles.system}>Este bloco permanece identificado como conteúdo em reconciliação editorial. O runtime não aplica gravação obrigatória nem XP extra; a gravação continua opcional.</Text>
           <Text style={styles.system}>Primeiro: vocalização livre. Depois: Glossolália. Nenhuma gravação é necessária, analisada ou enviada.</Text>
           <PracticeTimer target={180} label="VOCALIZAÇÃO · 3 MIN" onCommit={(seconds) => setDurations((v) => ({ ...v, middle: seconds }))} />
           {durations.middle > 0 ? <ReturnGate confirmed={returns.middle} onConfirm={() => setReturns((v) => ({ ...v, middle: true }))} /> : null}
