@@ -47,7 +47,6 @@ function validateIdentity(source: unknown, label: string, errors: string[]): voi
     errors.push(`${label} must be an object`);
     return;
   }
-  allowedKeys(source, ["repository", "path", "commit", "blob_sha", "content_id", "content_version"], label, errors);
   for (const field of ["repository", "path", "content_id", "content_version"]) {
     if (!nonEmpty(source[field])) errors.push(`${label}.${field} is required`);
   }
@@ -68,7 +67,11 @@ function validateSource(source: unknown, label: string, errors: string[]): void 
   const isHnkKodeTranslation = /HNK.?KODE.*TRANSLATION|TRANSLATION.*HNK.?KODE/i.test(String(source.content_type));
   if (isHnkKodeTranslation) {
     if (!source.derived_from) errors.push(`${label}.derived_from must pin the exact HNK-MAV source for an HNK-KODE translation`);
-    else validateIdentity(source.derived_from, `${label}.derived_from`, errors);
+    else {
+      if (isRecord(source.derived_from)) allowedKeys(source.derived_from, ["repository", "path", "commit", "blob_sha", "content_id", "content_version"], `${label}.derived_from`, errors);
+      if (isRecord(source.derived_from)) allowedKeys(source.derived_from, ["repository", "path", "commit", "blob_sha", "content_id", "content_version"], `${label}.derived_from`, errors);
+    validateIdentity(source.derived_from, `${label}.derived_from`, errors);
+    }
   } else if (source.derived_from !== undefined) {
     validateIdentity(source.derived_from, `${label}.derived_from`, errors);
   }
