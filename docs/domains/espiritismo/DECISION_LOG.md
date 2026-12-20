@@ -200,3 +200,14 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - A presença de variantes na quinta edição datada de 1869 não demonstra, por si, quem as redigiu ou aprovou. A cadeia entre manuscrito, provas corrigidas, composição e exemplar impresso continua necessária.
 - Próximo passo: confirmar as três variantes no fac-símile, comparar com a quinta edição de 1872 e completar o cotejo dos itens 1–49. A brochura de 1878 permanece testemunho independente.
 - Nenhuma edição foi escolhida como base canônica; decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE não foram alterados.
+
+
+## Conferência da seção final do capítulo VII — atualização de 2026-12-20
+
+- Criado `GENESE_CHAPTER_VII_END_SECTION_47_49_CROSSCHECK_V1.md`.
+- A digitalização da quarta edição identifica expressamente a 4ª edição, 1868, e apresenta a seção final como itens 47–48.
+- A página de estudo KardecPedia consultada apresenta a seção final como itens 48–49 e contém formulação adicional/reorganizada, incluindo a afirmação de que o aparecimento da espécie humana antecederia por milhares de anos a data atribuída pela Gênese bíblica.
+- A página HTML não identifica, no trecho consultado, qual edição francesa constitui seu texto-base. Portanto, ela não foi classificada como testemunho da quinta edição de 1869 ou de 1872.
+- O achado é tratado como diferença candidata de numeração, organização e formulação; a relevância interpretativa é potencialmente maior que as variantes lexicais dos itens 10–11, mas depende de localizar a frase no exemplar primário correto.
+- Próximo passo: identificar a edição-base da página KardecPedia e conferir o trecho por fac-símile nas testemunhas de 1869 e 1872; depois completar o cotejo integral dos itens 1–49.
+- Nenhuma edição foi escolhida como base canônica; autoria das variantes e decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
