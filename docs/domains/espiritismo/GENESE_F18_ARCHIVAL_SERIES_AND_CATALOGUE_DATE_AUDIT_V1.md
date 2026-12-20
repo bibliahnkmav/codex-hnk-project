@@ -103,3 +103,20 @@ As Archives nationales explicam que a cota é a referência identificadora indis
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - Nenhum conteúdo deste domínio foi transferido à Bíblia HNK-MAV.
 - O domínio ESPIRITISMO permanece em incubação; este relatório é documental e não altera seu estatuto.
+
+
+## Adendo 1 — identificação do instrumento de pesquisa oficial (2026-12-20)
+
+Foi localizada, por referência bibliográfica de Marie-Cécile Bouju (2022), a identificação do instrumento de pesquisa de 1994 das Archives nationales:
+
+- **Título:** *Intérieur ; Dépôt légal. Registres du dépôt légal de Paris et des départements (1810-1925)*.
+- **Instituição:** Archives nationales, France.
+- **Ano:** 1994.
+- **Identificador FranceArchives:** `7f36adca8b1374ef29c6612fa3a929391369a6d8`.
+- **URL de referência:** https://francearchives.fr/findingaid/7f36adca8b1374ef29c6612fa3a929391369a6d8
+
+O endereço foi recuperado da referência bibliográfica de Bouju. A página não abriu nesta sessão; portanto, não foi possível extrair do instrumento o número do volume de 1868 nem a cota individual. A referência confirma que existe um instrumento de pesquisa específico para os registros de 1810–1925, mas não resolve a localização da entrada 61.
+
+Bouju também informa que os registros F18 II, F18 III e F18 IX foram digitalizados em 2020 a partir dos microfilmes. Isso torna a consulta remota plausível pelo ambiente oficial das Archives nationales, mas não comprova que todas as imagens estejam indexadas por título ou nome de autor, nem que a entrada de *La Genèse* tenha sido identificada.
+
+**Próxima ação documental:** consultar o instrumento de pesquisa identificado acima na Salle de lecture virtuelle, navegar pela descrição da sous-série F18 III e identificar o volume que cobre 1868; em paralelo, verificar os registros F18 II para as declarações dos impressores. A cota “753” continua sem equivalência formal demonstrada.
