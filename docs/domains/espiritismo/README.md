@@ -50,6 +50,8 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 
 | [GENESE_FLORENCE_TOURNAI_BNF_WITNESS_AUDIT_V1.md](GENESE_FLORENCE_TOURNAI_BNF_WITNESS_AUDIT_V1.md) | Auditoria de identidade entre fac-símile FEAL/Florença, registro Google Books de Florença, exemplar físico de Tournai e quinta edição BnF 1872 | Avanço bibliográfico; cota do exemplar florentino, ordinal Tournai e cotejo integral BnF pendentes |
 
+| [GENESE_ARCHIVES_NATIONALES_DEPOSIT_REGISTERS_RESEARCH_V1.md](GENESE_ARCHIVES_NATIONALES_DEPOSIT_REGISTERS_RESEARCH_V1.md) | Identificação das séries F18 II, F18 III e F18 IX dos Archives nationales, distinção entre depósito legal e declaração de impressor e plano para localizar registros de 1868–1872 | Séries identificadas e digitalização de 2020 documentada por estudo; páginas e entradas individuais ainda não examinadas |
+
 ## Corpus de referência
 
 1. *O Livro dos Espíritos* (1857).
