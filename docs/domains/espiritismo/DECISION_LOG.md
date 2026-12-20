@@ -111,3 +111,17 @@ Toda mudança material deve indicar autor, data, motivo, fonte, estado anterior,
 - Resultado HNK: a existência bibliográfica/material de uma sexta edição está mais bem sustentada; a relação entre quinta e sexta, a cronologia exata do exemplar da Basileia e a ligação entre matrizes, provas corrigidas e texto impresso continuam pendentes.
 - Nenhuma edição foi escolhida como base canônica; não declarar fraude nem autoria integral definitiva; decisão ESP-OWNER-006 permanece reservada ao proprietário.
 - README atualizado para indexar o novo dossiê.
+
+
+## Cotejo documental dos blocos de matrizes e brochuras — atualização de 2026-12-20
+
+- Criado `GENESE_MATRIX_BLOCKS_AND_BROCHURES_COLLATION_V1.md`.
+- A declaração de Rousset publicada em *La Lumière* (dezembro de 1884) discrimina fundições de clichês: 1877, pp. 289–360; 1878, pp. 186–189 e 285–288; complemento em abril de 1883.
+- A nota técnica de Jean Darcy na mesma publicação distingue as *empreintes* (matrizes negativas conservadas) dos *clichés* metálicos produzidos pela fundição da matéria nas matrizes. Portanto, fundição posterior de clichês não significa, por si, recomposição ou alteração textual.
+- A BnF registra *Les Fluides, chapitres extraits de la Genèse*, Paris, Librairie des sciences psychologiques, 1878, FRBNF30010932. Isso confirma a existência catalográfica da brochura, mas não mapeia por si as páginas 289–360 para seu conteúdo.
+- Um extrato de catálogo de 1879 lista *Les Fluides* e *Esquisses géologiques* como brochuras extraídas de *A Gênese*. O trecho consultado não atribui inequivocamente cada intervalo de páginas a cada título.
+- Kempf e Buffet (2023) declaram ter examinado fisicamente as edições 1, 2, 3, a quinta sem data com depósito legal de 1872 e a sétima de 1883. Não examinaram fisicamente a quinta com folha de rosto de 1869 nem a sexta edição da Basileia. Concluem que as quatro primeiras são textualmente idênticas, e que quinta e sétima têm conteúdo idêntico, embora a quinta use tipos móveis e a sétima clichês.
+- O estudo crítico de 2026 registra a migração de uma linha da página 189 para a 188 entre testemunhos; isso é diferença de composição/paginação, não variante textual. O cotejo deve alinhar parágrafos e frases, não apenas números de página.
+- Resultado HNK: a existência das brochuras e a cronologia de fundição são documentadas; a correspondência página a página entre matrizes, brochuras e edições ainda não foi demonstrada. Não inferir autoria de cada variante apenas da identidade textual quinta/sétima.
+- O relatório explicita que esta etapa é cotejo documental, não inspeção física independente dos exemplares. Próximos passos: solicitar à BnF *Les Fluides* de 1878, localizar *Esquisses géologiques*, obter o exemplar da sexta edição da Basileia, comparar os testemunhos de quinta 1869/1872 e sétima 1883 e localizar os recibos de Rousset.
+- Nenhuma edição foi escolhida como base canônica; decisão ESP-OWNER-006 permanece reservada ao proprietário. A Constituição de Lucidez, a Bíblia HNK-MAV e o HNK-KODE permanecem inalterados.
