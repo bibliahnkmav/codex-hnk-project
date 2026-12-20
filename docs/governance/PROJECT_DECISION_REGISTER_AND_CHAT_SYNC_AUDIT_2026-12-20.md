@@ -358,3 +358,6 @@ The CODEX-HNK catalog remains empty for biblical content. The HNK-MAV operationa
 
 
 **Linhagem explícita da FE:** a referência do modelo FE registra `derived_from: TERAPEUTICO_DEVOCIONAL` e, em campo separado, `foundation_ref: TEOLOGICO_ESPIRITUAL`. Isso evita comprimir duas relações distintas em um único campo e permite validar a dependência imediata e a matriz teológica de origem.
+
+
+**CI evidence for schema 2.0.0:** GitHub Actions run [50696826483](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50696826483), tested code commit `681476559e664b353d54d39cd68edde43a713a6c`, PASS. Renderer-contract compilation, catalog typecheck, 20/20 unit tests and focused `/practice` route typecheck passed. Tests explicitly verify TD derives from TE, official FE derives from TD, FE separately references TE through `foundation_ref`, and omission of that foundational link is rejected. Full web build, browser E2E, source rights, content admission and release remain unclaimed.
