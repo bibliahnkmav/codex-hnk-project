@@ -90,7 +90,7 @@ export function validatePracticeCatalogEntry(input: unknown): string[] {
     "renderer_coverage_ref", "safety_review_ref", "admission",
   ], "entry", errors);
 
-  if (input.schema_version !== PRACTICE_CATALOG_SCHEMA_VERSION) errors.push("unsupported schema_version");
+  if (input.schema_version !== PRACTICE_CATALOG_SCHEMA_VERSION) errors.push("unsupported schema_version (expected 2.0.0)");
   if (!nonEmpty(input.practice_id)) errors.push("practice_id is required");
   if (!nonEmpty(input.catalog_version)) errors.push("catalog_version is required");
   if (!LIFECYCLES.has(String(input.lifecycle))) errors.push("unknown lifecycle");
@@ -187,8 +187,13 @@ export function validatePracticeCatalogEntry(input: unknown): string[] {
       }
       for (const derivedName of ["TERAPEUTICO_DEVOCIONAL", "FOCADO_ESPIRITUALIDADE"]) {
         const derived = models.find((model) => model.model === derivedName);
-        if (derived && (derived.role !== "DERIVED" || derived.derived_from !== "TEOLOGICO_ESPIRITUAL")) {
-          errors.push(`${derivedName} must be DERIVED from TEOLOGICO_ESPIRITUAL`);
+        if (derived && derivedName === "TERAPEUTICO_DEVOCIONAL" &&
+          (derived.role !== "DERIVED" || derived.derived_from !== "TEOLOGICO_ESPIRITUAL")) {
+          errors.push("TERAPEUTICO_DEVOCIONAL must be DERIVED from TEOLOGICO_ESPIRITUAL");
+        }
+        if (derived && derivedName === "FOCADO_ESPIRITUALIDADE" &&
+          (derived.role !== "DERIVED" || derived.derived_from !== "TERAPEUTICO_DEVOCIONAL")) {
+          errors.push("FOCADO_ESPIRITUALIDADE (official FE) must be DERIVED from TERAPEUTICO_DEVOCIONAL and retain explicit TE lineage");
         }
       }
     }
