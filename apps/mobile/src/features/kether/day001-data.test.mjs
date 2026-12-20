@@ -85,10 +85,9 @@ test('loader rejects missing or malformed canonical content', async () => {
   assert.equal(malformed.source, 'offline-bundle');
 });
 
-
-test('source label distinguishes authentication from canonical source verification', () => {
+test('source label distinguishes authentication, offline fallback, and displayed-block verification', () => {
   assert.equal(getDay001SourceLabel(false, 'offline-bundle', false), 'SESSÃO NÃO AUTENTICADA');
   assert.equal(getDay001SourceLabel(true, 'offline-bundle', false), 'SESSÃO AUTENTICADA · PACOTE OFFLINE');
-  assert.equal(getDay001SourceLabel(true, 'supabase', true), 'FONTE CANÔNICA VERIFICADA');
-  assert.equal(getDay001SourceLabel(true, 'supabase', false), 'SESSÃO AUTENTICADA · FONTE NÃO VERIFICADA');
+  assert.equal(getDay001SourceLabel(true, 'supabase', true), 'BLOCOS CANÔNICOS VERIFICADOS');
+  assert.equal(getDay001SourceLabel(true, 'supabase', false), 'SESSÃO AUTENTICADA · BLOCOS NÃO VERIFICADOS');
 });
