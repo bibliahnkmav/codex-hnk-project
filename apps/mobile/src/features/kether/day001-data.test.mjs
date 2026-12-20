@@ -1,16 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { loadDay001Snapshot } from './day001-data.ts';
+import { getDay001SourceLabel, loadDay001Snapshot } from './day001-data.ts';
 
 const CANON_SHA = '6d307a90f1cba1d59d8a3ea092dfe0c8a87ed366';
 const markdown = [
   'jachin-doctrine',
   'jachin-kavanah',
+  'jachin-ordalia',
   'boaz-doctrine',
   'boaz-kavanah',
   'boaz-ordalia',
   'middle-doctrine',
   'middle-kavanah',
+  'middle-ordalia',
 ].map((id) => `<!-- HNK:COUNT START ${id} -->\nConteúdo válido de ${id}.\n<!-- HNK:COUNT END -->`).join('\n');
 
 function row(overrides = {}) {
@@ -48,6 +50,10 @@ test('loader accepts a complete canonical row with matching SHA and canon status
   const result = await loadDay001Snapshot(mock.client);
   assert.equal(result.source, 'supabase');
   assert.equal(result.sourceSha, CANON_SHA);
+  assert.equal(result.jachinOrdalia, 'Conteúdo válido de jachin-ordalia.');
+  assert.equal(result.boazOrdalia, 'Conteúdo válido de boaz-ordalia.');
+  assert.equal(result.middleKavanah, 'Conteúdo válido de middle-kavanah.');
+  assert.equal(result.middleOrdalia, 'Conteúdo válido de middle-ordalia.');
   assert.ok(mock.selected().split(',').includes('status'));
 });
 
@@ -70,4 +76,12 @@ test('loader rejects missing or malformed canonical content', async () => {
   })).client);
   assert.equal(missing.source, 'offline-bundle');
   assert.equal(malformed.source, 'offline-bundle');
+});
+
+
+test('source label distinguishes authentication from canonical source verification', () => {
+  assert.equal(getDay001SourceLabel(false, 'offline-bundle', false), 'SESSÃO NÃO AUTENTICADA');
+  assert.equal(getDay001SourceLabel(true, 'offline-bundle', false), 'SESSÃO AUTENTICADA · PACOTE OFFLINE');
+  assert.equal(getDay001SourceLabel(true, 'supabase', true), 'FONTE CANÔNICA VERIFICADA');
+  assert.equal(getDay001SourceLabel(true, 'supabase', false), 'SESSÃO AUTENTICADA · FONTE NÃO VERIFICADA');
 });
