@@ -349,3 +349,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma cota formal foi inferida; nenhuma solicitação foi enviada; nenhuma edição-base foi selecionada; nenhuma fraude/adulteração foi declarada; seis decisões substantivas do proprietário permanecem pendentes.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - README atualizado para indexar o relatório.
+
+
+## Auditoria das séries F18 e da data bibliográfica — atualização de 2026-12-20
+
+- Criado `GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md`.
+- A tese de Laureline Meizel (2017) identifica AN F18* II 1–182 como declarações de impressores de Paris (1815–1881), AN F18* III 33–241 como depósito de livros de Paris, obras não periódicas (1842–1913), e AN F18* IX 139–312 como depósito legal nos departamentos (1865–1912). Outra passagem da tese indica a faixa mais ampla F18* III 33–261 (1842–1925); a diferença de extensão foi preservada, sem escolher uma faixa como substituta da outra.
+- F18* III é a família arquivística pertinente para localizar o registro ministerial de 1868 reproduzido em La Idea. A unidade exata, sua cota formal e a natureza do número visível “753” ainda não foram identificadas.
+- F18* II deve ser consultada separadamente para as declarações de impressores nº 9460 (1867), nº 979 (1869) e nº 10769 (1872). Nenhuma das peças individuais foi obtida ou examinada nesta etapa.
+- Meizel distingue a data do depósito legal, a data da referência na Bibliographie de la France e a data de publicação/venda. A data 01/02/1868, atribuída pelo estudo de AllanKardec.online à Bibliographie, não deve ser tratada como segunda data do depósito administrativo nº 61.
+- Mantém-se a classificação: 04/01/1868 = data atribuída à entrada administrativa na reprodução de La Idea; 06/01/1868 = início de venda anunciado na Revue Spirite; 01/02/1868 = data bibliográfica secundariamente atribuída à Bibliographie, com fascículo e página originais ainda a conferir.
+- Nenhuma cota formal foi inferida; nenhum contato ou pedido institucional foi enviado; nenhuma edição-base foi escolhida; autoria das variantes e seis decisões substantivas do proprietário permanecem pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
