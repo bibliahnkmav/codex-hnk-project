@@ -23,7 +23,7 @@ The BnF catalogue record FRBNF31711367 identifies:
 
 The catalogue record presents the items as physical books and provides an “Acheter une reproduction” link. The record does not expose a direct digital object or a Gallica consultation link. A general BnF catalogue result list shows other Kardec items explicitly marked “Consultable sur Gallica”, but does not show that access marker for this brochure.
 
-A commercial antiquarian bookseller currently describes a 1878 copy as a first edition, gives dimensions of 12 × 18.5 cm, and displays at least one image. This is useful as a lead for identifying an extant copy and its exterior, but it is not a complete scan and the seller's “first edition” designation remains a bookseller's catalogue assertion until the physical copy is examined.
+A commercial antiquarian bookseller describes a 1878 copy as a first edition and gives dimensions of 12 × 18.5 cm. However, opening the image control leads to a placeholder stating “Photograph upon request”; no actual photograph of the copy was available in the consulted page. The listing is therefore only a lead to a potentially extant copy, not visual evidence of its cover or contents. The seller's “first edition” designation remains a bookseller's catalogue assertion until the physical copy is examined.
 
 ## 3. *Les Fluides* (1878)
 
@@ -120,7 +120,7 @@ Request the same full-copy scope listed above. Ask whether the Arsenal copy 8-NF
 
 ## 8. Methodological and governance conclusion
 
-The BnF records confirm the existence and physical location of both 1878 brochures and expose formal reproduction routes. The catalogue does not currently provide direct full-text digital access to either 1878 brochure in the records consulted. A bookseller's image of *Esquisse géologique* is only a partial external lead, not a complete textual witness.
+The BnF records confirm the existence and physical location of both 1878 brochures and expose formal reproduction routes. The catalogue does not currently provide direct full-text digital access to either 1878 brochure in the records consulted. The consulted bookseller listing provides no actual copy photograph (it displays “Photograph upon request”); it is only a bibliographical lead, not visual or textual evidence.
 
 The next evidence-producing step requires a reproduction request or direct consultation. Until the images are obtained:
 - no diplomatic collation of the 1878 brochures is claimed;
