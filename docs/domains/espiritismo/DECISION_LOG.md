@@ -223,3 +223,19 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - O acréscimo do item final tem potencial relevância interpretativa e foi marcado como prioridade para cotejo francês nos testemunhos de 1868, 1869 e 1872. Não se atribui autoria nem aprovação de cada variante a Kardec.
 - Próximo passo: cotejo diplomático por imagens e transcrição francesa independente; verificar especificamente a numeração do item 20, a analogia do carvão, a nota dos mamutes e a formulação sobre a antiguidade humana.
 - Nenhuma edição foi escolhida como base canônica; nenhuma decisão substantiva do proprietário foi tomada. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+
+
+## Verificação direta de testemunhos digitais do capítulo VII — atualização de 2026-12-20
+
+- Criado `GENESE_CHAPTER_VII_DIRECT_WITNESS_CHECK_V1.md`, com confronto das passagens prioritárias nas camadas textuais digitais francesas T68 e T69.
+- Ressalva de identificação: o PDF T68 hospedado em Espiritualidades declara na folha inicial “Nouvelle édition conforme à la première édition de 1868”; é reedição/reprodução textual declarada conforme à primeira edição, não fac-símile material autenticado do exemplar original.
+- O PDF T69 hospedado em Allan Kardec Online apresenta folha de rosto da quinta edição revista, corrigida e aumentada, datada de 1869; seu OCR intercala colunas e não pode, isoladamente, estabelecer a ordem impressa dos parágrafos.
+- A analogia do bloco de carvão aparece em T68 e T69. A frase sobre o ser vivo não suspeitar da existência do Sol também aparece em ambos; o OCR de T69 apresenta a sequência embaralhada, exigindo inspeção visual antes de qualquer alegação de deslocamento autoral.
+- A nota sobre o mamute encontrado por Pallas em 1771 e outro encontrado em 1799, descrito por Adams, aparece em ambos os testemunhos. Numeração/posição da nota requer conferência visual.
+- A frase sobre o aparecimento da espécie humana ser muitos milhares de anos anterior à data atribuída pela Gênese bíblica aparece no item 49 de T68 e T69. Portanto, não pode ser classificada como acréscimo exclusivo da quinta edição com base nesses testemunhos. A hipótese contrária do comparativo secundário de 2020 fica suspensa até exame do exemplar original de 1868.
+- A extração OCR não resolve com segurança a alegada correção da numeração do item 20 nem a sequência dos itens finais: T68 não é o exemplar material original e T69 tem leitura de colunas intercalada.
+- O registro BnF FRBNF30010935 identifica a quinta edição com depósito legal de 1872, mas o texto integral de T72 não foi obtido/cotejado nesta etapa. KardecPedia lista separadamente downloads de 1868, 1869 e 1872; o download de 1872 não foi acessível pelo mecanismo de obtenção utilizado.
+- Resultado: quatro pistas anteriores (analogia do carvão, frase sobre o Sol, nota dos mamutes e frase sobre antiguidade humana) não se confirmam como acréscimos/supressões exclusivos da quinta edição. A revisão corrige/suspende essas alegações, sem declarar identidade integral entre as edições.
+- Próximo passo: obter o exemplar original de 1868 e o objeto digital BnF de 1872, depois realizar cotejo visual diplomático de T68/T69/T72, com foco em numeração, notas e ordem dos parágrafos.
+- Nenhuma edição foi escolhida como base canônica; nenhuma conclusão sobre fraude, autoria definitiva ou aprovação de todas as variantes foi estabelecida. Decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- README atualizado para indexar o novo relatório.
