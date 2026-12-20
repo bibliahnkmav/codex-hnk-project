@@ -123,7 +123,7 @@ A matrix was produced in project conversation as an assessment of:
 
 Its conclusion was that several foundations/contracts exist, while Portal, general catalog, generic persistence adapter, continuity, backup, privacy integration, offline proof and broad integration remain incomplete or require validation.
 
-**Status:** chat-derived assessment; not found as a single corresponding V1 matrix in the inspected repository tree. It is an assessment, not a new owner-approved architecture decision. Its findings should be reconciled with current source before being adopted as a canonical audit.
+**Status:** the initial chat-derived assessment has now been revalidated against the repository source and published as `docs/audits/HNK_PRACTICE_ARCHITECTURE_CAPABILITIES_GAPS_MATRIX_V1_2026-12-20.md`. It remains a static audit, not a new owner-approved architecture decision or a test-execution report.
 
 ### 4.2 HNK Practice phase sequence
 
@@ -172,7 +172,7 @@ No source file in the independent HNK-MAV or HNK-KODE repositories was changed b
 ## 7. Required follow-up records
 
 1. [PARTIALLY COMPLETED] Reconcile the CODEX-HNK `HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md` and `HNK_SYSTEM_HIERARCHY_V1.md` with §3. The HNK-MAV and HNK-KODE repository-side contracts remain separate follow-up work.
-2. Publish the Architecture, Capabilities and Gaps Matrix V1 as a dated audit artifact after revalidating each finding against current code.
+2. [COMPLETED AS STATIC AUDIT] Publish the Architecture, Capabilities and Gaps Matrix V1 after revalidating findings against current source. Runtime/build/browser/security/offline execution validation remains pending.
 3. Publish a CODEX-HNK project roadmap/status record that separates approved direction, proposals, implementation, test evidence and unresolved gates.
 4. Add the E2E/lockfile incident history and merge-governance anomalies to the execution ledger with run/PR links and exact status.
 5. Correct ADR wording inconsistencies without altering approved technical decisions or implementation gates.
@@ -226,3 +226,21 @@ Files published directly to `main`:
 The changes preserve HNK-MAV's independent editorial authority, define HNK-KODE as a derived translation from the exact approved source version, require unit-level provenance, and keep reproduction/distribution rights separate from authority.
 
 **Validation performed:** all four files were read from the repository after publication. This is a documentation consistency check only; no HNK-MAV or HNK-KODE repository contract was changed, and no translation implementation or rights clearance is claimed.
+
+
+## 11. Follow-up execution — HNK Practice architecture matrix
+
+**Execution date:** 2026-12-20  
+**Status:** STATIC SOURCE AUDIT PUBLISHED / EXECUTION VALIDATION PENDING
+
+Published `docs/audits/HNK_PRACTICE_ARCHITECTURE_CAPABILITIES_GAPS_MATRIX_V1_2026-12-20.md` after inspecting the current repository tree, the existing technical feasibility/runtime audits, ADR-001 through ADR-004, Quest Runtime and snapshot-store source, Quest Library, Practice Contract, Vault IndexedDB/web adapters, Lucidity contract/bridge, Evidence Ledger, the `/practice` route, and the Day 001 offline E2E source.
+
+The matrix confirms that the prior high-level gap assessment was directionally correct, with important precision:
+- IndexedDB exists for Vault device/key/queue/media purposes, but the generic HNK Practice progress adapter remains unimplemented/not identified; the web QuestSnapshotStore still uses localStorage.
+- Vault crypto and recovery-envelope primitives exist, but the web adapters report recovery not configured and the text adapter requires a userId.
+- Quest Runtime has a Day-independent foundation and source tests, but the /practice route remains a non-executable presentation/catalog shell.
+- The offline E2E file is Day 001-specific and does not prove HNK Practice offline readiness.
+- Product Brief and First Journey remain Draft for product review.
+
+**Validation performed:** static source/document inspection and file-path/tree verification. No package scripts, browser E2E, accessibility, privacy/security, offline or Supabase remote tests were executed in this audit. No PASS status is claimed.
+
