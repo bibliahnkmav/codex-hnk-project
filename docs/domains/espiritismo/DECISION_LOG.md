@@ -402,3 +402,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - A tese de Meizel (2017) identifica a família F18* III e a faixa geral 33–261 (1842–1925), além da faixa 33–241 (1842–1913) em outra passagem. Os registros F18* III que ela declara ter consultado começam em 1881; não comprovam consulta ao volume de 1868. Os microfilmes F18* II 116–182 abrangem 1866–1881, faixa pertinente às declarações de impressores, mas a unidade individual ainda não foi localizada.
 - Próximo passo: filtrar o CSV de inventários por F18 e obter o XML-EAD pertinente; depois cruzar separadamente com o CSV de corpus digitalizados.
 - Nenhuma edição-base foi escolhida, nenhuma fraude foi declarada, as seis decisões substantivas permanecem pendentes e os demais projetos permanecem inalterados.
+
+
+## Tentativa de recuperação dos catálogos F18 e encaminhamento institucional — 2026-12-20
+
+- O relatório `GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md` recebeu o Adendo 5.
+- Foram reabertas as páginas oficiais dos conjuntos `liste_inventaires_Archives_nationales_SLV.csv` e `AN_corpus_numerisés.csv`; os recursos e metadados foram confirmados, mas as tentativas de obter o conteúdo CSV/XML e abrir o instrumento FranceArchives de 1994 não tiveram êxito nesta sessão.
+- A página metodológica oficial das Archives nationales confirma que a Salle de lecture virtuelle disponibiliza pesquisa em mais de 31.300 inventários e consulta de 14 milhões de imagens; também permite solicitar ajuda à pesquisa e reprodução de documentos.
+- A instituição declara que a cota é identificador único indispensável para localizar e solicitar a unidade arquivística. Portanto, o número “753” de La Idea não foi convertido em cota.
+- Nenhuma nova cota F18 foi identificada; os registros nº 61 (1868), declaração nº 9.460 (1867) e declaração nº 10.769 (1872) continuam sem localização arquivística individual e sem imagem primária examinada.
+- Nenhum pedido foi enviado às Archives nationales. Consulta institucional ou pedido de reprodução depende de autorização específica.
+- Nenhuma edição-base foi escolhida; nenhuma fraude/adulteração foi declarada; autoria/aprovação das variantes permanece aberta; as seis decisões substantivas do proprietário continuam pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
