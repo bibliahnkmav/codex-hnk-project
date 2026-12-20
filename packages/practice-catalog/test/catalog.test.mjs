@@ -111,9 +111,10 @@ test("does not preview without explicit preview rights", () => {
 test("requires all three distinct HNK-MAV study models", () => {
   const item = entry();
   item.study_models = item.study_models.filter((model) => model.model !== "FOCADO_ESPIRITUALIDADE");
+  const errors = validatePracticeCatalogEntry(item);
+  assert.ok(errors.some((error) => error.includes("FOCADO_ESPIRITUALIDADE")));
   const result = evaluatePracticeAdmission(item, context());
-  assert.equal(result.level, "PREVIEWABLE");
-  assert.ok(result.blockers.some((item) => item.includes("FOCADO_ESPIRITUALIDADE")));
+  assert.equal(result.level, "LISTED");
 });
 
 test("rejects HNK-KODE translation without exact HNK-MAV source linkage", () => {
@@ -188,4 +189,19 @@ test("requires a verified safety review before execution", () => {
   const result = evaluatePracticeAdmission(entry(), ctx);
   assert.equal(result.level, "PREVIEWABLE");
   assert.ok(result.blockers.some((item) => item.includes("safety/privacy review")));
+});
+
+test("rejects a biblical entry when any HNK-MAV study model lacks approval evidence", () => {
+  const ctx = context();
+  ctx.verifyApproval = (_source, approvalRef) => approvalRef !== "approval:td";
+  const result = evaluatePracticeAdmission(entry(), ctx);
+  assert.equal(result.level, "LISTED");
+  assert.ok(result.blockers.some((item) => item.includes("TERAPEUTICO_DEVOCIONAL")));
+});
+
+test("rejects derived study models that do not identify the theological-spiritual foundation", () => {
+  const item = entry();
+  item.study_models[1].derived_from = "FOCADO_ESPIRITUALIDADE";
+  const errors = validatePracticeCatalogEntry(item);
+  assert.ok(errors.some((error) => error.includes("TERAPEUTICO_DEVOCIONAL must be DERIVED")));
 });
