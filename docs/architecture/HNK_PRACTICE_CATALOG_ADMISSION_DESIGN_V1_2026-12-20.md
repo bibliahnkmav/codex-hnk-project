@@ -253,3 +253,8 @@ The Portal read-only integration is in `apps/web/app/practice`; its current CI r
 The focused Practice-route TypeScript check passed in GitHub Actions run [50695243013](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695243013), commit `4a2e90e338ea612d35336e56ba4ecb076d94bc03`. The full web-app typecheck still fails on two unrelated pre-existing TS7016 errors for imported `.mjs` modules in `LivingBook.tsx` and `HnkGlyph.tsx`; those files were not modified.
 
 **Not claimed:** full web build, browser E2E, accessibility audit, live HNK-MAV/HNK-KODE source verification, rights clearance, preview admission, executable practice, release or operational readiness. Each remains a separate gate.
+
+
+## 14. Latest focused regression result — 2026-12-20
+
+The catalog test suite was extended to cover the non-authoritative nature of stored admission metadata and the mandatory safety/privacy review gate. GitHub Actions run [50695422931](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695422931), commit `d272bf3d03c54f75492f12552f0758ea78634690`, passed renderer-contract compilation, catalog typecheck, all 16 unit tests and the focused `/practice` route typecheck. No preview or executable practice was admitted; the web catalog data source remains empty.
