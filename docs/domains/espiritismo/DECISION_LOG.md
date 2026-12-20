@@ -381,3 +381,14 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - FEAL (2021) relata declaração 9.460 de 07/10/1867 (pedido para 3.000 exemplares), depósito 61 de 04/01/1868, declaração 10.769 de 19/12/1872 (pedido para 2.000 exemplares) e depósito 9.181 de 23/12/1872. Registrados como pistas secundárias; não equivalem à inspeção dos originais nem resolvem autoria/aprovação das variantes.
 - A pesquisa mantém separados dados administrativos relatados, interpretações jurídico-editoriais da fonte e conclusões próprias do HNK.
 - Nenhuma edição-base foi escolhida; nenhuma fraude foi declarada; seis decisões substantivas do proprietário permanecem pendentes; Constituição, Bíblia HNK-MAV e HNK-KODE inalterados.
+
+
+## Precisão das faixas F18 e correção do identificador FranceArchives — 2026-12-20
+
+- O relatório `GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md` recebeu o Adendo 3.
+- Correção: o identificador FranceArchives do instrumento de pesquisa de 1994 é `7f36adca8b1374ef2c96612fa3a929391369a6d8`. A forma anteriormente registrada no histórico continha erro de transcrição; o URL corrigido ainda não abriu diretamente nesta sessão.
+- A tese de Meizel (2017) especifica que os registros F18* III 173–180 começam em 23/11/1881, e os blocos 184–197 e 199–214 são ainda posteriores. Esses registros amostrais não abrangem o depósito de 1868 e não demonstram consulta ao volume específico de *La Genèse*.
+- A tese informa que os microfilmes F18* II 116–182 cobrem 07/11/1866 a 23/07/1881; a faixa é pertinente às declarações de impressores de 1867, mas a unidade exata da declaração nº 9.460 ainda não foi identificada.
+- Localizada a página oficial do Ministério da Cultura francês para o conjunto de dados *Corpus de documents numérisés des Archives nationales*, que descreve os campos de cotas, período, URL da Salle de lecture virtuelle e inventário XML. O CSV e o XML ainda não foram baixados nem examinados; não se afirma que a unidade de 1868 esteja identificada.
+- Próxima etapa: filtrar o conjunto oficial por F18, identificar o XML e as cotas individuais, e localizar separadamente os microfilmes das declarações nº 9.460 e nº 10.769.
+- Nenhuma edição-base foi escolhida; nenhuma fraude foi declarada; as seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
