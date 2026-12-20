@@ -8,9 +8,9 @@ export function getDay001SourceLabel(
   canonicalVerified: boolean,
 ): string {
   if (!live) return 'SESSÃO NÃO AUTENTICADA';
-  if (source === 'supabase' && canonicalVerified) return 'FONTE CANÔNICA VERIFICADA';
+  if (source === 'supabase' && canonicalVerified) return 'BLOCOS CANÔNICOS VERIFICADOS';
   if (source === 'offline-bundle') return 'SESSÃO AUTENTICADA · PACOTE OFFLINE';
-  return 'SESSÃO AUTENTICADA · FONTE NÃO VERIFICADA';
+  return 'SESSÃO AUTENTICADA · BLOCOS NÃO VERIFICADOS';
 }
 
 // Editorial display title for the canonical Jachin doctrine passage.
