@@ -1,7 +1,7 @@
 # HNK-MAV TE/TD/FE Operational Package — Cross-Project Review
 
 **Date:** 2026-12-20  
-**Status:** REVIEW COMPLETE — CORRECTION APPROVED BY OWNER (SIM, 2026-12-20); IMPLEMENTATION TRACKED IN CODEX-HNK  
+**Status:** CROSS-PROJECT REVIEW AND DOCUMENT ALIGNMENT FOLLOW-UP RECORDED; HNK-MAV SPECIFICATION REMAINS EM_REVISAO  
 **Scope:** Read-only review of SPEC-ESTUDOS-HNK-001 v0.1.1, its templates/checklist, DEC-2026-12-20-005 and the accepted CODEX-HNK catalog contract. No HNK-MAV files were modified.
 
 ## 1. Executive finding
@@ -118,3 +118,46 @@ The owner responded **AS** to proceed with the next stage. The HNK-MAV operation
 **Not approved:** the operational specification itself remains EM_REVISAO. The owner’s AS authorized continuation/revision and was not treated as editorial approval. No biblical study was initiated, no text was changed, and no rights were granted.
 
 **Remaining review gap:** separate template/checklist files were not identified in the inspected scope; the specification revision explicitly avoids claiming those files were updated. Their exact paths must be located and audited before the operational package can be submitted as complete. After that, present the consolidated 0.1.2 package for the owner’s explicit editorial decision.
+
+
+## 9. Template, checklist and protocol audit — 2026-12-20
+
+Owner response **AS** authorized continuation to locate and audit the exact HNK-MAV templates, checklist and production documents. The repository tree was inspected recursively; the following files were located and read in full:
+
+- `02_ESTUDOS/TEMPLATE_TE.md` — SHA `691dd0e2c70e0ea0341704a297ca10e2400c6193`
+- `02_ESTUDOS/TEMPLATE_TD.md` — SHA `1020cb76ff23fe748d0ddbe7514c635e15b15d50`
+- `02_ESTUDOS/TEMPLATE_FE.md` — SHA `e9bc1051afbc311e7acb16a93c2e5fd2b1fd4c51`
+- `02_ESTUDOS/TEMPLATE_FE_NA.md` — SHA `9e3e62e5b9e230f86b738873d6b677cb710f3f24`
+- `02_ESTUDOS/CHECKLIST_PRODUCAO_REVISAO_APROVACAO.md` — SHA `7d887ce6dc6f28c2626b05cd5007c3c288bd1511`
+- `02_ESTUDOS/PROTOCOLO_PRODUCAO_ESTUDOS_HNK_MAV.md` — SHA `2e8f1128ecb440c27b75610a81ce78a732da226e`
+- `04_FONTES_E_PESQUISA/03_MODELOS_DE_ESTUDO/FLUXO_DE_PRODUCAO.md` — SHA `323a982f784bf33131fce647c752deb9a3bedea4`
+- `04_FONTES_E_PESQUISA/03_MODELOS_DE_ESTUDO/MODELO_TEOLOGICO_ESPIRITUAL.md` — SHA `00e065a571bc607c4bd3c2ac25914b3233ccb65b`
+- `04_FONTES_E_PESQUISA/03_MODELOS_DE_ESTUDO/MODELO_TERAPEUTICO_DEVOCIONAL.md` — SHA `f1b0bb1fb27dac07d2794d97db918099ec938212`
+- `04_FONTES_E_PESQUISA/03_MODELOS_DE_ESTUDO/MODELO_FOCADO_ESPIRITUALIDADE.md` — SHA `5fc90be1619a5df4fbd9a2d2efeab21b27b8af46`
+
+### Findings and changes
+
+The TE and TD templates were consistent with their intended roles. The FE and FE-NA templates already expressed the correct direct dependencies and separate identities. The checklist contained a legacy FE subsection that required TE but did not explicitly require approved TD; the protocol needed more explicit language that FE's immediate devotional source is TD; the README described FE as derived from TE; and the legacy production flow referred to adapting the biblical text during study production. The generic FE model also needed to distinguish official FE from the optional FE-NA context.
+
+The following HNK-MAV files were updated directly on `main`:
+
+| File | Commit |
+|---|---|
+| `02_ESTUDOS/CHECKLIST_PRODUCAO_REVISAO_APROVACAO.md` | `ca2811ec1547c61e96e6aeef56d0197e085dbc9e` |
+| `02_ESTUDOS/PROTOCOLO_PRODUCAO_ESTUDOS_HNK_MAV.md` | `7a7db03becca61041e550af919a084b1c4e4c783` |
+| `02_ESTUDOS/README.md` | `6d8d20d7cecf413d0777acfc70747f31f06ecb2e` |
+| `04_FONTES_E_PESQUISA/03_MODELOS_DE_ESTUDO/FLUXO_DE_PRODUCAO.md` | `207bea876638dd045f995883fbaedc9239a0d705` |
+| `04_FONTES_E_PESQUISA/03_MODELOS_DE_ESTUDO/MODELO_FOCADO_ESPIRITUALIDADE.md` | `fca32367bf50ed99ab356d70ec47c15a0f3b9250` |
+
+The TE, TD, FE and FE-NA templates were not changed because the audited content did not require edits for this correction. Their TEMPLATE status remains unchanged.
+
+### Current state and limits
+
+- HNK-MAV specification: version 0.1.2, **EM_REVISAO**.
+- The operational templates/checklist/protocol/README/reference flow are aligned to the approved dependency decision, as updated above.
+- This is a documentation consistency pass, not approval of SPEC-ESTUDOS-HNK-001 as a whole.
+- No official TE/TD/FE/FE-NA study was initiated; Psalms 23 and 91 remain NOT_INICIADO for all study models.
+- No biblical text was changed; no source content rights or distribution permission were granted.
+- No study publication, CODEX catalog admission, preview or executable practice is authorized by this work.
+
+The next governance step is to consolidate the current operational package for explicit owner editorial review. Any unresolved identity/version mapping or broader policy questions must remain visible rather than being inferred or silently decided.
