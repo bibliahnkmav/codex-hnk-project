@@ -506,3 +506,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item e cotejo francês-português permanecem pendentes. A edição-base francesa declarada pela FEB (49ª edição) ainda não foi identificada materialmente.
 - As seis decisões substantivas do proprietário permanecem pendentes, inclusive a decisão sobre eventual prática mediúnica supervisionada. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco B — Segunda Parte, capítulos I–XIII, manifestações e comunicações.
+
+
+## Bloco B de O Livro dos Médiuns — 2026-12-20
+
+- Estudada a Segunda Parte, capítulos I–XIII, itens 52–158, a partir do PDF FEB de referência e do sumário da edição 81ª, 9ª impressão, 2020.
+- Organizados os temas de ação dos Espíritos sobre a matéria; manifestações físicas e inteligentes; teoria das manifestações físicas; fenômenos espontâneos; aparições; bicorporeidade e transfiguração; laboratório do Mundo Invisível; lugares assombrados; natureza das comunicações; sematologia/tiptologia; pneumatografia/pneumatofonia e psicografia.
+- Registrada a advertência do próprio capítulo V para verificar circunstâncias e excluir ilusão ou mistificação; o capítulo XII também reconhece a possibilidade de imitação e fraude.
+- Separadas as teses kardecistas da avaliação crítica. Nenhum relato, manifestação ou comunicação foi tratado como prova automática de origem espiritual. Incluídas salvaguardas sobre saúde, alucinações, cura magnética, fraude e práticas improvisadas.
+- Publicado `LIVRO_DOS_MEDIUNS_BLOCO_B_V1.md` e indexado no README.
+- Revisão item a item, cotejo francês-português e validação independente de alegações permanecem pendentes. Nenhuma prática mediúnica foi autorizada ou ensinada.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco C — Segunda Parte, capítulos XIV–XXII, médiuns, formação, influência e riscos.
