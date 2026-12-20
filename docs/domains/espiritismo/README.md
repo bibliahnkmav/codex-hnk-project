@@ -52,6 +52,8 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 
 | [GENESE_ARCHIVES_NATIONALES_DEPOSIT_REGISTERS_RESEARCH_V1.md](GENESE_ARCHIVES_NATIONALES_DEPOSIT_REGISTERS_RESEARCH_V1.md) | Identificação das séries F18 II, F18 III e F18 IX dos Archives nationales, distinção entre depósito legal e declaração de impressor e plano para localizar registros de 1868–1872 | Séries identificadas e digitalização de 2020 documentada por estudo; páginas e entradas individuais ainda não examinadas |
 
+| [GENESE_DEPOSIT_RECORD_61_AND_DATE_RECONCILIATION_V1.md](GENESE_DEPOSIT_RECORD_61_AND_DATE_RECONCILIATION_V1.md) | Reprodução publicada do registro administrativo nº 61, atribuído ao depósito de 04/01/1868, e distinção entre depósito, venda em 06/01 e referência na Bibliographie em 01/02 | Evidência visual publicada; cota e original dos Archives nationales ainda pendentes |
+
 ## Corpus de referência
 
 1. *O Livro dos Espíritos* (1857).
