@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { evaluatePracticeAdmission, validatePracticeCatalogEntry } from "../.test-build/src/index.js";
+import { evaluatePracticeAdmission, loadPracticeCatalog, validatePracticeCatalogEntry } from "../.test-build/src/index.js";
 
 const sha = "a".repeat(40);
 const source = (content_id) => ({
@@ -136,4 +136,22 @@ test("allows translation provenance only when immutable HNK-MAV identity is pinn
     content_version: "1.0.0",
   };
   assert.deepEqual(validatePracticeCatalogEntry(item), []);
+});
+
+test("loads only structurally valid entries", () => {
+  const result = loadPracticeCatalog([entry(), { invalid: true }]);
+  assert.equal(result.entries.length, 1);
+  assert.equal(result.errors.length, 1);
+});
+
+test("rejects duplicate stable practice identities", () => {
+  const result = loadPracticeCatalog([entry(), entry()]);
+  assert.equal(result.entries.length, 0);
+  assert.ok(result.errors.some((error) => error.errors[0].includes("duplicate practice_id")));
+});
+
+test("does not accept a non-array catalog payload", () => {
+  const result = loadPracticeCatalog({ entries: [entry()] });
+  assert.equal(result.entries.length, 0);
+  assert.ok(result.errors[0].errors[0].includes("must be an array"));
 });
