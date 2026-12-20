@@ -111,3 +111,6 @@ Remaining acceptance gates: choose a first practice; verify its immutable source
 
 
 **Latest verification update:** the focused CI workflow passed on commit `d272bf3d03c54f75492f12552f0758ea78634690` (run [50695422931](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50695422931)): Quest renderer contract compilation, catalog typecheck, 16/16 catalog unit tests and focused `/practice` route typecheck. Tests explicitly verify that a stored EXECUTABLE label cannot bypass rights evidence and that missing safety/privacy review blocks execution.
+
+
+**Biblical content readiness gate:** a separate CODEX-HNK audit at `docs/audits/HNK_PRACTICE_FIRST_BIBLICAL_CONTENT_READINESS_2026-12-20.md` records that the HNK-MAV text of Psalms 23 and 91 is approved, but the three official studies are NOT_INICIADO and the operational TE/TD/FE package remains EM_REVISAO. No first biblical practice can be admitted yet. The recommended candidate is Salmo 23, subject to owner confirmation and HNK-MAV package approval. No rights or publication permission is inferred.
