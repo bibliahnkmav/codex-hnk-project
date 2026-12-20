@@ -1,0 +1,103 @@
+# HNK-MAV TE/TD/FE Operational Package — Cross-Project Review
+
+**Date:** 2026-12-20  
+**Status:** REVIEW COMPLETE — CORRECTION PROPOSAL AWAITS OWNER APPROVAL  
+**Scope:** Read-only review of SPEC-ESTUDOS-HNK-001 v0.1.1, its templates/checklist, DEC-2026-12-20-005 and the accepted CODEX-HNK catalog contract. No HNK-MAV files were modified.
+
+## 1. Executive finding
+
+The HNK-MAV operational package remains EM_REVISAO. Its structural rule that TE, TD and FE are mandatory per biblical passage is approved, but the detailed specification and templates still require formal owner validation.
+
+A material dependency inconsistency exists between the detailed specification and the approved DEC-2026-12-20-005:
+
+- The specification's main table and FE prerequisite say FE derives directly from TE.
+- DEC-2026-12-20-005 says the **official FE derives directly from the approved TD**, while retaining an explicit link to the approved TE.
+- The FE template and checklist already require both TE and TD, which aligns with the approved decision.
+- FE-NA is a separate contextual modality derived from TE and may dialogue with TD; it does not replace the general FE.
+
+The accepted CODEX-HNK catalog V1 currently models both TD and FE as derived directly from TE. That contract now needs a justified correction before any biblical catalog entry is created.
+
+## 2. Reviewed HNK-MAV documents
+
+| Document | Version / SHA | Current status |
+|---|---|---|
+| SPEC-ESTUDOS-HNK-001 | v0.1.1 / 22c352bf1432d8471061cad054ef029e5789384c | EM_REVISAO |
+| DEC-2026-12-20-005 | e3edb2dadbfb02c334cb24906375d38c99c77f95 | APROVADA |
+| TEMPLATE_TE.md | 691dd0e2c70e0ea0341704a297ca10e2400c6193 | TEMPLATE |
+| TEMPLATE_TD.md | 1020cb76ff23fe748d0ddbe7514c635e15b15d50 | TEMPLATE |
+| TEMPLATE_FE.md | e9bc1051afbc311e7acb16a93c2e5fd2b1fd4c51 | TEMPLATE |
+| TEMPLATE_FE_NA.md | 9e3e62e5b9e230f86b738873d6b677cb710f3f24 | TEMPLATE |
+| CHECKLIST_PRODUCAO_REVISAO_APROVACAO.md | 7d887ce6dc6f28c2626b05cd5007c3c288bd1511 | Checklist de trabalho |
+
+## 3. Confirmed dependency model from approved DEC-2026-12-20-005
+
+The approved decision establishes:
+
+1. **TE — Teológico-Espiritual:** foundational matrix.
+2. **TD — Terapêutico-Devocional:** derived from the approved TE.
+3. **FE official — Focado para Espiritualidade:** derived directly from the approved TD and explicitly linked to the approved TE.
+4. **FE-NA:** optional, separate contextual preaching material for recovery/NA settings; derived from the approved TE and may dialogue with TD. It does not replace the general FE.
+
+The general FE and FE-NA have separate identities, versions, statuses, sources, templates and approvals. FE-NA is not a fourth mandatory base study model for every passage.
+
+## 4. Specification inconsistencies requiring correction
+
+### 4.1 Main architecture table
+
+SPEC-ESTUDOS-HNK-001 section 3 currently says both TD and FE derive from TE. The FE row should instead say that the official FE derives from TD and retains its explicit TE foundation. FE-NA should be identified as an additional contextual modality, not a replacement for FE.
+
+### 4.2 FE prerequisite
+
+Section 7.2 currently says FE can begin after TE validation. Under DEC-2026-12-20-005, the official FE also requires an approved TD version. The FE template already records both te_content_id/te_version and td_content_id/td_version, and the checklist already requires both approvals.
+
+### 4.3 Production sequence
+
+Section 9 currently permits FE production after TE approval. The sequence should distinguish:
+- TE → review/approval;
+- approved TE → TD → review/approval;
+- approved TD + linked approved TE → official FE → review/approval;
+- approved TE, with TD optional as contextual support → FE-NA, only when a recovery/NA context is deliberately selected and official NA sources are consulted.
+
+### 4.4 FE-NA model classification
+
+The conceptual Banco Mestre model defines three base study_model values. TEMPLATE_FE_NA uses study_model: FE-NA, which is not one of those three values. The operational package should define whether FE-NA is represented as a distinct content variant/delivery context or as an extended study_model value. It must remain separately identifiable and must not count as a replacement for the mandatory general FE.
+
+### 4.5 Template versus content status
+
+The templates use status: TEMPLATE in their metadata, while the HNK-MAV editorial status vocabulary contains states such as RASCUNHO, EM_REVISAO, AGUARDANDO_APROVACAO, APROVADO and PUBLICADO. Clarify that TEMPLATE describes the template artifact itself; an instantiated study record begins at an editorial state such as RASCUNHO. Do not treat TEMPLATE as approval or as a valid content status.
+
+### 4.6 Content identity
+
+The approved text files and passage status notes inspected in the first-content audit do not expose individual content_id and editorial version for the canonical text record. The package should specify how existing approved texts receive or resolve permanent content IDs and versions without changing their wording or confusing passage_id with content_id.
+
+## 5. Proposed CODEX-HNK contract correction
+
+The current CODEX-HNK catalog design and validator require:
+- TEOLOGICO_ESPIRITUAL as FOUNDATIONAL;
+- TERAPEUTICO_DEVOCIONAL as DERIVED from TEOLOGICO_ESPIRITUAL;
+- FOCADO_ESPIRITUALIDADE as DERIVED from TEOLOGICO_ESPIRITUAL.
+
+To align with the later approved HNK-MAV DEC-2026-12-20-005, propose:
+- keep TEOLOGICO_ESPIRITUAL as FOUNDATIONAL;
+- keep TERAPEUTICO_DEVOCIONAL as DERIVED from TEOLOGICO_ESPIRITUAL;
+- change FOCADO_ESPIRITUALIDADE to DERIVED from TERAPEUTICO_DEVOCIONAL, while retaining its direct source and approval reference and the passage's TE lineage;
+- keep FE-NA outside the three required base models in this V1; define a separately versioned optional context/variant only if CODEX later needs to publish that modality.
+
+The current package has no biblical catalog entries, so no existing content record would need migration. Nevertheless, changing this relationship changes an accepted contract and requires explicit owner approval, a versioning decision and updated tests/docs before code changes.
+
+## 6. Existing gates remain in force
+
+- SPEC-ESTUDOS-HNK-001 v0.1.1 remains EM_REVISAO; no official TE may begin until the operational package is formally approved.
+- The HNK-MAV text for Psalms 23 and 91 is approved, but their TE, TD and FE remain NÃO_INICIADO.
+- No content_id/version may be invented.
+- No reproduction or distribution rights are inferred from public repository visibility.
+- CODEX-HNK cannot approve HNK-MAV editorial documents or modify HNK-MAV source text.
+- The CODEX catalog remains empty for biblical content until all source, study-model, identity, rights, safety and runtime gates pass.
+
+## 7. Owner decisions requested
+
+1. Approve the dependency correction for CODEX-HNK: TE → TD → official FE, with FE-NA remaining a separate optional modality based on TE.
+2. Confirm that FE-NA is represented as an optional delivery variant/context, not as a fourth mandatory base study model.
+3. Confirm whether Salmo 23 should be the first passage prioritized after formal approval of SPEC-ESTUDOS-HNK-001.
+
+**No implementation change is authorized by this review memo.** The current catalog contract and validator remain as-is until the owner approves the proposed correction. No HNK-MAV file was changed.
