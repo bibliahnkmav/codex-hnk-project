@@ -21,6 +21,7 @@
     "@hnk/glyphs": "workspace:*",
     "@hnk/linguas": "workspace:*",
     "@hnk/practice-contract": "workspace:*",
+    "@hnk/practice-catalog": "workspace:*",
     "@hnk/quest-engine": "workspace:*",
     "@hnk/quest-library": "workspace:*",
     "@hnk/real-world-action-contract": "workspace:*",
