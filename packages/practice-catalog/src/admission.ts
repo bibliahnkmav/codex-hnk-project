@@ -1,4 +1,3 @@
-import { assertQuestRendererCoverage } from "@hnk/quest-engine";
 import type {
   AdmissionEvidenceContext,
   AdmissionResult,
@@ -57,7 +56,7 @@ export function evaluatePracticeAdmission(
     executionBlockers.push("immutable runtime definition could not be verified");
   } else {
     try {
-      assertQuestRendererCoverage(runtimeDefinition, context.rendererRegistry);
+      context.assertRendererCoverage(runtimeDefinition, context.rendererRegistry);
       if (!entry.renderer_coverage_ref || !context.verifyRendererCoverage(entry.renderer_coverage_ref, runtimeDefinition)) {
         executionBlockers.push("renderer coverage evidence reference is missing or unverified");
       } else evidence.add(entry.renderer_coverage_ref);
