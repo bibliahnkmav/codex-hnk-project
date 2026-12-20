@@ -114,3 +114,8 @@ Remaining acceptance gates: choose a first practice; verify its immutable source
 
 
 **Biblical content readiness gate:** a separate CODEX-HNK audit at `docs/audits/HNK_PRACTICE_FIRST_BIBLICAL_CONTENT_READINESS_2026-12-20.md` records that the HNK-MAV text of Psalms 23 and 91 is approved, but the three official studies are NOT_INICIADO and the operational TE/TD/FE package remains EM_REVISAO. No first biblical practice can be admitted yet. The recommended candidate is Salmo 23, subject to owner confirmation and HNK-MAV package approval. No rights or publication permission is inferred.
+
+
+## Owner-approved HNK-MAV study-model dependency clarification — 2026-12-20
+
+The catalog contract referenced by this ADR now uses the owner-approved HNK-MAV dependency chain TE → TD → official FE. FE-NA remains an optional separate contextual modality. The package schema is 2.0.0 because the dependency validation semantics changed incompatibly. This clarification does not alter ADR-003 runtime boundaries, approve the HNK-MAV operational study package, grant reproduction/distribution rights, or admit content. Implementation and CI evidence are tracked in the catalog design and central decision register.
