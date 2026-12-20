@@ -596,3 +596,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhuma interpretação foi transferida à Bíblia HNK-MAV; a Bíblia permanece autônoma e exclusivamente cristã.
 - As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
 - Próxima etapa: Bloco B — capítulos I–VI.
+
+
+## Bloco B de O Evangelho Segundo o Espiritismo — 2026-12-20
+
+- Estudados os capítulos I–VI: Não vim destruir a lei; Meu Reino não é deste mundo; Há muitas moradas na casa de meu Pai; Ninguém poderá ver o Reino de Deus se não nascer de novo; Bem-aventurados os aflitos; O Cristo Consolador.
+- Separadas as citações evangélicas, os comentários de Kardec e as instruções atribuídas a Espíritos.
+- Registradas as teses kardecistas das três revelações, vida futura, mundos habitados, reencarnação, justiça das aflições e identificação do Espiritismo com o Consolador.
+- A leitura de João 3 foi marcada para exame independente do grego, especialmente ἄνωθεν (anōthen) e o contexto de Nicodemos; a leitura reencarnacionista não foi apresentada como consenso exegético.
+- A identificação do Consolador com o Espiritismo foi registrada como interpretação kardecista, não como sentido cristão universal.
+- O capítulo V recebeu salvaguardas contra culpabilização por sofrimento, estigma sobre suicídio/doença e uso da doutrina para justificar injustiça ou omissão de cuidado.
+- Publicado `EVANGELHO_SEGUNDO_ESPIRITISMO_BLOCO_B_V1.md` e indexado no README.
+- Nenhuma interpretação foi transferida à Bíblia HNK-MAV, que permanece autônoma e exclusivamente cristã.
+- As seis decisões substantivas do proprietário permanecem pendentes. O domínio ESPIRITISMO continua em incubação.
+- Próxima etapa: Bloco C — capítulos VII–XIV.
