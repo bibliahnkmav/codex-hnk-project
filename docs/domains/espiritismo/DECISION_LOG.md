@@ -361,3 +361,12 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Mantém-se a classificação: 04/01/1868 = data atribuída à entrada administrativa na reprodução de La Idea; 06/01/1868 = início de venda anunciado na Revue Spirite; 01/02/1868 = data bibliográfica secundariamente atribuída à Bibliographie, com fascículo e página originais ainda a conferir.
 - Nenhuma cota formal foi inferida; nenhum contato ou pedido institucional foi enviado; nenhuma edição-base foi escolhida; autoria das variantes e seis decisões substantivas do proprietário permanecem pendentes.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+
+
+## Instrumento de pesquisa F18 de 1994 identificado — 2026-12-20
+
+- Localizada em Marie-Cécile Bouju (2022) a referência ao instrumento oficial das Archives nationales: *Intérieur ; Dépôt légal. Registres du dépôt légal de Paris et des départements (1810-1925)*, 1994, FranceArchives ID `7f36adca8b1374ef29c6612fa3a929391369a6d8`.
+- O URL correto indicado na bibliografia é https://francearchives.fr/findingaid/7f36adca8b1374ef29c6612fa3a929391369a6d8. A página não abriu nesta sessão; não se extraiu a cota individual nem o volume de 1868.
+- Bouju informa que os registros F18 II, F18 III e F18 IX foram digitalizados em 2020 a partir dos microfilmes. A disponibilidade digital não significa que a entrada de La Genèse já esteja indexada ou localizada.
+- A busca deve prosseguir pelo instrumento de 1994 na Salle de lecture virtuelle, identificando primeiro o volume de F18 III que cobre 1868 e, separadamente, as declarações pertinentes de F18 II.
+- O número visível “753” continua sem correspondência comprovada com cota, volume ou microfilme.
