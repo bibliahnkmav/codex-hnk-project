@@ -414,3 +414,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Nenhum pedido foi enviado às Archives nationales. Consulta institucional ou pedido de reprodução depende de autorização específica.
 - Nenhuma edição-base foi escolhida; nenhuma fraude/adulteração foi declarada; autoria/aprovação das variantes permanece aberta; as seis decisões substantivas do proprietário continuam pendentes.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+
+
+## Início do desenvolvimento estrutural de O Livro dos Espíritos — 2026-12-20
+
+- Criado LIVRO_DOS_ESPIRITOS_STRUCTURAL_STUDY_V1.md com a estrutura integral do sumário da edição FEB consultada, os elementos preliminares e finais, quatro partes, 29 capítulos, eixos pedagógicos, matriz inicial de conceitos, questões críticas e plano de desenvolvimento por blocos.
+- Conferida diretamente a ficha catalográfica e o sumário do PDF FEB: 93ª edição, 1ª impressão, edição histórica, maio de 2013, tradução de Guillon Ribeiro, ISBN 978-85-7328-728-8.
+- Identificada distinção textual relevante: a primeira edição francesa de 1857 tem três livros e 24 capítulos; a edição francesa de 1860 apresenta estrutura ampliada em quatro livros; a edição FEB consultada também apresenta quatro partes e 29 capítulos.
+- Correção metodológica: 1857 identifica a publicação original, mas a ficha FEB consultada não especifica, por si só, qual exemplar/edição francesa serviu de base imediata à tradução Guillon Ribeiro. Não se afirma que a tradução FEB reproduza a primeira edição nem que sua base exata seja a segunda ou terceira edição sem prova adicional.
+- Criado o documento estrutural, atualizado BIBLIOGRAPHY_REGISTER.md com a ressalva de proveniência, e atualizado README.md com o novo documento e o novo ciclo de desenvolvimento.
+- Os três arquivos foram relidos no GitHub e os conteúdos novos foram confirmados.
+- Próxima entrega: Bloco A — Introdução, Prolegômenos e Parte Primeira, com análise das questões e respostas e distinção entre texto, doutrina, interpretação e avaliação crítica.
+- A pesquisa arquivística de A Gênese permanece em trilha paralela e não bloqueia o avanço dos outros livros. As seis decisões substantivas reservadas ao proprietário continuam pendentes. Nenhum conteúdo foi transferido à Bíblia HNK-MAV; Constituição de Lucidez e HNK-KODE permanecem inalterados.
