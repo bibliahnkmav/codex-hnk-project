@@ -1,4 +1,4 @@
-import type { QuestRuntimeDefinition } from "@hnk/quest-engine";
+import type { QuestRendererRegistry, QuestRuntimeDefinition } from "@hnk/quest-engine";
 
 export const PRACTICE_CATALOG_SCHEMA_VERSION = "1.0.0" as const;
 
@@ -95,7 +95,7 @@ export interface AdmissionEvidenceContext {
   verifyRights: (decision: RightsDecisionRef, use: "preview" | "execute") => boolean;
   verifySafety: (reviewRef: string) => boolean;
   verifyRuntimeDefinition: (ref: ImmutableRuntimeDefinitionRef) => QuestRuntimeDefinition | undefined;
-  rendererRegistry: Parameters<typeof import("@hnk/quest-engine").assertQuestRendererCoverage>[1];
+  rendererRegistry: QuestRendererRegistry;
 }
 
 export interface AdmissionResult {
