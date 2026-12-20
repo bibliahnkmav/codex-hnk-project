@@ -109,3 +109,12 @@ The project owner approved the CODEX-HNK correction proposal with the response *
 
 
 **Implementation-level lineage clarification:** in the CODEX-HNK schema 2.0.0 representation, official FE records both `derived_from: TERAPEUTICO_DEVOCIONAL` and `foundation_ref: TEOLOGICO_ESPIRITUAL`. The separate fields preserve immediate derivation and explicit foundational lineage without conflating them.
+
+
+## 8. Follow-up after owner authorization to proceed — 2026-12-20
+
+The owner responded **AS** to proceed with the next stage. The HNK-MAV operational specification `02_ESTUDOS/ESPECIFICACAO_OPERACIONAL_TE_TD_FE.md` was revised in the HNK-MAV repository to version 0.1.2, retaining status **EM_REVISAO**. Core dependency language now states TE → TD → official FE; official FE requires approved TD and keeps explicit TE lineage; FE-NA is an optional contextual modality derived from TE, with its own record and approval. Production flow and pilot status table were aligned. HNK-MAV commit: `127c71ebf09631e99da5006ea94263f0ee6441be`.
+
+**Not approved:** the operational specification itself remains EM_REVISAO. The owner’s AS authorized continuation/revision and was not treated as editorial approval. No biblical study was initiated, no text was changed, and no rights were granted.
+
+**Remaining review gap:** separate template/checklist files were not identified in the inspected scope; the specification revision explicitly avoids claiming those files were updated. Their exact paths must be located and audited before the operational package can be submitted as complete. After that, present the consolidated 0.1.2 package for the owner’s explicit editorial decision.
