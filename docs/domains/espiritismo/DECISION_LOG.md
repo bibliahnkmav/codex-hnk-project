@@ -267,3 +267,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Resultado: novo testemunho da segunda edição identificado diretamente; nenhuma primeira edição materialmente autenticada; nenhum cotejo diplomático novo realizado.
 - Próximo passo: obter o primeiro PDF IPEAK ou reprodução institucional, conferir folha de rosto/colofão/proveniência, e obter o T72 BnF para cotejo. Nenhuma edição-base foi escolhida; autoria de variantes, hipótese de fraude e as seis decisões substantivas permanecem em aberto.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+
+
+## Dossiê ampliado da cronologia editorial de A Gênese — atualização de 2026-12-20
+
+- Criado `GENESE_EDITORIAL_CHRONOLOGY_AND_EVIDENCE_MATRIX_V1.md`, consolidando fontes contemporâneas, testemunhos digitais, registros institucionais e estudos posteriores em uma matriz de evidências.
+- Reexaminada a *Revue Spirite* de 1868 em sua tradução FEB digitalizada: janeiro anuncia a disponibilidade da obra em 6/1/1868; fevereiro afirma que a segunda edição estava em impressão sem nenhuma alteração; março informa que a segunda estava quase esgotada e que a terceira era impressa para evitar interrupção.
+- A notícia de março confirma a produção da terceira edição, mas não repete literalmente a afirmação “sem alteração”; identidade integral da terceira deve ser apoiada por cotejo e documentação adicional.
+- A quarta edição possui testemunho digital com folha de rosto “Quatrième édition” e ano impresso 1868. A data efetiva de impressão é questão distinta: estudos posteriores citados no dossiê a situam em 1869, enquanto o ano impresso permanece 1868. A *Revue Spirite* consultada não contém anúncio localizado da quarta edição.
+- O índice KardecPedia lista separadamente primeira, segunda, terceira, quarta, quinta 1869 e quinta 1872. Os links dos downloads da primeira, terceira, quarta e quinta foram localizados, mas o mecanismo de navegação falhou ao abri-los nesta sessão.
+- O testemunho digital da quinta edição de 1869 apresenta folha de rosto “revue, corrigée et augmentée”; a ficha BnF da quinta edição com depósito legal em 1872 segue como objeto separado, ainda não cotejado.
+- Estudos tipográficos, estudos de depósitos legais e interpretações de adulteração/autoria foram apresentados como linhas historiográficas identificadas, não como conclusões HNK adotadas. As diferenças entre pedido de impressão, depósito legal, estoque, matriz e exemplar foram explicitadas.
+- O dossiê preserva a conclusão metodológica: participação de Kardec em revisão é sustentada por documentos já identificados, mas a autoria e aprovação de cada variante exigem a ligação documental entre manuscritos, provas, composição, matrizes e exemplares.
+- Nenhuma edição-base foi selecionada; nenhuma fraude/adulteração foi declarada; seis decisões substantivas permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- README atualizado para indexar o dossiê ampliado.
