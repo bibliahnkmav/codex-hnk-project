@@ -370,3 +370,14 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Bouju informa que os registros F18 II, F18 III e F18 IX foram digitalizados em 2020 a partir dos microfilmes. A disponibilidade digital não significa que a entrada de La Genèse já esteja indexada ou localizada.
 - A busca deve prosseguir pelo instrumento de 1994 na Salle de lecture virtuelle, identificando primeiro o volume de F18 III que cobre 1868 e, separadamente, as declarações pertinentes de F18 II.
 - O número visível “753” continua sem correspondência comprovada com cota, volume ou microfilme.
+
+
+## Correção da relação entre depósito legal e Bibliographie — 2026-12-20
+
+- Adendo 2 incorporado a `GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md`.
+- Bouju (2022) esclarece que a *Bibliographie de la France*, desde 1813, listava obras recebidas pelo Ministério do Interior. Portanto, a data 01/02/1868 deve ser tratada como data do fascículo da listagem bibliográfica, provavelmente posterior à entrada manuscrita de 04/01/1868, e não como evento independente do depósito legal.
+- Identificado o fascículo *Bibliographie de la France*, 2ª série, 57º ano, nº 5, 1º/02/1868. A página e o número da entrada específica de *La Genèse* não foram conferidos. Números encontrados para outras obras no mesmo fascículo não foram atribuídos a Kardec.
+- As faixas arquivísticas F18* III aparecem com variantes nas fontes: Meizel (2017) descreve 33–261 (1842–1925) e, em outra passagem, 33–241 (1842–1913); Bouju (2022), nota 57, transcreve F18 III 1–241. A divergência foi preservada para resolução pelo instrumento oficial de 1994; nenhuma cota individual foi inferida.
+- FEAL (2021) relata declaração 9.460 de 07/10/1867 (pedido para 3.000 exemplares), depósito 61 de 04/01/1868, declaração 10.769 de 19/12/1872 (pedido para 2.000 exemplares) e depósito 9.181 de 23/12/1872. Registrados como pistas secundárias; não equivalem à inspeção dos originais nem resolvem autoria/aprovação das variantes.
+- A pesquisa mantém separados dados administrativos relatados, interpretações jurídico-editoriais da fonte e conclusões próprias do HNK.
+- Nenhuma edição-base foi escolhida; nenhuma fraude foi declarada; seis decisões substantivas do proprietário permanecem pendentes; Constituição, Bíblia HNK-MAV e HNK-KODE inalterados.
