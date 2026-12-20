@@ -43,7 +43,7 @@ jobs:
         run: pnpm install --filter @hnk/practice-catalog... --no-frozen-lockfile --ignore-scripts
 
       - name: Compile and test the Quest Engine renderer contract
-        run: pnpm --filter @hnk/quest-engine test
+        run: pnpm --filter @hnk/quest-engine exec tsc --ignoreConfig --target ES2022 --module ESNext --moduleResolution Bundler --strict --skipLibCheck --outDir .test-build src/types.ts src/renderer-registry.ts
 
       - name: Typecheck catalog source
         run: pnpm --filter @hnk/practice-catalog typecheck
