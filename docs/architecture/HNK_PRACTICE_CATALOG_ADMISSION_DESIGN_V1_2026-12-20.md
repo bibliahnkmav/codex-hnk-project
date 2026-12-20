@@ -94,6 +94,7 @@ interface BiblicalStudyModelRef {
   approval_ref: string;
   role: "FOUNDATIONAL" | "DERIVED";
   derived_from?: string;
+  foundation_ref?: string;
 }
 
 interface PracticeCatalogEntry {
@@ -276,7 +277,7 @@ Historical V1 implementation enforced TE (FOUNDATIONAL), TD (DERIVED from TE), a
 **Normative dependency chain:**
 - TEOLOGICO_ESPIRITUAL (TE): FOUNDATIONAL.
 - TERAPEUTICO_DEVOCIONAL (TD): DERIVED directly from the approved TE.
-- FOCADO_ESPIRITUALIDADE (official FE): DERIVED directly from the approved TD, with explicit TE lineage retained in its approved source/model record.
+- FOCADO_ESPIRITUALIDADE (official FE): DERIVED directly from the approved TD (`derived_from: TERAPEUTICO_DEVOCIONAL`) and separately retains explicit TE lineage (`foundation_ref: TEOLOGICO_ESPIRITUAL`).
 - FE-NA: optional contextual modality, separate from the three mandatory base models; not a fourth mandatory model and not a substitute for official FE.
 
 **Compatibility:** catalog schema is now 2.0.0. The major bump is intentional because the accepted validation semantics changed incompatibly even though the field shape did not. Schema 1.0.0 records are not silently reinterpreted. The current Portal catalog remains empty, so no catalog data migration is necessary.
