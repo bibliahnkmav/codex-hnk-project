@@ -557,3 +557,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, cotejo francês-português e análise de proveniência das dissertações permanecem pendentes.
 - Nenhuma prática mediúnica foi autorizada ou ensinada. As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: consolidação integral de `O Livro dos Médiuns`, com matriz de conceitos, dependências, temas transversais e auditoria de salvaguardas.
+
+
+## Consolidação integral inicial de O Livro dos Médiuns — 2026-12-20
+
+- Consolidada a arquitetura integral da Introdução, Primeira Parte, Segunda Parte, Regulamento, Dissertações e Vocabulário a partir do estudo estrutural e Blocos A–E.
+- Criada matriz dos quinze conceitos ESP com referências de entrada em O Livro dos Médiuns; definições e mapeamentos continuam não finais e dependentes do corpus dos cinco livros.
+- Reorganizado o mapa de dependências como sequência pedagógica, sem inferir relações ontológicas ou causais. Mediunidade e obsessão permanecem relacionadas, mas não como diagnóstico nem dependência causal.
+- Consolidada revisão transversal sobre premissas metafísicas, método, evidência, fenômenos, papel do médium, saúde mental, infância, identidade, contradições, fraude, evocações, luto, organização coletiva e vocabulário.
+- Preservadas as lacunas: revisão item a item, cotejo integral francês-português e identificação material da 49ª edição francesa.
+- Publicado `LIVRO_DOS_MEDIUNS_CONSOLIDACAO_INTEGRAL_V1.md` e indexado no README. O documento não substitui os Blocos A–E e não promove o estudo a cânone.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa da sequência principal: estudo estrutural de `O Evangelho Segundo o Espiritismo`. A revisão fina de `O Livro dos Médiuns` permanece como pendência paralela.
