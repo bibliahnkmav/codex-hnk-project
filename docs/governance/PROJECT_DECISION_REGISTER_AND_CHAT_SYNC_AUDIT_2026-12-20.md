@@ -361,3 +361,8 @@ The CODEX-HNK catalog remains empty for biblical content. The HNK-MAV operationa
 
 
 **CI evidence for schema 2.0.0:** GitHub Actions run [50696826483](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50696826483), tested code commit `681476559e664b353d54d39cd68edde43a713a6c`, PASS. Renderer-contract compilation, catalog typecheck, 20/20 unit tests and focused `/practice` route typecheck passed. Tests explicitly verify TD derives from TE, official FE derives from TD, FE separately references TE through `foundation_ref`, and omission of that foundational link is rejected. Full web build, browser E2E, source rights, content admission and release remain unclaimed.
+
+
+## 18. HNK-MAV operational specification follow-up — 2026-12-20
+
+Owner response **AS** authorized continuation of the next stage: reconcile the HNK-MAV operational study specification with approved DEC-2026-12-20-005. HNK-MAV `02_ESTUDOS/ESPECIFICACAO_OPERACIONAL_TE_TD_FE.md` revised to version 0.1.2 and committed as `127c71ebf09631e99da5006ea94263f0ee6441be`; document status remains **EM_REVISAO**. Corrections: TE → TD → official FE; official FE derives from approved TD and preserves explicit TE lineage; FE-NA remains optional/contextual, derived from TE with independent identity/approval; production flow and pilot table updated. This AS did not approve the HNK-MAV specification, initiate any biblical study, alter approved biblical text or grant rights. Separate template/checklist artifacts remain to be located and checked; no update to them is claimed.
