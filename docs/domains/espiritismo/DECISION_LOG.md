@@ -308,3 +308,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Foi identificada divergência de datas para o depósito legal da primeira edição: FEAL indica 04/01/1868; estudo de depósitos legais indica 01/02/1868; FEMS informa venda em 06/01/1868. Depósito legal e início de venda são eventos distintos; a divergência 04/01 versus 01/02 permanece aberta.
 - Classificação corrigida: PRIMEIRA EDIÇÃO — EVIDÊNCIA BIBLIOGRÁFICA E FAC-SIMILAR PUBLICADA; IDENTIFICAÇÃO DO EXEMPLAR INTEGRAL E AUTENTICAÇÃO MATERIAL INDEPENDENTE PENDENTES.
 - O dossiê `GENESE_FIRST_EDITION_WITNESS_AND_1869_CHRONOLOGY_REASSESSMENT_V1.md` recebeu o adendo 11 com a matriz corrigida, limites e fontes. Não houve seleção de edição-base nem decisão doutrinária.
+
+
+## Auditoria de testemunhos Florença–Tournai–BnF — atualização de 2026-12-20
+
+- Criado GENESE_FLORENCE_TOURNAI_BNF_WITNESS_AUDIT_V1.md.
+- Separados três objetos que não podem ser tratados como o mesmo exemplar: (a) frontispício reproduzido pela FEAL e atribuído editorialmente a exemplar da Biblioteca Nacional de Florença; (b) registro Google Books DIErB97VOk8C, que indica “Original from: National Central Library of Florence”, mas cataloga “Edition 10”; (c) exemplar físico Tournai, cota XIII-B.7, código 56802, catalogado como 1868 e 459 páginas, sem ordinal da edição.
+- A ficha oficial BnF FRBNF30010935 foi aberta diretamente: quinta edição revista, corrigida e aumentada; Paris, Librairie spirite; depósito legal 1872; impressão Typ. Rouge frères; IV–472 páginas; objeto digital NUMM-904007; exemplar físico R-39905.
+- O link de consulta Gallica do NUMM-904007 foi seguido, mas retornou erro de acesso nesta sessão. O registro catalográfico está confirmado; o texto integral não foi obtido nem cotejado.
+- A ficha Tournai fornece endereço e contato institucional. Foi elaborado plano neutro de solicitação de imagens e dados de proveniência; nenhum contato foi enviado.
+- O relatório explicita que o fac-símile FEAL e o registro Google Books de Florença não foram correlacionados, que o exemplar Tournai não pode ser chamado de primeira edição e que a ficha BnF não substitui o exame do fac-símile.
+- Nenhuma edição-base foi escolhida; nenhuma hipótese de fraude/adulteração foi promovida a fato; autoria/aprovação de variantes permanece não resolvida; seis decisões substantivas do proprietário continuam pendentes.
+- Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- README atualizado para indexar o novo relatório.
