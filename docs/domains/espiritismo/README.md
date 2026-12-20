@@ -65,6 +65,7 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [LIVRO_DOS_MEDIUNS_ESTUDO_ESTRUTURAL_V1.md](LIVRO_DOS_MEDIUNS_ESTUDO_ESTRUTURAL_V1.md) | Estrutura da edição FEB de O Livro dos Médiuns, metadados, 2 partes, 36 capítulos, história editorial preliminar e salvaguardas | Estrutura FEB conferida; análise por blocos e cotejo francês pendentes |
 | [LIVRO_DOS_MEDIUNS_BLOCO_A_V1.md](LIVRO_DOS_MEDIUNS_BLOCO_A_V1.md) | Estudo da Introdução e Primeira Parte, capítulos I–IV, itens 1–51: existência dos Espíritos, maravilhoso/sobrenatural, método e sistemas | Síntese inicial concluída; revisão item a item e cotejo francês pendentes |
 | [LIVRO_DOS_MEDIUNS_BLOCO_B_V1.md](LIVRO_DOS_MEDIUNS_BLOCO_B_V1.md) | Estudo da Segunda Parte, capítulos I–XIII, itens 52–158: manifestações físicas e inteligentes, aparições e formas de comunicação | Síntese inicial concluída; revisão item a item, cotejo francês e validação das alegações pendentes |
+| [LIVRO_DOS_MEDIUNS_BLOCO_C_V1.md](LIVRO_DOS_MEDIUNS_BLOCO_C_V1.md) | Estudo da Segunda Parte, capítulos XIV–XXII, itens 159–236: tipos de médiuns, formação, influência, saúde e animais | Síntese inicial concluída; revisão item a item, cotejo francês e revisão clínica/histórica pendentes |
 
 ## Corpus de referência
 
@@ -88,7 +89,7 @@ A política de referência editorial prioriza edições FEB atuais em português
 
 ## Próximo ciclo de desenvolvimento
 
-- Frente principal: desenvolver O Livro dos Espíritos por blocos; Blocos A (questões 1–75), B (questões 76–613), C (questões 614–919) e D (questões 920–1019 e Conclusão) publicados; consolidação integral inicial publicada em LIVRO_DOS_ESPIRITOS_CONSOLIDACAO_INTEGRAL_V1.md; estudo estrutural de O Livro dos Médiuns publicado em LIVRO_DOS_MEDIUNS_ESTUDO_ESTRUTURAL_V1.md; Bloco A — Introdução e Primeira Parte (capítulos I–IV, itens 1–51) publicado; Blocos A (Introdução e Primeira Parte, itens 1–51) e B (Segunda Parte, capítulos I–XIII, itens 52–158) publicados; próxima etapa: Bloco C — capítulos XIV–XXII.
+- Frente principal: desenvolver O Livro dos Espíritos por blocos; Blocos A (questões 1–75), B (questões 76–613), C (questões 614–919) e D (questões 920–1019 e Conclusão) publicados; consolidação integral inicial publicada em LIVRO_DOS_ESPIRITOS_CONSOLIDACAO_INTEGRAL_V1.md; estudo estrutural de O Livro dos Médiuns publicado em LIVRO_DOS_MEDIUNS_ESTUDO_ESTRUTURAL_V1.md; Bloco A — Introdução e Primeira Parte (capítulos I–IV, itens 1–51) publicado; Blocos A (itens 1–51), B (itens 52–158) e C (itens 159–236) publicados; próxima etapa: Bloco D — capítulos XXIII–XXVIII.
 - Frente documental paralela: manter as pendências de proveniência de A Gênese em seus dossiês, sem bloquear o estudo dos outros livros.
 - Sequência do corpus: após o panorama e estudo de O Livro dos Espíritos, avançar para O Livro dos Médiuns, O Evangelho Segundo o Espiritismo e O Céu e o Inferno.
 - As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
