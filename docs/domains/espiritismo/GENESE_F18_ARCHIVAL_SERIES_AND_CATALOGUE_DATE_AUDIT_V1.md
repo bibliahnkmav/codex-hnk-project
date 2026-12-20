@@ -120,3 +120,63 @@ O endereço foi recuperado da referência bibliográfica de Bouju. A página nã
 Bouju também informa que os registros F18 II, F18 III e F18 IX foram digitalizados em 2020 a partir dos microfilmes. Isso torna a consulta remota plausível pelo ambiente oficial das Archives nationales, mas não comprova que todas as imagens estejam indexadas por título ou nome de autor, nem que a entrada de *La Genèse* tenha sido identificada.
 
 **Próxima ação documental:** consultar o instrumento de pesquisa identificado acima na Salle de lecture virtuelle, navegar pela descrição da sous-série F18 III e identificar o volume que cobre 1868; em paralelo, verificar os registros F18 II para as declarações dos impressores. A cota “753” continua sem equivalência formal demonstrada.
+
+
+## Adendo 2 — correção da relação entre depósito legal e Bibliographie (2026-12-20)
+
+### 1. A *Bibliographie de la France* não é um sistema inteiramente independente do depósito legal
+
+A formulação anterior de que 01/02/1868 seria simplesmente um “evento bibliográfico distinto” precisa de precisão. Marie-Cécile Bouju explica que o depósito legal francês era uma obrigação administrativa e que, desde 1813, a *Bibliographie de la France* funcionava como publicação que listava os livros recebidos pelo Ministério do Interior. Assim, a data 01/02/1868 pode ser a data do fascículo em que a notícia do livro foi publicada, enquanto 04/01/1868 é a data atribuída à entrada manuscrita no registro administrativo reproduzido em *La Idea*.
+
+A leitura metodologicamente mais segura passa a ser:
+- **04/01/1868:** data da entrada manuscrita nº 61, conforme reprodução publicada; original ainda não conferido diretamente.
+- **01/02/1868:** data do fascículo da *Bibliographie de la France* em que o estudo compilatório de 2020 situa a notícia da primeira edição; o fascículo original e a entrada específica de *La Genèse* ainda precisam ser examinados.
+- **06/01/1868:** data de início de venda anunciada na *Revue Spirite*.
+
+Portanto, 01/02 não deve ser descrito como um evento sem relação com o depósito legal. É provavelmente a data de publicação da listagem bibliográfica derivada do circuito do depósito, posterior à data administrativa registrada em 04/01. A hipótese é coerente, mas ainda depende da consulta ao fascículo original e do confronto com a entrada 61.
+
+### 2. Identificação bibliográfica do fascículo
+
+A busca confirmou a referência geral do fascículo: *Bibliographie de la France*, 2ª série, 57º ano, nº 5, datado de 1º de fevereiro de 1868. Resultados de catálogo e bibliografia musical remetem a esse fascículo e à paginação de suas notícias, mas isso **não confirma por si só** a página ou o número de registro específico de *La Genèse*. Não atribuir à obra a página 52 ou o registro 254: esses dados encontrados em páginas de catálogo pertencem a outras obras listadas no mesmo fascículo.
+
+### 3. Correção das faixas arquivísticas F18* III
+
+As fontes consultadas não apresentam uma única descrição idêntica da faixa:
+- Meizel (2017) descreve a série geral dos registros de Paris como **F18* III 33–261 (1842–1925)** e, para o período efetivamente examinado em seu estudo, identifica os registros **F18* III 173–180, 184–197 e 199–214**, que começam em 1881. Esses registros amostrais não cobrem 1868.
+- Em outra passagem, a mesma tese descreve **F18* III 33–241 (1842–1913)** como faixa de registros de depósito de livros de Paris.
+- Bouju (2022), na nota 57, transcreve **F18 III 1–241**, enquanto sua nota remete ao instrumento de pesquisa de 1994. A grafia sem asterisco e a amplitude distinta foram mantidas como aparecem na fonte.
+
+A discrepância deve ser resolvida pelo instrumento oficial de 1994 e pelo catálogo atual das Archives nationales, não por harmonização editorial. A faixa **33–261** é uma referência publicada relevante para a pesquisa dos registros parisienses, mas ainda não identifica o volume que contém 1868. Nenhuma cota individual foi obtida.
+
+### 4. Nova fonte sobre as declarações de impressão e o depósito
+
+A edição FEAL de *A Gênese* (2021), em sua apresentação, relata:
+- declaração nº 9.460, de 07/10/1867, como pedido para imprimir 3.000 exemplares;
+- depósito legal nº 61, de 04/01/1868;
+- declaração nº 10.769, de 19/12/1872, como pedido para imprimir 2.000 exemplares da edição descrita como revista, corrigida e aumentada;
+- depósito legal nº 9.181, de 23/12/1872.
+
+A fonte é útil para identificar números e datas de documentos a localizar. Entretanto, a apresentação também defende uma interpretação jurídico-editorial sobre a quinta edição. Este relatório registra os dados documentais relatados, mas não adota automaticamente suas conclusões sobre autorização autoral, validade jurídica ou autoria de cada variante. Isso exige exame dos documentos originais, sucessão, inventário, matrizes e exemplares.
+
+### 5. Fonte arquivística metodológica e limite da pesquisa
+
+Bouju (2022) confirma que os registros F18 II, F18 III e F18 IX foram digitalizados em 2020 a partir de microfilmes e indica o instrumento de pesquisa oficial de 1994. A tese de Meizel (2017) informa que consultou microfilmes F18* II 116–182 para declarações de impressores entre 1866 e 1881, e F18* III 173–180 etc. para registros de depósito posteriores a 1881. A amostra da tese não prova que a autora tenha consultado o volume específico de 1868.
+
+A consulta ao endereço FranceArchives do instrumento de 1994 não foi concluída nesta sessão. O número “753” continua sendo apenas o número visível na reprodução publicada de *La Idea*, sem equivalência formal demonstrada com uma cota arquivística.
+
+### 6. Fontes adicionais
+
+- Marie-Cécile Bouju, “La Destruction des archives du dépôt légal” (2022), especialmente p. 55, nota 57. https://bibliopiaf.ebsi.umontreal.ca/bibliographie/H3R38A9R/download/KZHNEICD/Bouju%20-%202022%20-%20La%20Destruction%20des%20archives%20du%20d%C3%A9p%C3%B4t%20l%C3%A9gal.pdf
+- Laureline Meizel, *Inventer le livre illustré par la photographie en France : 1867–1897* (2017). https://www.academia.edu/34861694/Inventer_le_livre_illustr%C3%A9_par_la_photographie_en_France_1867_1897_Th%C3%A8se_2017_
+- FEAL, *A Gênese — conforme o texto original da primeira edição de 1868* (2021), apresentação, pp. 17–18. https://www.comkardec.net.br/wp-content/uploads/2024/02/a_genese_2021_00.pdf
+- AllanKardec.online, *Estudo referente aos Depósitos Legais* (2020), seção “A Gênese”. https://allankardec.online/wp-content/uploads/2020/07/20200720DEPOLEG.pdf
+- *Bibliographie de la France*, 2ª série, 57º ano, nº 5, 1º de fevereiro de 1868 — fascículo identificado; notícia individual de *La Genèse* ainda não inspecionada diretamente.
+
+### 7. Estado após a correção
+
+- A relação entre o registro manuscrito de 04/01 e a notícia bibliográfica de 01/02 foi refinada: são provavelmente momentos diferentes do mesmo circuito de depósito e divulgação bibliográfica, não necessariamente sistemas independentes.
+- A página e o número de registro da notícia de *La Genèse* em 01/02 permanecem não confirmados; números de outras obras do fascículo não podem ser transferidos para Kardec.
+- As descrições F18* III 33–261, 33–241 e F18 III 1–241 permanecem registradas como variantes bibliográficas a resolver no instrumento oficial.
+- As declarações 9.460 e 10.769 e o depósito 9.181 são pistas documentais mais específicas, mas ainda não foram examinados nos originais.
+- Nenhuma edição-base foi escolhida, nenhuma fraude foi declarada e nenhuma variante foi atribuída sem cadeia documental suficiente.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
