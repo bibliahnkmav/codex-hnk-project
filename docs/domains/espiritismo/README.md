@@ -57,6 +57,8 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 
 | [GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md](GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md) | Auditoria das séries F18* II/III/IX, distinção entre declaração de impressor e depósito legal, e reconciliação da data bibliográfica de 01/02/1868 | Série pertinente identificada; volume exato 1868, cota formal, fascículo da Bibliographie e declarações individuais ainda pendentes |
 
+| [LIVRO_DOS_ESPIRITOS_BLOCO_A_V1.md](LIVRO_DOS_ESPIRITOS_BLOCO_A_V1.md) | Estudo da Introdução, Prolegômenos e Parte Primeira (questões 1–75), com síntese doutrinária e crítica separada | Síntese inicial concluída; revisão questão a questão pendente |
+
 ## Corpus de referência
 
 1. *O Livro dos Espíritos* (1857).
