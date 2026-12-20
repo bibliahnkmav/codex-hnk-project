@@ -119,3 +119,6 @@ Remaining acceptance gates: choose a first practice; verify its immutable source
 ## Owner-approved HNK-MAV study-model dependency clarification — 2026-12-20
 
 The catalog contract referenced by this ADR now uses the owner-approved HNK-MAV dependency chain TE → TD → official FE. FE-NA remains an optional separate contextual modality. The package schema is 2.0.0 because the dependency validation semantics changed incompatibly. This clarification does not alter ADR-003 runtime boundaries, approve the HNK-MAV operational study package, grant reproduction/distribution rights, or admit content. Implementation and CI evidence are tracked in the catalog design and central decision register.
+
+
+The schema 2.0.0 representation preserves both official FE relationships explicitly: `derived_from` points to TERAPEUTICO_DEVOCIONAL, while `foundation_ref` points to TEOLOGICO_ESPIRITUAL. This is lineage metadata only; it does not create a new study model or alter HNK-MAV source authority.
