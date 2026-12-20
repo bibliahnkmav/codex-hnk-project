@@ -52,6 +52,7 @@ const context = () => ({
   verifySource: () => true,
   verifyApproval: () => true,
   verifyRights: () => true,
+  verifyRendererCoverage: () => true,
   verifySafety: () => true,
   verifyRuntimeDefinition: () => ({
     id: "example.runtime",
@@ -154,4 +155,26 @@ test("does not accept a non-array catalog payload", () => {
   const result = loadPracticeCatalog({ entries: [entry()] });
   assert.equal(result.entries.length, 0);
   assert.ok(result.errors[0].errors[0].includes("must be an array"));
+});
+
+test("requires renderer coverage evidence to be verified, not merely named", () => {
+  const ctx = context();
+  ctx.verifyRendererCoverage = () => false;
+  const result = evaluatePracticeAdmission(entry(), ctx);
+  assert.equal(result.level, "PREVIEWABLE");
+  assert.ok(result.blockers.some((item) => item.includes("renderer coverage evidence")));
+});
+
+test("rejects HNK-KODE linkage to a non-canonical repository", () => {
+  const item = entry();
+  item.source_refs[0].content_type = "HNK_KODE_TRANSLATION";
+  item.source_refs[0].derived_from = {
+    repository: "someone/other-bible",
+    path: "source.md",
+    commit: sha,
+    blob_sha: sha,
+    content_id: "psalm-23",
+    content_version: "1.0.0",
+  };
+  assert.ok(validatePracticeCatalogEntry(item).some((error) => error.includes("official HNK-MAV")));
 });
