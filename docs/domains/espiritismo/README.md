@@ -26,7 +26,10 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [DECISION_LOG.md](DECISION_LOG.md) | Decisões, propostas e questões em aberto | Consolidação do histórico |
 | [CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md](CONSTITUTIONAL_DOCTRINAL_AUDIT_V1.md) | Auditoria comparativa da Constituição de Lucidez com os cinco livros | Pesquisa preliminar; decisões reservadas ao proprietário |
 | [OWNER_DECISION_DOCKET_V1.md](OWNER_DECISION_DOCKET_V1.md) | Dossiê das seis deliberações reservadas ao proprietário | Instrumento aprovado para organizar respostas; deliberações substantivas ainda pendentes |
-| [GENESE_TEXTUAL_PROVENANCE_DOSSIER_V1.md](GENESE_TEXTUAL_PROVENANCE_DOSSIER_V1.md) | Pesquisa sobre a história editorial e variantes da primeira à quinta edição francesa de A Gênese | Pesquisa preliminar; autoria das alterações não resolvida |\n| [GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md](GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md) | Cotejo localizado do capítulo XV, seção “Superioridade da natureza de Jesus”, item 2 | Duas variantes lexicais identificadas; conferência fac-similar e revisão pendentes |\n| [GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md](GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md) | Cotejo complementar dos itens 52–67; registra variantes, numeração e divergência bibliográfica 1869/1872 | Preliminar; transcrições e exemplares requerem conferência material |
+| [GENESE_TEXTUAL_PROVENANCE_DOSSIER_V1.md](GENESE_TEXTUAL_PROVENANCE_DOSSIER_V1.md) | Pesquisa sobre a história editorial e variantes da primeira à quinta edição francesa de A Gênese | Pesquisa preliminar; autoria das alterações não resolvida |
+| [GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md](GENESE_CHAPTER_XV_VARIANT_COLLATION_V1.md) | Cotejo localizado do capítulo XV, seção “Superioridade da natureza de Jesus”, item 2 | Duas variantes lexicais identificadas; conferência fac-similar e revisão pendentes |
+| [GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md](GENESE_CHAPTER_XV_VARIANT_COLLATION_SUPPLEMENT_V1.md) | Cotejo complementar dos itens 52–67; registra variantes, numeração e divergência bibliográfica 1869/1872 | Preliminar; transcrições e exemplares requerem conferência material |
+| [GENESE_WITNESS_IDENTIFICATION_AUDIT_V1.md](GENESE_WITNESS_IDENTIFICATION_AUDIT_V1.md) | Identificação dos testemunhos de 1868, 1869 e 1872; confronto das pesquisas e limites de prova | Preliminar; cotejo independente e verificação de proveniência pendentes |
 
 ## Corpus de referência
 
@@ -50,4 +53,4 @@ A política de referência editorial prioriza edições FEB atuais em português
 
 ## Próximo gate
 
-Decisão do proprietário sobre os pontos da seção 10 da auditoria constitucional e doutrinária, seguida de revisão bibliográfica, doutrinária e humana antes de qualquer proposta de promoção canônica.
+Solicitar/obter a confirmação institucional da proveniência do exemplar de 1869, preservar e hashear as cópias digitais de 1869 e do objeto BnF NUMM-904007, reproduzir o cotejo integral entre os dois testemunhos e verificar os documentos primários de impressão e publicação. As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
