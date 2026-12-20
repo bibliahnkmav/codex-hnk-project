@@ -61,6 +61,7 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [LIVRO_DOS_ESPIRITOS_BLOCO_B_V1.md](LIVRO_DOS_ESPIRITOS_BLOCO_B_V1.md) | Estudo da Parte Segunda, capítulos I–XI (questões 76–613): mundo espiritual, encarnação, reencarnação, vida espírita, emancipação, intervenção e três reinos | Síntese inicial concluída; revisão questão a questão e decisões doutrinárias pendentes |
 | [LIVRO_DOS_ESPIRITOS_BLOCO_C_V1.md](LIVRO_DOS_ESPIRITOS_BLOCO_C_V1.md) | Estudo da Parte Terceira, capítulos I–XII (questões 614–919): lei natural, dez leis temáticas e perfeição moral | Síntese inicial concluída; revisão questão a questão e decisões doutrinárias pendentes |
 | [LIVRO_DOS_ESPIRITOS_BLOCO_D_V1.md](LIVRO_DOS_ESPIRITOS_BLOCO_D_V1.md) | Estudo da Parte Quarta (questões 920–1019) e Conclusão (nove itens): sofrimento, morte, vida futura e síntese da obra | Síntese inicial concluída; revisão questão a questão, cotejo de edição e decisões doutrinárias pendentes |
+| [LIVRO_DOS_ESPIRITOS_CONSOLIDACAO_INTEGRAL_V1.md](LIVRO_DOS_ESPIRITOS_CONSOLIDACAO_INTEGRAL_V1.md) | Consolidação dos Blocos A–D: arquitetura integral, matriz dos quinze conceitos, dependências pedagógicas, temas transversais e pendências | Consolidação documental inicial concluída; revisão questão a questão, cotejo integral e decisões humanas pendentes |
 
 ## Corpus de referência
 
@@ -84,7 +85,7 @@ A política de referência editorial prioriza edições FEB atuais em português
 
 ## Próximo ciclo de desenvolvimento
 
-- Frente principal: desenvolver O Livro dos Espíritos por blocos; Blocos A (questões 1–75), B (questões 76–613), C (questões 614–919) e D (questões 920–1019 e Conclusão) publicados; próxima etapa: consolidação integral de O Livro dos Espíritos e estudo estrutural de O Livro dos Médiuns, conforme LIVRO_DOS_ESPIRITOS_STRUCTURAL_STUDY_V1.md.
+- Frente principal: desenvolver O Livro dos Espíritos por blocos; Blocos A (questões 1–75), B (questões 76–613), C (questões 614–919) e D (questões 920–1019 e Conclusão) publicados; consolidação integral inicial publicada em LIVRO_DOS_ESPIRITOS_CONSOLIDACAO_INTEGRAL_V1.md; próxima etapa: estudo estrutural de O Livro dos Médiuns, conforme LIVRO_DOS_ESPIRITOS_STRUCTURAL_STUDY_V1.md.
 - Frente documental paralela: manter as pendências de proveniência de A Gênese em seus dossiês, sem bloquear o estudo dos outros livros.
 - Sequência do corpus: após o panorama e estudo de O Livro dos Espíritos, avançar para O Livro dos Médiuns, O Evangelho Segundo o Espiritismo e O Céu e o Inferno.
 - As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
