@@ -211,3 +211,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - O achado é tratado como diferença candidata de numeração, organização e formulação; a relevância interpretativa é potencialmente maior que as variantes lexicais dos itens 10–11, mas depende de localizar a frase no exemplar primário correto.
 - Próximo passo: identificar a edição-base da página KardecPedia e conferir o trecho por fac-símile nas testemunhas de 1869 e 1872; depois completar o cotejo integral dos itens 1–49.
 - Nenhuma edição foi escolhida como base canônica; autoria das variantes e decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+
+
+## Mapa comparativo do capítulo VII, itens 12–49 — atualização de 2026-12-20
+
+- Criado `GENESE_CHAPTER_VII_COMPARATIVE_LEADS_ITEMS_12_49_V1.md`, mapa preliminar baseado no volume II de `As edições de A Gênese` (Projeto Obras de Kardec, 2020), que se identifica como comparação em português entre a primeira edição de 1868 e a quinta edição de 1869/72.
+- O documento não trata o comparativo como testemunho primário; suas leituras são pistas a confirmar nos fac-símiles franceses.
+- Foram registrados: reformulação lexical sobre condições de vida; correção de erro de numeração a partir do item 20; possível supressão de analogia sobre carvão incandescente; acréscimo descritivo sobre a atmosfera primitiva; deslocamentos de numeração e notas na seção diluviana; acréscimo de nota extensa sobre mamutes; e mudança de formulação no item final.
+- O comparativo mostra que os itens finais 47–48 da primeira edição correspondem aos itens 48–49 da quinta edição, em consonância com o deslocamento observado nas páginas KardecPedia.
+- No item final, a coluna da quinta edição inclui afirmação de anterioridade da espécie humana por muitos milhares de anos em relação à data indicada pela Gênese bíblica; a coluna da primeira edição apresenta outra formulação e não contém essa frase. A redação da página KardecPedia é compatível com essa tradição textual, mas a página não identifica o exemplar francês de origem.
+- O acréscimo do item final tem potencial relevância interpretativa e foi marcado como prioridade para cotejo francês nos testemunhos de 1868, 1869 e 1872. Não se atribui autoria nem aprovação de cada variante a Kardec.
+- Próximo passo: cotejo diplomático por imagens e transcrição francesa independente; verificar especificamente a numeração do item 20, a analogia do carvão, a nota dos mamutes e a formulação sobre a antiguidade humana.
+- Nenhuma edição foi escolhida como base canônica; nenhuma decisão substantiva do proprietário foi tomada. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
