@@ -193,3 +193,18 @@ Cada bloco deverá separar exposição doutrinária, relato atribuído, comentá
 - As seis decisões substantivas do proprietário permanecem pendentes.
 - O domínio ESPIRITISMO permanece em incubação.
 - Próxima entrega: **Bloco A — Primeira Parte, capítulos I–II: O porvir e o nada; Temor da morte**.
+
+
+## Adendo — avanço dos Blocos A–D e próxima etapa (2026-12-20)
+
+A sequência de estudos da Primeira Parte avançou:
+- Bloco A: capítulos I–II;
+- Bloco B: capítulos III–V;
+- Bloco C: capítulos VI–VII;
+- Bloco D: capítulos VIII–XI.
+
+O Bloco D está publicado em `CEU_E_INFERNO_BLOCO_D_V1.md`. Abrange angelologia, demonologia, manifestações modernas e a discussão de Kardec sobre a proibição de evocar os mortos. Inclui auditoria preliminar de Deuteronômio 18:9–14, Levítico 19:31; 20:6,27, 1 Samuel 28 e 1 Crônicas 10:13–14.
+
+**Correção metodológica registrada:** Kardec interpreta a proibição mosaica como ligada especialmente à adivinhação e aos abusos mágico-religiosos. A leitura textual confirma que Deuteronômio 18 inclui explicitamente quem consulta *ʾōb*, *yiddeʿōnî* e quem busca os mortos, no conjunto de práticas proibidas. A conclusão de que a proibição não alcançaria comunicações alegadamente morais/caridosas é interpretação de Kardec, não afirmação expressa do texto hebraico. A aplicação cristã da legislação mosaica permanece questão hermenêutica distinta.
+
+A estrutura editorial registrada neste documento permanece a mesma. A base francesa integral da tradução FEB não foi identificada materialmente e a comparação entre sumários de 1865 e 1869 continua pendente. A próxima etapa é a consolidação integral inicial dos quatro blocos, sem declarar revisão item a item concluída.
