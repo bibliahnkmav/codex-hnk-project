@@ -70,9 +70,9 @@ requireText(mobile, 'Reflexão opcional e temporária', 'mobile ephemeral reflec
 requireText(mobile, 'Não são cifrados, salvos ou enviados ao servidor', 'mobile ephemeral reflection warning');
 
 const extractSealGate = (source, label) => {
-  const match = source.match(/const canSeal\\s*=\\s*Boolean\\(([^;]*?)\\);/s);
+  const match = source.match(/const canSeal\s*=\s*Boolean\\(([^;]*?)\\);/s);
   if (!match) fail(`${label}: missing canSeal gate`);
-  return match[1].replace(/\\s+/g, '');
+  return match[1].replace(/\s+/g, '');
 };
 const webSealGate = extractSealGate(web, 'web completion gate');
 const mobileSealGate = extractSealGate(mobile, 'mobile completion gate');
@@ -91,7 +91,7 @@ for (const requirement of [
   if (!webSealGate.includes(requirement)) fail(`web completion gate: missing ${requirement}`);
   if (!mobileSealGate.includes(requirement)) fail(`mobile completion gate: missing ${requirement}`);
 }
-if (/mirror\\.trim|intention\\.trim/.test(mobileSealGate)) fail('mobile completion gate: private reflection must be optional');
+if (/mirror\.trim|intention\.trim/.test(mobileSealGate)) fail('mobile completion gate: private reflection must be optional');
 
 requireText(adapter, "mode: 'first_completion'", 'practice session v2');
 requireText(adapter, 'client.rpc.bind(client)', 'completion rpc v2 binding');
