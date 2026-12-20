@@ -239,3 +239,18 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Próximo passo: obter o exemplar original de 1868 e o objeto digital BnF de 1872, depois realizar cotejo visual diplomático de T68/T69/T72, com foco em numeração, notas e ordem dos parágrafos.
 - Nenhuma edição foi escolhida como base canônica; nenhuma conclusão sobre fraude, autoria definitiva ou aprovação de todas as variantes foi estabelecida. Decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - README atualizado para indexar o novo relatório.
+
+
+## Auditoria de acesso aos testemunhos primários de 1868 e 1872 — atualização de 2026-12-20
+
+- Criado `GENESE_PRIMARY_WITNESS_ACCESS_AUDIT_V1.md`.
+- Confirmado na ficha institucional BnF FRBNF30010935 que a quinta edição revista, corrigida e aumentada possui objeto digital Gallica NUMM-904007, classificado como livre de direitos, com acesso online e opção de reprodução. Endereço: https://gallica.bnf.fr/ark:/12148/bpt6k904007k ; PDF: https://gallica.bnf.fr/ark:/12148/bpt6k904007k.pdf.
+- A ficha BnF descreve publicação em Paris, Librairie spirite, depósito legal 1872, impressão Typ. Rouge frères, IV–472 páginas. O leitor web e a tentativa de download nesta sessão falharam; portanto, T72 foi identificado, mas não inspecionado nem cotejado textualmente.
+- A primeira edição de 1868 ainda não foi identificada materialmente com segurança. O Google Books fMQ5AAAAcAAJ, citado por artigo de 2020 como primeira edição, aparece atualmente com metadados de segunda edição. A divergência precisa ser resolvida pela inspeção da folha de rosto e do exemplar.
+- Outros Google Books identificados indicam terceira edição (DQUqTvm_tOUC) e edição 10 (DIErB97VOk8C); são controles úteis de transmissão, não substitutos da primeira edição.
+- Localizados PDF do Centre Spirite Lyonnais Allan Kardec e índice IPEAK com imagens listadas para primeira a quinta edições e quinta BnF; edição/proveniência do PDF CSLAK e natureza integral das imagens IPEAK não foram confirmadas nesta etapa.
+- Identificado registro BnF FRBNF46975097 para reedição Philman de 2022 conforme à original de 1868; não é exemplar primário de 1868.
+- Resultado: acesso digital T72 está localizado institucionalmente, mas a inspeção efetiva continua pendente; T68 permanece lacuna de identificação material. Nenhum cotejo textual novo foi realizado nesta etapa.
+- Próximas ações: obter T72 via Gallica; inspecionar as imagens IPEAK e o PDF CSLAK; resolver a divergência dos metadados Google Books; se necessário, solicitar reprodução à instituição custodiante.
+- Nenhuma edição foi escolhida como base canônica; não se atribuiu autoria de variantes nem se declarou fraude/adulteração. As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+- README atualizado para indexar o novo dossiê.
