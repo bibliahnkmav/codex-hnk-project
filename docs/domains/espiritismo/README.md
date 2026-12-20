@@ -46,6 +46,8 @@ Este conjunto foi reconstruído editorialmente a partir das decisões e dos elem
 | [GENESE_ESQUISSES_GEOLOGIQUES_BROCHURE_AUDIT_V1.md](GENESE_ESQUISSES_GEOLOGIQUES_BROCHURE_AUDIT_V1.md) | Auditoria bibliográfica da brochura Esquisse géologique de la terre (1878), paginação própria e relação alegada com pp. 285–288 de A Gênese | Preliminar; cotejo diplomático e exame físico pendentes |
 | [GENESE_MATRIX_BLOCKS_AND_BROCHURES_COLLATION_V1.md](GENESE_MATRIX_BLOCKS_AND_BROCHURES_COLLATION_V1.md) | Cotejo documental dos blocos de matrizes de 1877–1883 e das brochuras Les Fluides e Esquisses géologiques | Preliminar; exame físico das brochuras, matrizes e exemplares permanece pendente |
 
+| [GENESE_FIRST_EDITION_WITNESS_AND_1869_CHRONOLOGY_REASSESSMENT_V1.md](GENESE_FIRST_EDITION_WITNESS_AND_1869_CHRONOLOGY_REASSESSMENT_V1.md) | Reavaliação bibliográfica da primeira edição de 1868 e da cronologia das edições de 1868–1869, distinguindo folha de rosto, impressão e publicação | Avanço bibliográfico; autenticação material integral e autoria de variantes pendentes |
+
 ## Corpus de referência
 
 1. *O Livro dos Espíritos* (1857).
@@ -68,4 +70,4 @@ A política de referência editorial prioriza edições FEB atuais em português
 
 ## Próximo gate
 
-Obter diretamente da FEAL/CDOR e dos Archives nationales os documentos originais de 1868–1872; preservar imagens integrais e metadados do Inventário Geral de 1873; examinar as brochuras Les Fluides (1878) e Esquisses géologiques; obter o exemplar da sexta edição da Basileia; reconstituir a cadeia das matrizes por páginas e executar cotejo diplomático francês. As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
+Autenticar materialmente o testemunho integral da primeira edição (Google Books/Florence e exemplar Tournai); obter diretamente da FEAL/CDOR e dos Archives nationales os documentos originais de 1868–1872; preservar imagens integrais e metadados do Inventário Geral de 1873; examinar as brochuras Les Fluides (1878) e Esquisses géologiques; obter o exemplar da sexta edição da Basileia; reconstituir a cadeia das matrizes por páginas e executar cotejo diplomático francês. As seis decisões reservadas ao proprietário permanecem pendentes; nenhuma edição foi escolhida como base canônica.
