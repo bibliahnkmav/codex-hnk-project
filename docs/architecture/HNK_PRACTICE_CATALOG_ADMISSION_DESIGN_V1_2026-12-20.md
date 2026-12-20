@@ -231,7 +231,7 @@ Alternative: extend `@hnk/quest-library` with a clearly separate non-Day API. Th
 
 1. **Accepted:** create the separate package `@hnk/practice-catalog`; keep Day-oriented `@hnk/quest-library` contracts unchanged.
 2. **Accepted:** use the three-level admission model LISTED / PREVIEWABLE / EXECUTABLE, with fail-closed transitions.
-3. **Accepted:** each biblical catalog entry must reference all three distinct approved HNK-MAV study models. TEOLOGICO_ESPIRITUAL is FOUNDATIONAL; TERAPEUTICO_DEVOCIONAL and FOCADO_ESPIRITUALIDADE are DERIVED from it.
+3. **Accepted, corrected by owner on 2026-12-20:** each biblical catalog entry must reference all three distinct approved HNK-MAV study models. TEOLOGICO_ESPIRITUAL is FOUNDATIONAL; TERAPEUTICO_DEVOCIONAL is DERIVED from TE; official FOCADO_ESPIRITUALIDADE is DERIVED from TD and carries `foundation_ref: TEOLOGICO_ESPIRITUAL`.
 4. **Accepted:** immutable source identity requires repository, path, commit SHA, blob SHA, content ID, content version, content type, editorial status and approval reference. If a source cannot provide a verifiable immutable identity, the item remains blocked.
 5. **Accepted:** the catalog references a separately versioned runtime definition by repository, path, commit SHA, blob SHA, definition ID and definition version; it does not inline or duplicate runtime definitions.
 
