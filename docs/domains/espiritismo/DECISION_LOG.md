@@ -392,3 +392,13 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Localizada a página oficial do Ministério da Cultura francês para o conjunto de dados *Corpus de documents numérisés des Archives nationales*, que descreve os campos de cotas, período, URL da Salle de lecture virtuelle e inventário XML. O CSV e o XML ainda não foram baixados nem examinados; não se afirma que a unidade de 1868 esteja identificada.
 - Próxima etapa: filtrar o conjunto oficial por F18, identificar o XML e as cotas individuais, e localizar separadamente os microfilmes das declarações nº 9.460 e nº 10.769.
 - Nenhuma edição-base foi escolhida; nenhuma fraude foi declarada; as seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
+
+
+## Distinção dos catálogos oficiais das Archives nationales — 2026-12-20
+
+- O relatório `GENESE_F18_ARCHIVAL_SERIES_AND_CATALOGUE_DATE_AUDIT_V1.md` recebeu o Adendo 4.
+- Identificados dois conjuntos de dados oficiais distintos: (1) *Corpus de documents numérisés*, CSV atualizado em 28/07/2026 com 719 entradas, para localizar conjuntos digitalizados e suas imagens; (2) *Liste des inventaires des Archives nationales publiés en ligne*, CSV atualizado em 09/11/2026 com mais de 31.000 inventários, para localizar cotas e XML-EAD.
+- A distinção foi registrada para evitar inferir que um inventário publicado equivale a documento digitalizado. Os CSVs e o XML específico ainda não foram baixados nem filtrados; portanto, nenhuma cota F18 de 1868 foi identificada nesta etapa.
+- A tese de Meizel (2017) identifica a família F18* III e a faixa geral 33–261 (1842–1925), além da faixa 33–241 (1842–1913) em outra passagem. Os registros F18* III que ela declara ter consultado começam em 1881; não comprovam consulta ao volume de 1868. Os microfilmes F18* II 116–182 abrangem 1866–1881, faixa pertinente às declarações de impressores, mas a unidade individual ainda não foi localizada.
+- Próximo passo: filtrar o CSV de inventários por F18 e obter o XML-EAD pertinente; depois cruzar separadamente com o CSV de corpus digitalizados.
+- Nenhuma edição-base foi escolhida, nenhuma fraude foi declarada, as seis decisões substantivas permanecem pendentes e os demais projetos permanecem inalterados.
