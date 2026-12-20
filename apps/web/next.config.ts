@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
     '@hnk/glyphs',
     '@hnk/linguas',
     '@hnk/practice-contract',
+    '@hnk/practice-catalog',
     '@hnk/progression',
     '@hnk/quest-engine',
     '@hnk/quest-library',
