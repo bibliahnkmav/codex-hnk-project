@@ -21,7 +21,7 @@ test('Day 001 reflection is optional and explicitly ephemeral on mobile', () => 
   assert.doesNotMatch(gate, /mirror\.trim|intention\.trim/);
   assert.match(mobile, /Reflexão opcional e temporária/);
   assert.match(mobile, /Não são cifrados, salvos ou enviados ao servidor/);
-  assert.match(mobile, /podem apagá-los sem recuperação/);
+  assert.match(mobile, /pode apagá-los sem recuperação/);
 });
 
 test('Day 001 mobile and web use the same completion requirements', () => {
