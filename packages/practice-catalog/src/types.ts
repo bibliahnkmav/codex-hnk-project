@@ -53,6 +53,7 @@ export interface BiblicalStudyModelRef {
   approval_ref: string;
   role: "FOUNDATIONAL" | "DERIVED";
   derived_from?: string;
+  foundation_ref?: string;
 }
 
 export interface ImmutableRuntimeDefinitionRef {
