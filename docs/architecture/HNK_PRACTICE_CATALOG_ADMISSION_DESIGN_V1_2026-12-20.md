@@ -285,3 +285,6 @@ Historical V1 implementation enforced TE (FOUNDATIONAL), TD (DERIVED from TE), a
 **Authority and scope:** no HNK-MAV repository files were changed. SPEC-ESTUDOS-HNK-001 remains EM_REVISAO; no TE/TD/FE study is initiated or approved by this CODEX-HNK decision. Rights, preview and execution remain independently gated.
 
 **Implementation status:** validator and tests updated for the new relationship. CI validation is pending and must be recorded separately.
+
+
+**Schema 2.0.0 CI validation — PASS:** GitHub Actions run [50696826483](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50696826483), tested commit `681476559e664b353d54d39cd68edde43a713a6c`, completed successfully. Renderer-contract compilation, catalog TypeScript typecheck, all 20 unit tests (20 passed, 0 failed), and focused `/practice` route typecheck passed. The 20 tests include the TE → TD dependency, official FE → TD dependency, explicit FE `foundation_ref` to TE, and missing-TE-lineage rejection. This does not constitute a full web build, browser E2E, content approval, rights clearance, preview admission or executable practice release.
