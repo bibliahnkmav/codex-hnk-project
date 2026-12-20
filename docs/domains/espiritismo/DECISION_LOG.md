@@ -531,3 +531,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, cotejo francês-português e revisão histórica/clínica permanecem pendentes.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco D — capítulos XXIII–XXVIII, obsessão, identidade, evocações, perguntas, contradições, mistificações e fraude.
+
+
+## Bloco D de O Livro dos Médiuns — 2026-12-20
+
+- Estudados os capítulos XXIII–XXVIII, itens 237–323: obsessão, identidade dos Espíritos, evocações, perguntas, contradições, mistificações, charlatanismo e fraude.
+- Estrutura e intervalos conferidos no índice CEMA da tradução de Guillon Ribeiro, 81ª edição, 14ª impressão, abril de 2026.
+- A tipologia de obsessão (simples, fascinação e subjugação) foi registrada como categoria doutrinária, não como diagnóstico clínico. Incluídas salvaguardas para saúde mental, luto, vulnerabilidade e não interrupção de tratamento.
+- Registrado que o próprio Kardec reconhece a dificuldade de identidade, a possibilidade de nomes usurpados, sinais imitados, contradições e fraudes. Conteúdo moral não foi tratado como prova de origem.
+- O capítulo sobre perguntas foi sintetizado com destaque para a recusa do uso da comunicação como adivinhação e para a distinção entre aconselhamento doutrinário e decisões médicas/financeiras.
+- Nenhum procedimento de evocação ou mecanismo de fraude foi reproduzido. Nenhuma prática mediúnica foi autorizada ou ensinada.
+- Publicado `LIVRO_DOS_MEDIUNS_BLOCO_D_V1.md` e indexado no README.
+- Revisão item a item e cotejo francês-português permanecem pendentes.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco E — capítulos XXIX–XXXII, reuniões, sociedades, regulamento, dissertações e vocabulário.
