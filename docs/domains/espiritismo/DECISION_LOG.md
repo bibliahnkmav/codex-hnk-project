@@ -712,3 +712,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, cotejo francês, análise teológica e verificação histórica permanecem pendentes. As seis decisões substantivas do proprietário continuam pendentes.
 - O domínio ESPIRITISMO permanece em incubação; Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
 - Próxima etapa: Bloco D — capítulos VIII–XI, anjos, demônios, manifestações e proibição de evocar os mortos.
+
+
+## Bloco B de O Livro dos Médiuns — 2026-12-20
+
+- Estudada a Segunda Parte, capítulos I–XIII, itens 52–158: ação dos Espíritos sobre a matéria; manifestações físicas e inteligentes; teoria das manifestações físicas; manifestações espontâneas e visuais; bicorporeidade e transfiguração; laboratório do Mundo Invisível; lugares assombrados; natureza das comunicações; sematologia, tiptologia, pneumatografia, pneumatofonia e psicografia.
+- A estrutura e as páginas iniciais foram conferidas no sumário da edição FEB de controle; os intervalos de itens foram conferidos em índice auxiliar. O cotejo item a item no exemplar FEB permanece pendente.
+- Foi usado texto auxiliar em português que declara traduzir a partir da 10ª edição francesa (1867), sem confundi-lo com a tradução FEB de Guillon Ribeiro, declarada como baseada na 49ª edição francesa. O ano e o exemplar material dessa 49ª edição não foram identificados.
+- Criado/expandido `LIVRO_DOS_MEDIUNS_BLOCO_B_V1.md` com análise por capítulo, matriz conceitual, crítica epistemológica, salvaguardas e pendências. Atualizado README para indexar o Bloco B.
+- Preservada a distinção entre fenômeno descrito, interpretação kardecista e comprovação independente. Alegações de cura magnética não foram tratadas como eficácia médica comprovada; experiências visuais/auditivas não foram tratadas como prova de presença espiritual.
+- Nenhuma instrução operacional de mesas girantes, evocação, tiptologia, pneumatografia, pneumatofonia ou psicografia foi fornecida. Nenhuma prática mediúnica foi autorizada.
+- As seis decisões substantivas do proprietário permanecem pendentes, inclusive a possibilidade de eventual prática mediúnica supervisionada. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco C — capítulos XIV–XXII, médiuns, classificações, formação, influência e riscos.
