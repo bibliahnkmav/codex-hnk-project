@@ -446,3 +446,14 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Publicado `LIVRO_DOS_ESPIRITOS_BLOCO_B_V1.md` e indexado no README. A publicação e as atualizações serão verificadas por nova leitura dos três arquivos.
 - Próximo passo: Bloco C — Parte Terceira, Das leis morais (questões 614–919). A pesquisa controlada de A Gênese continua paralela e não bloqueia o avanço.
 - Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+
+
+## Bloco C de O Livro dos Espíritos — 2026-12-20
+
+- Desenvolvido o estudo da Parte Terceira, capítulos I–XII, questões 614–919, com conferência do índice da tradução Guillon Ribeiro e controle textual da segunda edição francesa de 1860.
+- Confirmada a arquitetura: capítulo I sobre a lei divina/natural; dez leis temáticas nos capítulos II–XI; capítulo XII sobre perfeição moral. A questão 648 ressalta que a divisão em dez partes não é absoluta e destaca justiça, amor e caridade.
+- Organizados os temas de adoração, trabalho, reprodução, conservação, destruição, sociedade, progresso, igualdade, liberdade, justiça/amor/caridade, virtudes, egoísmo e autoconhecimento.
+- Registradas cautelas histórico-críticas sobre linguagem de raça/civilização, gênero, casamento, pobreza, sofrimento, calamidades, fatalidade, escravidão e saúde mental. A exposição doutrinária não autoriza culpabilizar vítimas nem justificar exploração, discriminação ou coerção.
+- Publicado `LIVRO_DOS_ESPIRITOS_BLOCO_C_V1.md` e indexado no README. A gravação do documento e as atualizações serão verificadas por nova leitura dos três arquivos.
+- Próximo passo: Bloco D — Parte Quarta, Das esperanças e consolações (questões 920–1019), e Conclusão.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
