@@ -457,3 +457,15 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Publicado `LIVRO_DOS_ESPIRITOS_BLOCO_C_V1.md` e indexado no README. A gravação do documento e as atualizações serão verificadas por nova leitura dos três arquivos.
 - Próximo passo: Bloco D — Parte Quarta, Das esperanças e consolações (questões 920–1019), e Conclusão.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+
+
+## Bloco D e conclusão de O Livro dos Espíritos — 2026-12-20
+
+- Desenvolvido o estudo da Parte Quarta, capítulos I–II, questões 920–1019, e da Conclusão em nove itens.
+- Conferida a estrutura pelo índice CEMA: penas e gozos terrestres (920–957), penas e gozos futuros (958–1019), seguida da Conclusão. A divergência de numeração final 1018/1019 em referências distintas foi registrada como pendência de cotejo, sem harmonização silenciosa.
+- Tratados felicidade e sofrimento, luto, decepções afetivas, temor da morte, suicídio, vida futura, justiça divina, natureza das penas e gozos, temporalidade, arrependimento, ressurreição, paraíso, inferno e purgatório.
+- O tema do suicídio recebeu cautela ética e clínica explícita: sem estigmatização, culpabilização ou ameaça espiritual; prioridade para acolhimento, prevenção e cuidado especializado. Não foram incluídos detalhes operacionais.
+- A Conclusão foi organizada em nove itens, destacando a autodefinição filosófica e moral da Codificação, sua relação com a moral de Jesus e a abordagem kardecista das divergências internas.
+- Publicado `LIVRO_DOS_ESPIRITOS_BLOCO_D_V1.md` e indexado no README. As três alterações serão verificadas por leitura posterior.
+- Próxima fase: consolidação integral de `O Livro dos Espíritos`, com matriz de conceitos, dependências e revisão transversal; em seguida, estudo estrutural de `O Livro dos Médiuns`.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
