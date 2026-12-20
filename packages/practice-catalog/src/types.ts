@@ -18,6 +18,15 @@ export type StudyModel =
   | "TERAPEUTICO_DEVOCIONAL"
   | "FOCADO_ESPIRITUALIDADE";
 
+export interface ImmutableSourceIdentityRef {
+  repository: string;
+  path: string;
+  commit: string;
+  blob_sha: string;
+  content_id: string;
+  content_version: string;
+}
+
 export interface ImmutableSourceRef {
   repository: string;
   path: string;
@@ -28,6 +37,7 @@ export interface ImmutableSourceRef {
   content_type: string;
   editorial_status: string;
   approval_ref: string;
+  derived_from?: ImmutableSourceIdentityRef;
 }
 
 export interface RightsDecisionRef {
