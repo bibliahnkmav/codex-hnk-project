@@ -17,7 +17,7 @@ The source audit found a reusable quest engine:
 - `@hnk/practice-contract` and `@hnk/journey-contract` have Day-specific responsibilities and should retain them.
 - Generic practices are not automatically authorized to grant CODEX XP, canonical progression, or completion seals.
 
-## Decision proposed
+## Decision
 
 1. Add HNK Practice as a distinct web experience at **`/practice`** in `apps/web`.
 2. Do not replace the existing root home or the current numbered Day experience in the first implementation. Integrate the new route into navigation after its first journey is validated.
