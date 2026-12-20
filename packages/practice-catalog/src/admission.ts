@@ -42,6 +42,18 @@ export function evaluatePracticeAdmission(
     blockers.push("explicit preview permission is missing or unverified");
   } else previewRights.forEach((decision) => evidence.add(decision.evidence_ref));
 
+  if (entry.domain === "BIBLICAL_CHRISTIAN") {
+    const models = entry.study_models ?? [];
+    for (const required of REQUIRED_BIBLICAL_MODELS) {
+      const model = models.find((item) => item.model === required);
+      if (!model || !context.verifySource(model.source) || !context.verifyApproval(model.source, model.approval_ref)) {
+        blockers.push(`HNK-MAV study model is missing or its approval/source is unverified: ${required}`);
+      } else {
+        evidence.add(model.approval_ref);
+      }
+    }
+  }
+
   if (blockers.length) return { level: "LISTED", blockers, evidence_refs: [...evidence] };
 
   const executionBlockers: string[] = [];
@@ -74,27 +86,6 @@ export function evaluatePracticeAdmission(
     executionBlockers.push("safety/privacy review is missing or unverified");
   } else evidence.add(entry.safety_review_ref);
 
-  if (entry.domain === "BIBLICAL_CHRISTIAN") {
-    const models = entry.study_models ?? [];
-    for (const required of REQUIRED_BIBLICAL_MODELS) {
-      const model = models.find((item) => item.model === required);
-      if (!model) {
-        executionBlockers.push(`required HNK-MAV study model is missing: ${required}`);
-        continue;
-      }
-      if (!context.verifySource(model.source) || !context.verifyApproval(model.source, model.approval_ref)) {
-        executionBlockers.push(`HNK-MAV study model approval/source not verified: ${required}`);
-      } else evidence.add(model.approval_ref);
-    }
-    const foundational = models.find((item) => item.model === "TEOLOGICO_ESPIRITUAL");
-    if (foundational && foundational.role !== "FOUNDATIONAL") executionBlockers.push("TEOLOGICO_ESPIRITUAL must be FOUNDATIONAL");
-    for (const derivedName of ["TERAPEUTICO_DEVOCIONAL", "FOCADO_ESPIRITUALIDADE"] as const) {
-      const derived = models.find((item) => item.model === derivedName);
-      if (derived && (derived.role !== "DERIVED" || derived.derived_from !== "TEOLOGICO_ESPIRITUAL")) {
-        executionBlockers.push(`${derivedName} must identify TEOLOGICO_ESPIRITUAL as its foundation`);
-      }
-    }
-  }
 
   return executionBlockers.length
     ? { level: "PREVIEWABLE", blockers: executionBlockers, evidence_refs: [...evidence] }
