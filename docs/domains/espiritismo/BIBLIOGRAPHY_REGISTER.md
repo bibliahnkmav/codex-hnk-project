@@ -97,3 +97,17 @@ A matriz comparativa deverá registrar:
 - Licença/permissão para qualquer reprodução de conteúdo.
 
 **Regra:** não declarar que uma edição é “a mais recente” apenas porque é a mais recente que foi localizada nesta auditoria.
+
+
+## Adendo — distinção entre publicação original e base textual da tradução de O Livro dos Espíritos (2026-12-20)
+
+A ficha FEB da 93ª edição histórica (2013) informa a publicação original em Paris em 18/04/1857, mas o sumário da própria edição portuguesa apresenta quatro partes e 29 capítulos. A primeira edição francesa de 1857 apresenta três livros e 24 capítulos; a segunda edição francesa de 1860 já apresenta a estrutura ampliada em quatro livros. A correspondência estrutural entre a edição FEB e a arquitetura ampliada está confirmada, mas não basta para identificar, por si só, o exemplar francês imediato usado por Guillon Ribeiro.
+
+**Correção de precisão:** no registro bibliográfico, “1857” deve ser lido como data da publicação original da obra, não como prova de que a tradução FEB reproduza a primeira edição francesa. O texto-base francês exato da tradução Guillon Ribeiro permanece a confirmar. A distinção foi desenvolvida em LIVRO_DOS_ESPIRITOS_STRUCTURAL_STUDY_V1.md.
+
+Fontes:
+- FEB, 93ª ed. histórica, 2013, ficha catalográfica e sumário: https://www.febnet.org.br/wp-content/uploads/2014/05/Livro-dos-Espiritos.pdf
+- Primeira edição francesa de 1857, testemunho bilíngue digitalizado (OCR com ressalvas): https://sementesdaboanova.org/wp-content/uploads/2020/12/Le-Livre-des-Esprits-1a-edicao-1857-Francesa.pdf
+- Segunda edição francesa de 1860, sumário: https://fr.wikisource.org/wiki/Le_Livre_des_Esprits
+
+A nota não declara que a tradução FEB se baseia especificamente na segunda ou terceira edição francesa; isso depende de comprovação bibliográfica adicional.
