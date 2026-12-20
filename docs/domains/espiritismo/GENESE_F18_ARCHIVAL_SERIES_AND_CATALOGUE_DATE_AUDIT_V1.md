@@ -112,8 +112,8 @@ Foi localizada, por referência bibliográfica de Marie-Cécile Bouju (2022), a 
 - **Título:** *Intérieur ; Dépôt légal. Registres du dépôt légal de Paris et des départements (1810-1925)*.
 - **Instituição:** Archives nationales, France.
 - **Ano:** 1994.
-- **Identificador FranceArchives:** `7f36adca8b1374ef29c6612fa3a929391369a6d8`.
-- **URL de referência:** https://francearchives.fr/findingaid/7f36adca8b1374ef29c6612fa3a929391369a6d8
+- **Identificador FranceArchives:** `7f36adca8b1374ef2c96612fa3a929391369a6d8`.
+- **URL de referência:** https://francearchives.fr/findingaid/7f36adca8b1374ef2c96612fa3a929391369a6d8
 
 O endereço foi recuperado da referência bibliográfica de Bouju. A página não abriu nesta sessão; portanto, não foi possível extrair do instrumento o número do volume de 1868 nem a cota individual. A referência confirma que existe um instrumento de pesquisa específico para os registros de 1810–1925, mas não resolve a localização da entrada 61.
 
@@ -180,3 +180,75 @@ A consulta ao endereço FranceArchives do instrumento de 1994 não foi concluíd
 - As declarações 9.460 e 10.769 e o depósito 9.181 são pistas documentais mais específicas, mas ainda não foram examinados nos originais.
 - Nenhuma edição-base foi escolhida, nenhuma fraude foi declarada e nenhuma variante foi atribuída sem cadeia documental suficiente.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+
+
+## Adendo 3 — precisão das faixas F18 e recursos oficiais de consulta (2026-12-20)
+
+### 1. Correção do identificador FranceArchives
+
+Foi corrigido o identificador do instrumento de pesquisa de 1994 citado no Adendo 1. A forma correta, conforme a referência bibliográfica de Bouju (2022), é:
+
+`7f36adca8b1374ef2c96612fa3a929391369a6d8`
+
+URL:
+https://francearchives.fr/fr/findingaid/7f36adca8b1374ef2c96612fa3a929391369a6d8
+
+A forma anteriormente registrada continha erro de transcrição no identificador. A página ainda não pôde ser aberta diretamente nesta sessão; portanto, a correção do endereço não equivale à consulta do inventário.
+
+### 2. O que a tese de Meizel permite afirmar — e o que não permite
+
+A consulta mais detalhada ao texto indexado da tese de Laureline Meizel (2017) permite separar as faixas gerais dos registros efetivamente examinados pela pesquisadora:
+
+- Para os depósitos de livros não periódicos em Paris, a tese apresenta a família **F18* III 33–261 (1842–1925)**.
+- Em outra descrição, apresenta **F18* III 33–241 (1842–1913)**.
+- Na relação de registros que a autora declara ter consultado para seu estudo, aparecem **F18* III 173–180 (23/11/1881–12/05/1884)**, **184–197 (26/05/1885–28/05/1890)** e **199–214 (21/10/1890–24/01/1898)**.
+- Para as declarações de impressores de Paris, a tese identifica **F18* II 1–182 (1815–1881)** e informa que os microfilmes **MICF18* II 116–182** cobrem o período de **07/11/1866 a 23/07/1881**.
+
+Consequência metodológica: os registros F18* III 173–180, 184–197 e 199–214 citados como amostra da tese não cobrem 1868. Eles não podem ser apresentados como prova de que Meizel consultou o volume específico do depósito de *La Genèse*. A faixa de microfilmes F18* II 116–182 é temporalmente pertinente às declarações de impressão de 1867 e 1872, mas ainda não identifica o rolo, volume ou folha que conteria as declarações nº 9.460 e nº 10.769.
+
+### 3. Novo recurso oficial de dados abertos das Archives nationales
+
+Foi localizada a página oficial do Ministério da Cultura francês intitulada **Corpus de documents numérisés des Archives nationales**, atualizada em 28/07/2026. A descrição informa que o conjunto de dados possui campos próprios para:
+- título do corpus;
+- URL da Salle de lecture virtuelle;
+- suporte original da digitalização;
+- quantidade aproximada de imagens;
+- cotas abrangidas;
+- período cronológico;
+- link para o inventário em XML.
+
+A página identifica o arquivo de dados `AN_corpus_numérisés.csv`, com 719 entradas na atualização de julho de 2026. Isso oferece uma rota objetiva para testar a presença de F18 II e F18 III entre os conjuntos digitalizados e, caso estejam descritos, recuperar a cota e o endereço da sala virtual.
+
+**Limite:** nesta sessão, a página e os metadados do conjunto foram consultados, mas o CSV e o XML do inventário F18 não foram baixados nem examinados. Portanto, não se afirma que o registro específico de 1868 esteja disponível online ou que tenha sido localizado.
+
+### 4. Estado atualizado da identificação
+
+| Questão | Estado |
+|---|---|
+| Família arquivística do depósito parisiense | F18* III, confirmada por bibliografia especializada |
+| Família arquivística das declarações de impressores | F18* II, confirmada por bibliografia especializada |
+| Microfilmes F18* II 116–182 | Faixa temporal 1866–1881 identificada; unidade da declaração nº 9.460 ainda não |
+| Unidade F18* III que contém 1868 | Não identificada |
+| Número “753” da reprodução de *La Idea* | Sem equivalência formal demonstrada |
+| Identificador correto do instrumento FranceArchives | Corrigido; inventário ainda não consultado |
+| CSV oficial de corpus digitalizados | Página e estrutura dos metadados identificadas; arquivo ainda não examinado |
+| Imagem original do registro nº 61 | Não localizada nem examinada diretamente |
+
+### 5. Próximas ações documentais
+
+1. Obter e filtrar o CSV oficial por `F18`, `dépôt légal`, `imprimerie` e períodos 1867–1873.
+2. Abrir o XML do inventário pertinente e identificar os artigos individuais que abrangem 1868 na F18* III.
+3. Identificar nos microfilmes F18* II 116–182 a unidade que contém a declaração nº 9.460 e, separadamente, a nº 10.769.
+4. Consultar os documentos originais ou reproduções oficiais com cabeçalho, fólio e contexto adjacente.
+5. Só então atualizar a cadeia cronológica e material da primeira e da quinta edições.
+
+### 6. Fontes desta etapa
+
+- Laureline Meizel, *Inventer le livre illustré par la photographie en France : 1867–1897* (2017), tese de doutorado. https://www.academia.edu/34861694/Inventer_le_livre_illustr%C3%A9_par_la_photographie_en_France_1867_1897_Th%C3%A8se_2017_
+- Marie-Cécile Bouju, “La Destruction des archives du dépôt légal” (2022), nota 57. https://bibliopiaf.ebsi.umontreal.ca/bibliographie/H3R38A9R/download/KZHNEICD/Bouju%20-%202022%20-%20La%20Destruction%20des%20archives%20du%20d%C3%A9p%C3%B4t%20l%C3%A9gal.pdf
+- Ministère de la Culture, *Corpus de documents numérisés des Archives nationales*, atualizado em 28/07/2026. https://www.data.gouv.fr/datasets/corpus-de-documents-numerises-des-archives-nationales
+- Archives nationales, *Méthodologie de recherche en salle de lecture virtuelle*. https://www.archives-nationales.culture.gouv.fr/methodologie-de-recherche-en-salle-de-lecture-virtuelle
+
+### 7. Governança
+
+Este adendo não escolhe edição canônica, não atribui variantes, não conclui fraude ou adulteração e não resolve as seis decisões substantivas reservadas ao proprietário. O domínio ESPIRITISMO permanece em incubação. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados.
