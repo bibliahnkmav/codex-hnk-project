@@ -135,3 +135,26 @@ Fontes:
 - Revue Spirite, janeiro de 1861, anúncio da obra: https://kardecpedia.com/fr/guide-d-etude/895/revue-spirite-journal-detudes-psychologiques-1861/6933/janvier/le-livre-des-mediums
 
 O estudo estrutural correspondente é `LIVRO_DOS_MEDIUNS_ESTUDO_ESTRUTURAL_V1.md`. A referência bibliográfica não declara que a edição FEB seja a edição francesa mais recente, nem resolve variantes entre edições.
+
+
+## Adendo — identificação da edição FEB de O Evangelho Segundo o Espiritismo (2026-12-20)
+
+A leitura direta do PDF institucional FEB confirmou:
+
+- 131ª edição, 2ª impressão, Edição Histórica, maio de 2013;
+- tradução de Guillon Ribeiro;
+- 410 páginas;
+- ISBN 978-85-7328-730-1;
+- tradução da terceira edição francesa, revista, corrigida e modificada pelo autor em 1866.
+
+**Ressalva de título e cronologia:** a ficha FEB registra o título consolidado *L’Évangile selon le spiritisme* e informa Paris, abril de 1864. O anúncio contemporâneo da *Revue Spirite* de abril de 1864 e o catálogo KardecPedia identificam a primeira edição de 1864 pelo título *Imitation de l’Évangile selon le Spiritisme*. A sequência catalogada é: segunda edição (1865), terceira (1866), quarta (1868). A terceira edição traz a indicação “revue, corrigée et modifiée”. A seção “Explicação” da própria edição FEB declara que Kardec modificou o título e reorganizou a obra para a terceira edição. Portanto, não usar o título da edição consolidada como transcrição literal do frontispício de 1864.
+
+A Introdução declara que Kardec conserva a tradução de Sacy e a divisão em versículos, seleciona passagens, reorganiza-as por tema em vez de ordem cronológica e acrescenta comentários e instruções atribuídas a Espíritos. A obra não é tradução bíblica independente.
+
+Fontes:
+- PDF FEB: https://www.febnet.org.br/wp-content/uploads/2014/05/O-evangelho-segundo-o-espiritismo.pdf
+- KardecPedia, catálogo de edições: https://kardecpedia.com/fr/obra/13
+- Revue Spirite, abril de 1864: https://kardecpedia.com/it/obras-de-kardec/rivista-spiritista-1864/septieme-annee/download/88
+- Revue Spirite, novembro de 1865: https://www.bibleoftheway.com/ocaminho/TKF/Re65/Nov/Re65NovA07.html
+
+O estudo estrutural correspondente é `EVANGELHO_SEGUNDO_ESPIRITISMO_ESTUDO_ESTRUTURAL_V1.md`. As variantes entre as três primeiras edições ainda exigem colação integral.
