@@ -155,3 +155,9 @@ Auditoria de acesso e plano de reprodução das brochuras de 1878 — atualizaç
 - A lista de resultados BnF marca explicitamente outros títulos de Kardec como consultáveis na Gallica, mas não assinala assim as duas brochuras de 1878. Achado negativo delimitado à consulta realizada em 20/12/2026; não prova inexistência de qualquer cópia privada ou não indexada.
 - O relatório contém especificações para pedido integral e dois modelos de solicitação em francês. Nenhum pedido foi enviado, pagamento realizado ou reprodução recebida.
 - Próximo gate: obter autorização/custo e receber reproduções; depois descrever os exemplares e realizar transcrição diplomática e cotejo. Nenhuma decisão de cânone ou doutrina foi tomada.
+
+
+Correção factual — disponibilidade de fotografia da brochura *Esquisse géologique* (2026-12-20)
+
+- A inspeção do controle de imagem da página comercial citada revelou apenas um placeholder com a mensagem “Photograph upon request”; não havia fotografia efetiva do exemplar disponível na página consultada.
+- O documento `GENESE_1878_BROCHURES_ACCESS_AND_REPRODUCTION_PLAN_V1.md` foi corrigido: a página comercial é tratada apenas como pista bibliográfica, não como evidência visual do exemplar.
