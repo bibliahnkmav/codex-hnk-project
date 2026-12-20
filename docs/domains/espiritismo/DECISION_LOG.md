@@ -426,3 +426,12 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Os três arquivos foram relidos no GitHub e os conteúdos novos foram confirmados.
 - Próxima entrega: Bloco A — Introdução, Prolegômenos e Parte Primeira, com análise das questões e respostas e distinção entre texto, doutrina, interpretação e avaliação crítica.
 - A pesquisa arquivística de A Gênese permanece em trilha paralela e não bloqueia o avanço dos outros livros. As seis decisões substantivas reservadas ao proprietário continuam pendentes. Nenhum conteúdo foi transferido à Bíblia HNK-MAV; Constituição de Lucidez e HNK-KODE permanecem inalterados.
+
+
+## Bloco A de O Livro dos Espíritos — 2026-12-20
+
+- Desenvolvido o estudo da Introdução, Prolegômenos e Parte Primeira (capítulos I–IV, questões 1–75) com base direta no PDF FEB de 2013 e controle estrutural do texto francês de 1860.
+- A síntese separa descrição da fonte, premissas doutrinárias, interpretação kardecista e avaliação crítica contemporânea.
+- Registradas cautelas sobre método e alegações mediúnicas, categorias metafísicas, fluido universal/princípio vital, cosmologia histórica, seção sobre diversidade humana e interpretação kardecista de passagens bíblicas.
+- Publicado LIVRO_DOS_ESPIRITOS_BLOCO_A_V1.md; síntese estrutural concluída, revisão fina questão a questão ainda pendente.
+- Próximo passo: Parte Segunda. A pesquisa de A Gênese permanece paralela; nenhuma decisão substantiva reservada ao proprietário foi presumida; Bíblia HNK-MAV, Constituição de Lucidez e HNK-KODE permanecem fora do escopo.
