@@ -3,7 +3,7 @@
 - **Registro:** HNK-MATRIX-002
 - **Data:** 2026-12-21
 - **Versão-base:** HNK Matrix V0.1
-- **Estado:** PROPOSTA DOCUMENTAL V0.2 — NÃO CANÔNICA; SUBMETIDA À APROVAÇÃO DO PROPRIETÁRIO
+- **Estado:** APROVADA PELO PROPRIETÁRIO — MODELO DOCUMENTAL V0.2; NÃO AUTORIZA IMPLEMENTAÇÃO
 - **Escopo:** estrutura analítica transversal do CODEX-HNK
 - **Fundamentação metodológica:** M2 V0.2, M3 V0.1, M4 V0.1 e sistema integrado M2–M6
 - **Precedência:** M2, M3 e M4 aprovados permanecem os documentos de referência em seus respectivos domínios.
@@ -296,7 +296,7 @@ Em caso de divergência, não corrigir silenciosamente M2–M6 por meio desta ma
 9. Não alterar Constituição, mapa de autoridade ou projetos independentes por inferência.
 10. Qualquer proposta futura de aplicação exige avaliação própria de compatibilidade, consentimento, segurança, risco e aprovação explícita.
 
-## 12. Questões para aprovação do proprietário
+## 12. Decisão do proprietário
 
 1. Aprovar a V0.2 como estrutura analítica e de navegação do CODEX-HNK, mantendo M2–M4 como documentos normativos de origem?
 2. Confirmar a reutilização direta dos códigos A1–A9, B1–B9, C1–C9 e D1–D10 da M2, sem taxonomia paralela?
@@ -304,10 +304,14 @@ Em caso de divergência, não corrigir silenciosamente M2–M6 por meio desta ma
 4. Confirmar a separação entre classificação, avaliação epistêmica, compatibilidade M3, governança e autorização?
 5. Manter Carroll como referência histórica opcional e Evocação/Invocação como prioridades de pesquisa documental?
 
-A aprovação, se concedida, deve permanecer limitada ao modelo documental. Especificação técnica, alteração do schema M4, implementação, testes de runtime, práticas, incorporação doutrinária ou alteração constitucional exigem gates próprios.
+**Decisão:** APROVADA pelo proprietário mediante `AS`, em 2026-12-21.
+
+**Escopo aprovado:** estrutura analítica e de navegação; reutilização direta dos códigos M2; protocolo de proveniência e granularidade; separação entre classificação, avaliação epistêmica, compatibilidade M3, governança e autorização; Carroll como referência histórica opcional; prioridades documentais Evocação/Invocação.
+
+**Limites preservados:** esta aprovação é exclusivamente documental. Não autoriza especificação técnica como contrato, alteração do schema M4, implementação, testes de runtime, práticas espirituais, incorporação doutrinária ou alteração constitucional. Qualquer uma dessas etapas exige gate próprio e autorização explícita.
 
 ## 13. Estado
 
-**PROPOSTA DOCUMENTAL V0.2 — NÃO CANÔNICA; AGUARDA APROVAÇÃO.**
+**MODELO DOCUMENTAL V0.2 — APROVADO PELO PROPRIETÁRIO; NÃO É ESPECIFICAÇÃO TÉCNICA NEM AUTORIZAÇÃO DE IMPLEMENTAÇÃO.**
 
 A V0.1 permanece preservada como histórico. Nenhuma alteração foi realizada em M2, M3, M4, M5, M6, Constituição, mapa de autoridade, Lucidity, HNK-KODE ou Bíblia HNK-MAV. Nenhuma implementação ou prática foi autorizada ou executada.
