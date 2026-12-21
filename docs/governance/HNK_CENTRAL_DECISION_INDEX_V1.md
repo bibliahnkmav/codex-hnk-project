@@ -74,6 +74,14 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [Matriz JSON de regras V1→V2](../architecture/LUCIDITY_V1_TO_V2_MAPPING_RULES_V0.1_DRAFT.json) | CATÁLOGO DRAFT | Regras preliminares de cópia, revisão e quarentena; não é migrador executável. |
 | [CHAT-021 — Especificação técnica candidata V2](chat-history/CHAT-2026-12-21-021-LUCIDITY-V2-TECHNICAL-SPEC.md) | REGISTRO PUBLICADO | Registra AS, artefatos publicados, limites de validação e próximo gate decisório. |
 
+
+## 3B. Matriz Analítica e Arquitetura LIBER HNK
+
+| Registro | Estado | Limite |
+|---|---|---|
+| [Matriz Analítica HNK V0.1 — Modelo e Estrutura de Classificação](../architecture/HNK_MATRIX_V0.1_ANALYTICAL_MODEL_DRAFT.md) | PROPOSTA DOCUMENTAL / NÃO CANÔNICA | Três eixos analíticos; usa M2/M3 e preserva M4; não aprova práticas nem altera contratos. |
+| [CHAT-022 — Matriz Analítica HNK V0.1](chat-history/CHAT-2026-12-21-022-HNK-ANALYTICAL-MATRIX-V0.1.md) | REGISTRO PUBLICADO | AS autorizou avançar com a proposta documental; a avaliação normativa permanece pendente. |
+
 ## 4. Auditoria do núcleo e contratos
 
 | Registro | Estado | Limite |
