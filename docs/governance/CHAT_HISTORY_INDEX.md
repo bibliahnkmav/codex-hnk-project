@@ -10,14 +10,22 @@ Este índice reúne registros duráveis do projeto. Determinações do propriet�
 | 2026-12-21 | [CHAT-2026-12-21-002-SCOPE-REMEDIATION.md](chat-history/CHAT-2026-12-21-002-SCOPE-REMEDIATION.md) | Remediação de produto, Portal, catálogo e contratos | Executada sob entendimento anterior; reavaliações documentadas |
 | 2026-12-21 | [CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md](chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md) | Integração modular da Bíblia HNK-MAV | DEC-007 aprovada; fonte independente e somente leitura |
 | 2026-12-21 | [CHAT-2026-12-21-004-T01-CLOSURE.md](chat-history/CHAT-2026-12-21-004-T01-CLOSURE.md) | Encerramento da Tarefa 01 | Concluída com limites documentados; Tarefa 02 liberada |
+| 2026-12-21 | [CHAT-2026-12-21-005-T02-HISTORY-RECONCILIATION.md](chat-history/CHAT-2026-12-21-005-T02-HISTORY-RECONCILIATION.md) | Recuperação e reconciliação do histórico | T02 concluída com lacunas documentadas |
 
 ## Decisões e governança
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
 | 2026-12-21 | [DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md](DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md) | Integração modular com fonte externa somente leitura | Aprovada |
-| 2026-12-21 | [ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md](ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md) | Roteiro de dez tarefas | Aprovado; T01 concluída; T02 liberada |
+| 2026-12-21 | [ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md](ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md) | Roteiro de dez tarefas | Aprovado; T01 e T02 concluídas com limites; T03 aguardando avanço |
 | 2026-12-21 | [HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md](HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md) | Autoridades e fronteiras entre projetos HNK | Referência de governança |
+
+## Reconciliação e auditoria de histórico
+
+| Data | Registro | Assunto | Estado |
+|---|---|---|---|
+| 2026-12-21 | [CHAT_DECISION_RECONCILIATION_T02_2026-12-21.md](CHAT_DECISION_RECONCILIATION_T02_2026-12-21.md) | Matriz de decisões, propostas, execução, evidências e lacunas da T02 | Concluída com lacunas documentadas |
+| 2026-12-20 | [PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md](PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md) | Registro central de decisões e auditoria de sincronização | Atualizado com a supersessão DEC-007 |
 
 ## Auditorias e registros de fronteira
 
