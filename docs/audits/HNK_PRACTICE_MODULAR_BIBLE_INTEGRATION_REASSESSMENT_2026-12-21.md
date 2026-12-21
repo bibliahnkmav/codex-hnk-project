@@ -76,7 +76,7 @@ Após os commits de correção e teste, foram identificados dois workflows acion
 - HNK Practice catalog validation — run `50815082541`;
 - Day 001 Web E2E — run `50815081103`.
 
-Ambos estavam em estado QUEUED no momento deste relatório. O resultado deve ser registrado separadamente; não há declaração de teste aprovado nesta versão do documento.
+Resultados finais consultados: **HNK Practice catalog validation run 50815082541 — SUCCESS**; todos os passos passaram, incluindo instalação da closure, compilação do renderer, typecheck do catálogo, testes unitários e typecheck da rota Portal. **Day 001 Web E2E run 50815081103 — FAILURE** na etapa `pnpm install --frozen-lockfile`, com `ERR_PNPM_NO_LOCKFILE`; build, instalação do Playwright/Chromium e E2E foram ignorados. O arquivo `pnpm-lock.yaml` está versionado no commit, portanto a mensagem do runner não deve ser interpretada como prova de ausência do arquivo no repositório; a causa exata permanece pendente de investigação.
 
 ## 8. Conclusão
 
