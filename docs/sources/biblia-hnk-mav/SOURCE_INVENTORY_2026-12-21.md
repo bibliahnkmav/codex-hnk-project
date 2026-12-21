@@ -154,3 +154,7 @@ Na verificação de 21/12/2026, a branch `main` da Bíblia HNK-MAV avançou do H
 ## 23. Leitura substantiva — décima terceira rodada
 
 Foram lidos princípios editoriais consolidados, política de status/versionamento e backup, decisões DEC-2026-12-18-001/002, DEC-2026-12-19-003 e DEC-2026-12-20-004/005/006, especificação operacional TE/TD/FE v0.1.2, status dos documentos, textos canônicos aprovados dos Salmos 23 e 91, histórico do Salmo 23 e auditoria histórica do Salmo 91. Relatório: `SUBSTANTIVE_GOVERNANCE_AND_PSALMS_23_91_REVIEW_2026-12-21.md`. Confirma-se: Salmo 23 e Salmo 91 têm texto aprovado, mas TE/TD/FE e FE-NA permanecem NÃO_INICIADOS; especificação operacional está APROVADA, mas não inicia estudos nem concede direitos de reprodução ao CODEX/Portal. Nenhuma escrita na fonte.
+
+## 24. Leitura substantiva — décima quarta rodada
+
+Foram lidos os quatro templates (TE, TD, FE, FE-NA), checklist, protocolo de produção v1.0.1, revisão consolidada do pacote, README de estudos, README do Banco Mestre e esquema conceitual. Relatório: `SUBSTANTIVE_TEMPLATES_AND_SCHEMA_REVIEW_2026-12-21.md`. A arquitetura é coerente com TE → TD → FE oficial e FE-NA contextual. Foram identificadas inconsistências na fonte: README ainda marca especificação v0.1.2 como EM_REVISAO, embora DEC-2026-12-20-006 a aprove; o corpo do TEMPLATE_TE rotula “Status: RASCUNHO” apesar de front matter `status: TEMPLATE`; revisão consolidada diz que README foi alinhado, mas o README atual não reflete isso. Nenhuma escrita na fonte.
