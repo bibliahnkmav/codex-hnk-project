@@ -1,0 +1,217 @@
+{
+  "schema_version": "HNK-RESEARCH-RECORD-0.1",
+  "object": {
+    "id": "HNK-OBJ-000005",
+    "title": "Representação dos guias superiores na Umbanda — Leal de Souza (1932)",
+    "tradition": "Umbanda histórica — registro de Leal de Souza",
+    "author": "Leal de Souza",
+    "object_type": "proposition",
+    "description": "Em artigo publicado no Diário de Notícias em 5 de dezembro de 1932, Leal de Souza descreve guias espirituais como agentes que auxiliariam e dirigiriam centros e tendas, incluindo entidades chamadas de Espíritos de luz. O objeto é a representação do autor naquele registro histórico.",
+    "historical_context": "Série jornalística 'A Magia e as Sete Linhas de Umbanda', artigo XXII, publicada no Rio de Janeiro em 1932. Não representa automaticamente toda a Umbanda contemporânea ou suas múltiplas correntes.",
+    "original_language": "Português brasileiro histórico",
+    "related_sources": [
+      "HNK-SRC-000005"
+    ],
+    "scope": "Teste documental delimitado à fonte, edição e localização identificadas; não representa automaticamente a tradição inteira.",
+    "rights_status": "Registro jornalístico histórico digitalizado pela Biblioteca Nacional; situação de direitos da contribuição autoral e condições de reutilização devem ser verificadas antes de republicação.",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00"
+  },
+  "scope": "M5 — teste comparativo controlado do modelo M2/M3/M4; análise documental sem execução de práticas.",
+  "sources": [
+    {
+      "id": "HNK-SRC-000005",
+      "author": "Leal de Souza",
+      "title": "Os guias superiores da Linha Branca de Umbanda",
+      "work": "A Magia e as Sete Linhas de Umbanda, série jornalística, artigo XXII",
+      "edition": "Diário de Notícias, edição de 5 de dezembro de 1932",
+      "publisher": "Diário de Notícias; exemplar digital na Hemeroteca da Biblioteca Nacional",
+      "publication_date": "1932-12-05",
+      "language": "Português brasileiro histórico",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "source_type": "historical_record",
+      "url": "https://hemeroteca-pdf.bn.gov.br/093718/per093718_1932_B00892.pdf",
+      "rights_status": "Registro jornalístico histórico digitalizado pela Biblioteca Nacional; situação de direitos da contribuição autoral e condições de reutilização devem ser verificadas antes de republicação.",
+      "integrity_limitations": "Um autor e um artigo não representam toda a Umbanda. A fonte é jornalística e situada historicamente; deve ser confrontada com outras fontes primárias e estudos especializados. A alegação metafísica permanece não corroborada por este registro.",
+      "consulted_at": "2026-12-21T20:00:00-03:00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HNK-CLM-000005",
+      "statement": "Leal de Souza descreve guias espirituais que dirigem centros e tendas e denomina alguns deles Espíritos de luz.",
+      "claim_type": "historical",
+      "source_refs": [
+        "HNK-SRC-000005"
+      ],
+      "supporting_material": [
+        "A fonte identificada contém a formulação descrita no registro."
+      ],
+      "counterevidence": [],
+      "interpretations": [
+        "O jornal comprova que essa representação foi publicada por Leal de Souza naquela data; não comprova a existência ontológica dos guias nem a representatividade da descrição para toda a Umbanda."
+      ],
+      "epistemic_status": "REPORTED",
+      "confidence": "Alta para a identificação do registro histórico; insuficiente para compatibilidade conclusiva.",
+      "limitations": [
+        "Um autor e um artigo não representam toda a Umbanda.",
+        "A fonte é jornalística e situada historicamente; deve ser confrontada com outras fontes primárias e estudos especializados.",
+        "A alegação metafísica permanece não corroborada por este registro."
+      ]
+    }
+  ],
+  "taxonomy": [
+    {
+      "id": "HNK-CLS-000021",
+      "dimension": "A",
+      "code": "A1;A5;A7",
+      "classified_element": "Proposição sobre guias; entidades/agentes alegados; artigo histórico como fonte documental",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000022",
+      "dimension": "B",
+      "code": "B4;B7",
+      "classified_element": "Orientação e organização comunitária atribuídas aos guias pelo autor",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000023",
+      "dimension": "C",
+      "code": "C6",
+      "classified_element": "Relação comunitária/institucional descrita; sem classificar ou reproduzir práticas",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000024",
+      "dimension": "D",
+      "code": "D1;D3;D6;D10",
+      "classified_element": "Fonte histórica primária e interpretação do autor; afirmações metafísicas não resolvidas",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000025",
+      "dimension": "E",
+      "code": "E-context",
+      "classified_element": "Umbanda no Rio de Janeiro em 1932; Leal de Souza; Diário de Notícias; vocabulário histórico do artigo",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    }
+  ],
+  "epistemic_assessments": [
+    {
+      "id": "HNK-EPI-000005",
+      "claim_ref": "HNK-CLM-000005",
+      "assessment": "O jornal comprova que essa representação foi publicada por Leal de Souza naquela data; não comprova a existência ontológica dos guias nem a representatividade da descrição para toda a Umbanda.",
+      "evidence_refs": [
+        "HNK-SRC-000005"
+      ],
+      "counterevidence_refs": [],
+      "confidence": "Alta para a identificação do registro histórico; insuficiente para compatibilidade conclusiva.",
+      "limitations": [
+        "Um autor e um artigo não representam toda a Umbanda.",
+        "A fonte é jornalística e situada historicamente; deve ser confrontada com outras fontes primárias e estudos especializados.",
+        "A alegação metafísica permanece não corroborada por este registro."
+      ],
+      "reviewer": "Analista HNK — avaliação preliminar"
+    }
+  ],
+  "compatibility_assessments": [
+    {
+      "id": "HNK-CMP-000005",
+      "scope": "Compatibilidade do objeto específico: Representação dos guias superiores na Umbanda — Leal de Souza (1932)",
+      "result": "K5",
+      "criteria": [
+        "T03",
+        "T04",
+        "E01",
+        "E02",
+        "E03",
+        "I01"
+      ],
+      "convergences": [],
+      "tensions": [
+        "A representação de guias espirituais e sua autoridade requer comparação específica com a cosmologia e a pneumatologia cristãs."
+      ],
+      "incompatibilities": [],
+      "objections": [
+        "Não generalizar a conclusão para a tradição inteira."
+      ],
+      "rationale": "A fonte é valiosa para documentar uma formulação histórica específica, mas um artigo isolado de 1932 não permite concluir sobre a doutrina, diversidade interna ou compatibilidade da Umbanda como um todo. O estatuto da alegação espiritual e a delimitação histórica exigem fontes adicionais. K5 significa não avaliado, não neutralidade ou compatibilidade.",
+      "confidence": "Alta para a identificação do registro histórico; insuficiente para compatibilidade conclusiva.",
+      "limitations": [
+        "Um autor e um artigo não representam toda a Umbanda.",
+        "A fonte é jornalística e situada historicamente; deve ser confrontada com outras fontes primárias e estudos especializados.",
+        "A alegação metafísica permanece não corroborada por este registro."
+      ],
+      "reviewer": "Analista HNK — proposta não decisória",
+      "authority": null
+    }
+  ],
+  "governance": {
+    "status": "IN_RESEARCH",
+    "decision_ref": null,
+    "authority": "Proprietário HNK — autoridade decisória reservada",
+    "decision_date": null,
+    "approved_scope": null,
+    "rationale": "Registro de teste M5 em estado de pesquisa; ainda não aprovado pelo proprietário.",
+    "conditions": [
+      "Revisão humana do proprietário antes de qualquer promoção de estado.",
+      "Nenhuma aplicação prática autorizada."
+    ]
+  },
+  "application": {
+    "authorized": false,
+    "purpose": null,
+    "scope": "Nenhuma prática ou aplicação autorizada por este registro.",
+    "audience": null,
+    "responsible": null,
+    "risk_assessment": "Não avaliado como aplicação, pois a pesquisa é exclusivamente documental.",
+    "consent_requirements": [],
+    "safeguards": [
+      "Não executar práticas ou rituais nesta etapa."
+    ],
+    "stop_conditions": [
+      "Interromper qualquer tentativa de converter este registro em instrução operacional sem aprovação própria."
+    ],
+    "approval_ref": null
+  },
+  "provenance": {
+    "model_version": "HNK-RESEARCH-RECORD-0.1",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00",
+    "analyst": "Analista HNK — elaboração assistida; decisão reservada ao proprietário",
+    "revision_history": [
+      "V0.1 — registro de teste comparativo M5; sujeito à revisão do proprietário."
+    ],
+    "related_records": [
+      "M2 V0.2",
+      "M3 V0.1",
+      "M4 V0.1"
+    ]
+  }
+}
