@@ -210,3 +210,7 @@ Foram lidas Política de Status e Versões, Política de Backup e Continuidade, 
 ## 37. Leitura substantiva — vigésima oitava rodada
 
 Foram auditados Guia Mestre GPT, Guia Operacional GPT, README do pacote e Pacote Completo, comparando-os com especificação v0.1.2 e DEC-2026-12-20-006. Relatório: `SUBSTANTIVE_GPT_GUIDES_AND_PACKAGE_AUDIT_2026-12-21.md`. Achados: Guia Mestre cabeçalho 1.0.2 versus histórico 1.0.3; Guia Mestre e Guia Operacional preservam trechos em que FE deriva diretamente de TE, contradizendo cadeia aprovada TE→TD→FE; pacote consolidado permanece 0.1.1 e embute spec 0.1.1 EM_REVISAO, embora spec standalone 0.1.2 esteja APROVADA. Pacote GPT continua EM_REVISAO e precisa ser regenerado. Nenhuma escrita na fonte.
+
+## 38. Registro consolidado de remediação
+
+Os achados das rodadas 14, 21, 27 e 28 foram consolidados em `docs/audits/HNK_MAV_SOURCE_DOCUMENT_REMEDIATION_REGISTER_2026-12-21.md`. O registro lista correções recomendadas na fonte para: status v0.1.2; cadeia TE→TD→FE; versões e pacote GPT; README/Plano Mestre/TEMPLATE_TE; índice grego e corpora. É recomendação, não correção aplicada. Nenhuma escrita na fonte.
