@@ -154,3 +154,8 @@ Foram lidos Histórico de Desenvolvimento, Plano de Pesquisa Preliminar, Invent�
 ## 20. Décima primeira rodada — conferência lexical OSHB e passagens-chave
 
 Foram lidos inventários lexicais Fase 2 lotes 1/2, conferências hebraicas, conferência OSHB v2.2 de ocorrências candidatas e caderno de Gn 2:7, Ez 36:26–27, Rm 12:1–2 e 1Ts 5:23. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_LEXICAL_OCCURRENCE_VERIFICATION_REVIEW_2026-12-21.md` (commit `bc5da0e6a65e7d6235123799a3571d1c8bf3e4f9`). A conferência confirma ocorrências específicas de נֶפֶשׁ/רוּחַ/לֵב/לֵבָב em OSHB v2.2, sem validar os índices completos nem substituir BHS/BHQ; versificação dos Salmos e colação crítica continuam pendentes. O caderno de quatro passagens permanece preliminar, não TE oficial nem antropologia sistemática. Foi acrescentado adendo de precisão ao relatório lexical anterior. Nenhuma escrita na fonte.
+
+
+## 21. Décima segunda rodada — atualização de Esdras 7:16–19 na fonte
+
+A branch fonte avançou 10 commits desde o HEAD `caa686a...` para `84350a3b19ee9d7d256ed1eb5686d84127c3a83a`. O diff alterou o piloto aramaico e o índice aramaico, acrescentando auditorias de Esdras 7:16–19 e síntese integrada de 7:12–19. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_16_19_REVIEW_2026-12-21.md` (commit `e002bc7713e560cddc0cc2bb17bc487cdcaf66ed`). As linhas foram conferidas no navegador CAL, mas verbetes individuais, gramática independente, BHS/BHQ, LXX crítica e Peshitta permanecem pendentes. A pesquisa continua preliminar e não é TE oficial. Nenhuma escrita foi feita na fonte.
