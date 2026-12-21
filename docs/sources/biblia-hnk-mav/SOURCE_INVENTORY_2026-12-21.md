@@ -178,3 +178,7 @@ Foram lidas as cinco matrizes contextuais hebraicas do OSHB/WLC v2.2: Gênesis, 
 ## 29. Leitura substantiva — vigésima rodada
 
 Foram lidos protocolo de base textual/índices linguísticos e registro de fontes digitais, incluindo limites do CAL, BHSA, OSHB/WLC, MorphGNT/SBLGNT, Rahlfs LXX Morphology, WHM e Mova/Elamur. Relatório: `SUBSTANTIVE_TEXTUAL_PROTOCOL_AND_CORPUS_RIGHTS_REVIEW_2026-12-21.md`. A pesquisa exige separação de corpora e status por ocorrência; licenças variam por texto e camada de anotação. BHSA CC BY-NC, MorphGNT EULA/CC BY-SA, OSHB CC BY 4.0; outras fontes exigem verificação. Nenhuma escrita na fonte.
+
+## 30. Leitura substantiva — vigésima primeira rodada
+
+Foram auditados os índices lexicais hebraico e grego. Relatório: `SUBSTANTIVE_HEBREW_GREEK_INDEX_AUDIT_2026-12-21.md`. O índice hebraico mantém corretamente referências candidatas em status LOCALIZADA, sem certificação individual. No índice grego, a seção NT inclui referências do AT em πνεῦμα (a separar como paralelos/candidatas LXX), e a família ἀνακαίνωσις/ἀνακαινόω aparece duplicada com transliteração corrompida “anak aí nōsis”. Correções recomendadas à fonte; nenhuma escrita realizada.
