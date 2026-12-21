@@ -199,3 +199,8 @@ A fonte avançou dois commits até `f716339ba22e9b01c0da817e9baea3031412f816`, c
 ## 29. Décima oitava rodada — revalidação da fronteira modular no CODEX
 
 Foram reexaminados Product Brief, First Journey, contrato e design de admissão, preflight, matriz de capacidades, Portal, catálogo vazio, tipos/validação/admission e mapa de autoridade. Relatório: `docs/audits/CODEX_MODULAR_BIBLE_BOUNDARY_REVALIDATION_2026-12-21.md` (commit `574ad9f1dd326e18f28f9ee43811080d7ad9db56`). Confirma-se: integração modular é permitida sob DEC-007; Portal e catálogo continuam sem conteúdo bíblico; schema 3.0.0 não possui domínio bíblico nem dependências TE/TD/FE; isso fica para Tarefas 4 e 8. A antiga exclusão total foi superada. Revisão estática direcionada, não varredura integral dos blobs. Nenhuma escrita na fonte.
+
+
+## 30. Décima nona rodada — matrizes contextuais hebraicas
+
+Foram lidas as matrizes de Gênesis, Torá, históricos, poéticos/sapienciais e proféticos do OSHB/WLC v2.2 para *nephesh*, *ruach*, *lev* e *levav*. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HEBREW_CONTEXT_MATRICES_REVIEW_2026-12-21.md` (commit `5918d5f8bd11dfbdb51b86ae52e8414b9b0278da`). As extrações são automatizadas e as classificações preliminares; não são colação BHS/BHQ, análise morfológica completa ou decisão antropológica. A porção aramaica de Daniel e a comparação com LXX/Peshitta permanecem separadas. Nenhuma escrita na fonte.
