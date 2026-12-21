@@ -93,3 +93,7 @@ O inventário permanece corretamente vinculado ao commit de captura original; n�
 ## 10. Catálogo classificatório individual
 
 Foi criado `docs/sources/biblia-hnk-mav/FILE_CLASSIFICATION_CATALOG_2026-12-21.md`, com uma linha para cada um dos 135 arquivos, caminho original, blob SHA, tamanho, classe funcional e estado preliminar. A classificação usa metadados e localização; não afirma leitura integral dos 135 documentos nem validação substantiva de cada afirmação. Status de aprovação continua dependente de evidência explícita no documento e nas decisões.
+
+## 11. Nova atualização observada na fonte durante a catalogação
+
+Na verificação final, a branch `main` avançou novamente para `caa686a29247df96aa75c6d23ce148cb0e64698d`. O commit altera somente `docs/pesquisa/A_GRACA_SALVADORA/INDICE_LEXICAL_ARAMAICO_BIBLICO_GRACA_SALVADORA.md`, registrando auditoria de Esdras 7:15. O catálogo classificatório permanece uma fotografia fiel do commit `3d5057f0f47c3117a6ea7b8373b169665346d2bb`; essa mudança posterior deve entrar em uma revisão incremental de proveniência, não ser inserida retroativamente na fotografia anterior. Nenhuma alteração foi feita no repositório-fonte.
