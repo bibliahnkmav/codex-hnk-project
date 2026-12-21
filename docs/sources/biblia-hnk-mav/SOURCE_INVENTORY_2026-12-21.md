@@ -122,3 +122,7 @@ A terceira rodada examinou as auditorias históricas dos Salmos 23 e 91, incluin
 ## 15. Leitura substantiva — quinta rodada
 
 Foram lidas as transcrições do PDD atualizado de 15/12/2026 e do Documento Mestre de Estudos v1.0, além do estudo-base histórico do Salmo 23. O relatório está em `SUBSTANTIVE_HISTORICAL_DOCUMENTS_REVIEW_2026-12-21.md`. O PDD é referência histórica aprovada, mas sua vigência consolidada permanece em revisão; o Documento Mestre v1.0 é metodologia histórica aprovada em seu escopo original e focada especialmente em recuperação; o estudo-base do Salmo 23 é manuscrito expositivo histórico, não TE/TD/FE oficial. Afirmações terapêuticas/científicas e referências a NA exigem validação independente. Nenhuma alteração foi feita na fonte.
+
+## 16. Leitura substantiva — sexta rodada: fontes SRC e reconciliações
+
+Foram lidos SRC-001, SRC-005, SRC-008, cópias reconciliadas SRC-005/SRC-008 e auditorias de fechamento/integridade/estrutura SRC-001 a SRC-010. Relatório: `SUBSTANTIVE_SOURCE_TRANSCRIPTS_REVIEW_2026-12-21.md`. SRC-001 é estudo histórico, não TE; SRC-005 é manuscrito de palestra, não FE oficial; SRC-008 é discussão histórica, não aprovação isolada; SRC-006 permanece restrito; SRC-003 e SRC-007 têm transcrições com limites de equivalência; Banco Mestre histórico não foi migrado integralmente. SRC-002, SRC-004, SRC-009 e SRC-010 ainda não foram lidos integralmente nesta rodada. Nenhuma escrita na fonte.
