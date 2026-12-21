@@ -1,0 +1,121 @@
+# GUIA HNK — AS 22 LETRAS E SUAS FUNÇÕES NA CRIAÇÃO
+
+**ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
+**Versão:** 1.0.0  
+**Autoridade:** CODEX-HNK  
+**Estado:** EM DESENVOLVIMENTO — 8 DE 22 FICHAS APROVADAS  
+**Última atualização:** 2026-12-21
+
+## Finalidade
+
+Este guia desenvolve, uma letra por vez, uma leitura HNK das 22 letras fundamentais do *Sefer Yetzirah* (Sêfer Yetzirá / Livro da Formação), considerando sua divisão tradicional em três Mães, sete Duplas e doze Simples.
+
+O trabalho não pretende substituir o estudo textual, produzir uma tradução crítica própria nem atribuir ao texto antigo construções simbólicas autorais do HNK. O objetivo é manter uma ponte documentada entre a fonte, a interpretação e a elaboração HNK.
+
+## Regra epistemológica obrigatória
+
+Toda ficha separa três camadas:
+
+1. **Camada textual:** afirmações sustentadas por um testemunho, edição ou tradução identificada do *Sefer Yetzirah*.
+2. **Camada interpretativa:** explicações históricas, linguísticas, cosmológicas ou simbólicas feitas por comentaristas e pesquisadores.
+3. **Camada HNK:** personalidade simbólica, princípio criativo, capacidades, potenciais, desequilíbrios e sínteses desenvolvidos editorialmente pelo HNK.
+
+Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como declaração literal do texto antigo.
+
+## Estrutura das 22 letras
+
+### 3 Mães
+| Letra | Nome | Estado |
+|---|---|---|
+| א | Alef | APROVADA |
+| מ | Mem | APROVADA |
+| ש | Shin | APROVADA |
+
+### 7 Duplas
+| Letra | Nome | Estado |
+|---|---|---|
+| ב | Bet | APROVADA |
+| ג | Gimel | APROVADA |
+| ד | Dalet | APROVADA |
+| כ | Kaf | APROVADA |
+| פ | Pe | APROVADA |
+| ר | Resh | PENDENTE |
+| ת | Tav | PENDENTE |
+
+### 12 Simples
+| Letra | Nome | Estado |
+|---|---|---|
+| ה | He | PENDENTE |
+| ו | Vav | PENDENTE |
+| ז | Zayin | PENDENTE |
+| ח | Chet | PENDENTE |
+| ט | Tet | PENDENTE |
+| י | Yod | PENDENTE |
+| ל | Lamed | PENDENTE |
+| נ | Nun | PENDENTE |
+| ס | Samekh | PENDENTE |
+| ע | Ayin | PENDENTE |
+| צ | Tsadi | PENDENTE |
+| ק | Qof | PENDENTE |
+
+**Contagem editorial:** 8 fichas aprovadas; 14 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
+
+## Recensão e correspondências
+
+As fichas das Letras Duplas iniciadas neste guia adotam, para manter consistência com as aprovações já realizadas, a **versão curta** conforme a tabela de Aryeh Kaplan utilizada na pesquisa. Isso não significa que essa tabela seja a única forma histórica do texto.
+
+As correspondências das versões curta, longa e Gra/Saadia não podem ser combinadas numa tabela híbrida. Toda tabela futura deverá identificar precisamente a edição, recensão ou comentário. O inventário das letras (3/7/12) deve ser distinguido das correspondências cosmológicas particulares.
+
+### Correspondências das Duplas adotadas provisoriamente para esta sequência editorial
+
+| Letra | Qualidade/oposição | Astro | Dia | Parte do corpo |
+|---|---|---|---|---|
+| ב Bet | Vida / morte | Saturno | Domingo | Olho direito |
+| ג Gimel | Paz / mal | Júpiter | Segunda-feira | Olho esquerdo |
+| ד Dalet | Sabedoria / insensatez | Marte | Terça-feira | Ouvido direito |
+| כ Kaf | Riqueza / pobreza | Sol | Quarta-feira | Ouvido esquerdo |
+| פ Pe | Graça / fealdade | Vênus | Quinta-feira | Narina direita |
+| ר Resh | Semente / esterilidade | Mercúrio | Sexta-feira | Narina esquerda |
+| ת Tav | Domínio / servidão | Lua | Sábado | Boca |
+
+**Controle de versão:** a tabela acima registra a linha de trabalho da versão curta adotada nas fichas. Antes de publicação acadêmica definitiva, cada locus deverá ser cotejado diretamente com a edição utilizada e com o aparato recensional. A versão do Gra apresenta atribuições diferentes; consultar a matriz recensional nos documentos de pesquisa do diretório pai.
+
+## Fichas aprovadas
+
+- [א Alef — A Integradora](LETTERS/01-ALEF.md)
+- [מ Mem — A Gestadora](LETTERS/02-MEM.md)
+- [ש Shin — A Transformadora](LETTERS/03-SHIN.md)
+- [ב Bet — A Vivificadora](LETTERS/04-BET.md)
+- [ג Gimel — A Provedora](LETTERS/05-GIMEL.md)
+- [ד Dalet — A Fecundadora](LETTERS/06-DALET.md)
+- [כ Kaf — A Próspera](LETTERS/07-KAF.md)
+- [פ Pe — A Benevolente](LETTERS/08-PE.md)
+
+## Fontes de trabalho e documentos relacionados
+
+Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
+
+- `SEFER-YETZIRAH-HNK-FOUNDATION-001.md` — fundamento e fronteiras epistemológicas da adoção HNK.
+- `SEFER-YETZIRAH-ADOPTED-BOOKS-001.md` — proveniência dos Livros 1 e 2 fornecidos ao projeto.
+- `SEFER-YETZIRAH-22-LETTERS-STAGE-C-001.md` — inventário das 22 letras e limites da colação.
+- `SEFER-YETZIRAH-RECENSIONAL-AUDIT-STAGE-IV-001.md` — auditoria recensional.
+- `SEFER-YETZIRAH-SETE-DUPLAS-TEXTUAL-RESOLUTION-STAGE-XXVIII-001.md` — resolução lexical de כפולות (*kefulot*, “duplas”).
+
+### Referências bibliográficas identificadas
+
+- HAYMAN, A. Peter. *Sefer Yesira: Edition, Translation and Text-Critical Commentary*. Tübingen: Mohr Siebeck, 2004.
+- BAR-ASHER, Avishai. Estudo e edição da forma antiga do *Sefer Yetzirah* atestada em fragmentos da Genizá. *Tarbiz*, v. 89, n. 2, 2023, p. 231–323. A tese de Bar-Asher deve ser apresentada como argumento acadêmico específico, não como consenso automático.
+- KAPLAN, Aryeh. *Sefer Yetzirah: The Book of Creation*. A tabela da versão curta é referência de trabalho para as correspondências das Duplas nesta sequência; conferir edição e paginação na bibliografia institucional antes de fixar citação formal.
+- LIPINER, Elias. *As Letras do Alfabeto na Criação do Mundo*. Imago, 1992. Tradução portuguesa de referência utilizada no Livro 1 fornecido ao projeto; não é tradução HNK independente do hebraico.
+
+## Política de aprovação
+
+- **PROPOSTA:** ficha em elaboração, ainda não aprovada.
+- **APROVADA:** decisão editorial humana explícita (AS ou MS).
+- **PENDENTE:** letra ainda não desenvolvida/aprovada.
+- Alterações substantivas em ficha aprovada exigem justificativa, histórico e nova aprovação.
+- O registro de aprovação neste guia não substitui evidência textual nem transforma interpretação HNK em conteúdo antigo.
+
+## Limites materiais e de direitos
+
+Os PDFs integrais dos Livros 1 e 2 não são reproduzidos neste diretório. Registram-se metadados, proveniência, análises e referências permitidas. Trechos protegidos não serão copiados extensamente. Diagramas interpretativos do Livro 2 não serão tratados como imagens ou evidências do manuscrito antigo.
