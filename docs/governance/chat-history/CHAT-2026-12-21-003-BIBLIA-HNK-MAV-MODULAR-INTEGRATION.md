@@ -149,3 +149,8 @@ Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 (todos EM
 ## 19. Décima rodada — pesquisa “A Graça Salvadora”
 
 Foram lidos Histórico de Desenvolvimento, Plano de Pesquisa Preliminar, Inventário Bíblico Mestre Fase 1 e auditorias preliminares dos lotes lexicais 1 e 2. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SOTERIOLOGY_RESEARCH_REVIEW_2026-12-21.md` (commit `8803268935f69597c9313833af41cd8640de332c`). A tese permanece hipótese; inventários e auditorias são preliminares; o histórico é reconstruído, não transcrição literal. O material pode ser referenciado como pesquisa governada, não como doutrina ou estudo oficial. Nenhuma escrita na fonte.
+
+
+## 20. Décima primeira rodada — conferência lexical OSHB e passagens-chave
+
+Foram lidos inventários lexicais Fase 2 lotes 1/2, conferências hebraicas, conferência OSHB v2.2 de ocorrências candidatas e caderno de Gn 2:7, Ez 36:26–27, Rm 12:1–2 e 1Ts 5:23. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_LEXICAL_OCCURRENCE_VERIFICATION_REVIEW_2026-12-21.md` (commit `bc5da0e6a65e7d6235123799a3571d1c8bf3e4f9`). A conferência confirma ocorrências específicas de נֶפֶשׁ/רוּחַ/לֵב/לֵבָב em OSHB v2.2, sem validar os índices completos nem substituir BHS/BHQ; versificação dos Salmos e colação crítica continuam pendentes. O caderno de quatro passagens permanece preliminar, não TE oficial nem antropologia sistemática. Foi acrescentado adendo de precisão ao relatório lexical anterior. Nenhuma escrita na fonte.
