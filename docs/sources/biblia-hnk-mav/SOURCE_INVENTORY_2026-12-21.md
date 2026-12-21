@@ -65,3 +65,21 @@ Cada arquivo será classificado, no mínimo, em uma das categorias:
 ## 6. Regra de atualização
 
 Este inventário é uma fotografia da branch `main` no commit indicado. Qualquer sincronização futura deverá registrar novo commit SHA, comparar alterações e classificar cada mudança. Nenhuma atualização automática do conteúdo copiado é permitida.
+
+## 7. Direitos e condições de reprodução identificados
+
+A consulta ao README, CHANGELOG e CONTRIBUTING confirmou que:
+- o README exige verificação de direitos/licenças para materiais de terceiros;
+- o CONTRIBUTING proíbe publicar integralmente material de terceiros sem autorização ou licença compatível;
+- o repositório não declara uma licença pública nos metadados do GitHub consultados (`license: null`);
+- a decisão de aprovação da especificação TE/TD/FE, DEC-2026-12-20-006, declara expressamente que não concede direitos de reprodução/distribuição ao CODEX-HNK, ao Portal ou a terceiros.
+
+**Consequência operacional:** a autorização do proprietário para integração modular permite consultar e estruturar referências, metadados, proveniência e análises próprias. Antes de copiar integralmente textos bíblicos, estudos ou materiais de terceiros para o CODEX, é necessário resolver explicitamente a autorização de reprodução e os direitos de cada componente. Até essa verificação, preferir referências versionadas ao repositório-fonte e resumos originais não substitutivos, com atribuição.
+
+## 8. Documentos de governança consultados adicionalmente
+
+- `README.md` — fonte oficial versionada; presença de arquivo não significa aprovação editorial.
+- `CONTRIBUTING.md` — fluxo de revisão e regras de direitos/fontes.
+- `CHANGELOG.md` — histórico de alterações e estados editoriais; não equivale a aprovação de cada conteúdo.
+- `00_GOVERNANCA/DECISOES/DEC-2026-12-19-003-OBRIGATORIEDADE-TE-TD-FE-POR-PASSAGEM.md` — obrigatoriedade da arquitetura TE/TD/FE.
+- `00_GOVERNANCA/DECISOES/DEC-2026-12-20-006-APROVACAO-ESPECIFICACAO-OPERACIONAL-TE-TD-FE.md` — aprovação da especificação 0.1.2 e ressalva explícita sobre direitos de reprodução/distribuição.
