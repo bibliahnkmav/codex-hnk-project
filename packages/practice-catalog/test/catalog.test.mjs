@@ -142,3 +142,8 @@ test("requires a verified safety review before execution", () => {
   assert.ok(result.blockers.some((item) => item.includes("safety/privacy review")));
 });
 
+
+test("rejects the removed legacy study_models field", () => {
+  const item = { ...entry(), study_models: ["TEOLOGICO_ESPIRITUAL", "TERAPEUTICO_DEVOCIONAL"] };
+  assert.ok(validatePracticeCatalogEntry(item).some((error) => error.includes("unsupported field: study_models")));
+});
