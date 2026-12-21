@@ -146,18 +146,6 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000052",
-      "dimension": "E",
-      "code": "E-context",
-      "classified_element": "Magia do Caos; Peter J. Carroll; Liber Kaos, 1992; vocabulário específico de invocation",
-      "source_ref": "HNK-SRC-000003",
-      "locator": "Appendix 1, pp. 155–159, definição de invocation",
-      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
-      "attribution_origin": "analyst_inferred",
-      "responsible": "Analista HNK — proposta de pesquisa",
-      "status": "CLASSIFIED"
-    },
-    {
       "id": "HNK-CLS-000053",
       "dimension": "C",
       "code": "C1",
