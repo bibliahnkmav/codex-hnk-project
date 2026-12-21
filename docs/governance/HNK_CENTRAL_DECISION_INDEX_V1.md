@@ -68,6 +68,11 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-019 — Revalidação Lucidity V1](chat-history/CHAT-2026-12-21-019-LUCIDITY-V1-BASELINE-REVALIDATION.md) | REGISTRO PUBLICADO | Documenta HEAD, evidências, cobertura, incompatibilidades estáticas e limites dos testes não executados. |
 | [Proposta Lucidity V2 V0.1 — conceito e matriz V1→V2](../architecture/LUCIDITY_V2_CONCEPT_AND_V1_MAPPING_V0.1_DRAFT.md) | DRAFT NÃO NORMATIVO | Propõe Record/Event separados, dimensões independentes, matriz preliminar, envelope histórico e gates; aguarda decisão do proprietário. |
 | [CHAT-020 — Proposta conceitual Lucidity V2](chat-history/CHAT-2026-12-21-020-LUCIDITY-V2-CONCEPT-AND-MAPPING.md) | REGISTRO PUBLICADO | Registra AS para Fase B, evidências reconsultadas, artefatos publicados, limites e próximo gate.
+| [Especificação técnica candidata Lucidity V2 V0.2](../architecture/LUCIDITY_V2_TECHNICAL_SPEC_V0.2_DRAFT.md) | DRAFT NÃO NORMATIVO | Dicionário de campos, invariantes, transições, eventos, migração, compatibilidade e gates; aguarda aprovação. |
+| [Schema candidato Lucidity Record V2](../../packages/lucidity-contract/lucidity-record-v2.schema.json) | CANDIDATO — NÃO NORMATIVO | Contrato estrutural proposto para registros V2; não substitui schema V1. |
+| [Schema candidato Lucidity Event V2](../../packages/lucidity-contract/lucidity-event-v2.schema.json) | CANDIDATO — NÃO NORMATIVO | Contrato estrutural proposto para eventos imutáveis V2. |
+| [Matriz JSON de regras V1→V2](../architecture/LUCIDITY_V1_TO_V2_MAPPING_RULES_V0.1_DRAFT.json) | CATÁLOGO DRAFT | Regras preliminares de cópia, revisão e quarentena; não é migrador executável. |
+| [CHAT-021 — Especificação técnica candidata V2](chat-history/CHAT-2026-12-21-021-LUCIDITY-V2-TECHNICAL-SPEC.md) | REGISTRO PUBLICADO | Registra AS, artefatos publicados, limites de validação e próximo gate decisório. |
 
 ## 4. Auditoria do núcleo e contratos
 
