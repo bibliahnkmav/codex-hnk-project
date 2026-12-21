@@ -402,6 +402,9 @@ The brief keeps SPEC-ESTUDOS-HNK-001 v0.1.2 at **EM_REVISAO** and requests expli
 3. How permanent content IDs and editorial versions are assigned/resolved for existing approved biblical text records.
 4. Confirmation that TEMPLATE describes a template artifact, not an editorial approval status for an instantiated study.
 
-The production protocol was aligned and versioned v1.0.1; latest HNK-MAV commit for it is `a9e983efcd5178ec6d8dfc1879d1b38462aa29b7`. Its protocol status is APROVADO_PELO_RESPONSAVEL / technically published; it does not approve the separate operational specification.
+The production protocol was aligned and versioned v1.0.1; latest HNK-MAV commit for it is `1b370bf84a69580a52a8836eec9718851ef102fa`. Its protocol status is APROVADO_PELO_RESPONSAVEL / technically published; it does not approve the separate operational specification.
 
 No official TE, TD, FE or FE-NA study was initiated; Salmos 23 and 91 remain NÃO_INICIADO for all study models. No biblical text was altered, no rights were granted, and no CODEX-HNK catalog content was admitted.
+
+
+Protocol verification note: the version-history table formatting was corrected after read-back; latest HNK-MAV protocol commit: `1b370bf84a69580a52a8836eec9718851ef102fa`.
