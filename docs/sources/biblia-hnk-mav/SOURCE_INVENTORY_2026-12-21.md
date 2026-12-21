@@ -166,3 +166,7 @@ Após o snapshot anterior, a fonte avançou três commits de `84350a3b19ee9d7d25
 ## 26. Atualização da fonte — HEAD ebf18c56 (Esdras 7:25–26)
 
 A fonte avançou dois commits de `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d` para `ebf18c5649818c041069682e9943c055e413b8cf`. O piloto aramaico e o índice lexical receberam auditoria de Esdras 7:25–26, encerrando a unidade do rescrito 7:12–26 no estudo atual. Relatório: `SUBSTANTIVE_ARAMAIC_EZRA_7_25_26_REVIEW_2026-12-21.md`. Permanecem pendentes colação BHS/BHQ, análise crítica LXX/1 Esdras, CAL, Cook/Rosenthal e Peshitta. Pesquisa não é TE oficial. Nenhuma escrita na fonte.
+
+## 27. Atualização da fonte — HEAD f716339b (síntese de Esdras 7:12–26)
+
+A fonte avançou dois commits de `ebf18c5649818c041069682e9943c055e413b8cf` para `f716339ba22e9b01c0da817e9baea3031412f816`. O piloto aramaico e o índice lexical receberam síntese literária, administrativa, lexical e histórico-teológica do rescrito 7:12–26. Relatório: `SUBSTANTIVE_ARAMAIC_EZRA_7_12_26_SYNTHESIS_REVIEW_2026-12-21.md`. A síntese distingue a voz do rescrito (7:12–26) da interpretação narrativa de Ezra (7:27–28); as pendências críticas e históricas permanecem abertas. Não é TE oficial. Nenhuma escrita na fonte.
