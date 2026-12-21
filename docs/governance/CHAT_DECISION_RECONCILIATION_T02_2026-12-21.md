@@ -3,7 +3,7 @@
 - **Data:** 2026-12-21
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
 - **Branch:** `main`
-- **Estado:** PRIMEIRA RECONCILIAÇÃO DOCUMENTAL CONCLUÍDA; INVENTÁRIO DE TRANSCRIÇÕES INTEGRAIS LIMITADO PELA DISPONIBILIDADE
+- **Estado:** TAREFA 02 CONCLUÍDA COM LACUNAS DOCUMENTADAS; RECONCILIAÇÃO LIMITADA ÀS FONTES ACESSÍVEIS
 - **Autoridade:** AS do proprietário para iniciar a Tarefa 02
 - **Escopo:** conversas e artefatos de contexto do CODEX-HNK; nenhuma escrita em repositórios independentes.
 
