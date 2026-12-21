@@ -179,3 +179,8 @@ Foram lidos TEMPLATE_TE/TD/FE/FE-NA, checklist, protocolo v1.0.1, revisão conso
 ## 25. Atualização — varredura CODEX e busca de conteúdo
 
 Snapshot recursivo em `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b`: 3.198 entradas (2.670 blobs, 528 diretórios), sem truncamento; 24 caminhos relacionados classificados. Busca GitHub para sete expressões-chave retornou zero resultados com `incomplete_results=true`, portanto não comprova ausência de referências. A leitura integral dos blobs CODEX continua pendente. Relatórios de auditoria atualizados nos commits `79ec5315cb932cb91a7572fd4a58f350c1d2b95d` e `1bcacd50d7d5f703a0d6fb307e12299a42bd13b3`.
+
+
+## 26. Décima quinta rodada — atualização aramaica de Esdras 7:20–24
+
+A fonte avançou três commits até `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d`, modificando o piloto aramaico e o índice lexical com auditoria de Esdras 7:20–24. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_20_24_REVIEW_2026-12-21.md` (commit `00487ae22897a662dac62b834f22de3a70cf827a`). A pesquisa permanece preliminar; transcrição de trabalho, com CAL individual, Cook/Rosenthal, BHS/BHQ, LXX crítica e Peshitta pendentes. Nenhuma escrita na fonte.
