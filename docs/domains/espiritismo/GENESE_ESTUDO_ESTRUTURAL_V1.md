@@ -222,3 +222,13 @@ A pesquisa textual/arquivística já possui dossiês específicos sobre:
 5. **BnF.** Registro da quinta edição francesa de *La Genèse*, depósito legal 1872, FRBNF30010935: https://catalogue.bnf.fr/ark:/12148/cb30010935q.
 6. **Revue Spirite** de janeiro, fevereiro e março de 1868, conforme transcrições e registros documentados no dossiê de cronologia editorial.
 
+
+
+## Adendo — Bloco A concluído (2026-12-20)
+
+- Publicado `GENESE_BLOCO_A_V1.md`, cobrindo a Introdução à primeira edição e a Primeira Parte, capítulos I–III: Caráter da revelação espírita (62 itens), Deus (37 itens) e O bem e o mal (24 itens).
+- A análise do capítulo I distingue a tese kardecista de “terceira revelação” do contexto grego de João 14–16, no qual *paráklētos* é identificado no próprio Evangelho como o Espírito Santo e ligado ao testemunho e ensino de Jesus aos discípulos.
+- O argumento filosófico sobre Deus, a analogia do fluido divino e as hipóteses sobre instinto foram mantidos como teses/analogias de Kardec, sem promoção a ciência contemporânea.
+- Incluídas salvaguardas contra culpabilização de vítimas por doenças, flagelos naturais ou sofrimento.
+- Próxima etapa: Bloco B — Primeira Parte, capítulos IV–VI: papel da Ciência na Gênese, sistemas do mundo e uranografia geral.
+- Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes.
