@@ -1,6 +1,6 @@
 # HNK Practice — Content Catalog Contract V0
 
-**Status:** Active generic contract; external Bible domain excluded from CODEX-HNK.
+**Status:** Active generic contract; modular external-source integration permitted under DEC-2026-12-21-007.
 **Scope:** CODEX-HNK practice catalog, source provenance, rights, and admission.
 **Implementation:** `packages/practice-catalog`.
 
@@ -14,7 +14,7 @@ The catalog is a discovery and admission layer. It is not a second runtime, edit
 
 The catalog supports only domains explicitly owned by CODEX-HNK and represented in its current schema. Each domain must retain its own identity, sources, terminology, and provenance. A domain label does not imply doctrinal equivalence. Cross-domain comparison must be explicitly designed and labeled.
 
-The independent Bíblia HNK-MAV project and all of its editorial, textual, study, translation, source, and operational work are outside CODEX-HNK. No Bible HNK-MAV content or dependency may be admitted to this catalog. The CODEX-HNK catalog must not reference, synchronize, copy, audit, translate, or operationalize that project.
+The Bíblia HNK-MAV remains an independent project and its repository is read-only for CODEX-HNK. Under DEC-2026-12-21-007, the catalog may reference and admit relevant HNK-MAV materials as modular external sources. Such admission does not transfer editorial authority to CODEX-HNK. Every source must retain repository/path/commit/blob identity, content version, editorial status, approval evidence, rights scope, and any derivation lineage. No source is automatically copied, approved, previewable, or executable merely because it is referenced.
 
 ## 3. Record model
 
@@ -28,7 +28,7 @@ The implemented TypeScript contract is schema version 3.0.0 and is defined in `p
 - optional renderer-coverage and safety-review evidence;
 - admission metadata and blockers.
 
-Unknown fields are rejected. Any incompatible schema change requires a new schema version. Source references may describe any properly governed CODEX-HNK source; they must not identify the independent Bible project.
+Unknown fields are rejected. Any incompatible schema change requires a new schema version. Source references may identify CODEX-HNK sources or governed external sources, including Bíblia HNK-MAV. External source identity must remain explicit; a CODEX reference/adaptation does not replace the source of record.
 
 ## 4. Admission levels
 
@@ -73,6 +73,4 @@ Validation must cover schema shape, domain/lifecycle/admission values, immutable
 
 ## 8. Scope history
 
-Earlier versions of this contract included a Christian/Biblical catalog domain, study-model rules, and dependencies on the independent Bíblia HNK-MAV project. Those provisions are superseded and removed from the active contract by the owner's scope determination of 2026-12-21. They must not be revived from historical commits or records.
-
-The independent Bible project is not a CODEX-HNK domain, dependency, source provider, or integration target.
+Earlier versions of this contract included a Christian/Biblical catalog domain and TE/TD/FE-specific rules. The earlier determination excluding all HNK-MAV reference and use was expressly superseded by DEC-2026-12-21-007. The current schema remains version 3.0.0 and does not yet encode a dedicated biblical-study domain or TE/TD/FE dependency contract. Those are schema/product decisions to be evaluated and versioned separately; do not imply that they are already implemented. The Bible project remains an independent source of record and may be integrated modularly under provenance, rights, and approval gates.
