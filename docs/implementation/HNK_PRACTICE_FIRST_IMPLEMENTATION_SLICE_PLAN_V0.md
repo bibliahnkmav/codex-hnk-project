@@ -73,22 +73,20 @@ ADR-003 is the primary architectural decision for route/runtime integration. ADR
 
 ## 5. Recommended first practice
 
-**Candidate:** “Leitura bíblica guiada — primeiro contato com uma passagem aprovada”.
+**Candidate:** a neutral Portal orientation/demo practice or a practice based on a CODEX-HNK-owned source with verified provenance and rights.
 
-This is a candidate for product validation, not an editorial approval of any passage or translation.
+This is a product/engineering candidate, not an approval of content from an external project.
 
 Requirements:
-- Select a passage and content package already approved by the HNK-MAV editorial authority.
-- Preserve the full Teológico-Espiritual study as the foundation.
-- Link the Terapêutico-Devocional and Focado para Espiritualidade models as distinct derived study materials, where those materials are already approved and available.
-- Do not compress or rewrite the foundational theological study into the shorter experience.
-- Clearly distinguish biblical text, translation notes, interpretation, study, and application.
-- Identify the source edition and version.
-- If an approved passage/package is not available in the repository, use a neutral Portal orientation/demo fixture for engineering tests and do not fabricate biblical content.
+- Use only sources and content legitimately owned or governed within CODEX-HNK.
+- Pin immutable source identity and exact content version.
+- Verify rights for the intended preview or execution use.
+- Do not import, copy, audit, translate, or operationalize content from independent projects.
+- If no eligible CODEX-HNK source is available, use a neutral engineering fixture and label it clearly as a fixture.
 
 Suggested runtime phases, subject to renderer audit:
 1. Orientation and source identification.
-2. Reading of the approved passage.
+2. Presentation of the selected CODEX-HNK-owned material or neutral fixture.
 3. Guided observation using approved content.
 4. Optional close/next-step instruction.
 5. Completion or early exit.
@@ -115,7 +113,7 @@ No required journal/reflection phase is included in this first slice.
 - Include stable practice ID, content version, domain ID, title, purpose, source references, optional duration estimate, and availability state.
 - Validate uniqueness, source presence, supported version, and Quest Definition reference.
 - Keep the catalog as discovery metadata; it must not own runtime state transitions.
-- Keep Christian/Biblical and Kardecist categories separately typed and sourced.
+- Keep every supported CODEX-HNK domain separately typed and sourced.
 - Do not create synthetic numbered Days.
 
 **Deliverable:** validated catalog fixture and loader, with schema tests.
@@ -229,7 +227,7 @@ Merge, build, or deployment initiation alone does not establish production accep
 |---|---|
 | Accidental second quest engine | Keep catalog/discovery thin and delegate execution to QuestRuntime |
 | Day-specific contract leakage | Preserve Day contract boundaries; do not use Day IDs for generic practices |
-| Unapproved biblical content | Use only HNK-MAV-approved source packages; otherwise use neutral engineering fixtures |
+| Unapproved external content | Use only CODEX-HNK-governed sources with verified provenance and rights; otherwise use neutral engineering fixtures |
 | False privacy promise | No persisted reflection before Vault gates pass |
 | Browser data loss | Explain evictability; offer validated export only if implemented |
 | False offline claim | Test all assets/routes under offline conditions before claiming support |
