@@ -189,3 +189,8 @@ A fonte avançou três commits até `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d`, 
 ## 27. Décima sexta rodada — atualização aramaica de Esdras 7:25–26
 
 A fonte avançou dois commits até `ebf18c5649818c041069682e9943c055e413b8cf`, modificando piloto aramaico e índice com auditoria de Esdras 7:25–26. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_25_26_REVIEW_2026-12-21.md` (commit `e732cf3811294c667ab3dff2f8f0193b5e0dcd84`). A unidade encerra o rescrito 7:12–26; permanece pesquisa preliminar com variantes e pendências críticas registradas. Nenhuma escrita na fonte.
+
+
+## 28. Décima sétima rodada — síntese integrada do rescrito Esdras 7:12–26
+
+A fonte avançou dois commits até `f716339ba22e9b01c0da817e9baea3031412f816`, com síntese integrada do rescrito aramaico 7:12–26 no piloto e índice. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_12_26_SYNTHESIS_REVIEW_2026-12-21.md` (commit `05d05cc6b1cef2f542998d598434ca0ef932635c`). A síntese separa a voz do decreto da interpretação de Ezra em 7:27–28, organiza nove unidades administrativas e mantém abertas questões textuais, lexicais e históricas. Não é TE oficial. Nenhuma escrita na fonte.
