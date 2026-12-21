@@ -3,7 +3,7 @@
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
-**Estado:** EM DESENVOLVIMENTO — 13 DE 22 FICHAS APROVADAS  
+**Estado:** EM DESENVOLVIMENTO — 14 DE 22 FICHAS APROVADAS  
 **Última atualização:** 2026-12-21
 
 ## Finalidade
@@ -48,7 +48,7 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | ה | He | APROVADA |
 | ו | Vav | APROVADA |
 | ז | Zayin | APROVADA |
-| ח | Chet | PENDENTE |
+| ח | Chet | APROVADA |
 | ט | Tet | PENDENTE |
 | י | Yod | PENDENTE |
 | ל | Lamed | PENDENTE |
@@ -58,7 +58,7 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | צ | Tsadi | PENDENTE |
 | ק | Qof | PENDENTE |
 
-**Contagem editorial:** 13 fichas aprovadas; 9 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
+**Contagem editorial:** 14 fichas aprovadas; 8 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
 
 ## Recensão e correspondências
 
@@ -93,6 +93,7 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ה He — A Perceptiva](LETTERS/11-HE.md)
 - [ו Vav — A Ouvinte](LETTERS/12-VAV.md)
 - [ז Zayin — A Identificadora](LETTERS/13-ZAYIN.md)
+- [ח Chet — A Comunicadora](LETTERS/14-CHET.md)
 
 ## Fontes de trabalho e documentos relacionados
 
