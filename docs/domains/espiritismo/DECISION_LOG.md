@@ -808,3 +808,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes. A controvérsia da quinta edição francesa continua em dossiê paralelo.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco B — Primeira Parte, capítulos IV–VI: papel da Ciência na Gênese, antigos e modernos sistemas do mundo e uranografia geral.
+
+
+## Bloco B de A Gênese — 2026-12-20
+
+- Estudada a Primeira Parte, capítulos IV–VI: Papel da Ciência na Gênese (17 itens), Antigos e modernos sistemas do mundo (14 itens) e Uranografia geral (61 itens, 14 subtítulos).
+- No capítulo IV, preservada a defesa kardecista do diálogo entre ciência e interpretação bíblica, mas distinguida a analogia entre mediunidade e instrumentos científicos da equivalência metodológica efetiva.
+- No capítulo V, corrigida a informação histórica de que Galileu teria inventado o telescópio: os primeiros instrumentos foram construídos nos Países Baixos em 1608; Galileu construiu e aperfeiçoou o seu em 1609 e fez observações astronômicas importantes. Também registrada a diversidade das cosmologias antigas e a definição moderna de constelações como 88 regiões celestes, sem ligação física necessária entre as estrelas dos padrões.
+- No capítulo VI, registrada a proveniência declarada: comunicações assinadas “Galileu”, ditadas em 1862–1863 à Sociedade Espírita de Paris, por intermédio de C. F. (Camille Flammarion). A atribuição espiritual não foi confundida com autoria histórica de Galileo Galilei.
+- A cosmologia de “éter”, espaço infinito, formação de mundos e vida universal foi classificada como hipótese histórica/doutrinária. A ciência atual foi citada separadamente: universo com idade estimada de 13,8 bilhões de anos e ausência de evidência confirmada de vida fora da Terra.
+- Publicado `GENESE_BLOCO_B_V1.md`; README, estudo estrutural e registro bibliográfico atualizados.
+- Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes. A controvérsia da quinta edição francesa continua em dossiê paralelo.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco C — Primeira Parte, capítulos VII–IX, integrando os dossiês existentes do capítulo VII.
