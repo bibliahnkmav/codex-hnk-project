@@ -83,3 +83,9 @@ A consulta ao README, CHANGELOG e CONTRIBUTING confirmou que:
 - `CHANGELOG.md` — histórico de alterações e estados editoriais; não equivale a aprovação de cada conteúdo.
 - `00_GOVERNANCA/DECISOES/DEC-2026-12-19-003-OBRIGATORIEDADE-TE-TD-FE-POR-PASSAGEM.md` — obrigatoriedade da arquitetura TE/TD/FE.
 - `00_GOVERNANCA/DECISOES/DEC-2026-12-20-006-APROVACAO-ESPECIFICACAO-OPERACIONAL-TE-TD-FE.md` — aprovação da especificação 0.1.2 e ressalva explícita sobre direitos de reprodução/distribuição.
+
+## 9. Verificação de HEAD posterior à captura
+
+Na verificação final desta sessão, a branch `main` do repositório-fonte já apontava para o commit `3d5057f0f47c3117a6ea7b8373b169665346d2bb`, posterior ao commit de captura `29c8ed7e97a867b9de629f0c161ffe212577a059`. A diferença observada é uma atualização de `docs/pesquisa/A_GRACA_SALVADORA/INDICE_LEXICAL_ARAMAICO_BIBLICO_GRACA_SALVADORA.md` (auditoria de Esdras 7:14).
+
+O inventário permanece corretamente vinculado ao commit de captura original; não foi reescrito para simular uma captura do novo HEAD. A atualização posterior é uma mudança no repositório-fonte observada durante a sessão e não foi executada pelo CODEX-HNK. Para uma próxima sincronização, comparar o commit `29c8ed7e97a867b9de629f0c161ffe212577a059` com `3d5057f0f47c3117a6ea7b8373b169665346d2bb` e registrar a nova fotografia separadamente.
