@@ -3,15 +3,8 @@ import type {
   AdmissionResult,
   PracticeCatalogEntry,
   RightsDecisionRef,
-  StudyModel,
 } from "./types.js";
 import { validatePracticeCatalogEntry } from "./validation.js";
-
-const REQUIRED_BIBLICAL_MODELS: StudyModel[] = [
-  "TEOLOGICO_ESPIRITUAL",
-  "TERAPEUTICO_DEVOCIONAL",
-  "FOCADO_ESPIRITUALIDADE",
-];
 
 function rightsForUse(decisions: RightsDecisionRef[], use: "preview" | "execute"): RightsDecisionRef[] {
   return decisions.filter((decision) =>
@@ -41,18 +34,6 @@ export function evaluatePracticeAdmission(
   if (!previewRights.some((decision) => context.verifyRights(decision, "preview"))) {
     blockers.push("explicit preview permission is missing or unverified");
   } else previewRights.forEach((decision) => evidence.add(decision.evidence_ref));
-
-  if (entry.domain === "BIBLICAL_CHRISTIAN") {
-    const models = entry.study_models ?? [];
-    for (const required of REQUIRED_BIBLICAL_MODELS) {
-      const model = models.find((item) => item.model === required);
-      if (!model || !context.verifySource(model.source) || !context.verifyApproval(model.source, model.approval_ref)) {
-        blockers.push(`HNK-MAV study model is missing or its approval/source is unverified: ${required}`);
-      } else {
-        evidence.add(model.approval_ref);
-      }
-    }
-  }
 
   if (blockers.length) return { level: "LISTED", blockers, evidence_refs: [...evidence] };
 
