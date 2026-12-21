@@ -12,6 +12,7 @@ Este índice reúne os registros duráveis de todas as conversas relacionadas ao
 |---|---|---|---|
 | 2026-12-21 | [DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md](DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md) | Decisão normativa de integração modular com fonte externa somente leitura | Aprovada |
 | 2026-12-21 | [SOURCE_INVENTORY_2026-12-21.md](../sources/biblia-hnk-mav/SOURCE_INVENTORY_2026-12-21.md) | Inventário inicial da árvore Bíblia HNK-MAV | Parcial; 135 arquivos a classificar |
+| 2026-12-21 | [MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md](../audits/MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md) | Classificação dos quatro arquivos MAV anteriormente ambíguos | Classificados e preservados; propostas continuam não aprovadas |
 | 2026-12-21 | [CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md](../audits/CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md) | Auditoria de fronteira e reavaliação da remediação | Atualizada; tarefa 01 em andamento |
 
 ## Procedimento
