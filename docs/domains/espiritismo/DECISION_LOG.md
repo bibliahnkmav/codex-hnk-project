@@ -758,3 +758,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, cotejo francês-português e verificação das fontes históricas dos 33 relatos permanecem pendentes.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco F — Segunda Parte, capítulos V–VIII: suicidas, criminosos arrependidos, Espíritos endurecidos e expiações terrestres. A consolidação integral da obra virá depois dos Blocos E e F.
+
+
+## Bloco F de O Céu e o Inferno — 2026-12-20
+
+- Estudada a Segunda Parte, capítulos V–VIII: Suicidas (9 exemplos), Criminosos arrependidos (5), Espíritos endurecidos (5) e Expiações terrestres (14).
+- Inventariados 33 exemplos. Somados aos 33 exemplos dos capítulos II–IV (Bloco E), a Segunda Parte contém 66 exemplos nos capítulos II–VIII, além do capítulo I teórico sobre o passamento.
+- O suicídio foi tratado como fenômeno complexo e multifatorial, conforme Ministério da Saúde e OMS. A interpretação kardecista de sofrimento pós-morte foi identificada como doutrina/relato, não fato demonstrado; nenhuma pessoa falecida ou familiar foi culpabilizado.
+- Incluídas salvaguardas para não romantizar suicídio, não reduzir a ato a falta de fé ou falha moral, não diagnosticar “endurecimento”, não absolver automaticamente autores de crimes e não atribuir deficiência, doença, pobreza, violência ou sofrimento a expiação.
+- Publicado `CEU_E_INFERNO_BLOCO_F_V1.md`; README, estudo estrutural e registro bibliográfico atualizados.
+- Fontes de saúde pública adicionadas ao registro bibliográfico, incluindo canais brasileiros de apoio: CVV 188; emergência SAMU 192, UPA e pronto-socorro.
+- Revisão item a item, cotejo francês-português e verificação documental dos relatos permanecem pendentes.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco G — consolidação integral inicial de `O Céu e o Inferno`, reunindo os Blocos A–F, matriz de conceitos, temas transversais, salvaguardas e pendências.
