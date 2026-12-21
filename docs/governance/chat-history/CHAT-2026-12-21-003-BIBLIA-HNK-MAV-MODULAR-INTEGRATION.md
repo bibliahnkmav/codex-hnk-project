@@ -209,3 +209,8 @@ Foram lidas as matrizes de Gênesis, Torá, históricos, poéticos/sapienciais e
 ## 31. Vigésima rodada — protocolo textual e direitos de corpus
 
 Foram lidos o protocolo de base textual/índices linguísticos e o registro de fontes digitais, com atenção a corpora, status por ocorrência, licenças e limitações de CAL/BHSA/OSHB/MorphGNT/LXX/WHM/Mova. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_TEXTUAL_PROTOCOL_AND_CORPUS_RIGHTS_REVIEW_2026-12-21.md` (commit `020bab652c125afc9ea9c9727137546e00a29e07`). A pesquisa deve separar hebraico, aramaico bíblico, NT grego, LXX e Peshitta; licenças são por texto/camada e não podem ser presumidas. Nenhuma escrita na fonte.
+
+
+## 32. Vigésima primeira rodada — auditoria dos índices hebraico e grego
+
+Foram lidos os índices lexicais hebraico e grego. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HEBREW_GREEK_INDEX_AUDIT_2026-12-21.md` (commit `c9ffb375e44d1a7cf3aed4338dd213d3bea05767`). O índice grego mistura referências do AT na seção NT para πνεῦμα e duplica a família ἀνακαίνωσις/ἀνακαινόω com transliteração errada. Recomendadas correções no fluxo editorial da fonte. Nenhuma escrita na fonte.
