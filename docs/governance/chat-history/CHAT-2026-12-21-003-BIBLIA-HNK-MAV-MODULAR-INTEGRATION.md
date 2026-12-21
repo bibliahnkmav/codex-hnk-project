@@ -99,3 +99,10 @@ Foram examinadas as auditorias históricas dos Salmos 23 e 91 e os índices/prot
 As auditorias confirmam que os textos dos Salmos 23 e 91 estão aprovados, mas os estudos oficiais permanecem NÃO_INICIADOS; não há conjunto independente de comentários de rodapé concluído para o Salmo 23; materiais históricos não são TE/TD/FE oficiais. Os índices hebraico e grego estão em triagem de referências candidatas; o índice aramaico contém extração piloto parcial. Nenhum desses dados deve ser tratado como concordância lexical validada. As fontes digitais possuem licenças distintas e restrições, inclusive CC BY-NC e EULA em alguns conjuntos, exigindo avaliação antes de redistribuição.
 
 Nenhuma escrita foi realizada no repositório Bíblia HNK-MAV. A Tarefa 1 permanece aberta; leitura de transcrições originais/reconciliadas e varredura integral do CODEX continuam pendentes.
+
+
+## 12. Quinta rodada — transcrições normativas históricas e estudo-base do Salmo 23
+
+Foram lidos diretamente o PDD atualizado de 15/12/2026 (transcrição com SHA do DOCX original), o Documento Mestre de Estudos v1.0 (transcrição com SHA do DOCX original) e o estudo-base histórico do Salmo 23. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HISTORICAL_DOCUMENTS_REVIEW_2026-12-21.md` (commit `43d0c9b9366078cce52f459d30d7b67cd0fab565`).
+
+O PDD é referência histórica aprovada, mas sua vigência consolidada permanece em revisão. O Documento Mestre v1.0 é metodologia histórica aprovada em seu escopo original, com foco especial em recuperação; a arquitetura posterior TE → TD → FE oficial e FE-NA contextual deve prevalecer em novos conteúdos. O estudo-base do Salmo 23 é manuscrito expositivo histórico, não TE/TD/FE oficial. Afirmações clínicas/científicas exigem fontes verificáveis e atuais; afirmações específicas de NA exigem literatura oficial. Nenhuma alteração foi feita no repositório-fonte.
