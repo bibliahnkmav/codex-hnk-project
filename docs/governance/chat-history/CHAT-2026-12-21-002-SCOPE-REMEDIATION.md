@@ -105,3 +105,16 @@ O proprietário respondeu **AS** ao plano complementar para remover referências
 ## 8. Estado após a remediação complementar
 
 A remediação aprovada de produto, Portal, catálogo, contratos e documentos editoriais identificados foi executada. A tarefa 01 permanece aberta apenas para concluir a varredura integral possível e resolver as classificações pendentes (quatro arquivos MAV ambíguos e referências genéricas de Salmos nos contratos Day). Não avançar à tarefa 02 antes da conclusão formal da tarefa 01.
+
+
+## 9. Correção posterior do proprietário — 2026-12-21
+
+A regra de exclusão total de consulta e incorporação descrita nas seções anteriores foi expressamente corrigida. O proprietário determinou que a Bíblia HNK-MAV permanece independente, mas seus materiais podem e devem ser utilizados pelo CODEX-HNK. O proprietário aprovou (**AS**) a estratégia modular, sem espelhamento integral automático.
+
+- Decisão vigente: `docs/governance/DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md`.
+- Repositório-fonte consultado em modo somente leitura: `bibliahnkmav/biblia-hnk-mav`.
+- Commit consultado: `29c8ed7e97a867b9de629f0c161ffe212577a059`.
+- Inventário: 160 caminhos, 135 arquivos e 25 diretórios.
+- Nenhuma escrita foi realizada no repositório-fonte.
+- As alterações de remediação descritas neste histórico não foram revertidas automaticamente; serão reavaliadas individualmente.
+- A tarefa 01 permanece aberta até classificação da fonte, revisão dos materiais ambíguos, reavaliação das mudanças anteriores e conclusão da varredura do CODEX.
