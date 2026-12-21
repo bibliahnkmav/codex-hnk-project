@@ -164,3 +164,8 @@ A branch fonte avançou 10 commits desde o HEAD `caa686a...` para `84350a3b19ee9
 ## 22. Atualização da varredura de caminhos CODEX
 
 A varredura recursiva foi repetida no HEAD `d673daf5c50c803d2eaeffcc1197a033bcaca874`: 3.195 entradas (2.667 blobs e 528 diretórios), árvore não truncada; 23 caminhos com termos Bíblia/MAV, classificados no relatório `docs/audits/CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md` (atualizado no commit `550f316ee3be5b9b33b9b083ee8d5c0b93c8273b`). São quatro arquivos MAV ambíguos e dezenove artefatos de integração/proveniência. A varredura de conteúdo integral permanece pendente.
+
+
+## 23. Décima terceira rodada — governança editorial e Salmos 23/91
+
+Foram lidos princípios editoriais, políticas de status/versionamento e backup, decisões DEC-2026-12-18-001/002, DEC-2026-12-19-003 e DEC-2026-12-20-004/005/006, especificação operacional TE/TD/FE v0.1.2, textos aprovados dos Salmos 23 e 91, histórico do Salmo 23 e auditoria do estudo histórico do Salmo 91. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_AND_PSALMS_23_91_REVIEW_2026-12-21.md` (commit `1152c834086b337abe6a2f2c74025c25495954a4`). Confirma-se que ambos os textos estão aprovados, mas TE/TD/FE e FE-NA permanecem NÃO_INICIADOS. DEC-2026-12-20-006 aprova a especificação, não inicia estudos e não concede direitos de reprodução ao CODEX/Portal/terceiros. Nenhuma escrita na fonte.
