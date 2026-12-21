@@ -156,18 +156,6 @@
       "attribution_origin": "analyst_inferred",
       "responsible": "Analista HNK — proposta de pesquisa",
       "status": "CLASSIFIED"
-    },
-    {
-      "id": "HNK-CLS-000071",
-      "dimension": "E",
-      "code": "E-context",
-      "classified_element": "Espiritismo kardecista; Allan Kardec; Le Livre des Esprits; questão 459; tradução portuguesa IPEAK 2026",
-      "source_ref": "HNK-SRC-000004",
-      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
-      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
-      "attribution_origin": "analyst_inferred",
-      "responsible": "Analista HNK — proposta de pesquisa",
-      "status": "CLASSIFIED"
     }
   ],
   "epistemic_assessments": [
