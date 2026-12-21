@@ -28,7 +28,7 @@ A proposta recuperada identifica a história de formação do HNK com influênci
 
 A fonte histórica “Aprovação e próxima etapa.txt” também registra a posição cristã pentecostal declarada pelo criador como fundamento do HNK: Jesus como Deus e Salvador; Bíblia cristã como Escritura e lei principal; crença na realidade do mundo espiritual, nos dons espirituais e ministeriais e na atuação do Espírito Santo.
 
-Essas declarações são registradas como fundamento declarado pelo criador. Não são apresentadas aqui como resultado de pesquisa comparativa nem como doutrina que o CODEX possa alterar por inferência.
+Essas declarações são registradas como fundamento declarado pelo criador. Não são apresentadas aqui como resultado de pesquisa comparativa nem como doutrina que o CODEX possa alterar por inferência. **Distinção documental importante:** a Constituição de Lucidez V1 consultada fundamenta a Lei Máxima do Amor e faz referência aos ensinamentos de Deus–Jesus, mas não formaliza, em uma cláusula identitária única, todos os elementos desta declaração (Jesus como Deus e Salvador, Bíblia cristã como Escritura e lei principal, fé pentecostal e dons espirituais/ministeriais). Portanto, a declaração recuperada deve ser preservada como decisão/fundamento declarado em fonte de conversa; sua incorporação formal à Constituição exige decisão expressa e revisão constitucional própria.
 
 ## 3. Arquitetura proposta em três camadas
 
