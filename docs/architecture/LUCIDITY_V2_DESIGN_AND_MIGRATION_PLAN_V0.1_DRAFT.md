@@ -153,6 +153,6 @@ Essas propostas serão submetidas à aprovação do proprietário antes de se to
 
 ## 8. Próximo passo
 
-Executar a Fase A: revalidar o baseline diretamente no repositório, localizar os artefatos V1 e inventariar consumidores. Depois, elaborar a proposta normativa e a matriz de migração para submissão ao proprietário.
+A Fase A foi concluída parcialmente, com cobertura e lacunas registradas no relatório de baseline. A Fase B publicou proposta conceitual, especificação técnica candidata V0.2, schemas candidatos Record/Event V2 e catálogo JSON de regras V1→V2. Todos permanecem DRAFT NÃO NORMATIVOS e aguardam avaliação do proprietário. O catálogo não é migrador executável. Não implementar antes do gate técnico correspondente.
 
-**Estado:** planejamento inicial documentado; especificação normativa V2 e implementação ainda não realizadas.
+**Estado:** documentação candidata V2 publicada; contrato normativo, implementação, migração e testes ainda não realizados.
