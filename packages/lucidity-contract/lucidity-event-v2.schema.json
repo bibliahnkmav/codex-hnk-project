@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hnk.local/schemas/lucidity-event-v2.schema.json",
+  "title": "HNK Lucidity Event V2 (candidate)",
+  "description": "Draft candidate; immutable audit event; does not grant epistemic or canonical authority.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "eventId",
+    "eventType",
+    "recordId",
+    "actor",
+    "occurredAt",
+    "reason",
+    "beforeVersion",
+    "afterVersion",
+    "changeSet"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "HNK-LUCIDITY-EVENT-V2"
+    },
+    "eventId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "eventType": {
+      "enum": [
+        "RECORD_CREATED",
+        "RECORD_UPDATED",
+        "EPISTEMIC_STATUS_CHANGED",
+        "REVIEW_RECORDED",
+        "AUTHORITY_DECIDED",
+        "LIFECYCLE_CHANGED",
+        "RECORD_SUPERSEDED",
+        "MIGRATION_RECORDED"
+      ]
+    },
+    "recordId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "subjectId",
+        "subjectType"
+      ],
+      "properties": {
+        "subjectId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subjectType": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "actor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actorId",
+        "actorType"
+      ],
+      "properties": {
+        "actorId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "actorType": {
+          "enum": [
+            "HUMAN",
+            "SYSTEM",
+            "SERVICE"
+          ]
+        }
+      }
+    },
+    "occurredAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "causationId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "correlationId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "beforeVersion": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "afterVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "changeSet": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "operation"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "enum": [
+              "ADD",
+              "REPLACE",
+              "REMOVE"
+            ]
+          },
+          "before": {},
+          "after": {}
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "lucidity-record-v2.schema.json#/$defs/reference"
+      },
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "const": "RECORD_CREATED"
+          }
+        },
+        "required": [
+          "eventType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "beforeVersion": {
+            "type": "null"
+          },
+          "afterVersion": {
+            "const": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "const": "RECORD_UPDATED"
+          }
+        },
+        "required": [
+          "eventType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "beforeVersion": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "afterVersion": {
+            "type": "integer",
+            "minimum": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "const": "AUTHORITY_DECIDED"
+          }
+        },
+        "required": [
+          "eventType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "actor": {
+            "properties": {
+              "actorType": {
+                "const": "HUMAN"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
