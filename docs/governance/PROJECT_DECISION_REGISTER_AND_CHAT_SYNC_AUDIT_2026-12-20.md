@@ -426,3 +426,30 @@ This approval does not start any official study, alter canonical biblical text, 
 ## 13. Historical scope wording superseded — DEC-2026-12-21-007
 
 On 2026-12-21 the owner expressly approved the modular integration correction recorded in DEC-007. This supersedes the absolute exclusion wording in the original §3 and any earlier status statements that prohibit consultation or selective use. It does not supersede project independence, the no-write rule for the source repository, editorial authority, rights checks, or provenance requirements. The chat records CHAT-001 and CHAT-002 are historical records and must be read with their explicit supersession notes and CHAT-003/DEC-007.
+
+
+
+## 14. Tarefa 03 — consolidação de governança e avaliação da arquitetura V2
+
+**Data de início:** 2026-12-21  
+**Aprovação:** AS explícito do proprietário  
+**Estado:** EM EXECUÇÃO — proposta V2 e dossiê inicial publicados; decisões arquiteturais reservadas ao proprietário.
+
+A Tarefa 03 foi iniciada após o encerramento delimitado da Tarefa 02. Foram publicados:
+
+- `docs/architecture/CODEX_HNK_ARCHITECTURE_EVOLUTION_V2.md` — proposta de evolução arquitetural, não canônica;
+- `docs/governance/T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md` — consolidação de governança, matriz de autoridade, glossário de estados e avaliação crítica;
+- `docs/governance/HNK_CENTRAL_DECISION_INDEX_V1.md` — índice central de navegação e precedência;
+- `docs/governance/chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md` — registro desta etapa.
+
+A conferência documental e bibliográfica confirma que o *Liber KKK*, de Peter J. Carroll, organiza cinco operações em cinco níveis. Isso confirma a estrutura do texto-fonte, não a universalidade da taxonomia, a realidade de alegações metafísicas ou a eficácia das operações.
+
+**Classificação vigente:**
+- Arquitetura V2: PROPOSTA / EM AVALIAÇÃO.
+- Matriz 5 operações × 5 níveis: PROPOSTA / NÃO APROVADA.
+- Matriz de compatibilidade teológica e espiritual: PROPOSTA.
+- Prioridade Evocação e Invocação: proposta de sequência documental.
+- Agentes-HNK e dimensão astral-virtual: conceitos não definidos; capacidades não implementadas.
+- Constituição de Lucidez V1 e mapa de autoridade: permanecem vigentes, sem alteração.
+
+A AS de início não autoriza prática espiritual, promoção canônica, alteração constitucional, mudança de autoridade entre projetos ou escrita em HNK-KODE/Bíblia HNK-MAV. A primeira fase permanece documental, histórica, conceitual e comparativa. A T03 não será encerrada até que os entregáveis de governança estejam conferidos e as decisões reservadas estejam claramente apresentadas ao proprietário.
