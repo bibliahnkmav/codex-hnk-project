@@ -36,6 +36,13 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [T03 — Governança e avaliação V2](T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md) | CONCLUÍDA COM DECISÕES PENDENTES | Consolida autoridade, estados, riscos, recomendações e decisões reservadas. |
 | [CHAT-006 — Registro de T03](chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md) | REGISTRO DE ETAPA | Aprovação de início e execução documental da T03. |
 
+## 4. Auditoria do núcleo e contratos
+
+| Registro | Estado | Limite |
+|---|---|---|
+| [T04 — Auditoria do núcleo canônico e contratos](../audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md) | AUDITORIA DOCUMENTAL CONCLUÍDA; REMEDIAÇÃO PENDENTE | F-01 identifica divergência incompatível entre schema e runtime Lucidity V1; requer decisão do proprietário antes de correção versionada. |
+| [CHAT-007 — Registro T04](chat-history/CHAT-2026-12-21-007-T04-CORE-CONTRACTS-AUDIT.md) | EM EXECUÇÃO | AS de início, resultados, achados e bloqueios da T04. |
+
 ## 4. Glossário operacional de estados
 
 - **PROPOSTA:** objeto apresentado para avaliação; não é aprovado nem canônico.
