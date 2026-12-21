@@ -9,6 +9,7 @@ Este índice reúne registros duráveis do projeto. Determinações do propriet�
 | 2026-12-21 | [CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md](chat-history/CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md) | Fronteira de escopo e roteiro inicial | Histórico preservado; exclusão total supersedida pela DEC-007 |
 | 2026-12-21 | [CHAT-2026-12-21-002-SCOPE-REMEDIATION.md](chat-history/CHAT-2026-12-21-002-SCOPE-REMEDIATION.md) | Remediação de produto, Portal, catálogo e contratos | Executada sob entendimento anterior; reavaliações documentadas |
 | 2026-12-21 | [CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md](chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md) | Integração modular da Bíblia HNK-MAV | DEC-007 aprovada; fonte independente e somente leitura |
+| 2026-12-21 | [CHAT-2026-12-21-004-T01-CLOSURE.md](chat-history/CHAT-2026-12-21-004-T01-CLOSURE.md) | Encerramento da Tarefa 01 | Concluída com limites documentados; Tarefa 02 liberada |\n| 2026-12-21 | [CHAT-2026-12-21-005-T02-HISTORY-RECOVERY.md](chat-history/CHAT-2026-12-21-005-T02-HISTORY-RECOVERY.md) | Recuperação e reconciliação do histórico | Snapshot parcial; Tarefa 02 em andamento |
 | 2026-12-21 | [CHAT-2026-12-21-004-T01-CLOSURE.md](chat-history/CHAT-2026-12-21-004-T01-CLOSURE.md) | Encerramento da Tarefa 01 | Concluída com limites documentados; Tarefa 02 liberada |
 | 2026-12-21 | [CHAT-2026-12-21-005-T02-HISTORY-RECONCILIATION.md](chat-history/CHAT-2026-12-21-005-T02-HISTORY-RECONCILIATION.md) | Recuperação e reconciliação do histórico | T02 concluída com lacunas documentadas |
 
