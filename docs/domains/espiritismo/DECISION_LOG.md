@@ -821,3 +821,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes. A controvérsia da quinta edição francesa continua em dossiê paralelo.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco C — Primeira Parte, capítulos VII–IX, integrando os dossiês existentes do capítulo VII.
+
+
+## Bloco C de A Gênese — 2026-12-20
+
+- Estudada a Primeira Parte, capítulos VII–IX: Esboço geológico da Terra (49 itens), Teorias sobre a formação da Terra (7 itens) e Revoluções do globo (15 itens).
+- Integrados os dossiês de proveniência do capítulo VII, sem repetir a pesquisa arquivística. Mantida a ressalva de que colação dos itens 1–11 foi limitada, itens 12–49 incluem pistas comparativas/OCR e T68/T69 digitais não provam variantes exclusivas da quinta edição.
+- Atualizada a periodização geológica do século XIX com referência à escala ICS/USGS atual e idade da Terra em torno de 4,6 bilhões de anos. A teoria da condensação foi comparada, sem equivalência automática, ao modelo moderno de disco protoplanetário e acreção.
+- A teoria da incrustação do capítulo VIII foi identificada como hipótese que Kardec cita para refutar, não como posição doutrinária aceita. As classificações raciais presentes no texto citado foram marcadas como históricas, inadequadas e não reproduzíveis como ciência ou linguagem HNK.
+- No capítulo IX, a interpretação de Kardec do dilúvio como evento regional foi separada do texto bíblico e do consenso geológico. A precessão foi diferenciada de obliquidade e excentricidade; o modelo de “maré universal” foi identificado como extrapolação. A afirmação de que a Terra atravessaria cometas como névoa foi corrigida: cometas possuem núcleos sólidos de gelo, poeira e rocha.
+- Publicado `GENESE_BLOCO_C_V1.md`; README, estudo estrutural e registro bibliográfico atualizados.
+- Cotejo francês-português, revisão item a item e verificação material das variantes permanecem pendentes. A controvérsia da quinta edição continua em dossiê paralelo.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco D — Primeira Parte, capítulos X–XII: gênese orgânica, espiritual e mosaica.
