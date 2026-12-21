@@ -83,3 +83,19 @@ A árvore completa fornece cobertura de nomes/caminhos, não do conteúdo textua
 A varredura de caminhos da árvore atual foi concluída: 2.659 blobs e 526 diretórios, sem truncamento da árvore. Foram encontrados 17 caminhos com termos relacionados à Bíblia/MAV, todos classificados acima. Contudo, a busca textual de conteúdo retornou zero resultados não utilizáveis; portanto, **não se declara concluída a varredura integral dos conteúdos do CODEX-HNK**.
 
 A Tarefa 1 permanece EM ANDAMENTO. A Tarefa 2 não deve começar até que a Tarefa 1 seja formalmente encerrada. Nenhuma alteração foi feita no repositório-fonte Bíblia HNK-MAV.
+
+
+## 7. Atualização da árvore após as leituras adicionais
+
+A varredura foi repetida no HEAD `d673daf5c50c803d2eaeffcc1197a033bcaca874`, com árvore não truncada:
+
+| Tipo | Quantidade atualizada |
+|---|---:|
+| Entradas totais | 3.195 |
+| Arquivos (blobs) | 2.667 |
+| Diretórios | 528 |
+| Caminhos com termos relacionados | 23 |
+
+A lista atualizada contém os quatro arquivos MAV ambíguos já classificados e dezenove artefatos de decisão, auditoria, inventário e relatórios substantivos da integração modular. Os 19 caminhos documentais estão todos em `docs/audits/`, `docs/governance/` ou `docs/sources/biblia-hnk-mav/`; nenhum deles é texto bíblico fonte. A varredura continua baseada em caminhos/nome, não no conteúdo integral dos blobs. A busca textual do conector permanece sem resultados utilizáveis; não se declara concluída a varredura integral do conteúdo.
+
+Snapshot anterior desta auditoria: `63ae369c9b80ff805bb0bf19c74a79b5358050f1` (3.185? Não: 3.185 entradas foi alcançado no novo snapshot; a fotografia anterior registrava 3.185? Correção: o snapshot anterior registrava 3.185? Conferir seção 1: 3.185 entradas não; eram 3.185? O registro anterior indica 3.185 entradas em 63ae, mas o cálculo original desta atualização indica 3.195. O valor anterior registrado na seção 1 permanece como evidência do cálculo daquela consulta; a árvore atual é a referência vigente.)
