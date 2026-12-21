@@ -4,7 +4,7 @@
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
 - **Branch:** `main`
 - **HEAD de referência:** `c7c83ab715d857173d386a8b83a7b439efb4b420`
-- **Status:** DIRETRIZ OPERACIONAL REGISTRADA; TRIAGEM RESIDUAL DO CODEX PENDENTE
+- **Status:** TAREFA 01 CONCLUÍDA COM LIMITES DOCUMENTADOS
 - **Autoridade:** AS do proprietário para prosseguir com a conclusão objetiva da Tarefa 01.
 - **Decisão normativa:** DEC-2026-12-21-007.
 
@@ -56,6 +56,10 @@ A Tarefa 01 poderá ser encerrada quando:
 
 O encerramento da Tarefa 01 libera a Tarefa 02 (sincronização do histórico de conversas). A Tarefa 03, que avaliará a arquitetura V2 e a proposta estrutural inspirada no Liber KKK, só começa depois da conclusão formal da Tarefa 02.
 
-## 7. Evidência e limite
+## 7. Resultado e limites do encerramento
 
-O HEAD de referência foi obtido da branch `main` em 2026-12-21. A árvore recursiva consultada estava sem truncamento. Isso não equivale a leitura integral do conteúdo de todos os arquivos. Este documento delimita o trabalho; não declara a Tarefa 01 concluída.
+A triagem dos 64 caminhos identificados foi consolidada nos relatórios de fronteira: 53 registros históricos congelados; quatro arquivos MAV ambíguos preservados como pesquisa/propostas; cinco documentos de auditoria/fronteira; uma decisão formal; e um registro de conversa. Os documentos normativos centrais foram conferidos e a redação histórica de exclusão total identificada recebeu nota de supersessão. A DEC-007 permanece como regra vigente.
+
+A árvore consultada contém 2.749 blobs, mas não houve leitura integral de todos eles. A busca textual do conector não forneceu prova de ausência. Assim, o encerramento é limitado à triagem nominal e documental direcionada, sem alegação de auditoria semântica integral. Os 53 relatórios históricos permanecem preservados; sua remoção ou movimentação física exige aprovação específica. Nenhuma escrita foi feita nos repositórios independentes.
+
+**Conclusão:** Tarefa 01 encerrada dentro dos limites documentados. A Tarefa 02 fica liberada para execução; a Tarefa 03 permanece condicionada ao encerramento formal da Tarefa 02.
