@@ -38,3 +38,21 @@ test('accepts canonical approval only with explicit authority', () => {
   const record = valid(); record.kind = 'CANON'; record.status = 'HNK_APPROVED'; record.authority = { approvedBy: 'TW' };
   assert.equal(assertLucidityRecord(record), true);
 });
+
+test('preserves human review separately from epistemic status', () => {
+  const record = valid();
+  record.review = { gateRef: 'gate-digest-001', reviewer: 'TW-DVF', reviewedAt: '2026-12-21T13:00:00Z', outcome: 'ACCEPT_AS_DESCRIPTIVE_SUMMARY', explicitHumanSignal: 'APPROVED FOR DESCRIPTIVE USE', rationale: 'The statement remains limited to the linked evidence.', unresolvedQuestions: ['More registries may be useful.'] };
+  assert.equal(assertLucidityRecord(record), true);
+  assert.equal(record.status, 'UNRESOLVED');
+  const invalid = structuredClone(record); invalid.review.outcome = 'HNK_APPROVED';
+  assert.throws(() => assertLucidityRecord(invalid), /review.outcome/);
+});
+
+test('requires an explicit TW canon decision for HNK_APPROVED', () => {
+  const record = valid(); record.status = 'HNK_APPROVED'; record.authority = { approvedBy: 'TW' };
+  assert.throws(() => assertLucidityRecord(record), /explicit canonDecision/);
+  record.canonDecision = { decisionRef: 'decision-001', canonRef: 'canon-v1', decidedBy: 'TW', decidedAt: '2026-12-21T14:00:00Z', outcome: 'APPROVED' };
+  assert.equal(assertLucidityRecord(record), true);
+  const forged = structuredClone(record); forged.canonDecision.decidedBy = 'SYSTEM';
+  assert.throws(() => assertLucidityRecord(forged), /decidedBy must be TW/);
+});
