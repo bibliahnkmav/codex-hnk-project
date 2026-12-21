@@ -40,6 +40,8 @@ A decisão `DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md` supersede a
 **Entregáveis:** matriz de integridade dos contratos, dependências, incompatibilidades, testes existentes e lacunas.
 **Critério de conclusão:** contratos críticos têm versão, responsável, consumidores, validação automatizada e política de mudança documentados.
 
+**Estado em 2026-12-21:** EM EXECUÇÃO. Auditoria documental publicada em `docs/audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md`. Achado bloqueador F-01: o JSON Schema Lucidity V1 e a implementação JavaScript V1 descrevem estruturas incompatíveis; decisão do proprietário necessária antes de versionar/remediar. Achados F-02 a F-07 cobrem schemas permissivos, proveniência de fontes internas, estados de ingestão, testes do Canon Contract, consistência de validação nas APIs e tipagem pública. Verificações estruturais pontuais confirmaram 26 fontes inventariadas, 49 domínios 7×7, 22 registros canônicos com 22 promoções Human Gate correspondentes e Knowledge Graph de 85 nós/28 arestas sem arestas malformadas na amostra. Não houve execução de pnpm/CI, teste remoto ou E2E. A T04 não será encerrada até a decisão F-01, remediação versionada, testes de conformidade e classificação dos demais achados.
+
 ### 5. Fechar a arquitetura de linguagem, símbolos e correspondências
 **Objetivo:** revisar HNK-KODE como projeto conectado e independente, além dos contratos de glifos, fonemas, correspondências, identidade visual e semântica que pertencem ao CODEX-HNK.
 **Entregáveis:** mapa de interfaces e responsabilidades, inventário de correspondências e plano de compatibilidade versionada.
