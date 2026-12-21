@@ -62,6 +62,8 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-016 — Revisão do roadmap e encaminhamento T04](chat-history/CHAT-2026-12-21-016-ROADMAP-REVIEW-AND-T04-HANDOFF.md) | REVISÃO CONCLUÍDA; DECISÃO PENDENTE | Recomenda gate decisório do proprietário sobre F-01/Lucidity antes de qualquer remediação técnica. |
 | [DEC-009 — Direção Lucidity V2](DEC-2026-12-21-009-LUCIDITY-V2-DIRECTION.md) | APROVADA | V2 com migração explícita e preservação histórica da V1; autoriza elaborar especificação e plano, não implementar. |
 | [CHAT-017 — Aprovação da direção Lucidity V2](chat-history/CHAT-2026-12-21-017-LUCIDITY-V2-DIRECTION-APPROVAL.md) | REGISTRO PUBLICADO | Registra AS como aprovação da melhor recomendação e autoriza a próxima etapa documental. |
+| [Plano Lucidity V2 V0.1](../architecture/LUCIDITY_V2_DESIGN_AND_MIGRATION_PLAN_V0.1_DRAFT.md) | DRAFT NÃO NORMATIVO | Organiza especificação e migração; baseline e consumidores ainda precisam ser revalidados. |
+| [CHAT-018 — Plano inicial Lucidity V2](chat-history/CHAT-2026-12-21-018-LUCIDITY-V2-INITIAL-PLAN.md) | REGISTRO PUBLICADO | Registra plano documental, limitações de inspeção e próxima fase de inventário. |
 
 ## 4. Auditoria do núcleo e contratos
 
