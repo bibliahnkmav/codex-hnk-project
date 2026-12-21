@@ -227,3 +227,12 @@ A branch `main` da Bíblia HNK-MAV avançou dois commits após `25de5d461c4d089c
 A atualização fortalece a distinção entre ketiv/qere e variantes de versões, separa a leitura da LXX de Esdras daquela de 1 Esdras e mantém em aberto a segunda sanção de 7:26. A conferência direta do artigo de Knoppers identificou uma possível duplicação/atribuição indevida da nota 24 às formas de 7:25: a nota aparece associada a `דיינין` na expressão “to act as judges”; a afirmação adicional sobre `לֶהֱוֹן דָּאנִין` requer verificação independente no aparato. Cook/Rosenthal foram verificados apenas bibliograficamente, não em suas páginas gramaticais. CAL lema a lema, aparatos críticos e Peshitta permanecem pendentes.
 
 O relatório foi registrado no CODEX-HNK, commit `63449948afb91f5635b7696d91e9417065be636e`. Esta atualização não altera retroativamente o snapshot classificatório original nem o inventário inicial. Nenhuma escrita foi feita no repositório-fonte da Bíblia HNK-MAV.
+
+
+## 41. Atualização da fonte — HEAD cc119c63 (acesso a gramáticas, aparatos e Peshitta)
+
+A fonte avançou dois commits após `a0b0192f504a5da4f03f987db4730a80e8a288f7`, chegando a `cc119c63e4b81da41cbad5490e0ed780f1a1e60f`. O piloto aramaico recebeu a seção 30, documentando tentativas de acesso a Cook, Rosenthal, BHS/BHQ, CAL e Peshitta; o índice lexical recebeu síntese correspondente. A revisão substantiva do CODEX está em `SUBSTANTIVE_PESHITTA_PROVENANCE_AND_ACCESS_REVIEW_EZRA_7_25_26_2026-12-21.md`.
+
+Achado adicional: Syriaca.org identifica o Electronic Peshitta Text de Ezra como baseado em Milan, Ambrosian Library B.21 Inf. Isso especifica a proveniência do registro eletrônico de Ezra, mas não demonstra automaticamente que a transcrição de Apostolic Codex reproduza exatamente essa edição. A leitura siríaca reportada para Esdras 7:26 permanece provisória, pois o trecho e sua cadeia editorial não foram confirmados independentemente. ETCBC e GEDSH reforçam que o texto-base não deve ser usado isoladamente do aparato. Cook/Rosenthal, BHS/BHQ e CAL individual continuam sem consulta direta suficiente. A segunda sanção permanece indeterminada.
+
+Relatório registrado no CODEX-HNK, commit `187d79fc5b944d8832d26ef2d3e05bcd005baf56`. Nenhuma escrita foi feita no repositório-fonte da Bíblia HNK-MAV.
