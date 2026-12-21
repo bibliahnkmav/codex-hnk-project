@@ -184,3 +184,8 @@ Snapshot recursivo em `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b`: 3.198 entradas
 ## 26. Décima quinta rodada — atualização aramaica de Esdras 7:20–24
 
 A fonte avançou três commits até `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d`, modificando o piloto aramaico e o índice lexical com auditoria de Esdras 7:20–24. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_20_24_REVIEW_2026-12-21.md` (commit `00487ae22897a662dac62b834f22de3a70cf827a`). A pesquisa permanece preliminar; transcrição de trabalho, com CAL individual, Cook/Rosenthal, BHS/BHQ, LXX crítica e Peshitta pendentes. Nenhuma escrita na fonte.
+
+
+## 27. Décima sexta rodada — atualização aramaica de Esdras 7:25–26
+
+A fonte avançou dois commits até `ebf18c5649818c041069682e9943c055e413b8cf`, modificando piloto aramaico e índice com auditoria de Esdras 7:25–26. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_25_26_REVIEW_2026-12-21.md` (commit `e732cf3811294c667ab3dff2f8f0193b5e0dcd84`). A unidade encerra o rescrito 7:12–26; permanece pesquisa preliminar com variantes e pendências críticas registradas. Nenhuma escrita na fonte.
