@@ -4,7 +4,7 @@
 - **Repositório auditado:** `bibliahnkmav/codex-hnk-project`
 - **Branch:** `main`
 - **Base examinada:** `e6fcf889ed20ed373621627932c511f8c9dc078e`
-- **Status:** AUDITORIA DOCUMENTAL CONCLUÍDA; REMEDIAÇÃO AGUARDANDO APROVAÇÃO ESPECÍFICA
+- **Status:** AUDITORIA DIRECIONADA CONCLUÍDA; REMEDIAÇÃO PARCIAL EXECUTADA; VARREDURA INTEGRAL E ESCOPO RESIDUAL PENDENTES
 - **Autoridade:** determinação expressa do proprietário, registrada em conversa de 2026-12-21.
 
 ## 1. Determinação vigente do proprietário
@@ -103,8 +103,9 @@ Também foi recuperada a determinação de que:
 - Auditoria direcionada da árvore e documentos dedicados: **CONCLUÍDA**.
 - Inventário inicial de materiais explícitos: **CONCLUÍDO**.
 - Classificação dos materiais MAV ambíguos: **PENDENTE**.
-- Varredura textual integral do monorepo: **PENDENTE**.
-- Remoção/alteração dos documentos identificados: **NÃO INICIADA — AGUARDA APROVAÇÃO ESPECÍFICA DO PLANO DE REMEDIAÇÃO**.
+- Varredura textual integral do monorepo: **PENDENTE**; foram examinados 2.637 caminhos da árvore e feita leitura direcionada de 15 arquivos relevantes, não leitura integral dos blobs do monorepo.
+- Remediação do conjunto inicial de sete itens: **PARCIALMENTE EXECUTADA** conforme aprovação AS de 2026-12-21; quatro documentos removidos do CODEX e três seções/trechos gerais atualizados.
+- Referências residuais adicionais encontradas em documentos de produto, contratos de catálogo, código e testes: **PENDENTES DE DELIMITAÇÃO E APROVAÇÃO ESPECÍFICA**.
 - Alterações no repositório da Bíblia HNK-MAV: **NENHUMA; PROIBIDAS PELO ESCOPO VIGENTE**.
 
 ## 10. Evidência da auditoria
@@ -123,3 +124,43 @@ Blobs examinados diretamente:
 - `docs/audits/HNK_PRACTICE_FIRST_BIBLICAL_CONTENT_READINESS_2026-12-20.md`: `8d5a47a894818360fdf8ff3b56b7f4dda4ddfbb0`
 
 Nenhuma edição ou exclusão dos arquivos acima foi realizada nesta etapa.
+
+
+## 11. Execução autorizada e achados adicionais — 2026-12-21
+
+O proprietário respondeu **AS** ao plano de remediação dos sete itens explicitamente listados na seção 3. A execução ocorreu somente no repositório CODEX-HNK.
+
+### 11.1 Quatro documentos retirados do CODEX-HNK
+
+- `docs/architecture/HNK_BIBLICAL_SOURCE_AND_TRANSLATION_BOUNDARY_V1.md`
+- `docs/content/HNK_MAV_SOURCE_AUDIT_FOR_PRACTICE_V0.md`
+- `docs/audits/HNK_PRACTICE_FIRST_BIBLICAL_CONTENT_READINESS_2026-12-20.md`
+- `docs/audits/HNK_MAV_TE_TD_FE_OPERATIONAL_PACKAGE_REVIEW_2026-12-20.md`
+
+### 11.2 Três documentos gerais atualizados
+
+- `docs/architecture/HNK_SYSTEM_HIERARCHY_V1.md`: removida a seção de integração bíblica, preservada a hierarquia geral CODEX/HNK-KODE/HNK-VERSE.
+- `docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md`: removida a seção que registrava a Bíblia como fonte oficial do HNK, preservado o restante do mapa de autoridades.
+- `docs/governance/PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md`: §3 substituída pela determinação atual de independência; registros antigos permanecem apenas como histórico explicitamente supersedido, sem valor de instrução operacional.
+
+### 11.3 Referências residuais adicionais identificadas na leitura direcionada
+
+A leitura de 15 arquivos relevantes revelou que a integração não se limitava aos sete itens iniciais. Permanecem referências/estruturas a revisar, sem alteração nesta execução:
+
+- `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md`: regras de admissão bíblica, modelos TE/TD/FE e vínculo de tradução.
+- `docs/architecture/HNK_PRACTICE_CONTENT_CATALOG_CONTRACT_V0.md`: requisitos HNK-MAV e exemplos de conteúdo bíblico.
+- `docs/product/HNK_PRACTICE_FIRST_JOURNEY_V0.md`: sequência bíblica e os três modelos HNK-MAV.
+- `docs/product/HNK_PRACTICE_PRODUCT_BRIEF_V0.md`: experiência de estudo bíblico e requisitos funcionais HNK-MAV.
+- `packages/practice-catalog/src/admission.ts`, `packages/practice-catalog/src/types.ts` e `packages/practice-catalog/test/catalog.test.mjs`: domínio BIBLICAL_CHRISTIAN, referências HNK-MAV e testes de admissão.
+- `apps/web/app/practice/catalog-data.ts`: fonte de dados do catálogo examinada; não apresentou ocorrência textual na leitura realizada.
+- A árvore inclui ainda outros caminhos nomeados por tema bíblico que precisam de classificação por conteúdo, não apenas pelo nome.
+
+Esses achados excedem os sete itens do plano aprovado. Não foram removidos nem alterados nesta execução. É necessário apresentar ao proprietário um plano complementar exato, especialmente porque retirar a vertente bíblica pode exigir redefinir o escopo do HNK Practice/Portal e seus contratos/testes sem afetar a vertente Espírita/Kardecista ou outras funções do CODEX.
+
+### 11.4 Materiais ambíguos preservados
+
+Os quatro arquivos MAV da seção 4 permanecem intactos e aguardam classificação do proprietário.
+
+### 11.5 Evidência e limites
+
+As quatro exclusões e três atualizações foram registradas em commits separados na branch `main`. A varredura textual integral de todos os blobs ainda não foi concluída; não se declara ausência de outras referências. Nenhuma operação foi executada no repositório independente `bibliahnkmav/biblia-hnk-mav`, e nenhuma operação nele é autorizada por esta remediação.
