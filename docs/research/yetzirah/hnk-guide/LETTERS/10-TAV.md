@@ -14,12 +14,12 @@ Para esta ficha, adota-se a versão curta do *Sefer Yetzirah*, conforme a linha 
 | Correspondência | Tav |
 |---|---|
 | Qualidade | Domínio |
-| Oposto | Servidão / submissão |
+| Oposto | Subjugação |
 | Astro | Lua |
 | Dia | Sábado (Shabat) |
 | Parte do corpo | Boca |
 
-A tradução do polo contrário exige cuidado: “subjugação”, “submissão” ou “servidão” podem aparecer conforme a tradução. Neste guia, “servidão / submissão” registra o sentido de estar sujeito a um poder ou autoridade.
+A tradução do polo contrário exige cuidado. Nesta ficha, “subjugação” é adotada como correspondência lexical principal da tradução de Kaplan; “submissão” e “servidão” podem ser usadas como explicações do sentido, conforme o contexto.
 
 ## 2. Camada interpretativa
 
