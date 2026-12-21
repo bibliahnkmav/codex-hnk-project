@@ -144,3 +144,8 @@ A leitura confirma GitHub como fonte oficial, Markdown como formato canônico, d
 ## 18. Nona rodada — minutas e modelos históricos
 
 Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 (todos EM_REVISAO), além do fluxo e modelos históricos TE/TD/FE. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_DRAFTS_AND_HISTORICAL_MODELS_REVIEW_2026-12-21.md` (commit `5d295b95f9d47cd9f3d599c8ed443174353a071f`). As minutas não são normas aprovadas; a especificação operacional v0.1.2 aprovada por DEC-006 prevalece para o fluxo atual. Templates atuais são referência operacional, modelos antigos permanecem históricos. Nenhuma escrita na fonte.
+
+
+## 19. Décima rodada — pesquisa “A Graça Salvadora”
+
+Foram lidos Histórico de Desenvolvimento, Plano de Pesquisa Preliminar, Inventário Bíblico Mestre Fase 1 e auditorias preliminares dos lotes lexicais 1 e 2. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SOTERIOLOGY_RESEARCH_REVIEW_2026-12-21.md` (commit `8803268935f69597c9313833af41cd8640de332c`). A tese permanece hipótese; inventários e auditorias são preliminares; o histórico é reconstruído, não transcrição literal. O material pode ser referenciado como pesquisa governada, não como doutrina ou estudo oficial. Nenhuma escrita na fonte.
