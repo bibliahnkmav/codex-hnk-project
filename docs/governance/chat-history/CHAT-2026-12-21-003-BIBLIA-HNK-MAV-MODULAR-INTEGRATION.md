@@ -254,3 +254,8 @@ Foram auditados Guia Mestre, Guia Operacional, README do pacote e Pacote Complet
 ## 40. Registro consolidado de remediação documental da fonte
 
 Criado `docs/audits/HNK_MAV_SOURCE_DOCUMENT_REMEDIATION_REGISTER_2026-12-21.md` (commit `1839305486c1eb07f116b8b66e2d6ee0b5468e42`). Consolida achados das rodadas 14/21/27/28 sobre status da especificação, cadeia FE, versões/guias/pacote GPT, README/Plano Mestre/TEMPLATE_TE e índice grego. Nenhuma correção foi aplicada no repositório-fonte.
+
+
+## 41. Vigésima nona rodada — auditoria crítica de Esdras 7:12–26
+
+A fonte avançou dois commits até `25de5d461c4d089c0dda08e3cebf410c45a4c31f`, com auditoria crítica no piloto aramaico e índice. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_CRITICAL_AUDIT_EZRA_7_12_26_REVIEW_2026-12-21.md` (commit `268895267031ee2a73dc2cbb56ad8f7fbe217623`). Texto CAL conferido; verbetes individuais não abriram. TM/LXX em 7:25, Peshitta ܠܚܝ̈ܐ em 7:26, 1 Esdras e contexto aquemênida foram registrados com limites; crítica textual e edição Peshitta pendentes. Nenhuma escrita na fonte.
