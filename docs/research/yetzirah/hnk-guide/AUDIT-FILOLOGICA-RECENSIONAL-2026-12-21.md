@@ -1,0 +1,127 @@
+# Auditoria filológica e recensional — Guia HNK das 22 letras
+
+**Data:** 2026-12-21  
+**Escopo:** 22 fichas, índice e padrão editorial do Guia HNK  
+**Estado:** RELATÓRIO CONCLUÍDO — PROPOSTAS NÃO APLICADAS  
+**Base de cotejo:** versão curta de Aryeh Kaplan, com controle comparativo de recensões e referências acadêmicas indicadas abaixo.  
+**Regra:** nenhuma ficha aprovada foi alterada nesta auditoria.
+
+## 1. Resultado executivo
+
+O cotejo das 22 fichas com o texto inglês da versão curta de Aryeh Kaplan confirma a correspondência geral das letras, a ordem das faculdades das doze Simples, a tabela das sete Duplas e a distribuição das doze constelações, meses e partes do corpo. As três Mães também estão, em linhas gerais, coerentes com a apresentação de Kaplan: Alef/Ar, Mem/Água e Shin/Fogo, com as correspondências de mundo, ano e alma/corpo.
+
+**Limite essencial:** esta confirmação demonstra consistência com a tradução/tabela curta de Kaplan; não demonstra que a versão curta seja a forma original do *Sefer Yetzirah*, nem que suas correspondências sejam universais entre recensões. A auditoria não substitui o cotejo de manuscritos hebraicos e do aparato crítico de Hayman.
+
+Não foi identificado erro sistêmico que justifique invalidar as 22 fichas. Foram identificadas propostas localizadas de precisão, proveniência e terminologia.
+
+## 2. Achados prioritários
+
+### F-01 — “Mirth” e “laughter” na ficha de Ayin
+
+**Severidade:** BAIXA — precisão de tradução  
+**Arquivo:** `LETTERS/20-AYIN.md`  
+**Evidência:** a tradução curta de Kaplan, em 5:1, apresenta *laughter*. A ficha registra “Riso (*mirth*)” na tabela e depois explica que Kaplan apresenta *laughter* e, na formulação da lista, *mirth*. A página de Kaplan consultada apresenta *laughter* na linha 5:1.  
+**Análise:** “mirth” é um termo inglês próximo, mas não deve ser apresentado como a forma exata de Kaplan em 5:1 quando a fonte consultada diz *laughter*.  
+**Proposta:** manter “Riso” na tabela; substituir a explicação por “Kaplan traduz a faculdade como *laughter* (riso)”. Se *mirth* for mantido, atribuí-lo expressamente a outra tradução ou edição que o empregue.
+
+### F-02 — Transliteração de *kivah*
+
+**Severidade:** BAIXA — consistência filológica  
+**Arquivo:** `LETTERS/21-TSADI.md`; tabela geral do README, se reproduzir a forma  
+**Evidência:** Kaplan escreve *kiva* na tabela da versão curta. A ficha usa *kivah*.  
+**Análise:** a letra final “h” pode ser uma convenção de transliteração, mas não é a grafia apresentada na tradução inglesa consultada. A ficha afirma preservar a forma da fonte, o que torna a divergência relevante.  
+**Proposta:** adotar *kiva* ao dizer que se preserva literalmente a forma de Kaplan; alternativamente, manter *kivah* e identificá-la como transliteração editorial HNK, não como reprodução exata da grafia de Kaplan. Não atribuir equivalência anatômica moderna sem fonte.
+
+### F-03 — Proveniência e precisão dos loci nas três Mães
+
+**Severidade:** MÉDIA — rastreabilidade textual  
+**Arquivos:** `LETTERS/01-ALEF.md`, `02-MEM.md`, `03-SHIN.md`  
+**Evidência:** as fichas citam Lipiner, capítulo III, mas os loci são apresentados como intervalos de versículos e a referência bibliográfica não informa página. A própria ficha reconhece que numeração e segmentação variam por edição.  
+**Análise:** a cautela recensional é correta, mas a referência atual não permite localizar rapidamente a passagem na edição efetivamente usada. Kaplan 3:3–3:8 oferece um controle comparativo claro: mundo, ano e alma/corpo, seguidos da entronização individual de Alef, Mem e Shin.  
+**Proposta:** acrescentar páginas de Lipiner após consulta ao exemplar utilizado e identificar o incipit ou a seção correspondente. Não transferir automaticamente a numeração de Kaplan para Lipiner. Registrar separadamente o cotejo de Kaplan como controle, caso tenha sido efetivamente usado na revisão.
+
+### F-04 — Referências acadêmicas genéricas nas fichas
+
+**Severidade:** MÉDIA — qualidade do aparato  
+**Arquivos:** principalmente fichas 04–22  
+**Evidência:** Hayman (2004) e Bar-Asher (2023) aparecem em referências de trabalho, mas as fichas não indicam páginas, manuscritos, recensões ou argumentos específicos que sustentem cada afirmação.  
+**Análise:** citar uma edição crítica ou um artigo especializado sem indicar o que foi consultado não prova que a afirmação da ficha tenha sido cotejada com essa fonte. As referências podem ser bibliograficamente corretas, mas sua função probatória fica indeterminada.  
+**Proposta:** manter essas obras na bibliografia geral do guia e, nas fichas, acrescentar página/locus apenas quando houver consulta efetiva. Caso não tenham sido consultadas para uma afirmação específica, não as apresentar como fundamento direto daquela afirmação.
+
+### F-05 — Nomes e estrutura das camadas nas fichas das três Mães e primeiras Duplas
+
+**Severidade:** BAIXA — consistência metodológica  
+**Arquivos:** `01-ALEF.md` a `08-PE.md`  
+**Evidência:** essas fichas usam “Camada textual” e “Camada HNK”, mas não apresentam sempre uma seção independente chamada “Camada interpretativa”, presente nas fichas posteriores.  
+**Análise:** a distinção conceitual aparece parcialmente no texto, porém sua forma não é tão explícita quanto nas fichas posteriores. Isso reduz a rastreabilidade entre o que a fonte afirma e o que a equipe infere.  
+**Proposta:** numa revisão futura, incluir uma seção interpretativa curta, específica e não repetitiva. Não reescrever as personalidades nem ampliar artificialmente o conteúdo apenas para preencher um modelo.
+
+## 3. Verificação das correspondências
+
+### 3.1 Três Mães
+
+Na versão curta de Kaplan, capítulo 3:
+- Alef é associada ao Ar; no mundo, o Ar decide entre Fogo e Água; no ano, o temperado; na alma/corpo, o peito.
+- Mem é associada à Água; no mundo, Terra; no ano, Frio; na alma/corpo, ventre.
+- Shin é associada ao Fogo; no mundo, Céu; no ano, Calor; na alma/corpo, Cabeça.
+
+As fichas apresentam essas relações em termos gerais coerentes. A conferência definitiva com Lipiner depende de páginas e redação exatas do exemplar utilizado pelo projeto.
+
+### 3.2 Sete Duplas
+
+Kaplan, capítulo 4, §§1 e 5–11, confirma:
+- Bet: vida/morte; Saturno; domingo; olho direito.
+- Gimel: paz/mal; Júpiter; segunda-feira; olho esquerdo.
+- Dalet: sabedoria/insensatez; Marte; terça-feira; ouvido direito.
+- Kaf: riqueza/pobreza; Sol; quarta-feira; ouvido esquerdo.
+- Pe: graça/fealdade; Vênus; quinta-feira; narina direita.
+- Resh: semente/desolação; Mercúrio; sexta-feira; narina esquerda.
+- Tav: domínio/subjugação; Lua; Shabat; boca.
+
+As correções anteriores de Resh e Tav estão de acordo com o vocabulário da tradução curta consultada. As fichas 04–08 apresentam as correspondências centrais corretamente, mas devem explicitar com maior precisão os loci: 4:1 para qualidades e opostos; 4:5–4:11 para as atribuições individuais.
+
+### 3.3 Doze Simples
+
+Kaplan, capítulo 5, §§1–2, confirma a sequência:
+He/visão; Vav/audição; Zayin/olfato; Chet/fala; Tet/paladar; Yod/união sexual (*coition*); Lamed/ação; Nun/movimento; Samekh/ira; Ayin/riso (*laughter*); Tsadi/pensamento; Qof/sono.
+
+A distribuição individual da versão curta confirma:
+- He: Áries, Nissan, mão direita.
+- Vav: Touro, Iyar, mão esquerda.
+- Zayin: Gêmeos, Sivan, pé direito.
+- Chet: Câncer, Tamuz, pé esquerdo.
+- Tet: Leão, Av, rim direito.
+- Yod: Virgem, Elul, rim esquerdo.
+- Lamed: Libra, Tishrei, fígado.
+- Nun: Escorpião, Mar-Cheshvan, baço.
+- Samekh: Sagitário, Kislev, vesícula biliar.
+- Ayin: Capricórnio, Tevet, *hemsess*.
+- Tsadi: Aquário, Shevat, *kiva*.
+- Qof: Peixes, Adar, *korkeban*.
+
+As fichas reproduzem corretamente a sequência e a distribuição em geral. A grafia *kivah* merece a ressalva F-02. *Hemsess*, *kiva* e *korkeban* devem permanecer transliterados até que se apresente uma identificação filológica documentada. Não converter automaticamente essas formas em órgãos humanos modernos.
+
+## 4. Limites recensional e histórico
+
+1. A versão curta de Kaplan é uma base editorial legítima se declarada com precisão, mas não deve ser chamada de “texto original” nem de forma universal do *Sefer Yetzirah*.
+2. A comparação com a versão Gra deve ser feita linha a linha e com uma edição identificada. Não basta afirmar genericamente que “a versão Gra difere”.
+3. Hayman (2004) e Bar-Asher (2023) são referências relevantes para crítica textual e testemunhos, mas a auditoria atual não declara ter reconstituído um texto hebraico crítico integral a partir dos manuscritos.
+4. As traduções inglesas de Kaplan são úteis para conferir a própria linha editorial Kaplan; não substituem o exame do hebraico.
+5. As elaborações HNK — personalidades, capacidades, funções e desequilíbrios — são construções contemporâneas. As fichas, em geral, fazem essa distinção corretamente.
+
+## 5. Fontes efetivamente usadas neste cotejo
+
+- KAPLAN, Aryeh. *Sefer Yetzirah: The Book of Creation*. “Short Version”, capítulos 3–5, texto consultado em: https://psyche.com/psyche/txt/kaplan_sy_short.html
+- KAPLAN, Aryeh. Tradução e tabela comparativa da versão curta e de outras versões, consulta complementar em: https://psyche.com/psyche/txt/scholem_sy.html
+- HAYMAN, A. Peter. *Sefer Yesira: Edition, Translation and Text-Critical Commentary*. Tübingen: Mohr Siebeck, 2004. Referência bibliográfica de controle; páginas específicas ainda precisam ser indicadas em revisão de aparato.
+- BAR-ASHER, Avishai. Estudo da forma antiga atestada na Genizá. *Tarbiz*, v. 89, n. 2, 2023, p. 231–323. Referência bibliográfica de controle; páginas específicas ainda precisam ser indicadas em revisão de aparato.
+
+## 6. Disposição final
+
+**Resultado:** não há fundamento, nesta auditoria, para cancelar as 22 aprovações.  
+**Correspondências curtas:** confirmadas em relação à tradução curta de Kaplan.  
+**Correções propostas:** F-01 a F-05.  
+**Alterações aplicadas:** nenhuma.  
+**Estado das fichas:** permanecem aprovadas e inalteradas.
+
+A etapa seguinte recomendada é resolver F-01 e F-02 (correções lexicais pontuais), depois completar as páginas/loci de Lipiner e o aparato acadêmico. Uma auditoria estritamente manuscritológica exigirá cotejo direto de testemunhos hebraicos identificados e não deve ser confundida com esta verificação de correspondência tradutória.
