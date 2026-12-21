@@ -328,3 +328,8 @@ A 20ª rodada registrou a separação obrigatória entre hebraico, aramaico bíb
 ## 23. Auditoria dos índices lexicais da fonte
 
 A 21ª rodada registrou inconsistências no índice grego: referências do AT sob a seção NT e duplicação/transliteração incorreta de ἀνακαίνωσις/ἀνακαινόω. Relatório `SUBSTANTIVE_HEBREW_GREEK_INDEX_AUDIT_2026-12-21.md` (commit `c9ffb375e44d1a7cf3aed4338dd213d3bea05767`). Nenhuma correção foi feita na fonte. Snapshot CODEX: 3.206 entradas, 2.678 blobs, 528 diretórios, 32 caminhos relacionados.
+
+
+## 24. Modelos de referência TE/TD/FE
+
+A 22ª rodada examinou os modelos de referência e o fluxo de produção da fonte; o relatório `SUBSTANTIVE_STUDY_REFERENCE_MODELS_REVIEW_2026-12-21.md` (commit `c3e7c56d80a733e931867a5874577ecce9aab169`) não identificou conflito substantivo com a especificação v0.1.2. Snapshot CODEX: 3.207 entradas, 2.679 blobs, 528 diretórios e 33 caminhos relacionados; conteúdo integral dos blobs permanece pendente.
