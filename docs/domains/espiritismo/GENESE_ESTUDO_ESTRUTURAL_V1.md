@@ -241,3 +241,13 @@ A pesquisa textual/arquivística já possui dossiês específicos sobre:
 - Corrigidos dois pontos históricos do capítulo V: o telescópio foi inventado nos Países Baixos em 1608 e Galileu construiu/aprimorou seu instrumento em 1609; as constelações não são apenas “inexistentes”, pois hoje a IAU define 88 regiões celestes, embora os padrões de estrelas sejam projeções e em geral não tenham conexão física.
 - A cosmologia do capítulo VI foi separada do conhecimento científico atual: éter, espaço infinito, formação de mundos e vida universal foram tratados como hipóteses históricas/doutrinárias, não como ciência comprovada. A NASA registra universo com idade estimada em 13,8 bilhões de anos e nenhuma evidência confirmada de vida fora da Terra até o momento.
 - Próxima etapa: Bloco C — Primeira Parte, capítulos VII–IX. Integrar os dossiês já existentes do capítulo VII, sem repetir a investigação arquivística completa.
+
+
+## Adendo — Bloco C concluído (2026-12-20)
+
+- Publicado `GENESE_BLOCO_C_V1.md`, cobrindo a Primeira Parte, capítulos VII–IX: Esboço geológico da Terra (49 itens), Teorias sobre a formação da Terra (7 itens) e Revoluções do globo (15 itens).
+- Integrados os dossiês existentes do capítulo VII: colação limitada dos itens 1–11, pistas comparativas dos itens 12–49, conferência da seção final 47–49 e ressalva de que T68/T69 digitais não comprovam variantes exclusivas da quinta edição. Não foi repetida a pesquisa arquivística integral.
+- Atualizada a geologia do século XIX em notas críticas separadas: escala moderna ICS/USGS, idade da Terra em torno de 4,6 bilhões de anos, formação planetária por disco protoplanetário/acréscimo e ciclos orbitais de Milankovitch.
+- Corrigida a leitura de cometas: núcleos sólidos de gelo, poeira e rocha; a tese de que a Terra os atravessaria como névoa é obsoleta. A interpretação do dilúvio como evento regional foi identificada como posição de Kardec, não como sentido bíblico único ou consenso geológico.
+- Próxima etapa: Bloco D — Primeira Parte, capítulos X–XII: gênese orgânica, espiritual e mosaica.
+- Cotejo francês-português, revisão item a item e verificação material de variantes permanecem pendentes.
