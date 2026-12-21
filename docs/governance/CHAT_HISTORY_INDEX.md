@@ -26,3 +26,8 @@ Este índice reúne os registros duráveis de todas as conversas relacionadas ao
 4. Atualizar esta tabela no mesmo commit ou em commit imediatamente associado.
 5. Não apresentar resumos parciais como leitura integral de chats indisponíveis.
 6. Não incluir credenciais, segredos ou dados pessoais sensíveis.
+
+
+| Data | Registro | Assunto | Estado |
+|---|---|---|---|
+| 2026-12-21 | [T01_SCOPE_RESET_AND_CLOSURE_CRITERIA_2026-12-21.md](../audits/T01_SCOPE_RESET_AND_CLOSURE_CRITERIA_2026-12-21.md) | Delimitação objetiva da conclusão da Tarefa 01 | Diretriz registrada; triagem residual do CODEX pendente |
