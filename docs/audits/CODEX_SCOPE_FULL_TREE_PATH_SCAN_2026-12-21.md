@@ -148,3 +148,8 @@ Consulta recursiva no HEAD `17071ed480ad53c2e431c767ea7cefa989b42897`, árvore n
 | Caminhos com termos relacionados | 28 |
 
 Comparado ao snapshot anterior `c4b0e1e781d573af5d1b56d4dadf71380131038b`, acréscimo líquido de um arquivo, o novo relatório de síntese do rescrito aramaico. A cobertura continua sendo de caminhos/nome, não de leitura integral de conteúdo. A busca de código retornou zero resultados com `incomplete_results=true`; não permite afirmar ausência de referências.
+
+
+## 12. Snapshot após a 18ª rodada de revalidação da fronteira
+
+Snapshot `08ef093c25c421bc8d033c96baba011fb4b9f94e`, árvore recursiva não truncada: 3.203 entradas, 2.675 blobs, 528 diretórios e 29 caminhos com termos relacionados. Comparado ao snapshot anterior, acréscimo de um relatório de auditoria da fronteira modular. A busca de conteúdo permanece inconclusiva e a leitura integral dos blobs segue pendente.
