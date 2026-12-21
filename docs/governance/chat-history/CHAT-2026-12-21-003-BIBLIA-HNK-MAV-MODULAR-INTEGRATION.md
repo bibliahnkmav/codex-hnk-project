@@ -47,3 +47,11 @@ As mudanças anteriores no Product Brief, First Journey, Portal, catálogo e con
 - HEAD do CODEX consultado antes da decisão: `65a00081875cc08b0b7e24d7840c84dd1aaf4118`.
 - O repositório-fonte foi consultado em modo somente leitura.
 - Aprovação AS: integração modular como forma padrão de utilização de materiais da Bíblia HNK-MAV no CODEX-HNK.
+
+## 7. Classificação dos arquivos MAV ambíguos e direitos de uso
+
+A inspeção integral direcionada dos quatro arquivos ambíguos confirmou que eles pertencem a pesquisa teológica/eclesiológica MAV e a propostas arquiteturais CODEX, não a cópias do corpus editorial da Bíblia HNK-MAV. Foram preservados e classificados em `docs/audits/MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md`.
+
+Também foram consultados README, CHANGELOG, CONTRIBUTING e DEC-2026-12-20-006 no repositório-fonte. A fonte não declara licença pública nos metadados consultados, e DEC-2026-12-20-006 afirma que a aprovação da especificação TE/TD/FE não concede direitos de reprodução/distribuição ao CODEX-HNK, Portal ou terceiros. Assim, a integração modular começa por referências, metadados, proveniência e análises originais; a cópia integral de textos/estudos depende de autorização de reprodução e avaliação dos direitos de cada componente.
+
+Nenhuma escrita foi realizada no repositório-fonte.
