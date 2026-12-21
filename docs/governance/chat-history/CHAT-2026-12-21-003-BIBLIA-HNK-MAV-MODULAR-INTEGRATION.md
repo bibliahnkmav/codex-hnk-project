@@ -55,3 +55,15 @@ A inspeção integral direcionada dos quatro arquivos ambíguos confirmou que el
 Também foram consultados README, CHANGELOG, CONTRIBUTING e DEC-2026-12-20-006 no repositório-fonte. A fonte não declara licença pública nos metadados consultados, e DEC-2026-12-20-006 afirma que a aprovação da especificação TE/TD/FE não concede direitos de reprodução/distribuição ao CODEX-HNK, Portal ou terceiros. Assim, a integração modular começa por referências, metadados, proveniência e análises originais; a cópia integral de textos/estudos depende de autorização de reprodução e avaliação dos direitos de cada componente.
 
 Nenhuma escrita foi realizada no repositório-fonte.
+
+## 8. Catálogo dos 135 arquivos e reavaliação da remediação anterior
+
+Foi criado `docs/sources/biblia-hnk-mav/FILE_CLASSIFICATION_CATALOG_2026-12-21.md`, contendo os 135 caminhos da fotografia da fonte em `3d5057f0f47c3117a6ea7b8373b169665346d2bb`, com blob SHA, tamanho, classe funcional e status preliminar. A classificação é baseada em caminho/nome/metadados; não equivale à leitura substantiva de cada arquivo.
+
+Foi criado `docs/audits/CODEX_BIBLE_HNK_MAV_REMEDIATION_REASSESSMENT_2026-12-21.md`, que avalia as mudanças anteriores sem recomendar rollback indiscriminado. Quatro documentos normativos continham proibição absoluta e foram corrigidos:
+- `docs/architecture/HNK_PRACTICE_CONTENT_CATALOG_CONTRACT_V0.md`;
+- `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md`;
+- `docs/architecture/HNK_PRACTICE_DAY_INDEPENDENT_RUNTIME_BOUNDARY_V0.md`;
+- `docs/implementation/HNK_PRACTICE_IMPLEMENTATION_PREFLIGHT_AND_PORTAL_SHELL_V0.md`.
+
+Os Product Brief e First Journey permanecem como drafts genéricos; o Portal e o schema não foram alterados nesta revisão. A opção específica de estudo bíblico e a modelagem TE/TD/FE exigem decisão de produto e schema versionado, com migração e testes. Os gates de direitos, aprovação, proveniência e renderer permanecem fail-closed.
