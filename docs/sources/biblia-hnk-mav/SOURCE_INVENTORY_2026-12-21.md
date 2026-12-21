@@ -186,3 +186,7 @@ Foram auditados os índices lexicais hebraico e grego. Relatório: `SUBSTANTIVE_
 ## 31. Leitura substantiva — vigésima segunda rodada
 
 Foram lidos os modelos de referência TE, TD e FE e o fluxo oficial de produção. Relatório: `SUBSTANTIVE_STUDY_REFERENCE_MODELS_REVIEW_2026-12-21.md`. Os modelos sintéticos e o fluxo estão alinhados à especificação v0.1.2 e à cadeia TE → TD → FE oficial; FE-NA é modalidade contextual adicional. Nenhum conflito substantivo foi identificado. Nenhum estudo foi iniciado e nenhuma escrita na fonte.
+
+## 32. Leitura substantiva — vigésima terceira rodada
+
+Foram lidas as minutas PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0. Relatório: `SUBSTANTIVE_GOVERNANCE_DRAFTS_REVIEW_2026-12-21.md`. As três permanecem EM_REVISAO; versões históricas aprovadas continuam válidas em seus escopos. As minutas são coerentes entre si e com TE/TD/FE v0.1.2; não promovê-las a norma aprovada. Nenhuma escrita na fonte.
