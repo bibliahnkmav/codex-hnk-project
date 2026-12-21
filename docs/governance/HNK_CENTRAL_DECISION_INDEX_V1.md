@@ -83,8 +83,9 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-022 — Matriz Analítica HNK V0.1](chat-history/CHAT-2026-12-21-022-HNK-ANALYTICAL-MATRIX-V0.1.md) | REGISTRO PUBLICADO | AS autorizou avançar com a proposta documental; a avaliação normativa permanece pendente. |
 | [Avaliação Crítica da Matriz Analítica HNK V0.1](../architecture/HNK_MATRIX_V0.1_CRITICAL_REVIEW_DRAFT.md) | AVALIAÇÃO CONCLUÍDA — RECOMENDAÇÕES PENDENTES | Identifica ajustes metodológicos R01–R09; recomenda revisão V0.2 antes de aprovação estável ou especificação técnica. |
 | [CHAT-023 — Avaliação da Matriz HNK V0.1](chat-history/CHAT-2026-12-21-023-HNK-MATRIX-V0.1-REVIEW.md) | REGISTRO PUBLICADO | Registra escopo da autorização AS, avaliação, limites e próximo gate documental. |
-| [Matriz Analítica HNK V0.2 — Modelo Revisado](../architecture/HNK_MATRIX_V0.2_ANALYTICAL_MODEL_DRAFT.md) | PROPOSTA DOCUMENTAL / NÃO CANÔNICA | Incorpora R01–R09; reutiliza M2, preserva M3/M4 e aguarda aprovação explícita. |
-| [CHAT-024 — Matriz Analítica HNK V0.2](chat-history/CHAT-2026-12-21-024-HNK-MATRIX-V0.2.md) | REGISTRO PUBLICADO | Registra AS para revisão documental, conteúdo, limites e próximo gate de aprovação. |
+| [Matriz Analítica HNK V0.2 — Modelo Revisado](../architecture/HNK_MATRIX_V0.2_ANALYTICAL_MODEL_DRAFT.md) | APROVADA — MODELO DOCUMENTAL | Reutiliza M2, preserva M3/M4 e separa classificação, avaliação, compatibilidade, governança e autorização; não autoriza implementação ou práticas. |
+| [CHAT-024 — Matriz Analítica HNK V0.2](chat-history/CHAT-2026-12-21-024-HNK-MATRIX-V0.2.md) | REGISTRO PUBLICADO | Registra elaboração e publicação da proposta V0.2, antes da aprovação. |
+| [CHAT-025 — Aprovação da Matriz Analítica HNK V0.2](chat-history/CHAT-2026-12-21-025-HNK-MATRIX-V0.2-APPROVAL.md) | APROVAÇÃO DOCUMENTAL REGISTRADA | AS aprova o modelo analítico e de navegação; piloto documental recomendado; implementação e práticas continuam sem autorização. |
 
 ## 4. Auditoria do núcleo e contratos
 
