@@ -1,0 +1,260 @@
+{
+  "schema_version": "HNK-RESEARCH-RECORD-0.1",
+  "object": {
+    "id": "HNK-OBJ-000004",
+    "title": "Influência dos Espíritos sobre pensamentos e ações — questão 459",
+    "tradition": "Espiritismo kardecista",
+    "author": "Allan Kardec; resposta atribuída aos Espíritos na estrutura da obra",
+    "object_type": "proposition",
+    "description": "Na questão 459 de O Livro dos Espíritos, a obra pergunta se os Espíritos exercem influência sobre pensamentos e ações humanas; a resposta afirma que essa influência é maior do que se imagina. O objeto é a proposição registrada na obra, não uma constatação independente.",
+    "historical_context": "Codificação espírita francesa do século XIX. Texto consultado em tradução IPEAK 2026, baseada na 17ª edição francesa (1869).",
+    "original_language": "Francês (original); português (tradução consultada)",
+    "related_sources": [
+      "HNK-SRC-000004"
+    ],
+    "scope": "Teste documental delimitado à fonte, edição e localização identificadas; não representa automaticamente a tradição inteira.",
+    "rights_status": "Obra original em domínio público; direitos da tradução IPEAK 2026 não verificados. Não reproduzir a tradução extensamente.",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00"
+  },
+  "scope": "M5 — teste comparativo controlado do modelo M2/M3/M4; análise documental sem execução de práticas.",
+  "sources": [
+    {
+      "id": "HNK-SRC-000004",
+      "author": "Allan Kardec; resposta atribuída aos Espíritos na estrutura da obra",
+      "title": "O Livro dos Espíritos",
+      "work": "O Livro dos Espíritos, Livro Segundo, capítulo sobre a intervenção dos Espíritos no mundo corporal, questão 459",
+      "edition": "Tradução IPEAK 2026, baseada na 17ª edição francesa (1869)",
+      "publisher": "GEAK / IPEAK",
+      "publication_date": "Original 1857; edição definitiva ampliada 1860; texto-base consultado 17ª edição 1869; tradução consultada 2026",
+      "language": "Francês (original); português (tradução consultada)",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "source_type": "primary",
+      "url": "https://admgc.ipeak.net/site/upload/midia/pdf/livro_dos_espiritos_-_traducao_do_ipeak_2026.pdf",
+      "rights_status": "Obra original em domínio público; direitos da tradução IPEAK 2026 não verificados. Não reproduzir a tradução extensamente.",
+      "integrity_limitations": "A tradução consultada é de 2026; o francês original deve ser cotejado para análise lexical definitiva. A questão 459 não representa toda a doutrina nem suas divergências internas. O estatuto da comunicação é reportado pela obra, não verificado independentemente.",
+      "consulted_at": "2026-12-21T20:00:00-03:00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HNK-CLM-000004",
+      "statement": "A resposta da questão 459 afirma que os Espíritos exercem influência sobre pensamentos e ações humanas.",
+      "claim_type": "metaphysical",
+      "source_refs": [
+        "HNK-SRC-000004"
+      ],
+      "supporting_material": [
+        "A fonte identificada contém a formulação descrita no registro."
+      ],
+      "counterevidence": [],
+      "interpretations": [
+        "A fonte registra uma resposta atribuída aos Espíritos segundo o método e a moldura doutrinária kardecista; isso não comprova independentemente a origem espiritual da resposta nem a afirmação metafísica."
+      ],
+      "epistemic_status": "REPORTED",
+      "confidence": "Moderada para a identificação da diferença de enquadramento; baixa para uma conclusão sobre o conjunto da doutrina.",
+      "limitations": [
+        "A tradução consultada é de 2026; o francês original deve ser cotejado para análise lexical definitiva.",
+        "A questão 459 não representa toda a doutrina nem suas divergências internas.",
+        "O estatuto da comunicação é reportado pela obra, não verificado independentemente."
+      ]
+    }
+  ],
+  "taxonomy": [
+    {
+      "id": "HNK-CLS-000061",
+      "dimension": "A",
+      "code": "A1",
+      "classified_element": "Proposição específica registrada na questão 459 sobre influência dos Espíritos.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "A unidade principal é a proposição formulada na pergunta e resposta da questão 459. A classificação não afirma que a influência alegada foi verificada independentemente.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000062",
+      "dimension": "A",
+      "code": "A2",
+      "classified_element": "Conceito doutrinário de influência espiritual — subobjeto separado da proposição.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "A2 só se aplica como unidade analítica distinta do enunciado proposicional A1; não fundir conceito e proposição em uma única classificação indiferenciada.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000063",
+      "dimension": "B",
+      "code": "B2",
+      "classified_element": "Função cognitiva/explicativa da proposição no sistema da obra.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "A questão integra uma explicação doutrinária sobre a influência espiritual. A classificação B2 é uma leitura funcional da posição da questão no sistema, não uma prova da explicação.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000065",
+      "dimension": "C",
+      "code": "C1",
+      "classified_element": "Modalidade textual da questão e resposta consultadas.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "A unidade examinada é uma questão/resposta textual em tradução portuguesa; a modalidade C1 descreve o documento, não a realidade alegada.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000066",
+      "dimension": "D",
+      "code": "D1",
+      "classified_element": "O Livro dos Espíritos como fonte primária do conteúdo doutrinário registrado.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "A obra é fonte primária para documentar o que a codificação afirma; não valida por si a origem ou a verdade metafísica da resposta.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000067",
+      "dimension": "D",
+      "code": "D4",
+      "classified_element": "Resposta atribuída a interlocutores espirituais pela própria estrutura da obra — atribuição documental.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "D4 registra que a obra atribui a resposta a Espíritos. Essa classificação descreve a atribuição feita pela fonte e não valida que a comunicação tenha origem espiritual independente.",
+      "attribution_origin": "source_declared",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000068",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Interpretação doutrinária da influência espiritual no enquadramento da obra.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "O enquadramento doutrinário é apresentado pela obra e analisado como interpretação; não deve ser confundido com constatação independente.",
+      "attribution_origin": "source_declared",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000070",
+      "dimension": "D",
+      "code": "D10",
+      "classified_element": "Origem independente da comunicação e verdade metafísica da proposição — questões não resolvidas pelo documento isolado.",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "A questão 459 documenta a resposta e sua atribuição, mas não resolve independentemente sua origem nem a verdade metafísica do conteúdo.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    }
+  ],
+  "epistemic_assessments": [
+    {
+      "id": "HNK-EPI-000004",
+      "claim_ref": "HNK-CLM-000004",
+      "assessment": "A fonte registra uma resposta atribuída aos Espíritos segundo o método e a moldura doutrinária kardecista; isso não comprova independentemente a origem espiritual da resposta nem a afirmação metafísica.",
+      "evidence_refs": [
+        "HNK-SRC-000004"
+      ],
+      "counterevidence_refs": [],
+      "confidence": "Moderada para a identificação da diferença de enquadramento; baixa para uma conclusão sobre o conjunto da doutrina.",
+      "limitations": [
+        "A tradução consultada é de 2026; o francês original deve ser cotejado para análise lexical definitiva.",
+        "A questão 459 não representa toda a doutrina nem suas divergências internas.",
+        "O estatuto da comunicação é reportado pela obra, não verificado independentemente."
+      ],
+      "reviewer": "Analista HNK — avaliação preliminar"
+    }
+  ],
+  "compatibility_assessments": [
+    {
+      "id": "HNK-CMP-000004",
+      "scope": "Compatibilidade do objeto específico: Influência dos Espíritos sobre pensamentos e ações — questão 459",
+      "result": "K3",
+      "criteria": [
+        "T03",
+        "T04",
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "convergences": [
+        "A afirmação pressupõe realidade espiritual e possível influência sobre a vida humana, tema também presente em categorias bíblicas; a semelhança geral não estabelece equivalência."
+      ],
+      "tensions": [
+        "A resposta é apresentada como comunicação de Espíritos por meio do método kardecista, cuja autoridade e origem não são reconhecidas automaticamente pelo referencial HNK."
+      ],
+      "incompatibilities": [],
+      "objections": [
+        "Não generalizar a conclusão para a tradição inteira."
+      ],
+      "rationale": "O HNK reconhece a realidade do mundo espiritual, mas isso não torna equivalentes as categorias, a origem das comunicações ou o modelo de influência descrito pelo Espiritismo. A afirmação exige distinção entre a ação do Espírito Santo, seres espirituais na compreensão bíblica e a doutrina kardecista. Há tensão a examinar, sem base para classificar toda a tradição por uma única questão.",
+      "confidence": "Moderada para a identificação da diferença de enquadramento; baixa para uma conclusão sobre o conjunto da doutrina.",
+      "limitations": [
+        "A tradução consultada é de 2026; o francês original deve ser cotejado para análise lexical definitiva.",
+        "A questão 459 não representa toda a doutrina nem suas divergências internas.",
+        "O estatuto da comunicação é reportado pela obra, não verificado independentemente."
+      ],
+      "reviewer": "Analista HNK — proposta não decisória",
+      "authority": null
+    }
+  ],
+  "governance": {
+    "status": "APPROVED",
+    "decision_ref": "HNK-DEC-000006",
+    "authority": "Proprietário HNK",
+    "decision_date": "2026-12-21",
+    "approved_scope": "Aprovação documental das classificações e justificativas revisadas pela Matriz HNK V0.2 nos cinco objetos M5; não constitui aprovação doutrinária nem autorização de aplicação.",
+    "rationale": "Aprovado pelo proprietário (AS) após revisão versionada e relatório do piloto documental.",
+    "conditions": [
+      "Aprovação restrita ao escopo documental descrito em DEC-2026-12-21-010.",
+      "Nenhuma prática, ritual, evocação, invocação ou comunicação mediúnica autorizada.",
+      "Resultados de compatibilidade K permanecem delimitados ao objeto e fonte examinados.",
+      "Pendências de cotejo textual e direitos permanecem válidas."
+    ]
+  },
+  "application": {
+    "authorized": false,
+    "purpose": null,
+    "scope": "Nenhuma prática ou aplicação autorizada por este registro.",
+    "audience": null,
+    "responsible": null,
+    "risk_assessment": "Não avaliado como aplicação, pois a pesquisa é exclusivamente documental.",
+    "consent_requirements": [],
+    "safeguards": [
+      "Não executar práticas ou rituais nesta etapa."
+    ],
+    "stop_conditions": [
+      "Interromper qualquer tentativa de converter este registro em instrução operacional sem aprovação própria."
+    ],
+    "approval_ref": null
+  },
+  "provenance": {
+    "model_version": "HNK-RESEARCH-RECORD-0.1",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:30:00-03:00",
+    "analyst": "Analista HNK — elaboração assistida; decisão reservada ao proprietário",
+    "revision_history": [
+      "V0.1 — registro de teste comparativo M5; sujeito à revisão do proprietário.",
+      "V0.2-REVIEW — revisão proposta após piloto da Matriz HNK V0.2; não aprovada nem promovida; M5 V0.1 preservada como histórico.",
+      "V0.2 — promovido e aprovado no escopo documental pelo proprietário em 2026-12-21; ver DEC-2026-12-21-010 (HNK-DEC-000006)."
+    ],
+    "related_records": [
+      "M2 V0.2",
+      "M3 V0.1",
+      "M4 V0.1",
+      "HNK_MATRIX_V0.2_DOCUMENTARY_PILOT_REPORT",
+      "DEC-2026-12-21-010-M5-RECORDS-V0.2-APPROVAL"
+    ]
+  }
+}
