@@ -71,7 +71,7 @@ export function validatePracticeCatalogEntry(input: unknown): string[] {
 
   allowedKeys(input, [
     "schema_version", "practice_id", "catalog_version", "lifecycle", "domain", "title", "summary",
-    "duration", "source_refs", "rights_decisions", "study_models", "runtime_definition_ref",
+    "duration", "source_refs", "rights_decisions", "runtime_definition_ref",
     "renderer_coverage_ref", "safety_review_ref", "admission",
   ], "entry", errors);
 
