@@ -117,6 +117,11 @@ Todos mantêm `application.authorized = false` e `governance.status = IN_RESEARC
 6. **Direitos autorais:** Bardon e Carroll são obras protegidas; os PDFs encontrados em repositórios de terceiros não comprovam licença de reutilização. Os registros guardam metadados e paráfrases, sem reproduzir longos trechos.
 7. **Escopo institucional:** o artigo de Leal de Souza não representa toda a Umbanda. Um único documento não deve sustentar uma conclusão sobre uma tradição plural.
 
+
+### Verificação estrutural dos arquivos JSON
+
+Os cinco arquivos foram relidos do GitHub, analisados como JSON válido e submetidos a uma verificação estrutural local contra o contrato V0.1: referências internas principais, tipos, campos obrigatórios, enums, padrões e proibição de propriedades adicionais. **Os cinco passaram nessa verificação.** Não foi executado um validador JSON Schema 2020-12 completo; formatos, semântica dos dados, integridade entre registros e interoperabilidade em runtime permanecem fora deste resultado.
+
 ## 7. Achados da M5
 
 ### Pontos fortes
