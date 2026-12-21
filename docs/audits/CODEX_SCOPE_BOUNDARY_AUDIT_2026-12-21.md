@@ -323,3 +323,8 @@ A 19ª rodada registrou no CODEX a revisão das cinco matrizes contextuais hebra
 ## 22. Atualização — protocolo textual e licenças de corpus
 
 A 20ª rodada registrou a separação obrigatória entre hebraico, aramaico bíblico, NT grego, LXX e Peshitta, bem como restrições por licença/camada de anotação. Relatório `SUBSTANTIVE_TEXTUAL_PROTOCOL_AND_CORPUS_RIGHTS_REVIEW_2026-12-21.md` (commit `020bab652c125afc9ea9c9727137546e00a29e07`). Snapshot atual CODEX: 3.205 entradas, 2.677 blobs, 528 diretórios e 31 caminhos relacionados; conteúdo integral dos blobs permanece pendente.
+
+
+## 23. Auditoria dos índices lexicais da fonte
+
+A 21ª rodada registrou inconsistências no índice grego: referências do AT sob a seção NT e duplicação/transliteração incorreta de ἀνακαίνωσις/ἀνακαινόω. Relatório `SUBSTANTIVE_HEBREW_GREEK_INDEX_AUDIT_2026-12-21.md` (commit `c9ffb375e44d1a7cf3aed4338dd213d3bea05767`). Nenhuma correção foi feita na fonte. Snapshot CODEX: 3.206 entradas, 2.678 blobs, 528 diretórios, 32 caminhos relacionados.
