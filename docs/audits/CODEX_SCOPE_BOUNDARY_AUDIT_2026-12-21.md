@@ -164,3 +164,74 @@ Os quatro arquivos MAV da seção 4 permanecem intactos e aguardam classificaç�
 ### 11.5 Evidência e limites
 
 As quatro exclusões e três atualizações foram registradas em commits separados na branch `main`. A varredura textual integral de todos os blobs ainda não foi concluída; não se declara ausência de outras referências. Nenhuma operação foi executada no repositório independente `bibliahnkmav/biblia-hnk-mav`, e nenhuma operação nele é autorizada por esta remediação.
+
+
+## 12. Remediação complementar aprovada — execução em 2026-12-21
+
+O proprietário respondeu **AS** ao plano complementar. As alterações abaixo foram feitas exclusivamente no CODEX-HNK.
+
+### 12.1 Produto e Portal
+
+- `docs/product/HNK_PRACTICE_PRODUCT_BRIEF_V0.md`: removidos estudo bíblico, os três modelos atribuídos ao projeto independente e os requisitos funcionais que dependiam deles. Permanecem espiritualidade cristã em sentido geral, estudo kardecista separado, reflexão, aprendizagem, desenvolvimento profissional e criação HNK.
+- `docs/product/HNK_PRACTICE_FIRST_JOURNEY_V0.md`: removida a escolha de estudo bíblico, a sequência de modelos HNK-MAV e o exemplo de prática baseado em passagem bíblica. Permanecem os demais caminhos e salvaguardas.
+- `apps/web/app/practice/page.tsx`: removido o domínio de catálogo `BIBLICAL_CHRISTIAN` e a descrição de dependência da Bíblia HNK-MAV; mantidos os outros cinco domínios do Portal.
+- `docs/implementation/HNK_PRACTICE_IMPLEMENTATION_PREFLIGHT_AND_PORTAL_SHELL_V0.md`: gate de conteúdo reescrito para exigir fontes governadas pelo CODEX-HNK e excluir dependências externas.
+
+### 12.2 Contrato e implementação do catálogo
+
+- `packages/practice-catalog/src/types.ts`: removido `BIBLICAL_CHRISTIAN`, os tipos dos três modelos de estudo e o campo `study_models`.
+- `packages/practice-catalog/src/validation.ts`: removidas regras específicas de fonte HNK-MAV, tradução HNK-KODE e validação TE/TD/FE; preservada validação genérica de identidade imutável, direitos, runtime, privacidade e estrutura.
+- `packages/practice-catalog/src/admission.ts`: removida a condição de admissão dependente dos três modelos HNK-MAV; permanecem as verificações genéricas de fonte, direitos, aprovação, renderização, runtime e segurança.
+- `packages/practice-catalog/test/catalog.test.mjs`: substituída a fixture bíblica por fixture neutra do domínio Kardecista; removidos testes de dependência de fonte e modelos HNK-MAV; preservados testes genéricos de admissão, direitos, renderização, segurança, privacidade e estrutura.
+- Schema do catálogo elevado de **2.0.0 para 3.0.0**, pois a retirada de domínio e campos é incompatível com consumidores que esperavam o contrato anterior. Não há registros ativos no catálogo que exijam migração; consumidores devem validar a nova versão.
+
+### 12.3 Documentação técnica atualizada
+
+- `docs/architecture/HNK_PRACTICE_CONTENT_CATALOG_CONTRACT_V0.md`: reescrito como contrato genérico ativo, com exclusão explícita da dependência externa.
+- `docs/architecture/HNK_PRACTICE_CATALOG_ADMISSION_DESIGN_V1_2026-12-20.md`: reescrito como desenho genérico ativo; regras e aprovações históricas de integração bíblica marcadas como supersedidas.
+- `docs/architecture/HNK_PRACTICE_DAY_INDEPENDENT_RUNTIME_BOUNDARY_V0.md`: removidos requisitos de modelos bíblicos e de fonte externa.
+- `docs/architecture/HNK_PRACTICE_TECHNICAL_FEASIBILITY_AUDIT_V0.md`: removida a orientação de tratar estudo bíblico como domínio genérico de Day.
+- `docs/implementation/HNK_PRACTICE_FIRST_IMPLEMENTATION_SLICE_PLAN_V0.md`: substituído candidato de primeira prática bíblica por fixture neutra ou fonte governada pelo CODEX-HNK; atualizado o gate de domínio.
+- `docs/implementation/HNK_PRACTICE_RUNTIME_TECHNICAL_AUDIT_V0.md`: generalizados os limites de conteúdo externo.
+- `docs/audits/HNK_PRACTICE_ARCHITECTURE_CAPABILITIES_GAPS_MATRIX_V1_2026-12-20.md`: removida a dependência de conteúdo HNK-MAV na recomendação de implementação.
+- `docs/product/HNK_PRACTICE_FIRST_JOURNEY_V0.md`: removida também uma questão pendente que ainda citava os modelos HNK-MAV.
+
+### 12.4 Materiais bíblicos editoriais retirados
+
+Foram removidos do CODEX-HNK:
+- `docs/content/PSALM_23_EDITORIAL_DELIBERATION_PROPOSAL_V0.md`;
+- `docs/content/PSALM_23_PRELIMINARY_TEXTUAL_AUDIT_V0.md`.
+
+Esses documentos eram materiais de deliberação/auditoria editorial do Salmo 23, relacionados diretamente ao projeto bíblico independente.
+
+### 12.5 Testes e evidência CI
+
+GitHub Actions:
+- **HNK Practice catalog validation:** run [50799999521](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50799999521), commit `cc808e5e805c9ad9e2b0b57a97c5a21226f35f16` — **SUCCESS**. Passaram instalação da closure de dependências do catálogo, compilação do contrato de renderizadores, typecheck do catálogo, 12 testes unitários e typecheck da rota Portal.
+- **Day 001 Web E2E:** run [50799999490](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/50799999490) — **FAILURE** na etapa de instalação das dependências do workspace; build, Chromium e E2E foram ignorados. Esse bloqueio é anterior à execução dos testes do navegador e não foi atribuído às alterações do catálogo. Não se declara E2E aprovado.
+
+### 12.6 Referências legadas preservadas para não ampliar a autorização
+
+A inspeção dos contratos Day 010–060 encontrou campos de confirmação de oração/orientação associados a referências de Salmos. Esses campos não apontam para o repositório Bíblia HNK-MAV, não carregam texto HNK-MAV nem contêm os modelos editoriais removidos. São referências presentes em contratos de práticas CODEX já existentes.
+
+Eles foram preservados nesta etapa para não alterar contratos Day e comportamento de práticas CODEX além do plano aprovado. Se a determinação do proprietário for remover também toda referência bíblica genérica de práticas CODEX, isso exigirá decisão específica sobre o escopo desses contratos e seus consumidores/testes.
+
+### 12.7 Limites da varredura e pendências
+
+- A pesquisa de código do GitHub não retornou resultados utilizáveis nesta sessão.
+- Foram lidos diretamente os arquivos de produto, catálogo, Portal, contratos e auditorias identificados por nome e por dependência; a árvore atual contém 2.635 caminhos.
+- Não foi possível realizar uma leitura integral dos blobs de todos os 2.635 arquivos. Portanto, a varredura textual integral continua **PENDENTE** e não se afirma ausência absoluta de referências residuais.
+- Os quatro arquivos MAV ambíguos da seção 4 permanecem intactos, aguardando classificação do proprietário.
+- Os registros de conversas e decisões antigas permanecem como histórico, com as integrações bíblicas claramente supersedidas, e não como instruções operacionais.
+- Nenhuma operação foi realizada no repositório independente `bibliahnkmav/biblia-hnk-mav`.
+
+## 13. Estado atualizado da tarefa 01
+
+- Remediação dos sete itens inicialmente aprovados: **CONCLUÍDA**.
+- Remediação complementar de produto, Portal, catálogo, contratos e documentos editoriais identificados: **EXECUTADA**.
+- Validação automatizada do catálogo e da rota Portal: **PASSOU** no run identificado.
+- E2E completo do Day 001: **NÃO VALIDADO**, bloqueado na instalação de dependências do workspace.
+- Varredura integral de todos os blobs do monorepo: **PENDENTE**.
+- Classificação dos quatro arquivos MAV ambíguos: **PENDENTE**.
+- Classificação das referências genéricas de Salmos nos contratos Day: **PENDENTE DE DECISÃO, sem vínculo HNK-MAV identificado**.
+- Alterações no repositório independente da Bíblia HNK-MAV: **NENHUMA; PERMANECEM FORA DO ESCOPO**.
