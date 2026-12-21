@@ -1,6 +1,6 @@
 # HNK Practice — Catalog and Admission Design
 
-**Status:** Active generic design; Bible-related catalog integration superseded and excluded.
+**Status:** Active generic design; modular Bible HNK-MAV source integration permitted under DEC-2026-12-21-007.
 **Implementation:** `packages/practice-catalog`
 **Runtime:** Existing `@hnk/quest-engine`
 
@@ -28,13 +28,13 @@ The catalog schema represents CODEX-HNK-owned domains only:
 
 A domain identifies the source/context of a practice; it does not claim equivalence between traditions. Comparative work must be explicit, separately described, and sourced from the domains actually involved.
 
-The independent Bíblia HNK-MAV project is excluded. No Bible HNK-MAV source, text, study model, translation, approval, or editorial workflow may be referenced by CODEX-HNK catalog records or validators.
+The independent Bíblia HNK-MAV remains a separate editorial authority and source repository. CODEX-HNK may reference relevant materials through immutable source references and may admit them only when exact-version approval and rights evidence support the intended use. Catalog validators must preserve source identity and must not claim ownership of the editorial workflow.
 
 ## 4. Record and evidence model
 
 The TypeScript contract is schema version 3.0.0 and is authoritative for field shape. Catalog entries include stable identity, schema/catalog versions, lifecycle, domain, title, summary, flexible duration, immutable source references, rights decisions, runtime definition reference, optional renderer/safety evidence, and admission metadata.
 
-Source identity must be immutable and verifiable: repository, path, commit SHA, blob SHA, content ID, and content version. Content type, editorial status, and approval reference must also be explicit. Derived-source lineage may be represented generically when a CODEX-HNK source genuinely derives from another source; it must not encode the excluded Bible project.
+Source identity must be immutable and verifiable: repository, path, commit SHA, blob SHA, content ID, and content version. Content type, editorial status, and approval reference must also be explicit. Derived-source lineage may represent external sources, including Bíblia HNK-MAV, when a CODEX-HNK artifact genuinely derives from them. It must preserve the upstream identity and distinguish source text from adaptation.
 
 Unknown fields are rejected. Private user content is never accepted as catalog metadata.
 
@@ -69,6 +69,4 @@ The package must validate schema, domain, lifecycle, admission values, immutable
 
 ## 9. Superseded history
 
-The earlier V1 design included an external Christian/Biblical domain, three study-model requirements, and a direct dependency on Bíblia HNK-MAV. Those provisions are superseded by the owner's 2026-12-21 scope determination and are no longer part of the active design. They must not be restored based on prior approvals, commits, or CI evidence.
-
-The independent Bible repository is not a CODEX-HNK integration target and must never be modified through CODEX-HNK.
+The prior 2026-12-21 exclusion of all Bible HNK-MAV references and integration was superseded by DEC-2026-12-21-007. The current schema remains 3.0.0 and does not yet implement a dedicated biblical-study domain or TE/TD/FE-specific dependency validation. Evaluate those changes separately with a versioned schema, migration and tests. The source repository remains independent and read-only for CODEX-HNK; integration does not authorize edits to it or transfer editorial authority.
