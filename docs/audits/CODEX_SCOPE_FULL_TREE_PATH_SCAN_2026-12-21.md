@@ -1,0 +1,85 @@
+# Varredura integral da árvore por caminhos — fronteira Bíblia HNK-MAV no CODEX-HNK
+
+- **Data:** 2026-12-21
+- **Repositório:** `bibliahnkmav/codex-hnk-project`
+- **Branch:** `main`
+- **Snapshot:** `63ae369c9b80ff805bb0bf19c74a79b5358050f1`
+- **Método:** leitura da árvore Git recursiva completa, classificação por caminho/nome e busca textual de código pelo conector GitHub.
+- **Status:** varredura de caminhos concluída; varredura integral de conteúdo dos blobs permanece pendente.
+
+## 1. Contagem da árvore
+
+A árvore recursiva retornou `truncated: false` e contém:
+
+| Tipo | Quantidade |
+|---|---:|
+| Entradas totais (arquivos + diretórios) | 3.185 |
+| Arquivos (blobs) | 2.659 |
+| Diretórios (trees) | 526 |
+
+A auditoria anterior registrava 2.635 caminhos em snapshot anterior. A contagem atual difere porque o repositório avançou e recebeu novos arquivos/estrutura documental. O snapshot deste relatório é o SHA indicado no cabeçalho.
+
+## 2. Busca por termos nos caminhos
+
+Foram examinados todos os caminhos da árvore para os termos: `mav`, `biblical`, `bible`, `biblia`, `psalm`, `salmo`, `scripture`, `spirituality` e `espiritualidade` (sem distinção de maiúsculas/minúsculas).
+
+Foram encontrados 17 caminhos correspondentes:
+
+| Caminho | Classificação atual |
+|---|---|
+| `canon/references/mav/README.md` | Pesquisa eclesiológica/ministério MAV; não é corpus da Bíblia HNK-MAV |
+| `canon/references/mav/ecclesiology-ministry-research-matrix-v1.md` | Matriz de pesquisa eclesiológica/ministério; não é corpus bíblico |
+| `docs/architecture/HNK_MAV_BEREAN_GIFTS_PROTOCOL_V1.md` | Proposta de protocolo de evidência; não é conteúdo bíblico canônico |
+| `docs/architecture/HNK_MAV_PROVENANCE_EXTENSION_V1.md` | Proposta de extensão de proveniência; não é conteúdo bíblico canônico |
+| `docs/audits/CODEX_BIBLE_HNK_MAV_REMEDIATION_REASSESSMENT_2026-12-21.md` | Auditoria de remediação e integração modular |
+| `docs/audits/MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md` | Classificação dos quatro itens MAV ambíguos |
+| `docs/governance/DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md` | Decisão aprovada de integração modular |
+| `docs/governance/chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md` | Registro histórico da decisão e execução |
+| `docs/sources/biblia-hnk-mav/FILE_CLASSIFICATION_CATALOG_2026-12-21.md` | Catálogo classificatório dos 135 arquivos-fonte |
+| `docs/sources/biblia-hnk-mav/SOURCE_INVENTORY_2026-12-21.md` | Inventário de proveniência da fonte |
+| `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_AND_PROCESS_REVIEW_2026-12-21.md` | Relatório substantivo de governança e processo |
+| `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HISTORICAL_DOCUMENTS_REVIEW_2026-12-21.md` | Relatório de documentos normativos históricos |
+| `docs/sources/biblia-hnk-mav/SUBSTANTIVE_LEXICAL_RESEARCH_REVIEW_2026-12-21.md` | Relatório de pesquisa linguística |
+| `docs/sources/biblia-hnk-mav/SUBSTANTIVE_PSALMS_23_91_AUDIT_REVIEW_2026-12-21.md` | Relatório das auditorias dos Salmos 23/91 |
+| `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SOURCE_REVIEW_2026-12-21.md` | Primeira revisão substantiva da fonte |
+| `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SOURCE_TRANSCRIPTS_REVIEW_2026-12-21.md` | Relatório de fontes SRC e reconciliações |
+| `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SRC_002_004_009_010_REVIEW_2026-12-21.md` | Relatório de leitura dos SRC restantes |
+
+**Resultado por classe:** quatro arquivos MAV ambíguos de pesquisa/proposta foram preservados; treze caminhos são artefatos de governança, auditoria e proveniência da integração modular. Não foram encontrados, pelo nome do caminho, arquivos ativos com textos bíblicos HNK-MAV, estudos ou cópias do corpus.
+
+## 3. Busca textual de código e limite do resultado
+
+Foram tentadas buscas de conteúdo no repositório pelos termos:
+- `HNK-MAV`
+- `biblia-hnk-mav`
+- `BIBLICAL_CHRISTIAN`
+- `Psalm`
+- `Bible`
+- `TEOLOGICO_ESPIRITUAL`
+- `MAV`
+
+O conector de busca retornou zero resultados para todas as consultas. Esse resultado não pode ser interpretado como prova de ausência: o índice de busca de código não retornou resultados utilizáveis, conforme já observado na auditoria anterior.
+
+A árvore completa fornece cobertura de nomes/caminhos, não do conteúdo textual dos 2.659 blobs. Não foi possível, nesta execução, baixar/inspecionar individualmente todo o conteúdo do monorepo por meio das ferramentas disponíveis.
+
+## 4. Reavaliação dos itens da auditoria anterior
+
+- Os quatro arquivos explicitamente ligados ao corpus/editoria bíblica que haviam sido retirados do CODEX continuam ausentes do snapshot atual.
+- Os três documentos gerais anteriormente atualizados continuam no repositório; a auditoria anterior registra que as seções de integração foram removidas e que os registros históricos foram marcados como supersedidos.
+- Os quatro arquivos MAV ambíguos permanecem preservados e classificados como pesquisa/propostas não aprovadas.
+- A decisão modular, o inventário, o catálogo de 135 arquivos e os relatórios substantivos aparecem na árvore atual.
+- A presença dos documentos de integração não cria dependência de execução nem transfere autoridade editorial da Bíblia HNK-MAV ao CODEX.
+
+## 5. Pendências para fechamento real da varredura
+
+1. Obter uma forma de busca/varredura de conteúdo que cubra todos os blobs do monorepo; a busca textual do GitHub não funcionou nesta sessão.
+2. Revisar diretamente os documentos gerais atualizados e os contratos corrigidos para verificar que não restam instruções de exclusão total incompatíveis com DEC-007.
+3. Revisar referências genéricas a Salmos em contratos Day 010–060, sem presumir que sejam dependências da Bíblia HNK-MAV.
+4. Classificar por conteúdo os demais arquivos que não têm termos identificadores no caminho, caso uma varredura de conteúdo identifique ocorrências.
+5. Atualizar este relatório com evidência e hashes dos arquivos examinados em qualquer varredura futura.
+
+## 6. Conclusão
+
+A varredura de caminhos da árvore atual foi concluída: 2.659 blobs e 526 diretórios, sem truncamento da árvore. Foram encontrados 17 caminhos com termos relacionados à Bíblia/MAV, todos classificados acima. Contudo, a busca textual de conteúdo retornou zero resultados não utilizáveis; portanto, **não se declara concluída a varredura integral dos conteúdos do CODEX-HNK**.
+
+A Tarefa 1 permanece EM ANDAMENTO. A Tarefa 2 não deve começar até que a Tarefa 1 seja formalmente encerrada. Nenhuma alteração foi feita no repositório-fonte Bíblia HNK-MAV.
