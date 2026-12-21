@@ -782,3 +782,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Atualizados README e estudo estrutural. A consolidação não declara revisão item a item, cotejo francês ou verificação dos relatos concluídos.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: revisão fina por fonte e capítulo, começando pela identificação dos testemunhos franceses e auditoria dos exemplos da Segunda Parte.
+
+
+## Estudo estrutural de A Gênese e início da cobertura essencial — 2026-12-20
+
+- Publicado `GENESE_ESTUDO_ESTRUTURAL_V1.md`, com estrutura de 3 partes, 18 capítulos e 646 itens: Parte I (12 capítulos, 391 itens), Parte II (3 capítulos, 135 itens), Parte III (3 capítulos, 120 itens).
+- Registrada a edição FEB de controle: 53ª edição, 8ª impressão, Edição Histórica, novembro de 2019, tradução de Guillon Ribeiro da 5ª edição francesa, ISBN 978-85-7328-732-5, 409 páginas.
+- Diferenciada a impressão de consulta CEMA (53ª edição, 15ª impressão, abril de 2026) da impressão FEB de controle de 2019.
+- A controvérsia da quinta edição francesa permanece em dossiês separados: testemunhos com folha de rosto de 1869 e registro BnF com depósito legal de 1872 não foram harmonizados; nenhuma edição foi escolhida como cânone.
+- A cobertura essencial passa a seguir sete blocos: A (Introdução e capítulos I–III), B (IV–VI), C (VII–IX), D (X–XII), E (XIII–XV), F (XVI–XVIII), G (consolidação).
+- Os dossiês de proveniência, brochuras de 1878, cadeia de matrizes e variantes dos capítulos VII/XV permanecem em trilha documental paralela e não bloqueiam a cobertura essencial.
+- README e BIBLIOGRAPHY_REGISTER atualizados.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco A — Introdução e Primeira Parte, capítulos I–III.
