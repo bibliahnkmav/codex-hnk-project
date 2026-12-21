@@ -3,7 +3,7 @@
 - **Data:** 2026-12-21
 - **Projeto:** CODEX-HNK
 - **Tipo:** reconciliação de conversas, decisões e evidências
-- **Status:** primeira reconciliação documental concluída; T02 permanece em andamento até revisão final e resolução das lacunas disponíveis
+- **Status:** TAREFA 02 CONCLUÍDA COM LACUNAS DOCUMENTADAS; todas as fontes acessíveis foram inventariadas e reconciliadas, sem alegar exportação integral
 - **Aprovação:** AS recebido para iniciar T02
 
 ## 1. Determinação
@@ -42,4 +42,4 @@ Não há exportação integral de todos os chats. Os materiais disponíveis são
 
 ## 6. Integridade
 
-Nenhuma escrita foi realizada em HNK-KODE ou Bíblia HNK-MAV. Nenhuma proposta foi promovida a cânone. A Tarefa 02 permanece em andamento até a revisão final do índice e dos registros acessíveis.
+Nenhuma escrita foi realizada em HNK-KODE ou Bíblia HNK-MAV. Nenhuma proposta foi promovida a cânone. A Tarefa 02 está concluída dentro dos critérios definidos: fontes acessíveis inventariadas, decisões e propostas reconciliadas, registros indexados e lacunas explícitas. A Tarefa 03 aguarda aprovação de avanço própria.
