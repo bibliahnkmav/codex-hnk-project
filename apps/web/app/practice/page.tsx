@@ -9,11 +9,6 @@ export const metadata = {
 
 const domains = [
   {
-    id: "BIBLICAL_CHRISTIAN",
-    title: "Bíblia e espiritualidade cristã",
-    description: "Práticas fundamentadas nas Escrituras e nos materiais aprovados da Bíblia HNK-MAV.",
-  },
-  {
     id: "KARDECIST_STUDY",
     title: "Estudo kardecista",
     description: "Área de estudo com fontes próprias, identidade doutrinária distinta e sem fusão automática com o conteúdo cristão.",
@@ -123,9 +118,8 @@ export default function PracticePortalPage() {
           <span className={styles.noticeMark} aria-hidden="true">i</span>
           <p>
             <strong>Execução protegida.</strong> Nenhuma prática está disponível
-            para execução nesta versão. Conteúdos bíblicos dependem da fonte
-            aprovada HNK-MAV e de seus três modelos de estudo. O estudo kardecista
-            permanece em domínio separado. Nenhum texto será criado automaticamente
+            para execução nesta versão. Cada domínio permanece sujeito à validação de suas fontes, direitos,
+            segurança e aprovação. Nenhum conteúdo será criado automaticamente
             para preencher o catálogo.
           </p>
         </div>
