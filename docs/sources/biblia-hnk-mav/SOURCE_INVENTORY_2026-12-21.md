@@ -218,3 +218,12 @@ Os achados das rodadas 14, 21, 27 e 28 foram consolidados em `docs/audits/HNK_MA
 ## 39. Atualização da fonte — HEAD 25de5d46 (auditoria crítica Esdras 7:12–26)
 
 A fonte avançou dois commits de `f716339ba22e9b01c0da817e9baea3031412f816` para `25de5d461c4d089c0dda08e3cebf410c45a4c31f`. O piloto aramaico e o índice lexical receberam auditoria crítica consolidada de Esdras 7:12–26. Relatório: `SUBSTANTIVE_ARAMAIC_CRITICAL_AUDIT_EZRA_7_12_26_REVIEW_2026-12-21.md`. Texto digital CAL conferido, mas verbetes individuais não abriram; TM/LXX em 7:25, sanção de 7:26, Peshitta siríaca e autenticidade permanecem questões abertas. Nenhuma escrita na fonte.
+
+
+## 40. Atualização da fonte — HEAD a0b0192f (crítica textual de Esdras 7:25–26)
+
+A branch `main` da Bíblia HNK-MAV avançou dois commits após `25de5d461c4d089c0dda08e3cebf410c45a4c31f`, chegando a `a0b0192f504a5da4f03f987db4730a80e8a288f7`. Foram modificados somente o piloto aramaico e o índice lexical aramaico, com acréscimo da rodada complementar de crítica textual e avaliação gramatical de Esdras 7:25–26. A revisão substantiva do CODEX está em `SUBSTANTIVE_ARAMAIC_EZRA_7_25_26_UPDATE_REVIEW_2026-12-21.md`.
+
+A atualização fortalece a distinção entre ketiv/qere e variantes de versões, separa a leitura da LXX de Esdras daquela de 1 Esdras e mantém em aberto a segunda sanção de 7:26. A conferência direta do artigo de Knoppers identificou uma possível duplicação/atribuição indevida da nota 24 às formas de 7:25: a nota aparece associada a `דיינין` na expressão “to act as judges”; a afirmação adicional sobre `לֶהֱוֹן דָּאנִין` requer verificação independente no aparato. Cook/Rosenthal foram verificados apenas bibliograficamente, não em suas páginas gramaticais. CAL lema a lema, aparatos críticos e Peshitta permanecem pendentes.
+
+O relatório foi registrado no CODEX-HNK, commit `63449948afb91f5635b7696d91e9417065be636e`. Esta atualização não altera retroativamente o snapshot classificatório original nem o inventário inicial. Nenhuma escrita foi feita no repositório-fonte da Bíblia HNK-MAV.
