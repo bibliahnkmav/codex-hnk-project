@@ -46,3 +46,8 @@ A pesquisa permanece preliminar, não é TE oficial e não altera texto canônic
 ## 5. Integração modular no CODEX
 
 Elegível para referência e proveniência: novo HEAD, seção 26, campos lexicais, variantes e limites interpretativos. Não copiar transcrição aramaica ou conteúdo integral dos comentários sem resolver direitos/licenças. Nenhuma alteração foi feita no repositório Bíblia HNK-MAV.
+
+
+## Adendo — auditoria crítica posterior da fonte (HEAD 25de5d46)
+
+A fonte Bíblia HNK-MAV acrescentou depois uma auditoria crítica consolidada de Esdras 7:12–26, registrada no CODEX em `SUBSTANTIVE_ARAMAIC_CRITICAL_AUDIT_EZRA_7_12_26_REVIEW_2026-12-21.md`. Ela confirma que o texto corrido digital de Ed 7:12–26 foi conferido no navegador CAL, mas as fichas lexicais individuais não abriram. Para 7:25, a divergência TM שָׁפְטִין / LXX γραμματεῖς permanece aberta. Para 7:26, 1 Esdras 8:24 e a transcrição Peshitta são testemunhos comparativos; a forma siríaca ܠܚܝ̈ܐ não pode ser automaticamente traduzida como banimento ou punição corporal, e a edição-base da transcrição não foi identificada. Aparatos BHS/BHQ, LXX/1 Esdras, Cook/Rosenthal, léxicos siríacos e CAL lema a lema continuam pendentes. Esta atualização não altera o texto canônico nem torna a pesquisa TE oficial.
