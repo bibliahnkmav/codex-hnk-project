@@ -1,7 +1,7 @@
 # Revisão Versionada dos Registros M5 — Matriz HNK V0.2
 
 - **Data:** 2026-12-21
-- **Estado:** REVISÃO DOCUMENTAL PREPARADA — AGUARDA APROVAÇÃO
+- **Estado:** APROVADA E PROMOVIDA — ESCOPO DOCUMENTAL
 - **Base:** Relatório do Piloto Documental da Matriz HNK V0.2.
 - **Autorização:** AS do proprietário para preparar versões de revisão dos cinco registros.
 - **Limite:** cópias de revisão; os registros M5 V0.1 permanecem preservados e inalterados.
@@ -69,7 +69,7 @@ O campo `schema_version` permanece `HNK-RESEARCH-RECORD-0.1`, pois o schema M4 V
 
 - Os textos das fontes, claims e avaliações epistêmicas existentes não foram reescritos nesta etapa.
 - Os resultados K1/K3/K5 permanecem os resultados/propostas do M5 V0.1; não foram convertidos em decisões do proprietário.
-- Os estados de governança continuam `IN_RESEARCH`; nenhuma revisão foi promovida a `APPROVED`.
+- Os cinco registros promovidos em `docs/research/m5/records/v0.2/` estão com estado `APPROVED`, restrito ao escopo documental e vinculado à decisão `DEC-2026-12-21-010` (`HNK-DEC-000006`).
 - `application.authorized` permanece `false` em todos os registros.
 - O schema M4 V0.1 e o modelo de registro não foram alterados.
 
@@ -83,6 +83,6 @@ O campo `schema_version` permanece `HNK-RESEARCH-RECORD-0.1`, pois o schema M4 V
 
 ## 7. Próximo gate
 
-Submeter este relatório e os cinco arquivos de revisão ao proprietário. Somente após aprovação específica poderá ser proposta a promoção dos registros revisados. Até lá, as cópias permanecem drafts de revisão, e os cinco registros M5 V0.1 continuam como histórico preservado.
+A aprovação foi concedida pelo proprietário (AS). Os cinco registros V0.2 foram promovidos para `docs/research/m5/records/v0.2/`. As cópias em `revisions/` permanecem como evidência da revisão; os cinco registros M5 V0.1 originais permanecem preservados e inalterados.
 
 Nenhuma prática espiritual, ritual, evocação, invocação ou comunicação mediúnica foi realizada ou autorizada.
