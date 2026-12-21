@@ -433,7 +433,7 @@ On 2026-12-21 the owner expressly approved the modular integration correction re
 
 **Data de início:** 2026-12-21  
 **Aprovação:** AS explícito do proprietário  
-**Estado:** EM EXECUÇÃO — proposta V2 e dossiê inicial publicados; decisões arquiteturais reservadas ao proprietário.
+**Estado:** CONCLUÍDA COM DECISÕES ARQUITETURAIS PENDENTES — proposta V2 e dossiê publicados; decisões finais reservadas ao proprietário.
 
 A Tarefa 03 foi iniciada após o encerramento delimitado da Tarefa 02. Foram publicados:
 
@@ -452,4 +452,6 @@ A conferência documental e bibliográfica confirma que o *Liber KKK*, de Peter 
 - Agentes-HNK e dimensão astral-virtual: conceitos não definidos; capacidades não implementadas.
 - Constituição de Lucidez V1 e mapa de autoridade: permanecem vigentes, sem alteração.
 
-A AS de início não autoriza prática espiritual, promoção canônica, alteração constitucional, mudança de autoridade entre projetos ou escrita em HNK-KODE/Bíblia HNK-MAV. A primeira fase permanece documental, histórica, conceitual e comparativa. A T03 não será encerrada até que os entregáveis de governança estejam conferidos e as decisões reservadas estejam claramente apresentadas ao proprietário.
+**Lacuna constitucional registrada:** a Constituição de Lucidez V1 consultada contém a Lei Máxima do Amor e referência aos ensinamentos de Deus–Jesus, mas não formaliza em cláusula identitária todos os elementos da posição cristã pentecostal recuperada em “Aprovação e próxima etapa.txt”. A declaração permanece documentada como posição do criador em fonte de conversa; sua incorporação constitucional exige decisão expressa e revisão própria.
+
+A AS de início não autorizou prática espiritual, promoção canônica, alteração constitucional, mudança de autoridade entre projetos ou escrita em HNK-KODE/Bíblia HNK-MAV. A primeira fase permaneceu documental, histórica, conceitual e comparativa. A T03 foi encerrada com os entregáveis publicados e as decisões reservadas apresentadas ao proprietário; o encerramento da avaliação não aprova a matriz 5×5 nem os demais elementos V2.
