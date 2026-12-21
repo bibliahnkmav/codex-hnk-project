@@ -44,3 +44,15 @@ Repository governance and source migration do not by themselves establish that D
 ## 7. Change control
 
 Any future change to the operational repository, ownership model, canonical source location or editorial authority must be explicitly recorded by the project owner.
+
+## 8. Conversation records and continuity
+
+By explicit owner direction recorded on 2026-12-21, every conversation containing CODEX-HNK project work must be consolidated into a durable record under `docs/governance/chat-history/`. Records must preserve requests, analysis, proposals, approvals/rejections, decisions, work performed, affected files, commits, limitations, pending items and next steps. Proposals must remain distinguishable from approved decisions.
+
+When a conversation changes a normative or technical decision, update the corresponding official document and central decision index where applicable; a chat record is historical evidence and does not replace normative documentation.
+
+A work stage is not considered persisted or complete until its repository commit is confirmed and the owner is given the file paths, links and commit identifier. If publication fails, the stage remains open and the failure must be disclosed. On resumption after interruption, reconstruct and publish the available conversation record before advancing.
+
+Records must be faithful and sufficiently complete for continuity. Never fabricate unavailable transcript text or claim full transcript preservation without access to it. Credentials, tokens, passwords, private keys and unnecessary sensitive personal or third-party data must be redacted or minimized before publication; any redaction must be noted. These safeguards do not permit silent removal of project decisions or technical work.
+
+This is a documented publication workflow, not a claim of automatic real-time synchronization. Publication remains subject to available tools and permissions. Existing repository boundaries remain unchanged: this governance does not authorize writes to the independent HNK-MAV Bible repository or HNK-KODE.
