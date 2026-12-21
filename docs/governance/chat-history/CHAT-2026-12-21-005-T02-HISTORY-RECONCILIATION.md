@@ -18,11 +18,13 @@ O proprietário aprovou o avanço para a Tarefa 02: recuperar e organizar o hist
 - `Aprovação e próxima etapa.txt`.
 - `Auditoria pós PR 51.txt`.
 - Registro central `PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md`.
+- Síntese histórica de chats de 2026-09-29, gate de sincronização e artefatos de execução/manifesto de sync.
+- Batch 003 de evidência interna derivada de projetos/chats, além dos batches 001, 002 e 004 para distinguir fontes documentais de transcrições.
 - Constituição de Lucidez, mapa de autoridade, decisão de incubação Kardecista, DEC-007, roadmap e ADR-001 a ADR-004.
 
 ## 3. Resultado
 
-A matriz de reconciliação foi publicada em `docs/governance/CHAT_DECISION_RECONCILIATION_T02_2026-12-21.md`. Ela liga decisões e propostas aos registros canônicos e identifica os limites da recuperação.
+A matriz de reconciliação foi publicada em `docs/governance/CHAT_DECISION_RECONCILIATION_T02_2026-12-21.md`. Uma varredura recursiva completa da árvore Git (3.287 entradas, sem truncamento) encontrou também a síntese de chats de 29/09, o Batch 003 de evidência de projetos/chats e registros de sincronização. Esses artefatos foram classificados como sínteses, evidência derivada ou checkpoints — não como transcrições brutas.
 
 O registro central e CHAT-002 foram corrigidos para deixar claro que a antiga exclusão absoluta de consulta/uso da Bíblia HNK-MAV foi supersedida pela DEC-007. A independência do projeto e a proibição de escrita no repositório-fonte permanecem vigentes.
 
@@ -38,7 +40,7 @@ O registro central e CHAT-002 foram corrigidos para deixar claro que a antiga ex
 
 ## 5. Limitações
 
-Não há exportação integral de todos os chats. Os materiais disponíveis são registros, relatórios e resumos, não transcrições brutas completas. Não se declara que todo o histórico do projeto GPT foi recuperado. A lacuna está explicitada no relatório T02.
+Não há exportação integral de todos os chats. Os materiais disponíveis são registros, relatórios, sínteses e evidências derivadas, não transcrições brutas completas. Não se declara que todo o histórico do projeto GPT foi recuperado. A lacuna está explicitada no relatório T02.
 
 ## 6. Integridade
 
