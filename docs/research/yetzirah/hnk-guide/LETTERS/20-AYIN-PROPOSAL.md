@@ -1,7 +1,7 @@
 # ע Ayin — A Jubilosa
 
 **ID:** HNK-YETZIRAH-LETTER-AYIN  
-**Estado:** PROPOSTA — AGUARDANDO DELIBERAÇÃO EDITORIAL  
+**Estado:** APROVADA — FICHA EDITORIAL HNK  
 **Grupo:** Doze Letras Simples  
 **Letra:** ע  
 **Transliteração:** Ayin  
@@ -83,4 +83,4 @@ As versões do *Sefer Yetzirah* apresentam diferenças nas correspondências das
 
 **Nota epistemológica:** “A Jubilosa”, suas capacidades, função, desequilíbrios e síntese são elaboração editorial HNK. Não são declarações literais atribuídas ao *Sefer Yetzirah*.
 
-**Nota de estado:** esta ficha é uma proposta para deliberação. Não constitui aprovação editorial da personalidade, das capacidades ou da síntese.
+**Nota de estado:** ficha aprovada editorialmente pelo usuário. A aprovação valida a elaboração HNK apresentada, mantendo explícita a distinção entre o texto antigo, sua interpretação e a construção HNK.
