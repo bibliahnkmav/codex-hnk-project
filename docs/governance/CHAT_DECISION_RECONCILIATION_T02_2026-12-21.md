@@ -41,7 +41,24 @@ Não se presume que um documento gerado a partir de uma conversa seja a transcri
 
 Os dois arquivos de análise dos repositórios têm o mesmo nome, mas não são idênticos: foram comparados e possuem comprimentos/conteúdos diferentes. Ambos foram preservados como fontes históricas distintas.
 
-### 2.3 Registros centrais do repositório confrontados
+### 2.3 Registros históricos de consolidação e evidência de chats
+
+A varredura recursiva completa da árvore Git (`truncated=false`, 3.287 entradas) encontrou fontes adicionais fora de `chat-history/`:
+
+| Arquivo | Natureza | Tratamento |
+|---|---|---|
+| `docs/reports/2026-09-29-project-chat-consolidation.md` | Síntese de chats do projeto em 29/09/2026 | Preservada como snapshot histórico; não prevalece sobre decisões posteriores |
+| `docs/library/INTERNAL-BATCH-003-PROJECT-CHAT-REVIEW.md` | Revisão de evidência candidata recuperada de projetos/chats | Fonte derivada, não transcrição; quatro candidatos e três gaps abertos, sem promoção automática |
+| `data/library/internal.batch-003.project-chat-review.json` | Dados estruturados do mesmo Batch 003 | Status `PROJECT_CHAT_EVIDENCE_CANDIDATE`; mantém política de não forçar cobertura e não promover automaticamente |
+| `docs/governance/PROJECT_CHAT_SYNC_GATE_2026-09-29.md` | Gate de sincronização de chats de 29/09 | Checkpoint histórico de autoridade/proveniência/CI |
+| `docs/governance/SYNC_EXECUTION_2026-09-29.md`, `SYNC_EXECUTION_2026-09-29_2.md`, `SYNC_MANIFEST_2026-09-29.md`, `SYNC_SCOPE.md`, `SYNC_REVIEW.md` | Marcadores e escopo de sincronização | Registros de processo; não são transcrições nem comprovam, isoladamente, merge ou estado atual |
+| `docs/library/INTERNAL-BATCH-001.md` e `data/library/internal.batch-001.json` | Corpus interno baseado em README/manifests | Explicitamente não usou chats; fora do inventário de transcrições |
+| `docs/library/INTERNAL-BATCH-002.md` e `data/library/internal.batch-002.json` | Extração interna direcionada de repositório | Fonte derivada de documentos; não transcrição de chat |
+| `docs/library/PROJECT-SOURCE-GAP-BATCH-004.md` e `data/library/project-source-gap.batch-004.json` | Evidência derivada de arquivos de projeto | Não é transcrição de chat |
+
+O relatório de 29/09 descreve um estado antigo do ecossistema e contém formulações que foram superadas por decisões posteriores (incluindo fronteiras de autoridade e independência entre projetos). Seu conteúdo foi mantido como histórico, com aviso de precedência atualizado no próprio documento. Os batches internos são evidências classificadas, não aprovação doutrinária, ontológica ou canônica.
+
+## 2.4 Registros centrais do repositório confrontados
 
 - `docs/governance/PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md`
 - `docs/governance/HNK_CONSTITUICAO_LUCIDEZ_V1.md`
@@ -108,7 +125,8 @@ Nenhuma decisão original foi apagada. A correção preserva o histórico e evit
 - Os arquivos fornecidos são relatórios e registros derivados de conversas, não transcrições brutas completas de todos os chats.
 - Os resumos de contexto recuperáveis não permitem afirmar que cada conversa histórica foi lida integralmente.
 - Não foi possível provar que todos os chats antigos foram inventariados; só foram inventariados os registros presentes no repositório e os materiais disponibilizados no contexto.
-- A pasta de histórico atual contém quatro registros anteriores; isso não prova que apenas quatro conversas materiais existiram.
+- A pasta de histórico atual contém cinco registros individuais após a inclusão de CHAT-005; isso não prova que apenas cinco conversas materiais existiram.
+- A árvore completa contém sínteses e evidências derivadas de chats fora da pasta de histórico; elas foram classificadas separadamente e não tratadas como transcrições brutas.
 - A documentação antiga de sincronização e os artefatos de 2026-09 refletem snapshots históricos e não devem ser tratados como estado atual sem nova verificação.
 - Arquivos de marcador com nomes como `_DONE`, `_FINAL`, `_READY` ou semelhantes na pasta de governança não são, por si, transcrições ou decisões e não foram contados como chats.
 - A auditoria não revisou semanticamente todos os arquivos do repositório; limitou-se aos registros centrais relacionados à reconciliação.
