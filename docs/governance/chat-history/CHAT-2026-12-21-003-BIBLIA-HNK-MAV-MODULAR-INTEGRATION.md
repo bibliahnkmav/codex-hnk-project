@@ -1,0 +1,49 @@
+# Histórico de conversa — 2026-12-21 — Correção da fronteira e integração modular da Bíblia HNK-MAV
+
+- **Projeto:** CODEX-HNK
+- **Data:** 2026-12-21
+- **Tipo:** decisão de escopo, autorização de consulta de fonte e inventário inicial
+- **Status:** AS recebido; estratégia modular aprovada; inventário inicial registrado; classificação integral e incorporação de conteúdo pendentes.
+
+## 1. Determinação do proprietário
+
+O proprietário corrigiu expressamente a fronteira anteriormente registrada: o repositório original Bíblia HNK-MAV continua independente e não pode ser alterado pelo CODEX-HNK, mas o CODEX pode e deve utilizar materiais provenientes dele para enriquecer seus próprios módulos e estruturas.
+
+O proprietário respondeu **AS** à adoção da integração modular como padrão. Não será feito espelhamento integral automático do repositório-fonte.
+
+## 2. Decisão registrada
+
+A decisão foi formalizada em `docs/governance/DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md`.
+
+Ela supersede entendimentos anteriores de exclusão total de consulta, uso ou incorporação. Permanecem vigentes a independência editorial, a proibição de escrita no repositório-fonte, a preservação de autoria, status, decisões e proveniência.
+
+As mudanças anteriores no Product Brief, First Journey, Portal, catálogo e contratos não foram revertidas automaticamente. Serão reavaliadas individualmente, preservando alterações técnicas independentes e evitando rollback indiscriminado.
+
+## 3. Consulta somente leitura realizada
+
+- Fonte: `bibliahnkmav/biblia-hnk-mav`, branch `main`.
+- Commit fonte consultado: `29c8ed7e97a867b9de629f0c161ffe212577a059`.
+- Inventário da árvore: 160 caminhos, 135 arquivos e 25 diretórios.
+- Amostras examinadas: princípios editoriais consolidados, especificação operacional TE/TD/FE e textos aprovados dos Salmos 23 e 91.
+- Nenhuma escrita, commit, branch, PR, issue ou alteração de configuração foi realizada no repositório-fonte.
+
+## 4. Artefatos criados no CODEX-HNK
+
+- `docs/governance/DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md` — commit `2c6cd18c000d8001c399748d54d8fb5bc51e03cf`.
+- `docs/sources/biblia-hnk-mav/SOURCE_INVENTORY_2026-12-21.md` — commit `0fb0a17eafab840851d6985e4b4b55b0823a9543`.
+
+## 5. Limites e pendências
+
+- O inventário é inicial; os 135 arquivos ainda não foram classificados individualmente.
+- Nenhum texto ou estudo foi copiado para uso operacional no CODEX nesta etapa.
+- Direitos de terceiros, traduções, edições e citações devem ser avaliados antes de reprodução.
+- Os quatro arquivos MAV ambíguos do CODEX devem ser reclassificados à luz da decisão atual.
+- A remediação anterior do Portal e catálogo deve ser reavaliada, sem presumir que todo conteúdo bíblico precise ser distribuído no Portal.
+- A varredura integral dos blobs do CODEX continua pendente.
+- A tarefa 01 permanece aberta; a tarefa 02 não deve começar antes de sua conclusão formal.
+
+## 6. Evidência de estado
+
+- HEAD do CODEX consultado antes da decisão: `65a00081875cc08b0b7e24d7840c84dd1aaf4118`.
+- O repositório-fonte foi consultado em modo somente leitura.
+- Aprovação AS: integração modular como forma padrão de utilização de materiais da Bíblia HNK-MAV no CODEX-HNK.
