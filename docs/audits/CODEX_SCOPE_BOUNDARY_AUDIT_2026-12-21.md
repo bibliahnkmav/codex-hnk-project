@@ -235,3 +235,41 @@ Eles foram preservados nesta etapa para não alterar contratos Day e comportamen
 - Classificação dos quatro arquivos MAV ambíguos: **PENDENTE**.
 - Classificação das referências genéricas de Salmos nos contratos Day: **PENDENTE DE DECISÃO, sem vínculo HNK-MAV identificado**.
 - Alterações no repositório independente da Bíblia HNK-MAV: **NENHUMA; PERMANECEM FORA DO ESCOPO**.
+
+
+## 14. Correção posterior de fronteira — integração modular aprovada em 2026-12-21
+
+A determinação de exclusão total registrada nas seções anteriores foi **expressamente corrigida pelo proprietário**. A Bíblia HNK-MAV permanece independente, mas o CODEX-HNK pode e deve consultar, utilizar e incorporar materiais relevantes do repositório-fonte em módulos próprios, pela estratégia modular. Esta seção e a decisão `docs/governance/DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md` supersedem as afirmações anteriores de que consulta, uso e incorporação seriam proibidos.
+
+### 14.1 Limite de repositório
+
+O repositório `bibliahnkmav/biblia-hnk-mav` permanece somente leitura para o CODEX-HNK. Nenhuma escrita foi realizada nele. A separação de autoridade editorial permanece integral.
+
+### 14.2 Inventário de fonte consultado
+
+- Repositório: `bibliahnkmav/biblia-hnk-mav`.
+- Branch: `main`.
+- Commit: `29c8ed7e97a867b9de629f0c161ffe212577a059`.
+- Árvore: 160 caminhos, 135 blobs, 25 diretórios.
+- Amostras lidas diretamente: princípios editoriais consolidados, especificação TE/TD/FE e textos aprovados dos Salmos 23 e 91.
+- Inventário inicial: `docs/sources/biblia-hnk-mav/SOURCE_INVENTORY_2026-12-21.md`.
+
+### 14.3 Reavaliação necessária
+
+A remediação anterior de Product Brief, First Journey, Portal, catálogo, contratos e documentos editoriais foi executada sob a determinação anterior. A nova decisão não reverte automaticamente essas mudanças. Cada arquivo deve ser reavaliado para decidir se:
+- deve continuar genérico, mas aceitar fonte externa governada;
+- deve receber referência modular à Bíblia HNK-MAV;
+- deve preservar somente documentação metodológica/proveniência;
+- deve permanecer excluído por não pertencer ao escopo do CODEX;
+- exige gate específico de direitos, aprovação e publicação.
+
+Os quatro arquivos MAV ambíguos também devem ser reclassificados, agora com consulta autorizada ao repositório-fonte.
+
+### 14.4 Estado corrigido
+
+- Exclusão total de consulta/uso/integração: **SUPERSEDIDA**.
+- Independência e proibição de escrita no repositório Bíblia HNK-MAV: **VIGENTES**.
+- Integração modular: **APROVADA**.
+- Inventário da fonte: **INICIAL; classificação dos 135 blobs pendente**.
+- Reavaliação das alterações anteriores no CODEX: **PENDENTE**.
+- Tarefa 01: **EM ANDAMENTO**; não iniciar tarefa 02 até conclusão formal.
