@@ -214,3 +214,8 @@ Foram lidos o protocolo de base textual/índices linguísticos e o registro de f
 ## 32. Vigésima primeira rodada — auditoria dos índices hebraico e grego
 
 Foram lidos os índices lexicais hebraico e grego. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HEBREW_GREEK_INDEX_AUDIT_2026-12-21.md` (commit `c9ffb375e44d1a7cf3aed4338dd213d3bea05767`). O índice grego mistura referências do AT na seção NT para πνεῦμα e duplica a família ἀνακαίνωσις/ἀνακαινόω com transliteração errada. Recomendadas correções no fluxo editorial da fonte. Nenhuma escrita na fonte.
+
+
+## 33. Vigésima segunda rodada — modelos de referência TE/TD/FE
+
+Foram lidos MODELO_TEOLOGICO_ESPIRITUAL, MODELO_TERAPEUTICO_DEVOCIONAL, MODELO_FOCADO_ESPIRITUALIDADE e FLUXO_DE_PRODUCAO. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_STUDY_REFERENCE_MODELS_REVIEW_2026-12-21.md` (commit `c3e7c56d80a733e931867a5874577ecce9aab169`). Não foi identificado conflito substantivo com a especificação v0.1.2; os modelos de referência são sínteses, enquanto templates e especificação contêm detalhes operacionais. Nenhuma escrita na fonte.
