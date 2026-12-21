@@ -244,3 +244,8 @@ Foi lido `BANCO_MESTRE_CENTRAL_FONTE_HISTORICA.md` (v0.1.0, 18/12, base inicial 
 ## 38. Vigésima sétima rodada — status, backup e Plano Mestre
 
 Foram lidas políticas de status/versionamento e backup, Plano Mestre, Status dos Documentos e Registro de Migração Canônica. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_STATUS_BACKUP_REVIEW_2026-12-21.md` (commit `5925538d7be5abe509b615701834fd203569e76d`). Achados: quadro de status ainda declara especificação v0.1.1 EM_REVISAO, embora DEC-006 aprove v0.1.2; Plano Mestre seção 11 contém pendência histórica superada sobre TE dos Salmos; política de template confirma `status: TEMPLATE` e RASCUNHO apenas ao instanciar. Nenhuma escrita na fonte.
+
+
+## 39. Vigésima oitava rodada — guias GPT e pacote consolidado
+
+Foram auditados Guia Mestre, Guia Operacional, README do pacote e Pacote Completo contra spec v0.1.2/DEC-006. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GPT_GUIDES_AND_PACKAGE_AUDIT_2026-12-21.md` (commit `8b6fc4a4685f945aeb7c332fdb24d1619fea57c5`). Achados: versão do Guia Mestre 1.0.2 vs histórico 1.0.3; dependência FE→TE ainda aparece em trechos antigos; Guia Operacional e pacote consolidado permanecem v0.1.1 com especificação embutida v0.1.1 EM_REVISAO, em conflito com spec standalone v0.1.2 APROVADA. Pacote para GPT não deve ser tratado como final. Nenhuma escrita na fonte.
