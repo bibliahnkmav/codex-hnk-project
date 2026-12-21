@@ -26,7 +26,7 @@ This branch adds:
 - A dedicated App Router page at `apps/web/app/practice/page.tsx`.
 - A scoped responsive stylesheet at `apps/web/app/practice/page.module.css`.
 - Portuguese product copy reflecting flexible duration, user-controlled pauses, and no penalty for stopping.
-- Three planned domain areas: Christian/Biblical spirituality, study/development, and HNK creation.
+- Planned areas: CODEX-HNK-owned study/development, reflection, and HNK creation.
 - An explicit empty/preparation state: no practice is advertised as executable until its content, sources, permissions, and runtime mapping are validated.
 - A direct return link to the existing CODEX home and a link to Day 001 for the existing numbered journey.
 
@@ -44,17 +44,13 @@ The current runtime is reusable, but the existing Quest Definition and registry 
 
 Therefore, the generic Portal catalog must not invent a Day number or reuse Day-specific evidence contracts as a shortcut. The next runtime work should introduce a clearly scoped, Day-independent runtime definition/adapter that is structurally compatible with the existing phase lifecycle while leaving Day registry and canonical progression semantics intact. This design must be tested against existing Day flows before it is used by Portal practices.
 
-## 4. Content gate
+## 4. Content and source gate
 
-No initial Bible passage, translation, theological study, or other spiritual content is selected by this shell. The first biblical practice remains gated on locating a content package already approved by HNK-MAV editorial authority and confirming its provenance and the three required study models:
+This shell selects no external source content. Any future practice must use material legitimately governed within CODEX-HNK, with immutable provenance, approval, rights, and domain classification verified before listing, preview, or execution.
 
-1. Teológico-Espiritual — foundational study.
-2. Terapêutico-Devocional — distinct derived material.
-3. Focado para Espiritualidade — concise preacher support material.
+The independent Bíblia HNK-MAV project and its content, studies, translation, editorial process, and repository are outside CODEX-HNK scope. No content from that project may be imported, copied, audited, translated, synchronized, or used as a dependency. If no eligible CODEX-HNK source is available, engineering fixtures must remain neutral and must not be presented as authored domain content.
 
-If no approved package is available, engineering fixtures must remain neutral and must not be presented as biblical content.
-
-Kardecist materials, when later introduced, must retain their own source and domain labels and must not be merged silently into Christian/Biblical canon.
+Kardecist materials, when introduced, retain their own source and domain labels and must not be silently blended with other domains.
 
 ## 5. Persistence and privacy gates
 
