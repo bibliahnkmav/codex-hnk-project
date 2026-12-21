@@ -108,3 +108,8 @@ A camada de texto e a camada de anotação podem ter licenças diferentes. O COD
 A pesquisa lexical HNK-MAV apresenta uma arquitetura metodológica cuidadosa para evitar confusão de corpora e equivalências automáticas. Entretanto, os índices hebraico e grego permanecem em triagem de referências candidatas; o aramaico tem extração piloto, com conferência textual/gramatical parcial e várias etapas pendentes. Não há base para tratar esses arquivos como resultados lexicais finais ou conclusões teológicas aprovadas.
 
 Nenhuma alteração foi feita no repositório-fonte. A Tarefa 1 permanece EM ANDAMENTO.
+
+
+## Adendo de precisão — conferência OSHB v2.2 identificada em rodada posterior
+
+A leitura de documentos complementares encontrou `CONFERENCIA_REFERENCIAS_CANDIDATAS_HEBRAICO_LOTE_2_RODADA_2.md`, que registra conferência direta de ocorrências de נֶפֶשׁ, רוּחַ, לֵב e לֵבָב em OSHB v2.2 para referências selecionadas. Portanto, a formulação “índices em triagem” continua correta para os índices completos, mas não significa ausência total de conferência: há ocorrências específicas confirmadas nessa base. O relatório detalhado está em `SUBSTANTIVE_LEXICAL_OCCURRENCE_VERIFICATION_REVIEW_2026-12-21.md`. A verificação é parcial, não exaustiva, não substitui BHS/BHQ e não confirma automaticamente contexto ou sentido teológico.
