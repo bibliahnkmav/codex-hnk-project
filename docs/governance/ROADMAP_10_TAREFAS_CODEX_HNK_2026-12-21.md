@@ -2,7 +2,7 @@
 
 - **Data:** 2026-12-21
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
-- **Status:** PROPOSTA DE ROTEIRO — AGUARDANDO APROVAÇÃO DO PROPRIETÁRIO
+- **Status:** ROTEIRO APROVADO PELO PROPRIETÁRIO (AS, 2026-12-21)
 - **Escopo:** exclusivamente CODEX-HNK.
 - **Regra:** nenhuma tarefa deste roteiro autoriza alterações em repositórios de projetos independentes.
 
@@ -22,10 +22,11 @@ O proprietário determinou que o projeto Bíblia HNK-MAV é independente e que a
 **Entregáveis:** índice de chats, registros individuais por conversa, matriz chat → decisão/arquivo/issue/commit e lista de lacunas.  
 **Critério de conclusão:** todo chat acessível foi inventariado; conversas não disponibilizadas integralmente ficam explicitamente marcadas como lacuna, sem reconstrução inventada.
 
-### 3. Consolidar a governança central e o registro de decisões
-**Objetivo:** manter Constituição de Lucidez, mapa de autoridade, política de evidências, estados epistemológicos e registro de decisões coerentes entre si.  
-**Entregáveis:** índice central de decisões, glossário de estados e matriz de autoridade por domínio.  
-**Critério de conclusão:** decisões aprovadas, propostas, implementadas, testadas, liberadas, adiadas e rejeitadas aparecem claramente separadas e rastreáveis.
+### 3. Consolidar a governança e avaliar a evolução arquitetural V2
+**Objetivo:** manter Constituição de Lucidez, mapa de autoridade, política de evidências, estados epistemológicos e registro de decisões coerentes; avaliar a proposta de arquitetura autoral CODEX-HNK V2 recuperada de conversa anterior.
+**Escopo da proposta V2 a avaliar:** fundamentos HNK; matriz de cinco operações × cinco níveis inspirada estruturalmente no Liber KKK; vertentes e sistemas de conhecimento; matriz de compatibilidade teológica/espiritual; prioridade inicial de estudo de Evocação e Invocação; agentes HNK e dimensão astral-virtual. A matriz 5×5 e os demais elementos permanecem PROPOSTA, não cânone aprovado.
+**Entregáveis:** índice central de decisões, glossário de estados, matriz de autoridade por domínio e dossiê de decisão da arquitetura V2.
+**Critério de conclusão:** decisões aprovadas, propostas, implementadas, testadas, liberadas, adiadas e rejeitadas aparecem claramente separadas e rastreáveis; nenhuma proposta arquitetural é promovida sem AS explícito.
 
 ### 4. Auditar e estabilizar o núcleo canônico e os contratos
 **Objetivo:** revisar contratos, schemas, registries, provenance, evidence, canon resolver, Lucidity e limites entre fonte, hipótese, evidência, decisão humana e cânone.  
