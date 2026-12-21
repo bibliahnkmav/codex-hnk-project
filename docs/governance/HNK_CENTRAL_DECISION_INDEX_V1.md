@@ -73,6 +73,8 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [Schema candidato Lucidity Event V2](../../packages/lucidity-contract/lucidity-event-v2.schema.json) | CANDIDATO — NÃO NORMATIVO | Contrato estrutural proposto para eventos imutáveis V2. |
 | [Matriz JSON de regras V1→V2](../architecture/LUCIDITY_V1_TO_V2_MAPPING_RULES_V0.1_DRAFT.json) | CATÁLOGO DRAFT | Regras preliminares de cópia, revisão e quarentena; não é migrador executável. |
 | [CHAT-021 — Especificação técnica candidata V2](chat-history/CHAT-2026-12-21-021-LUCIDITY-V2-TECHNICAL-SPEC.md) | REGISTRO PUBLICADO | Registra AS, artefatos publicados, limites de validação e próximo gate decisório. |
+| [Revisão técnica das questões semânticas Lucidity V2](../audits/LUCIDITY_V2_SEMANTIC_DECISIONS_REVIEW_2026-12-21.md) | REVISÃO CONCLUÍDA — DECISÕES PENDENTES | Revalida F-01 sistêmico, recomenda fechamento das questões semânticas e registra lacunas dos schemas; não aprova especificação nem implementação. |
+| [CHAT-029 — Revisão semântica F-01/T04](chat-history/CHAT-2026-12-21-029-T04-LUCIDITY-F01-SEMANTIC-REVIEW.md) | REGISTRO PUBLICADO | Registra AS para avanço da revisão, evidências, publicação, limites e próximo gate de deliberação. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
@@ -98,7 +100,7 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 
 | Registro | Estado | Limite |
 |---|---|---|
-| [T04 — Auditoria do núcleo canônico e contratos](../audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md) | AUDITORIA DOCUMENTAL CONCLUÍDA; REMEDIAÇÃO PENDENTE | F-01 identifica divergência incompatível entre schema e runtime Lucidity V1; requer decisão do proprietário antes de correção versionada. |
+| [T04 — Auditoria do núcleo canônico e contratos](../audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md) | AUDITORIA DOCUMENTAL CONCLUÍDA; REMEDIAÇÃO PENDENTE | F-01 permanece bloqueador sistêmico: o contrato isolado segue o modelo documental, enquanto Bridge/Telemetry e consumidores mantêm o formato operacional legado. Ver baseline e revisão semântica V2. |
 | [CHAT-007 — Registro T04](chat-history/CHAT-2026-12-21-007-T04-CORE-CONTRACTS-AUDIT.md) | EM EXECUÇÃO | AS de início, resultados, achados e bloqueios da T04. |
 
 ## 4. Glossário operacional de estados
