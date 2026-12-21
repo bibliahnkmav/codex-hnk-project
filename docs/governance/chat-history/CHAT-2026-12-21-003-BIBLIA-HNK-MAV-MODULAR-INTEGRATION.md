@@ -204,3 +204,8 @@ Foram reexaminados Product Brief, First Journey, contrato e design de admissão,
 ## 30. Décima nona rodada — matrizes contextuais hebraicas
 
 Foram lidas as matrizes de Gênesis, Torá, históricos, poéticos/sapienciais e proféticos do OSHB/WLC v2.2 para *nephesh*, *ruach*, *lev* e *levav*. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HEBREW_CONTEXT_MATRICES_REVIEW_2026-12-21.md` (commit `5918d5f8bd11dfbdb51b86ae52e8414b9b0278da`). As extrações são automatizadas e as classificações preliminares; não são colação BHS/BHQ, análise morfológica completa ou decisão antropológica. A porção aramaica de Daniel e a comparação com LXX/Peshitta permanecem separadas. Nenhuma escrita na fonte.
+
+
+## 31. Vigésima rodada — protocolo textual e direitos de corpus
+
+Foram lidos o protocolo de base textual/índices linguísticos e o registro de fontes digitais, com atenção a corpora, status por ocorrência, licenças e limitações de CAL/BHSA/OSHB/MorphGNT/LXX/WHM/Mova. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_TEXTUAL_PROTOCOL_AND_CORPUS_RIGHTS_REVIEW_2026-12-21.md` (commit `020bab652c125afc9ea9c9727137546e00a29e07`). A pesquisa deve separar hebraico, aramaico bíblico, NT grego, LXX e Peshitta; licenças são por texto/camada e não podem ser presumidas. Nenhuma escrita na fonte.
