@@ -97,7 +97,7 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ט Tet — A Apreciadora](LETTERS/15-TET.md)
 - [י Yod — A Vinculadora](LETTERS/16-YOD-PROPOSAL.md)
 
-## Propostas em elaboração\n\n- [י Yod — A Vinculadora](LETTERS/16-YOD-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
+## Propostas em elaboração\n\n- [ל Lamed — A Realizadora (proposta, não aprovada)](LETTERS/17-LAMED-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
 
