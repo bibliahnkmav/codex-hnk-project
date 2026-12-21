@@ -9,7 +9,7 @@
 
 ## 1. Product summary
 
-HNK Practice is the personal practice experience of CODEX-HNK. Its main entry is the **Portal HNK**: a calm, navigable starting point from which a person can begin, resume, or explore a meaningful practice across spiritual life, biblical study, reflection, learning, professional development, and HNK creation.
+HNK Practice is the personal practice experience of CODEX-HNK. Its main entry is the **Portal HNK**: a calm, navigable starting point from which a person can begin, resume, or explore a meaningful practice across spiritual life, reflection, learning, professional development, and HNK creation.
 
 The initial experience is **flexible in duration**. The user is not placed on a mandatory schedule and is not judged for shortening, skipping, pausing, or ending a practice. The portal should make the next useful step visible without turning spiritual or personal development into a performance obligation.
 
@@ -39,7 +39,7 @@ The product must not assume a user's health, clinical status, beliefs beyond the
 
 1. When I open HNK, help me see a clear and safe place to begin.
 2. When I have limited or changing capacity, let me choose a practice without a fixed time commitment.
-3. When I want to study, show the source and distinguish canonical text from interpretation and application.
+3. When I want to learn, show the source, context, and distinction between evidence, interpretation, reflection, and application.
 4. When I want to reflect, let me do so optionally, with clear disclosure of whether the input is ephemeral or securely persisted.
 5. When I return, help me resume or choose something new without guilt or loss of status.
 6. When I create within HNK, help me connect an idea to a concrete next action while preserving its provenance.
@@ -56,7 +56,7 @@ The portal promises orientation, not transformation guarantees; support for prac
 2. **Flexible time:** no required duration, streak, countdown, or penalty.
 3. **Concrete next step:** each practice offers one clear action that can be shortened or paused.
 4. **Source integrity:** distinguish canonical source, study, interpretation, reflection, and application.
-5. **Tradition integrity:** Christian biblical study and Kardecist study remain separately identified; comparison is explicit and critical, never silently syncretic.
+5. **Domain integrity:** each practice retains its own source, context, and identity; comparisons across traditions or disciplines must be explicit and critical.
 6. **HNK ontology integrity:** preserve the HNK foundations as internal domain axioms while recording implementation state separately.
 7. **Privacy by default:** intimate reflections are not persisted in the first implementation slice. Any temporary input is explicitly ephemeral; persisted reflection is blocked until the identity, encryption, and recovery gates in ADR-002 pass. Intimate content never enters public repository content, issues, commits, telemetry, analytics, or agent context.
 8. **No false agency:** an HNK Agent may be represented according to HNK ontology, but software claims about an agent's memory, actions, or runtime capabilities must match what is actually implemented and available.
@@ -67,8 +67,7 @@ The portal promises orientation, not transformation guarantees; support for prac
 
 The Portal HNK may expose these distinct areas:
 - **Espiritualidade cristã:** prayer, contemplation, and Christian spiritual practice centered on Jesus, according to HNK's declared foundation.
-- **Estudo bíblico:** biblical text and the three HNK-MAV study models: Teológico-Espiritual, Terapêutico-Devocional, and Focado para Espiritualidade. The theological-spiritual study grounds the other two.
-- **Estudo kardecista:** a separate study path with its own sources, terminology, and context; comparison with Christian sources is a later, explicit study activity.
+- **Estudo kardecista:** a separate study path with its own sources, terminology, and context.
 - **Reflexão e autoconhecimento:** optional personal reflection without diagnostic claims.
 - **Conhecimento e aprendizagem:** intellectual study and skill development.
 - **Desenvolvimento profissional:** practical learning, planning, and work-related growth.
@@ -110,8 +109,8 @@ These are product domains, not a claim that every domain already has complete co
 - **FR-03 Resume:** If a locally stored session is available, the user can resume it or intentionally start another.
 - **FR-04 Flexible duration:** The user is never required to select a duration. Any duration suggestion is optional and may be ignored.
 - **FR-05 Practice structure:** Each practice has a stable ID, title, domain, purpose, source/foundation, instructions, optional materials, flexible duration guidance, pause/close guidance, and optional reflection prompt.
-- **FR-06 Source distinction:** Biblical experiences distinguish the biblical text, theological-spiritual study, interpretation, devotional reflection, and application. The HNK-MAV three-model structure is preserved.
-- **FR-07 Tradition distinction:** Kardecist content is labeled and sourced separately from Christian biblical content. Cross-tradition comparison must be explicit.
+- **FR-06 Source distinction:** Each experience distinguishes its source material, evidence, interpretation, reflection, and application.
+- **FR-07 Domain distinction:** Kardecist content is labeled and sourced within its own domain. Any cross-domain comparison must be explicit.
 - **FR-08 Local persistence:** Essential progress is stored locally without a mandatory account.
 - **FR-09 User control:** The user can pause, stop, skip optional steps, and clear or export local data through a transparent control.
 - **FR-10 Backup:** The user can export and import a documented backup format.
