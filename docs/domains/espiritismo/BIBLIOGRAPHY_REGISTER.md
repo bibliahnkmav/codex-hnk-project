@@ -225,3 +225,20 @@ As fontes oficiais descrevem o suicídio como fenômeno complexo e multifatorial
 - Publicado o estudo estrutural `GENESE_ESTUDO_ESTRUTURAL_V1.md`, com plano de cobertura essencial por Blocos A–G.
 - A ficha FEB declara a tradução a partir da 5ª edição francesa. A divergência cronológica entre testemunhos com folha de rosto de 1869 e o registro BnF com depósito legal de 1872 permanece aberta; nenhum exemplar foi escolhido como cânone.
 - A pesquisa de proveniência, brochuras de 1878, cadeia de matrizes e variantes dos capítulos VII/XV continua nos dossiês especializados, sem bloquear a cobertura essencial.
+
+
+## Adendo — fontes de ciência e história da astronomia para A Gênese, Bloco B (2026-12-20)
+
+- CEMA, capítulo IV — Papel da Ciência na Gênese: https://cemanet.org.br/a-genese/capitulo-iv
+- CEMA, capítulo V — Antigos e modernos sistemas do mundo: https://cemanet.org.br/a-genese/capitulo-v
+- CEMA, capítulo VI — Uranografia geral: https://cemanet.org.br/a-genese/capitulo-vi. O índice informa que o capítulo é extraído de comunicações assinadas “Galileu”, ditadas à Sociedade Espírita de Paris em 1862–1863, com médium C. F. identificado como Camille Flammarion.
+- NASA Science, “What is the Universe?”: https://science.nasa.gov/exoplanets/what-is-the-universe/ — idade estimada do universo e estrutura observável.
+- NASA Science, “Orbits and Kepler’s Laws”: https://science.nasa.gov/solar-system/orbits-and-keplers-laws/ — leis de Kepler e desenvolvimento da mecânica orbital.
+- NASA Science, “Are We Alone?”: https://science.nasa.gov/exoplanets/search-for-life/ — exoplanetas confirmados e ausência atual de evidência confirmada de vida extraterrestre.
+- International Astronomical Union, “The Constellations”: https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx — definição das 88 regiões celestes e distinção entre constelações e asterismos.
+- Library of Congress, “Galileo and the Telescope”: https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/galileo-and-the-telescope/ — invenção dos primeiros telescópios nos Países Baixos em 1608 e aperfeiçoamento por Galileu.
+- Utrecht University, “400 years of the telescope”: https://www.uu.nl/en/special-collections/collections/digital-exhibitions-of-special-material/400-years-of-the-telescope/explanation.
+- Bibliothèque nationale de France, “Inventing the Sphere”: https://expositions.bnf.fr/monde-en-spheres/en/inventing-the-sphere/index.html — diversidade histórica das cosmologias e modelos antigos de Terra esférica.
+- Jacqueline Feke, “Geocentricity”, Oxford Research Encyclopedia: https://academic.oup.com/edited-volume/61673/chapter-abstract/548095222.
+
+O estudo correspondente é `GENESE_BLOCO_B_V1.md`. As fontes modernas são usadas apenas para auditoria crítica separada, não para reescrever ou atribuir retroativamente conhecimento atual a Kardec.
