@@ -214,3 +214,7 @@ Foram auditados Guia Mestre GPT, Guia Operacional GPT, README do pacote e Pacote
 ## 38. Registro consolidado de remediação
 
 Os achados das rodadas 14, 21, 27 e 28 foram consolidados em `docs/audits/HNK_MAV_SOURCE_DOCUMENT_REMEDIATION_REGISTER_2026-12-21.md`. O registro lista correções recomendadas na fonte para: status v0.1.2; cadeia TE→TD→FE; versões e pacote GPT; README/Plano Mestre/TEMPLATE_TE; índice grego e corpora. É recomendação, não correção aplicada. Nenhuma escrita na fonte.
+
+## 39. Atualização da fonte — HEAD 25de5d46 (auditoria crítica Esdras 7:12–26)
+
+A fonte avançou dois commits de `f716339ba22e9b01c0da817e9baea3031412f816` para `25de5d461c4d089c0dda08e3cebf410c45a4c31f`. O piloto aramaico e o índice lexical receberam auditoria crítica consolidada de Esdras 7:12–26. Relatório: `SUBSTANTIVE_ARAMAIC_CRITICAL_AUDIT_EZRA_7_12_26_REVIEW_2026-12-21.md`. Texto digital CAL conferido, mas verbetes individuais não abriram; TM/LXX em 7:25, sanção de 7:26, Peshitta siríaca e autenticidade permanecem questões abertas. Nenhuma escrita na fonte.
