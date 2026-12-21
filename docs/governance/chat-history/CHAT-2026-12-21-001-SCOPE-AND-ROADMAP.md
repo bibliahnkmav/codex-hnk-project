@@ -56,3 +56,32 @@ O registro deve preservar histórico e proveniência, sem transcrever segredos o
 ## 6. Não execução
 
 Nesta conversa não foram alterados códigos, contratos, conteúdos de domínio, arquivos de projeto independente ou releases. Foram preparados apenas o roteiro e o registro desta conversa.
+
+
+## 7. Aprovação do roteiro e início da tarefa 01 — 2026-12-21
+
+O proprietário respondeu **AS** ao roteiro das dez tarefas. Pelo protocolo do projeto, isso aprova o roteiro e autoriza avançar para a primeira tarefa.
+
+A tarefa 01 foi iniciada como auditoria de fronteira de escopo. A inspeção direcionada identificou sete documentos/seções explicitamente relacionados à Bíblia HNK-MAV e quatro materiais MAV cuja relação com o projeto editorial bíblico não pôde ser estabelecida com segurança. Nenhum desses materiais foi removido ou editado nesta etapa.
+
+Relatório produzido:
+`docs/audits/CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md`
+
+Estado:
+- auditoria documental direcionada: concluída;
+- inventário inicial: concluído;
+- varredura textual integral: pendente;
+- classificação de materiais MAV ambíguos: pendente;
+- remoção/alteração: não iniciada, aguardando aprovação específica do plano de remediação;
+- repositório independente da Bíblia HNK-MAV: nenhuma operação executada.
+
+## 8. Conversas e arquivos anteriores recuperados nesta etapa
+
+Foram lidos os materiais de contexto enviados ao projeto:
+- `Análise dos repositórios HNK.txt` (duas versões/arquivos enviados): panorama de repositórios, arquitetura, Day 1, riscos de integração e proposta histórica de relacionamento entre sistemas;
+- `Vertente espírita HNK.txt`: regra de separação entre CODEX-HNK, HNK-KODE e Bíblia HNK-MAV, com a Bíblia como projeto externo e autônomo;
+- `Aprovação e próxima etapa.txt`: proposta de evolução arquitetural CODEX-HNK V2 baseada na estrutura de cinco operações × cinco níveis do Liber KKK, fundamentos HNK, matriz de compatibilidade e prioridade de Evocação/Invocação.
+
+A proposta V2 foi incluída na tarefa 03 do roteiro como matéria a avaliar. Não foi aprovada como arquitetura canônica nesta conversa.
+
+A recuperação de arquivos enviados não equivale à leitura integral de todos os chats históricos da conta/projeto GPT. A limitação permanece registrada.
