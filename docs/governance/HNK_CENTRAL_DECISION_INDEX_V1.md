@@ -48,8 +48,10 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [M4 — JSON Schema V0.1](../schemas/HNK_RESEARCH_RECORD_SCHEMA_V0.1.json) | PUBLICADO | Contrato estrutural de dados; não determina verdade, doutrina, compatibilidade ou autorização. |
 | [CHAT-010 — Aprovação e publicação da M4](chat-history/CHAT-2026-12-21-010-M4-APPROVAL-AND-PUBLICATION.md) | REGISTRO PUBLICADO | AS do proprietário e artefatos efetivamente publicados. |
 | [CHAT-011 — Encerramento da M4 e autorização da M5](chat-history/CHAT-2026-12-21-011-M4-CLOSEOUT-AND-M5-HANDOFF.md) | REGISTRO PUBLICADO | AS do proprietário; autoriza iniciar M5, sem antecipar resultados ou autorizar práticas. |
-| [M5 — Relatório de Teste Comparativo V0.1](../research/m5/HNK_M5_COMPARATIVE_TEST_REPORT_V0.1_DRAFT.md) | RASCUNHO DE PESQUISA | Cinco objetos documentais; avaliações preliminares 3A/3B; aguardando revisão do proprietário. |
+| [M5 — Relatório de Teste Comparativo V0.1](../research/m5/HNK_M5_COMPARATIVE_TEST_REPORT_V0.1_DRAFT.md) | APROVADO NO ESCOPO DOCUMENTAL | Cinco objetos documentais; aprovação não equivale a decisão doutrinária nem autorização de práticas. |
 | [CHAT-012 — Registro da execução M5](chat-history/CHAT-2026-12-21-012-M5-COMPARATIVE-TEST-DRAFT.md) | REGISTRO PUBLICADO | Corpus, resultados preliminares, verificação estrutural limitada e pendências da M5. |
+| [M6 — Sistema Integrado de Pesquisa HNK V0.1](../research/HNK_INTEGRATED_RESEARCH_SYSTEM_V0.1_DRAFT.md) | PROPOSTA CONSOLIDADA / AGUARDANDO APROVAÇÃO | Consolida M2–M5 sem alterar os documentos normativos de origem. |
+| [CHAT-013 — Aprovação M5 e início M6](chat-history/CHAT-2026-12-21-013-M5-APPROVAL-AND-M6-CONSOLIDATION.md) | REGISTRO PUBLICADO | AS aprova M5 no escopo documental e autoriza início da consolidação M6. |
 
 ## 4. Auditoria do núcleo e contratos
 
