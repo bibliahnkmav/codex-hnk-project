@@ -61,6 +61,8 @@ A auditoria também registra que os testes existentes verificam o runtime isolad
 
 ### Fase B — Definir semântica e contrato V2
 
+**Situação em 2026-12-21:** proposta conceitual V0.1 publicada em `LUCIDITY_V2_CONCEPT_AND_V1_MAPPING_V0.1_DRAFT.md`; Record/Event separados, dimensões independentes e matriz preliminar V1→V2. A proposta permanece NÃO NORMATIVA e aguarda decisão do proprietário. A matriz ainda não é executável nem completa.
+
 - definir identidade do registro e do sujeito;
 - definir tipo/espécie do objeto e conteúdo declarativo;
 - definir estado de ciclo de vida sem confundi-lo com autoridade, epistemologia ou aprovação;
