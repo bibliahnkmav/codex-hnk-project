@@ -17,6 +17,8 @@ O proprietário determinou que o projeto Bíblia HNK-MAV é independente e que a
 **Entregável:** inventário de arquivos, decisão de destino e plano de limpeza com preservação de histórico.  
 **Critério de conclusão:** nenhum trabalho editorial ou operacional de projeto externo permanece sendo desenvolvido no CODEX-HNK; alterações destrutivas só após aprovação específica.
 
+**Estado em 2026-12-21:** EM ANDAMENTO. A auditoria direcionada e a remediação aprovada de documentos, Product Brief, First Journey, Portal, catálogo e contratos foram executadas. A validação automatizada do catálogo e da rota Portal passou. Permanecem pendentes a varredura integral de todos os blobs do monorepo e a classificação de quatro arquivos MAV ambíguos; referências genéricas a Salmos em contratos Day foram preservadas por não apresentarem vínculo HNK-MAV e aguardam eventual decisão específica. A tarefa 01 não está encerrada e a tarefa 02 não deve começar antes da conclusão formal.
+
 ### 2. Completar a recuperação e sincronização do histórico de conversas
 **Objetivo:** revisar os chats disponíveis do projeto, confrontar cada decisão, proposta, aprovação, pendência e execução com os registros do repositório.  
 **Entregáveis:** índice de chats, registros individuais por conversa, matriz chat → decisão/arquivo/issue/commit e lista de lacunas.  
