@@ -1,8 +1,8 @@
 # M5 — Teste Comparativo Controlado do Modelo HNK
-## Relatório de trabalho V0.1 — SUBMETIDO À REVISÃO DO PROPRIETÁRIO
+## Relatório de pesquisa V0.1 — APROVADO PELO PROPRIETÁRIO
 
 **Data:** 2026-12-21  
-**Estado:** RASCUNHO DE PESQUISA — NÃO APROVADO COMO CONCLUSÃO DOUTRINÁRIA  
+**Estado:** APROVADO COMO RELATÓRIO DE PESQUISA DOCUMENTAL — NÃO É CONCLUSÃO DOUTRINÁRIA  
 **Base normativa:** M2 V0.2, M3 V0.1, M4 V0.1 e JSON Schema HNK-RESEARCH-RECORD-0.1  
 **Escopo:** cinco objetos documentais; sem execução de práticas ou rituais.
 
@@ -168,3 +168,8 @@ Revisar os cinco registros e o relatório M5. Após a revisão, o proprietário 
 - solicitar fontes adicionais antes de qualquer conclusão.
 
 A publicação deste rascunho não promove os registros a conteúdo canônico, não aprova tradições e não autoriza aplicação prática.
+
+
+## 11. Aprovação do proprietário
+
+Em 2026-12-21, o proprietário respondeu **AS** à apresentação desta M5. O relatório e os cinco registros são aprovados como documentação de pesquisa no escopo e com os limites aqui descritos. A aprovação não converte as propostas K1/K3/K5 em decisão doutrinária definitiva, não aprova tradições, não altera M2/M3/M4, não incorpora conteúdo à Constituição ou à Bíblia HNK-MAV e não autoriza práticas ou aplicações.
