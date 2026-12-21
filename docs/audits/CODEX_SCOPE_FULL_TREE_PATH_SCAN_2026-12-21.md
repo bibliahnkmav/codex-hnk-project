@@ -104,3 +104,19 @@ Snapshot anterior desta auditoria: `63ae369c9b80ff805bb0bf19c74a79b5358050f1` (3
 ## 8. Verificação final do snapshot atual
 
 Após as atualizações documentais finais, a branch `main` foi novamente consultada no commit `8840621cca5abf1f2bd1daa12744026c9774e4d3`. A árvore continua sem truncamento e mantém 3.195 entradas, 2.667 blobs e 528 diretórios. Como as alterações desde a seção 7 modificaram arquivos existentes, sem acrescentar caminhos, a classificação de 23 caminhos permanece válida para este snapshot. A varredura integral do conteúdo dos blobs continua pendente.
+
+
+## 9. Snapshot após a 13ª e 14ª rodadas substantivas
+
+Consulta recursiva no HEAD `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b`, árvore não truncada:
+
+| Tipo | Quantidade |
+|---|---:|
+| Entradas totais | 3.198 |
+| Arquivos (blobs) | 2.670 |
+| Diretórios | 528 |
+| Caminhos com termos Bíblia/MAV/Salmo/espiritualidade | 24 |
+
+Comparação com snapshot anterior `d673daf5c50c803d2eaeffcc1197a033bcaca874`: acréscimo líquido de 3 entradas (3 arquivos, sem novos diretórios), todos relatórios de auditoria/proveniência da integração modular. A lista de 24 caminhos está no resultado da consulta desta atualização; inclui quatro arquivos MAV ambíguos já classificados e vinte artefatos de governança, auditoria e proveniência da integração.
+
+A busca de código GitHub foi tentada para `HNK-MAV`, `BIBLICAL_CHRISTIAN`, `Salmo 23`, `Salmo 91`, `Bíblia HNK-MAV`, `TE TD FE` e `biblia-hnk-mav`; retornou zero resultados com `incomplete_results=true`. Portanto, não constitui evidência de ausência de referências no conteúdo. A varredura integral dos 2.670 blobs permanece pendente; esta auditoria cobre nomes/caminhos e documentos já examinados, não todo o conteúdo textual.
