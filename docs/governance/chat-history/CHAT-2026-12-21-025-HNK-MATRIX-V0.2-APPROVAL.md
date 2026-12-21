@@ -43,4 +43,9 @@ Avançar para um **piloto documental de aplicação da Matriz V0.2** a objetos j
 
 ## 5. Evidências e publicação
 
-A decisão foi registrada neste arquivo, e o estado do artefato V0.2 e o índice central foram atualizados no mesmo fluxo de governança. Commit do registro e releitura de confirmação serão verificados no fechamento desta publicação.
+A decisão foi registrada neste arquivo, e o estado do artefato V0.2 e o índice central foram atualizados no mesmo fluxo de governança. Commits publicados e confirmados por releitura:
+- Matriz V0.2: `2c8c3f08267f92e78d15cd58d8636ef3d55ceaf3` (blob SHA após atualização: `572f6973b49af97df1f4e6c4fd495c6f940f0d98`).
+- Este registro CHAT-025: `6f016c35c77070f701b7ff1fb12a9f95f2fe4fe0` (blob SHA após releitura: `38f98ae33fdb492e779a927ca3532ead94307025`).
+- Índice central: `fcfd161d94890f8cc38a27b38729e278a6d4bd2c` (blob SHA após atualização: `25074d2dff4072b9e73e339c11a26ba3a98131bb`).
+
+Os três arquivos foram relidos no repositório após a publicação; o índice contém a referência a CHAT-025.
