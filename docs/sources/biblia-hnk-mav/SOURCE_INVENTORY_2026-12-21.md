@@ -158,3 +158,7 @@ Foram lidos princípios editoriais consolidados, política de status/versionamen
 ## 24. Leitura substantiva — décima quarta rodada
 
 Foram lidos os quatro templates (TE, TD, FE, FE-NA), checklist, protocolo de produção v1.0.1, revisão consolidada do pacote, README de estudos, README do Banco Mestre e esquema conceitual. Relatório: `SUBSTANTIVE_TEMPLATES_AND_SCHEMA_REVIEW_2026-12-21.md`. A arquitetura é coerente com TE → TD → FE oficial e FE-NA contextual. Foram identificadas inconsistências na fonte: README ainda marca especificação v0.1.2 como EM_REVISAO, embora DEC-2026-12-20-006 a aprove; o corpo do TEMPLATE_TE rotula “Status: RASCUNHO” apesar de front matter `status: TEMPLATE`; revisão consolidada diz que README foi alinhado, mas o README atual não reflete isso. Nenhuma escrita na fonte.
+
+## 25. Atualização da fonte — HEAD 65359d58 (Esdras 7:20–24)
+
+Após o snapshot anterior, a fonte avançou três commits de `84350a3b19ee9d7d256ed1eb5686d84127c3a83a` para `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d`. Dois arquivos foram modificados: o piloto aramaico e o índice lexical aramaico, com nova auditoria de Esdras 7:20–24. Relatório: `SUBSTANTIVE_ARAMAIC_EZRA_7_20_24_REVIEW_2026-12-21.md`. A transcrição é de trabalho; CAL individual, Cook/Rosenthal, BHS/BHQ, LXX crítica e Peshitta permanecem pendentes. Pesquisa não é TE oficial. Nenhuma escrita na fonte.
