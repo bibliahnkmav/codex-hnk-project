@@ -3,7 +3,7 @@
 **Status:** STATIC REVIEW COMPLETED — EXECUTION VALIDATION PENDING  
 **Date:** 2026-12-18  
 **Audited baseline:** main after CODEX PR #12; PR #9 merge commit a1b2c6068d01e160439caedeee5b21625cb69dd6  
-**Scope:** Day-independent runtime boundary introduced by PR #9. No biblical content or HNK-MAV editorial material reviewed or changed.
+**Scope:** Day-independent runtime boundary introduced by PR #9. No external editorial content is part of this runtime audit.
 
 ## 1. Executive result
 
@@ -85,8 +85,8 @@ The current apps/web/app/practice/page.tsx displays the three planned domains an
 ## 5. Release and privacy boundaries preserved
 
 This audit does not authorize:
-- copying or bundling HNK-MAV biblical/study content into CODEX;
-- publishing a biblical passage before rights and editorial approval are confirmed;
+- copying or bundling external-project content into CODEX;
+- publishing source material before its rights and approval are confirmed;
 - persistent private journaling before identity, encryption/key lifecycle, recovery, deletion, and loss handling are designed and reviewed;
 - remote sync, telemetry, analytics, or agent processing;
 - changes to canonical Day progression, XP, seals, or server completion.
