@@ -142,3 +142,7 @@ Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 (todos mi
 ## 20. Leitura substantiva — décima rodada
 
 Foram lidos o Histórico de Desenvolvimento, Plano de Pesquisa Preliminar, Inventário Bíblico Mestre Fase 1 e auditorias preliminares dos lotes lexicais 1 e 2 da pesquisa “A Graça Salvadora”. Relatório: `SUBSTANTIVE_SOTERIOLOGY_RESEARCH_REVIEW_2026-12-21.md`. A tese permanece hipótese; inventários e auditorias são preliminares e não validam todas as ocorrências; o histórico é reconstruído, não transcrição literal integral. A pesquisa pode ser referenciada como módulo de pesquisa governada, sem promoção a doutrina ou estudo oficial. Nenhuma escrita na fonte.
+
+## 21. Leitura substantiva — décima primeira rodada
+
+Foram lidos os inventários lexicais/temáticos Fase 2 lotes 1 e 2, conferências iniciais hebraicas, conferência OSHB v2.2 das referências candidatas de נֶפֶשׁ/רוּחַ/לֵב/לֵבָב e caderno de quatro passagens-chave (Gn 2:7; Ez 36:26–27; Rm 12:1–2; 1Ts 5:23). Relatório: `SUBSTANTIVE_LEXICAL_OCCURRENCE_VERIFICATION_REVIEW_2026-12-21.md`. A conferência OSHB confirma ocorrências específicas, não os índices completos; versificação dos Salmos e colação crítica permanecem pendentes. O caderno não é TE oficial nem antropologia sistemática. O relatório lexical anterior recebeu adendo de precisão. Nenhuma escrita na fonte.
