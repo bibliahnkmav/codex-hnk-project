@@ -32,7 +32,7 @@ The independent Bíblia HNK-MAV project is excluded. No Bible HNK-MAV source, te
 
 ## 4. Record and evidence model
 
-The TypeScript contract is authoritative for field shape. Catalog entries include stable identity, schema/catalog versions, lifecycle, domain, title, summary, flexible duration, immutable source references, rights decisions, runtime definition reference, optional renderer/safety evidence, and admission metadata.
+The TypeScript contract is schema version 3.0.0 and is authoritative for field shape. Catalog entries include stable identity, schema/catalog versions, lifecycle, domain, title, summary, flexible duration, immutable source references, rights decisions, runtime definition reference, optional renderer/safety evidence, and admission metadata.
 
 Source identity must be immutable and verifiable: repository, path, commit SHA, blob SHA, content ID, and content version. Content type, editorial status, and approval reference must also be explicit. Derived-source lineage may be represented generically when a CODEX-HNK source genuinely derives from another source; it must not encode the excluded Bible project.
 
