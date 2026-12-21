@@ -66,6 +66,8 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-018 — Plano inicial Lucidity V2](chat-history/CHAT-2026-12-21-018-LUCIDITY-V2-INITIAL-PLAN.md) | REGISTRO PUBLICADO | Registra plano documental, limitações de inspeção e próxima fase de inventário. |
 | [Lucidity V1 — baseline e inventário](../audits/LUCIDITY_V1_BASELINE_AND_CONSUMER_INVENTORY_2026-12-21.md) | FASE A PARCIAL CONCLUÍDA | Contrato isolado acompanha schema documental, mas bridge/telemetry/testes/docs mantêm modelo legado; F-01 sistêmico permanece aberto. |
 | [CHAT-019 — Revalidação Lucidity V1](chat-history/CHAT-2026-12-21-019-LUCIDITY-V1-BASELINE-REVALIDATION.md) | REGISTRO PUBLICADO | Documenta HEAD, evidências, cobertura, incompatibilidades estáticas e limites dos testes não executados. |
+| [Proposta Lucidity V2 V0.1 — conceito e matriz V1→V2](../architecture/LUCIDITY_V2_CONCEPT_AND_V1_MAPPING_V0.1_DRAFT.md) | DRAFT NÃO NORMATIVO | Propõe Record/Event separados, dimensões independentes, matriz preliminar, envelope histórico e gates; aguarda decisão do proprietário. |
+| [CHAT-020 — Proposta conceitual Lucidity V2](chat-history/CHAT-2026-12-21-020-LUCIDITY-V2-CONCEPT-AND-MAPPING.md) | REGISTRO PUBLICADO | Registra AS para Fase B, evidências reconsultadas, artefatos publicados, limites e próximo gate.
 
 ## 4. Auditoria do núcleo e contratos
 
