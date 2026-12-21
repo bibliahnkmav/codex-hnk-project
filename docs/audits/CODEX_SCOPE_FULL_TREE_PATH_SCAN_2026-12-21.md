@@ -213,3 +213,10 @@ Snapshot `967ed543159a154acf302b6698f52efe52ec2af6`, árvore recursiva não trun
 ## 24. Snapshot após a 29ª rodada substantiva
 
 Snapshot `50a534b5527eade41d35c303da6398f6df86e735`, árvore recursiva não truncada: 3.217 entradas, 2.689 blobs, 528 diretórios e 42 caminhos relacionados. Acréscimo líquido de um relatório de auditoria crítica de Esdras 7:12–26. A leitura integral dos blobs CODEX permanece pendente.
+
+
+## 25. Snapshot após avanço independente do CODEX main
+
+A branch `main` avançou com o commit `bc3f08e214d71fa702c8a72a45c33e418a565f71` (PR #70), acrescentando `docs/research/yetzirah/SEFER-YETZIRAH-BOOKS-STAGE-II-VISUAL-CATALOG-001.md`. O arquivo não contém termo de caminho relacionado à Bíblia HNK-MAV na classificação por nomes e não altera a conclusão da auditoria de fronteira modular.
+
+Snapshot atual `0a1ced6eac4b21b6433b9b3df5f0506f7c002902`: 3.218 entradas, 2.690 blobs, 528 diretórios, árvore não truncada; 42 caminhos relacionados. A leitura integral dos blobs CODEX continua pendente.
