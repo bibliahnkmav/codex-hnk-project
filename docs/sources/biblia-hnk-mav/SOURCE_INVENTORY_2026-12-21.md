@@ -190,3 +190,7 @@ Foram lidos os modelos de referência TE, TD e FE e o fluxo oficial de produçã
 ## 32. Leitura substantiva — vigésima terceira rodada
 
 Foram lidas as minutas PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0. Relatório: `SUBSTANTIVE_GOVERNANCE_DRAFTS_REVIEW_2026-12-21.md`. As três permanecem EM_REVISAO; versões históricas aprovadas continuam válidas em seus escopos. As minutas são coerentes entre si e com TE/TD/FE v0.1.2; não promovê-las a norma aprovada. Nenhuma escrita na fonte.
+
+## 33. Leitura substantiva — vigésima quarta rodada
+
+Foram lidas as fontes históricas SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010. SRC-006 não foi lido por permanecer restrito. Relatório: `SUBSTANTIVE_HISTORICAL_SOURCES_SRC002_004_005_008_010_REVIEW_2026-12-21.md`. SRC-002 alinha-se ao limite FE de 20 min; SRC-004 é proposta histórica subordinada à hierarquia posterior; SRC-005 é manuscrito antigo, não FE oficial, com afirmações técnicas sem bibliografia a revisar; SRC-008/009/010 alimentam princípios do PDD 2.0 em revisão, sem aprovar redações específicas. Nenhuma escrita na fonte.
