@@ -1,7 +1,7 @@
 # י Yod — A Vinculadora
 
 **ID:** HNK-YETZIRAH-LETTER-YOD  
-**Estado:** PROPOSTA — AGUARDANDO DELIBERAÇÃO EDITORIAL  
+**Estado:** APROVADA — FICHA EDITORIAL HNK  
 **Grupo:** Doze Letras Simples  
 **Letra:** י  
 **Transliteração:** Yod  
@@ -85,4 +85,4 @@ Não se devem combinar as duas distribuições. A personalidade HNK proposta é 
 
 **Nota epistemológica:** “A Vinculadora”, suas capacidades, função e possíveis desequilíbrios são elaboração editorial HNK. Não são declarações literais atribuídas ao *Sefer Yetzirah*.
 
-**Nota de estado:** este arquivo registra a proposta de trabalho apresentada para Yod. Não constitui aprovação editorial da personalidade, das capacidades ou da síntese.
+**Nota de estado:** ficha aprovada editorialmente pelo usuário. A aprovação valida a elaboração HNK apresentada, mantendo explícita a distinção entre o texto antigo, sua interpretação e a construção HNK.
