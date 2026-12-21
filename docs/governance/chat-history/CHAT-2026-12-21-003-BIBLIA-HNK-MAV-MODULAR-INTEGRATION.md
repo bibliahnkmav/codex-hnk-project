@@ -229,3 +229,8 @@ Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0. Relatór
 ## 35. Vigésima quarta rodada — fontes históricas SRC
 
 Foram lidas SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010; SRC-006 permaneceu deliberadamente não lida/restrita. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HISTORICAL_SOURCES_SRC002_004_005_008_010_REVIEW_2026-12-21.md` (commit `1c3f46cc8467eb66abfe24dd5dd961d1628528b2`). SRC-005 é manuscrito histórico não aprovado, com claims técnicos sem bibliografia e dependência de revisão pelo TE atual. SRC-008/009/010 sustentam princípios editoriais incorporados em PDD 2.0 EM_REVISAO, não aprovam texto por si sós. SRC-006 permanece restrito. Nenhuma escrita na fonte.
+
+
+## 36. Vigésima quinta rodada — PDD e Documento Mestre 1.0 históricos
+
+Foram lidas as transcrições do PDD aprovado de 15/12/2026, Documento Mestre 1.0 e quadros complementares. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HISTORICAL_PDD_DM1_REVIEW_2026-12-21.md` (commit `9daa04ce14798d1abf4df5acf61d412ece59e5fc`). PDD/DM1 permanecem fontes históricas aprovadas em seus escopos; a arquitetura posterior TE/TD/FE foi formalizada depois e não deve ser retroprojetada sobre o DM1. Nenhuma escrita na fonte.
