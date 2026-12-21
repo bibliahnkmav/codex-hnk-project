@@ -338,3 +338,8 @@ A 22ª rodada examinou os modelos de referência e o fluxo de produção da font
 ## 25. Minutas PDD/Documento Mestre/Manual
 
 A 23ª rodada confirmou que PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 permanecem EM_REVISAO; versões históricas aprovadas continuam válidas. As minutas são coerentes entre si e com a especificação TE/TD/FE, mas não são normas aprovadas. Relatório `SUBSTANTIVE_GOVERNANCE_DRAFTS_REVIEW_2026-12-21.md` (commit `9cd5aa0a3553cd64fa56798a6e7f827e4e6c30b9`). Snapshot CODEX: 3.208 entradas, 2.680 blobs, 528 diretórios e 34 caminhos relacionados.
+
+
+## 26. Fontes históricas SRC-002/004/005/008/009/010
+
+A 24ª rodada examinou seis fontes históricas. SRC-005 permanece manuscrito não oficial, com claims técnicos sem bibliografia a revisar; SRC-006 continua restrito e não foi lido; SRC-008/009/010 informam princípios incorporados no PDD 2.0 EM_REVISAO. Relatório `SUBSTANTIVE_HISTORICAL_SOURCES_SRC002_004_005_008_010_REVIEW_2026-12-21.md` (commit `1c3f46cc8467eb66abfe24dd5dd961d1628528b2`). Snapshot CODEX: 3.209 entradas, 2.681 blobs, 528 diretórios e 35 caminhos relacionados.
