@@ -57,3 +57,11 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 4. Atualizar este índice junto do registro de conversa.
 5. Não apresentar resumos parciais como leitura integral de chats indisponíveis.
 6. Não incluir credenciais, segredos ou dados pessoais sensíveis.
+
+
+## CHAT-2026-12-21-006 — Tarefa 03: governança e arquitetura V2
+
+- **Arquivo:** [CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md](chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md)
+- **Estado:** EM EXECUÇÃO; proposta V2 e dossiê inicial publicados.
+- **Conteúdo:** aprovação de início da T03, conferência da proposta inspirada no *Liber KKK*, consolidação de governança e decisões arquiteturais ainda não aprovadas.
+- **Regra:** a matriz 5×5 permanece proposta; nenhuma prática foi executada ou autorizada.
