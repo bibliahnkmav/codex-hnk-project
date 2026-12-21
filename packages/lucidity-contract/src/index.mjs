@@ -18,7 +18,7 @@ function required(value, keys, label) {
 
 /** Validate the normative JSON Schema V1 contract without inferring epistemic status. */
 export function assertLucidityRecord(record) {
-  onlyKeys(record, ['id','kind','statement','status','provenance','epistemic','authority','challenge','audit'], 'record');
+  onlyKeys(record, ['id','kind','statement','status','provenance','epistemic','authority','challenge','audit','review','canonDecision'], 'record');
   required(record, ['id','kind','statement','status','provenance','epistemic','audit'], 'record');
   if (!nonempty(record.id) || !nonempty(record.statement)) throw new Error('id and statement must be non-empty strings');
   if (!LUCIDITY_KINDS.includes(record.kind)) throw new Error('invalid kind');
@@ -57,6 +57,27 @@ export function assertLucidityRecord(record) {
   if (a.updatedAt !== undefined && a.updatedAt !== null && !dateTime(a.updatedAt)) throw new Error('invalid audit.updatedAt');
   if (!Number.isInteger(a.version) || a.version < 1) throw new Error('invalid audit.version');
   if (a.supersedes !== undefined && a.supersedes !== null && typeof a.supersedes !== 'string') throw new Error('invalid audit.supersedes');
+
+  if (record.status === 'HNK_APPROVED' && !record.canonDecision) throw new Error('HNK_APPROVED requires explicit canonDecision');
+
+  if (record.review !== undefined) {
+    const r = record.review;
+    onlyKeys(r, ['gateRef','reviewer','reviewedAt','outcome','explicitHumanSignal','rationale','unresolvedQuestions'], 'review');
+    required(r, ['gateRef','reviewer','reviewedAt','outcome','explicitHumanSignal','rationale'], 'review');
+    for (const k of ['gateRef','reviewer','explicitHumanSignal','rationale']) if (!nonempty(r[k])) throw new Error(`invalid review.${k}`);
+    if (!dateTime(r.reviewedAt)) throw new Error('invalid review.reviewedAt');
+    if (!['ACCEPT_AS_DESCRIPTIVE_SUMMARY','KEEP_AS_HYPOTHESIS','REQUEST_MORE_EVIDENCE','REJECT_AS_UNSUPPORTED_AT_SCOPE'].includes(r.outcome)) throw new Error('invalid review.outcome');
+    if (r.unresolvedQuestions !== undefined && (!Array.isArray(r.unresolvedQuestions) || !r.unresolvedQuestions.every(nonempty))) throw new Error('invalid review.unresolvedQuestions');
+  }
+  if (record.canonDecision !== undefined) {
+    const d = record.canonDecision;
+    onlyKeys(d, ['decisionRef','canonRef','decidedBy','decidedAt','outcome'], 'canonDecision');
+    required(d, ['decisionRef','canonRef','decidedBy','decidedAt','outcome'], 'canonDecision');
+    for (const k of ['decisionRef','canonRef']) if (!nonempty(d[k])) throw new Error(`invalid canonDecision.${k}`);
+    if (d.decidedBy !== 'TW') throw new Error('canonDecision.decidedBy must be TW');
+    if (!dateTime(d.decidedAt)) throw new Error('invalid canonDecision.decidedAt');
+    if (d.outcome !== 'APPROVED') throw new Error('invalid canonDecision.outcome');
+  }
 
   if (record.status === 'HNK_APPROVED' && record.authority?.approvedBy !== 'TW') throw new Error('HNK_APPROVED requires authority.approvedBy=TW');
   if (record.status === 'SUPERSEDED' && !nonempty(a.supersedes)) throw new Error('SUPERSEDED requires audit.supersedes');
