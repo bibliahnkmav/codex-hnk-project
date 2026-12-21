@@ -198,3 +198,20 @@ A pesquisa lexical identifica *šōʾēl ʾōb* (“quem consulta um ʾōb”) e
 **Nota crítica:** a leitura de Kardec de que a proibição mosaica se restringiria a práticas divinatórias abusivas é uma interpretação do autor. O texto de Deuteronômio coloca a consulta dos mortos na lista de práticas proibidas; a aplicação dessa legislação aos cristãos é uma questão hermenêutica distinta e não deve ser resolvida por uma afirmação simplificada de que “os Evangelhos nada dizem”.
 
 O estudo correspondente é `CEU_E_INFERNO_BLOCO_D_V1.md`. As fontes auxiliares não substituem a edição FEB de controle nem o cotejo com o francês.
+
+
+## Adendo — fontes para O Céu e o Inferno, Segunda Parte, capítulos V–VIII (2026-12-20)
+
+Fontes de estrutura e inventário dos exemplos:
+- CEMA, capítulo V — Suicidas: https://cemanet.org.br/o-ceu-e-o-inferno/segunda-parte/suicidas
+- CEMA, capítulo VI — Criminosos arrependidos: https://cemanet.org.br/o-ceu-e-o-inferno/segunda-parte/criminosos-arrependidos
+- CEMA, capítulo VII — Espíritos endurecidos: https://cemanet.org.br/o-ceu-e-o-inferno/segunda-parte/espiritos-endurecidos
+- CEMA, capítulo VIII — Expiações terrestres: https://cemanet.org.br/o-ceu-e-o-inferno/segunda-parte/expiacoes-terrestres
+- CEMA, sumário geral: https://cemanet.org.br/o-ceu-e-o-inferno
+
+Fontes contemporâneas de saúde e prevenção do suicídio, usadas para salvaguardas editoriais (não para reinterpretar retroativamente as comunicações do século XIX):
+- Ministério da Saúde, “Suicídio (Prevenção)”: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/suicidio-prevencao
+- Ministério da Saúde, *Cartilha de prevenção de suicídios* (2026): https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/cartilhas/2026/cartilha-prevencao-de-suicidios.pdf
+- Organização Mundial da Saúde, “Suicide — Questions and Answers”: https://www.who.int/news-room/questions-and-answers/item/suicide
+
+As fontes oficiais descrevem o suicídio como fenômeno complexo e multifatorial, vedando explicações causais simplistas. O HNK utiliza essa informação apenas para impedir estigma, culpabilização e substituição de cuidado clínico por explicações espirituais. O estudo correspondente é `CEU_E_INFERNO_BLOCO_F_V1.md`.
