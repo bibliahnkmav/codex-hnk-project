@@ -132,6 +132,10 @@ Este guia complementa, não substitui, os documentos de pesquisa já existentes 
 - KAPLAN, Aryeh. *Sefer Yetzirah: The Book of Creation*. A tabela da versão curta é referência de trabalho para as correspondências das Duplas nesta sequência; conferir edição e paginação na bibliografia institucional antes de fixar citação formal.
 - LIPINER, Elias. *As Letras do Alfabeto na Criação do Mundo*. Imago, 1992. Tradução portuguesa de referência utilizada no Livro 1 fornecido ao projeto; não é tradução HNK independente do hebraico.
 
+## Padrão editorial
+
+- [Padrão editorial das fichas — estrutura, fontes e processo de alteração](EDITORIAL-STANDARD-001.md)
+
 ## Política de aprovação
 
 - **PROPOSTA:** ficha em elaboração, ainda não aprovada.
