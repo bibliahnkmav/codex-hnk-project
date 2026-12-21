@@ -5,7 +5,7 @@
 - **Branch:** `main`
 - **HEAD observado:** `d49ad1062eab0ac777fe85b84487b90141eff1e3`
 - **Árvore Git:** `d49ad1062eab0ac777fe85b84487b90141eff1e3`
-- **Status:** AUDITORIA DE CAMINHOS ATUALIZADA; CLASSIFICAÇÃO DE CONTEÚDO E REMEDIAÇÃO FINAL PENDENTES
+- **Status:** TAREFA 01 CONCLUÍDA COM ESCOPO E LIMITES DOCUMENTADOS; NÃO EQUIVALE A LEITURA INTEGRAL DOS BLOBS
 - **Escopo:** somente repositório CODEX-HNK. Nenhuma operação no repositório independente HNK-MAV ou HNK-KODE.
 
 ## 1. Snapshot verificável
@@ -77,6 +77,10 @@ Os 69 arquivos em `docs/domains/espiritismo/` pertencem a um domínio de pesquis
 
 Referências e documentos de interface com HNK-KODE podem permanecer quando forem contratos ou registros necessários à integração entre projetos. Não se deve copiar, administrar ou alterar o repositório HNK-KODE a partir desta tarefa.
 
+### F. Fechamento da triagem de caminhos
+
+A classificação dos 64 caminhos identificados por termos amplos fecha a triagem nominal desta tarefa: 53 registros históricos em `docs/sources/biblia-hnk-mav/`; quatro arquivos MAV ambíguos classificados; cinco documentos de auditoria/fronteira; uma decisão formal DEC-007; e um registro de conversa. A classificação é funcional e baseada nos caminhos/documentos consultados; não afirma leitura de cada blob do repositório.
+
 ## 4. Cobertura e limites
 
 - A árvore Git recursiva foi obtida integralmente e não veio truncada.
@@ -86,18 +90,22 @@ Referências e documentos de interface com HNK-KODE podem permanecer quando fore
 - **Não foi feita leitura integral dos 2.749 blobs.** Não declarar varredura integral de conteúdo concluída.
 - O snapshot anterior em `CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md` está desatualizado em relação ao HEAD atual e não deve ser citado como contagem atual.
 
-## 5. Plano objetivo para concluir a Tarefa 01
+## 5. Resultado da triagem final e encerramento
 
-1. Manter a decisão modular como regra vigente e atualizar referências documentais antigas que ainda expressem exclusão total.
-2. Congelar `docs/sources/biblia-hnk-mav/` como histórico, sem novas pesquisas editoriais nesse diretório.
-3. Preservar os quatro arquivos MAV ambíguos e os documentos de fronteira, conforme classificação já registrada.
-4. Fazer triagem direcionada dos arquivos restantes com ocorrências de nomes/termos externos, distinguindo contrato, referência, histórico, conteúdo copiado e dependência operacional.
-5. Conferir direitos antes de qualquer cópia ou redistribuição de conteúdo externo.
-6. Só executar exclusões, movimentações ou alterações de produto/schema após apresentar os caminhos exatos e obter aprovação específica.
-7. Atualizar o roteiro e o índice de auditoria com o resultado final; não iniciar a Tarefa 02 antes do encerramento formal da Tarefa 01.
+A triagem nominal dos 64 caminhos foi consolidada: 53 arquivos de histórico de auditoria congelado; quatro arquivos MAV ambíguos preservados como pesquisa/propostas; cinco documentos de auditoria e fronteira preservados; uma decisão formal DEC-007; e um registro de conversa. Os documentos centrais consultados confirmam a DEC-007 como regra vigente, preservam a autoridade editorial externa e distinguem o domínio Espírita/Kardecista do corpus da Bíblia HNK-MAV. A redação histórica de exclusão total identificada no CHAT-001 já recebeu nota explícita de supersessão. Os contratos de catálogo, admissão e runtime consultados já contemplam integração modular condicionada a gates.
 
-## 6. Integridade dos repositórios
+Não foram autorizadas nem executadas exclusões/movimentações em massa. Não houve escrita nos repositórios Bíblia HNK-MAV ou HNK-KODE. A decisão sobre remoção física de relatórios históricos fica fora do encerramento e exigirá aprovação específica.
+
+## 6. Limites e lacunas remanescentes
+
+- A árvore consultada contém 2.749 blobs; não houve leitura integral de seu conteúdo.
+- A triagem dos 64 caminhos foi por nome e classificação documental direcionada, não uma auditoria semântica de todos os arquivos.
+- A busca de código do conector não produziu resultados utilizáveis; portanto, não serve como prova de ausência.
+- Referências residuais que não foram identificadas por nome ou nos documentos centrais permanecem uma limitação conhecida, não uma declaração de inexistência.
+- A preservação dos 53 arquivos históricos não implica validação de todo o conteúdo neles registrado.
+
+## 7. Integridade dos repositórios
 
 Nenhum arquivo foi criado, alterado ou excluído no repositório `bibliahnkmav/biblia-hnk-mav`. Nenhuma operação foi executada no repositório HNK-KODE.
 
-**Conclusão:** a fotografia atual da árvore está atualizada e a classificação inicial dos principais grupos está estabelecida. A Tarefa 01 continua aberta porque falta a triagem direcionada do conteúdo residual e a decisão específica sobre o destino dos relatórios históricos; não há justificativa para repetir a pesquisa bíblica que originou esses relatórios.
+**Conclusão:** Tarefa 01 encerrada dentro do escopo delimitado: fronteira normativa atualizada, grupos identificados preservados, redação antiga supersedida contextualizada, lacunas explicitadas e roadmap/índice atualizados. O encerramento não declara varredura integral de conteúdo nem autoriza exclusões pendentes.
