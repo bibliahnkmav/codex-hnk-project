@@ -202,3 +202,7 @@ Foram lidas as transcrições Markdown do PDD aprovado de 15/12/2026, Documento 
 ## 35. Leitura substantiva — vigésima sexta rodada
 
 Foi lido o Banco Mestre Central 0.1.0, datado de 18/12/2026, status BASE INICIAL EM CONSOLIDAÇÃO. Relatório: `SUBSTANTIVE_MASTER_REGISTER_HISTORICAL_REVIEW_2026-12-21.md`. É referência histórica de arquitetura/proveniência, não estado atual; a nota antiga de que Salmo 23 não tinha texto integral aprovado foi superada pelo arquivo aprovado posterior. A taxonomia TB/NE/CB/ATE/EA/MP/REF/GUIA não deve ser mapeada automaticamente para o modelo atual TE/TD/FE. Nenhuma escrita na fonte.
+
+## 36. Leitura substantiva — vigésima sétima rodada
+
+Foram lidas Política de Status e Versões, Política de Backup e Continuidade, Plano Mestre v0.1.0, Status dos Documentos e Registro de Migração dos canônicos. Relatório: `SUBSTANTIVE_GOVERNANCE_STATUS_BACKUP_REVIEW_2026-12-21.md`. Achados: Status_Documentos ainda marca especificação v0.1.1 EM_REVISAO apesar da DEC-006 aprovar v0.1.2; Plano Mestre seção 11 contradiz atualização posterior que retificou TE dos Salmos como NÃO_INICIADO; política TEMPLATE confirma front matter TEMPLATE e instrução de instância RASCUNHO. Correções recomendadas à fonte, sem escrita.
