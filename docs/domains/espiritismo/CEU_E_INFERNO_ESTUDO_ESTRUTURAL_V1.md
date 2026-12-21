@@ -207,7 +207,7 @@ O Bloco D está publicado em `CEU_E_INFERNO_BLOCO_D_V1.md`. Abrange angelologia,
 
 **Correção metodológica registrada:** Kardec interpreta a proibição mosaica como ligada especialmente à adivinhação e aos abusos mágico-religiosos. A leitura textual confirma que Deuteronômio 18 inclui explicitamente quem consulta *ʾōb*, *yiddeʿōnî* e quem busca os mortos, no conjunto de práticas proibidas. A conclusão de que a proibição não alcançaria comunicações alegadamente morais/caridosas é interpretação de Kardec, não afirmação expressa do texto hebraico. A aplicação cristã da legislação mosaica permanece questão hermenêutica distinta.
 
-A estrutura editorial registrada neste documento permanece a mesma. A base francesa integral da tradução FEB não foi identificada materialmente e a comparação entre sumários de 1865 e 1869 continua pendente. Conforme o plano original de desenvolvimento, a próxima etapa é o Bloco E — Segunda Parte, capítulos I–IV; depois virá o Bloco F — capítulos V–VIII. A consolidação integral de toda a obra será feita somente após os seis blocos.
+A estrutura editorial registrada neste documento permanece a mesma. A base francesa integral da tradução FEB não foi identificada materialmente e a comparação entre sumários de 1865 e 1869 continua pendente. Conforme o plano original de desenvolvimento, os Blocos E (Segunda Parte, capítulos I–IV) e F (capítulos V–VIII) foram concluídos como sínteses iniciais. A próxima etapa é o Bloco G — consolidação integral inicial dos seis blocos, sem declarar revisão item a item concluída.
 
 
 ## Adendo — Bloco E e correção do encadeamento (2026-12-20)
@@ -217,3 +217,12 @@ A estrutura editorial registrada neste documento permanece a mesma. A base franc
 - Foram incluídas salvaguardas contra culpabilização por circunstâncias da morte, estigma de suicídio, julgamento de pessoas falecidas e substituição de cuidados de saúde por explicações espirituais.
 - **Correção de sequência:** a consolidação integral da obra não deve ocorrer após apenas os capítulos I–XI da Primeira Parte. O plano original prevê Bloco E (Segunda Parte I–IV), Bloco F (Segunda Parte V–VIII) e só então Bloco G (consolidação). A próxima etapa é o Bloco F.
 - O inventário dos exemplos foi conferido em fonte auxiliar; verificação das fontes históricas e cotejo com o exemplar FEB e o francês permanecem pendentes.
+
+
+## Adendo — Bloco F e conclusão das sínteses iniciais (2026-12-20)
+
+- Publicado `CEU_E_INFERNO_BLOCO_F_V1.md`, cobrindo a Segunda Parte, capítulos V–VIII: Suicidas (9 exemplos), Criminosos arrependidos (5), Espíritos endurecidos (5) e Expiações terrestres (14).
+- A análise separa a interpretação kardecista das orientações contemporâneas de saúde pública. O suicídio foi tratado como fenômeno multifatorial; não se admite reduzi-lo a falta de fé, egoísmo, falha moral ou causa espiritual única.
+- Incluídas salvaguardas contra estigma, culpabilização de familiares, romantização do suicídio, condenação de pessoas falecidas e atribuição de deficiência, doença, pobreza ou violência a dívida espiritual.
+- Com os Blocos A–F, as duas partes e os 19 capítulos da edição FEB de controle estão cobertos por sínteses iniciais. Isso não significa revisão item a item, cotejo francês ou verificação documental de todos os relatos concluídos.
+- Próxima etapa: Bloco G — consolidação integral inicial dos seis blocos, matriz de conceitos, temas transversais, salvaguardas e pendências.
