@@ -234,3 +234,8 @@ Foram lidas SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010; SRC-006 perma
 ## 36. Vigésima quinta rodada — PDD e Documento Mestre 1.0 históricos
 
 Foram lidas as transcrições do PDD aprovado de 15/12/2026, Documento Mestre 1.0 e quadros complementares. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HISTORICAL_PDD_DM1_REVIEW_2026-12-21.md` (commit `9daa04ce14798d1abf4df5acf61d412ece59e5fc`). PDD/DM1 permanecem fontes históricas aprovadas em seus escopos; a arquitetura posterior TE/TD/FE foi formalizada depois e não deve ser retroprojetada sobre o DM1. Nenhuma escrita na fonte.
+
+
+## 37. Vigésima sexta rodada — Banco Mestre Central histórico
+
+Foi lido `BANCO_MESTRE_CENTRAL_FONTE_HISTORICA.md` (v0.1.0, 18/12, base inicial em consolidação). Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_MASTER_REGISTER_HISTORICAL_REVIEW_2026-12-21.md` (commit `526ccd2122ee46f7f73465c039a07d1e2c83d732`). O status antigo do Salmo 23 está superado pelo texto aprovado posterior; a taxonomia antiga não deve ser mapeada automaticamente para TE/TD/FE. Nenhuma escrita na fonte.
