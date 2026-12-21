@@ -65,3 +65,11 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - **Estado:** CONCLUÍDA COM DECISÕES ARQUITETURAIS PENDENTES; proposta V2 e dossiê publicados.
 - **Conteúdo:** aprovação de início da T03, conferência da proposta inspirada no *Liber KKK*, consolidação de governança e decisões arquiteturais ainda não aprovadas.
 - **Regra:** a matriz 5×5 permanece proposta; nenhuma prática foi executada ou autorizada.
+
+
+## CHAT-2026-12-21-007 — Tarefa 04: auditoria do núcleo canônico e contratos
+
+- **Arquivo:** [CHAT-2026-12-21-007-T04-CORE-CONTRACTS-AUDIT.md](chat-history/CHAT-2026-12-21-007-T04-CORE-CONTRACTS-AUDIT.md)
+- **Estado:** EM EXECUÇÃO; auditoria documental concluída, remediação pendente.
+- **Conteúdo:** AS de início da T04, revisão de schemas, registries, proveniência, evidência, Canon Resolver, Lucidity e APIs; F-01 bloqueia estabilização Lucidity V1.
+- **Limite:** nenhuma alteração canônica ou escrita em projetos independentes; testes pnpm/CI/E2E não foram executados.
