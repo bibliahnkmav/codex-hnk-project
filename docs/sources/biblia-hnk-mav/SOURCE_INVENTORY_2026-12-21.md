@@ -162,3 +162,7 @@ Foram lidos os quatro templates (TE, TD, FE, FE-NA), checklist, protocolo de pro
 ## 25. Atualização da fonte — HEAD 65359d58 (Esdras 7:20–24)
 
 Após o snapshot anterior, a fonte avançou três commits de `84350a3b19ee9d7d256ed1eb5686d84127c3a83a` para `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d`. Dois arquivos foram modificados: o piloto aramaico e o índice lexical aramaico, com nova auditoria de Esdras 7:20–24. Relatório: `SUBSTANTIVE_ARAMAIC_EZRA_7_20_24_REVIEW_2026-12-21.md`. A transcrição é de trabalho; CAL individual, Cook/Rosenthal, BHS/BHQ, LXX crítica e Peshitta permanecem pendentes. Pesquisa não é TE oficial. Nenhuma escrita na fonte.
+
+## 26. Atualização da fonte — HEAD ebf18c56 (Esdras 7:25–26)
+
+A fonte avançou dois commits de `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d` para `ebf18c5649818c041069682e9943c055e413b8cf`. O piloto aramaico e o índice lexical receberam auditoria de Esdras 7:25–26, encerrando a unidade do rescrito 7:12–26 no estudo atual. Relatório: `SUBSTANTIVE_ARAMAIC_EZRA_7_25_26_REVIEW_2026-12-21.md`. Permanecem pendentes colação BHS/BHQ, análise crítica LXX/1 Esdras, CAL, Cook/Rosenthal e Peshitta. Pesquisa não é TE oficial. Nenhuma escrita na fonte.
