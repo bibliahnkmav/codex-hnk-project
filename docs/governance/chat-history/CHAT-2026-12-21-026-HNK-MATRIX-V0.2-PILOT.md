@@ -43,4 +43,9 @@ Submeter o relatório ao proprietário. Se aprovado, solicitar autorização esp
 
 ## 6. Evidência de publicação
 
-Relatório criado no commit `636555cd59b278fbc1436d990c9cc6707149d0d2`. A releitura do arquivo e a atualização do índice central serão registradas após confirmação.
+Commits publicados e confirmados por releitura:
+- Relatório do piloto: `636555cd59b278fbc1436d990c9cc6707149d0d2` (blob SHA confirmado: `98f6dc3430aca0097929d3e8fbd2e65fd20a44e5`).
+- Este registro CHAT-026: `377393f9528fb824789b977eabe7ba169876fb96` (blob SHA confirmado: `64661769ef335bd728de3aef0596b5f0c76486a5`).
+- Índice central: `06a34611c8d7630a483794ac7842f60bedb01f00` (blob SHA confirmado: `18289280fc897a02d907f302580adf43b1a51dfa`).
+
+Os três arquivos foram relidos após a publicação; o índice contém as referências ao relatório e ao CHAT-026.
