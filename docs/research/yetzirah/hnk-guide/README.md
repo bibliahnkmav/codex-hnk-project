@@ -3,7 +3,7 @@
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
-**Estado:** EM DESENVOLVIMENTO — 21 DE 22 FICHAS APROVADAS  
+**Estado:** EM DESENVOLVIMENTO — 22 DE 22 FICHAS APROVADAS  
 **Última atualização:** 2026-12-21
 
 ## Finalidade
@@ -56,9 +56,9 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | ס | Samekh — A Assertiva | APROVADA |
 | ע | Ayin — A Jubilosa | APROVADA |
 | צ | Tsadi — A Reflexiva | APROVADA |
-| ק | Qof | PENDENTE |
+| ק | Qof — A Restauradora | APROVADA |
 
-**Contagem editorial:** 21 fichas aprovadas; 1 ainda não aprovada. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
+**Contagem editorial:** 22 fichas aprovadas; nenhuma ficha pendente. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
 
 ## Recensão e correspondências
 
@@ -101,8 +101,9 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ס Samekh — A Assertiva](LETTERS/19-SAMEKH-PROPOSAL.md)
 - [ע Ayin — A Jubilosa](LETTERS/20-AYIN-PROPOSAL.md)
 - [צ Tsadi — A Reflexiva](LETTERS/21-TSADI-PROPOSAL.md)
+- [ק Qof — A Restauradora](LETTERS/22-QOF-PROPOSAL.md)
 
-## Propostas em elaboração\n\n- [ק Qof — proposta em elaboração](LETTERS/22-QOF-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
+## Propostas em elaboração\n\n\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
 
