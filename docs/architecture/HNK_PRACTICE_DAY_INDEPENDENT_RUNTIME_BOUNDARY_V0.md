@@ -104,7 +104,7 @@ The runtime definition is not the source of editorial or domain authority. The f
 - immutable provenance for all source material;
 - rights evidence for the intended use.
 
-The independent Bíblia HNK-MAV project is outside CODEX-HNK scope. Its content, studies, translations, editorial workflow, and repository must not be referenced or integrated by this runtime boundary. A runtime definition must not be used to import or operationalize material from that project.
+The runtime boundary is source-neutral and does not itself grant content rights or editorial approval. Under DEC-2026-12-21-007, catalog entries may reference modular sources from the independent Bíblia HNK-MAV project. The source repository remains read-only for CODEX-HNK. Any runtime use must be gated by the catalog's exact-version provenance, source approval, rights for the intended use, safety review, and complete renderer coverage. Runtime definitions must not bypass those gates or alter the source of record.
 
 Kardecist materials, when introduced, retain their own source and domain labels. Cross-domain comparisons must be explicit and must not silently merge claims.
 
