@@ -194,3 +194,8 @@ A fonte avançou dois commits até `ebf18c5649818c041069682e9943c055e413b8cf`, m
 ## 28. Décima sétima rodada — síntese integrada do rescrito Esdras 7:12–26
 
 A fonte avançou dois commits até `f716339ba22e9b01c0da817e9baea3031412f816`, com síntese integrada do rescrito aramaico 7:12–26 no piloto e índice. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_12_26_SYNTHESIS_REVIEW_2026-12-21.md` (commit `05d05cc6b1cef2f542998d598434ca0ef932635c`). A síntese separa a voz do decreto da interpretação de Ezra em 7:27–28, organiza nove unidades administrativas e mantém abertas questões textuais, lexicais e históricas. Não é TE oficial. Nenhuma escrita na fonte.
+
+
+## 29. Décima oitava rodada — revalidação da fronteira modular no CODEX
+
+Foram reexaminados Product Brief, First Journey, contrato e design de admissão, preflight, matriz de capacidades, Portal, catálogo vazio, tipos/validação/admission e mapa de autoridade. Relatório: `docs/audits/CODEX_MODULAR_BIBLE_BOUNDARY_REVALIDATION_2026-12-21.md` (commit `574ad9f1dd326e18f28f9ee43811080d7ad9db56`). Confirma-se: integração modular é permitida sob DEC-007; Portal e catálogo continuam sem conteúdo bíblico; schema 3.0.0 não possui domínio bíblico nem dependências TE/TD/FE; isso fica para Tarefas 4 e 8. A antiga exclusão total foi superada. Revisão estática direcionada, não varredura integral dos blobs. Nenhuma escrita na fonte.
