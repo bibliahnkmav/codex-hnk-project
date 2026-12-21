@@ -293,3 +293,8 @@ A busca textual de conteúdo por sete termos retornou zero resultados não utili
 ## 16. Atualização da árvore após os novos relatórios substantivos
 
 Nova leitura recursiva em `main` no snapshot `d673daf5c50c803d2eaeffcc1197a033bcaca874` encontrou 3.195 entradas (2.667 blobs e 528 diretórios), sem truncamento. A varredura de caminhos encontrou 23 nomes com termos Bíblia/MAV, todos classificados em `CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md`: quatro arquivos MAV ambíguos preservados e dezenove artefatos de decisão/auditoria/proveniência da integração. A varredura de conteúdo continua pendente; busca de código não retornou resultados utilizáveis. Nenhuma evidência de conteúdo bíblico fonte foi identificada por nome de caminho.
+
+
+## 17. Atualização da auditoria — 13ª/14ª rodadas e busca de conteúdo
+
+A revisão substantiva avançou para governança editorial, Salmos 23/91, templates, checklist, protocolo e esquema conceitual. Relatórios: `SUBSTANTIVE_GOVERNANCE_AND_PSALMS_23_91_REVIEW_2026-12-21.md` e `SUBSTANTIVE_TEMPLATES_AND_SCHEMA_REVIEW_2026-12-21.md`. O novo snapshot da árvore CODEX em `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b` tem 3.198 entradas (2.670 blobs, 528 diretórios), sem truncamento, e 24 caminhos com termos relacionados. Busca GitHub de conteúdo retornou zero resultados com `incomplete_results=true`; não permite concluir ausência de referências. A leitura integral dos blobs continua pendente. Tarefa 1 permanece aberta.
