@@ -303,3 +303,8 @@ A revisão substantiva avançou para governança editorial, Salmos 23/91, templa
 ## 18. Atualização da árvore após as rodadas 15 e 16
 
 Snapshot atual `c4b0e1e781d573af5d1b56d4dadf71380131038b`: 3.201 entradas, 2.673 blobs, 528 diretórios, sem truncamento; 27 caminhos com termos relacionados. A varredura é de nomes/caminhos; conteúdo integral dos blobs permanece pendente. Busca de código GitHub retornou zero resultados com `incomplete_results=true`, não sendo evidência de ausência. Relatório de varredura atualizado em `CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md` (commit `799be24f4c7f623d8c2ac81732500e5a5be41073`).
+
+
+## 19. Atualização após a síntese aramaica Esdras 7:12–26
+
+A fonte Bíblia HNK-MAV avançou para HEAD `f716339ba22e9b01c0da817e9baea3031412f816`, com síntese literária/administrativa do rescrito. O CODEX registrou a análise em `SUBSTANTIVE_ARAMAIC_EZRA_7_12_26_SYNTHESIS_REVIEW_2026-12-21.md`. Árvore CODEX no snapshot `17071ed480ad53c2e431c767ea7cefa989b42897`: 3.202 entradas, 2.674 blobs, 528 diretórios, sem truncamento; 28 caminhos relacionados. A leitura integral dos blobs continua pendente.
