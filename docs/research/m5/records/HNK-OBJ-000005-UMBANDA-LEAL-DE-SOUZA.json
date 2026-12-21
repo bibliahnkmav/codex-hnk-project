@@ -62,9 +62,9 @@
   ],
   "taxonomy": [
     {
-      "id": "HNK-CLS-000021",
+      "id": "HNK-CLS-000081",
       "dimension": "A",
-      "code": "A1;A5;A7",
+      "code": "A1",
       "classified_element": "Proposição sobre guias; entidades/agentes alegados; artigo histórico como fonte documental",
       "source_ref": "HNK-SRC-000005",
       "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
@@ -74,9 +74,33 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000022",
+      "id": "HNK-CLS-000082",
+      "dimension": "A",
+      "code": "A5",
+      "classified_element": "Proposição sobre guias; entidades/agentes alegados; artigo histórico como fonte documental",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000083",
+      "dimension": "A",
+      "code": "A7",
+      "classified_element": "Proposição sobre guias; entidades/agentes alegados; artigo histórico como fonte documental",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000084",
       "dimension": "B",
-      "code": "B4;B7",
+      "code": "B4",
       "classified_element": "Orientação e organização comunitária atribuídas aos guias pelo autor",
       "source_ref": "HNK-SRC-000005",
       "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
@@ -86,7 +110,19 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000023",
+      "id": "HNK-CLS-000085",
+      "dimension": "B",
+      "code": "B7",
+      "classified_element": "Orientação e organização comunitária atribuídas aos guias pelo autor",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000086",
       "dimension": "C",
       "code": "C6",
       "classified_element": "Relação comunitária/institucional descrita; sem classificar ou reproduzir práticas",
@@ -98,9 +134,9 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000024",
+      "id": "HNK-CLS-000087",
       "dimension": "D",
-      "code": "D1;D3;D6;D10",
+      "code": "D1",
       "classified_element": "Fonte histórica primária e interpretação do autor; afirmações metafísicas não resolvidas",
       "source_ref": "HNK-SRC-000005",
       "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
@@ -110,7 +146,43 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000025",
+      "id": "HNK-CLS-000088",
+      "dimension": "D",
+      "code": "D3",
+      "classified_element": "Fonte histórica primária e interpretação do autor; afirmações metafísicas não resolvidas",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000089",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Fonte histórica primária e interpretação do autor; afirmações metafísicas não resolvidas",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000090",
+      "dimension": "D",
+      "code": "D10",
+      "classified_element": "Fonte histórica primária e interpretação do autor; afirmações metafísicas não resolvidas",
+      "source_ref": "HNK-SRC-000005",
+      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000091",
       "dimension": "E",
       "code": "E-context",
       "classified_element": "Umbanda no Rio de Janeiro em 1932; Leal de Souza; Diário de Notícias; vocabulário histórico do artigo",
