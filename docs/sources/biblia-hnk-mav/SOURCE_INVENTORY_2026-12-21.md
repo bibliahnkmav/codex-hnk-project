@@ -198,3 +198,7 @@ Foram lidas as fontes históricas SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e 
 ## 34. Leitura substantiva — vigésima quinta rodada
 
 Foram lidas as transcrições Markdown do PDD aprovado de 15/12/2026, Documento Mestre 1.0 e quadros complementares. Relatório: `SUBSTANTIVE_HISTORICAL_PDD_DM1_REVIEW_2026-12-21.md`. PDD e DM1 são fontes históricas aprovadas em seus escopos; DM1 não contém a arquitetura posterior TE/TD/FE obrigatória, formalizada em DEC-003 e especificação v0.1.2. PDD 2.0 e DM2.0 permanecem EM_REVISAO. DOCX não foi reaberto nesta rodada; hashes/cotejos estão nos relatórios da fonte. Nenhuma escrita na fonte.
+
+## 35. Leitura substantiva — vigésima sexta rodada
+
+Foi lido o Banco Mestre Central 0.1.0, datado de 18/12/2026, status BASE INICIAL EM CONSOLIDAÇÃO. Relatório: `SUBSTANTIVE_MASTER_REGISTER_HISTORICAL_REVIEW_2026-12-21.md`. É referência histórica de arquitetura/proveniência, não estado atual; a nota antiga de que Salmo 23 não tinha texto integral aprovado foi superada pelo arquivo aprovado posterior. A taxonomia TB/NE/CB/ATE/EA/MP/REF/GUIA não deve ser mapeada automaticamente para o modelo atual TE/TD/FE. Nenhuma escrita na fonte.
