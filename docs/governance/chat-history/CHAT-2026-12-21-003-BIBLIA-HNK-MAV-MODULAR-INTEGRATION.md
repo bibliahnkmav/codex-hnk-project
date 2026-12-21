@@ -174,3 +174,8 @@ Foram lidos princípios editoriais, políticas de status/versionamento e backup,
 ## 24. Décima quarta rodada — templates, checklist, protocolo e esquema conceitual
 
 Foram lidos TEMPLATE_TE/TD/FE/FE-NA, checklist, protocolo v1.0.1, revisão consolidada, README de estudos, README do Banco Mestre e esquema conceitual. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_TEMPLATES_AND_SCHEMA_REVIEW_2026-12-21.md` (commit `ac41123bc3f365867db84b0ff7979cdf867ce3f9`). A cadeia TE → TD → FE oficial e a FE-NA contextual estão coerentes. Achados: README ainda marca a especificação v0.1.2 como EM_REVISAO, embora DEC-2026-12-20-006 a aprove; TEMPLATE_TE usa status TEMPLATE no front matter mas “Status: RASCUNHO” no corpo; a revisão consolidada afirma README alinhado, divergindo do arquivo vigente. Nenhuma escrita na fonte.
+
+
+## 25. Atualização — varredura CODEX e busca de conteúdo
+
+Snapshot recursivo em `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b`: 3.198 entradas (2.670 blobs, 528 diretórios), sem truncamento; 24 caminhos relacionados classificados. Busca GitHub para sete expressões-chave retornou zero resultados com `incomplete_results=true`, portanto não comprova ausência de referências. A leitura integral dos blobs CODEX continua pendente. Relatórios de auditoria atualizados nos commits `79ec5315cb932cb91a7572fd4a58f350c1d2b95d` e `1bcacd50d7d5f703a0d6fb307e12299a42bd13b3`.
