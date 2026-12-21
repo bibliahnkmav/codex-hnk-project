@@ -95,6 +95,7 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ז Zayin — A Identificadora](LETTERS/13-ZAYIN.md)
 - [ח Chet — A Comunicadora](LETTERS/14-CHET.md)
 - [ט Tet — A Apreciadora](LETTERS/15-TET.md)
+- [י Yod — A Vinculadora](LETTERS/16-YOD-PROPOSAL.md)
 
 ## Propostas em elaboração\n\n- [י Yod — A Vinculadora](LETTERS/16-YOD-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
 
