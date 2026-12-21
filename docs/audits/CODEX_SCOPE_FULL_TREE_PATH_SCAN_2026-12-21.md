@@ -203,3 +203,8 @@ Snapshot `120ee8bd1c43ab826b0254d2de4eb3f6a540cbf7`, árvore recursiva não trun
 ## 22. Snapshot após a 28ª rodada substantiva
 
 Snapshot `52390ad891846c2f1a90b13d40bd5d479b56901e`, árvore recursiva não truncada: 3.215 entradas, 2.687 blobs, 528 diretórios e 40 caminhos relacionados. Acréscimo líquido de um relatório de auditoria dos Guias GPT e pacote consolidado. Conteúdo integral dos blobs CODEX continua pendente.
+
+
+## 23. Snapshot após o registro consolidado de remediação
+
+Snapshot `967ed543159a154acf302b6698f52efe52ec2af6`, árvore recursiva não truncada: 3.216 entradas, 2.688 blobs, 528 diretórios e 41 caminhos relacionados. Acréscimo líquido de um registro de remediação da fonte. Conteúdo integral dos blobs CODEX permanece pendente.
