@@ -258,3 +258,24 @@ O estudo correspondente é `GENESE_BLOCO_B_V1.md`. As fontes modernas são usada
 - NASA/JPL, monitoramento de objetos próximos da Terra e impactos: https://cneos.jpl.nasa.gov/faq/index.html
 
 O estudo correspondente é `GENESE_BLOCO_C_V1.md`. A auditoria moderna é mantida separada da exposição de Kardec; não se atribui ao autor do século XIX conhecimento científico posterior.
+
+
+## Adendo — biologia evolutiva, origem humana e exegese de Gênesis para A Gênese, Bloco D (2026-12-20)
+
+- CEMA, capítulo X — Gênese orgânica: https://cemanet.org.br/a-genese/capitulo-x
+- CEMA, capítulo XI — Gênese espiritual: https://cemanet.org.br/a-genese/capitulo-xi
+- CEMA, capítulo XII — Gênese mosaica: https://cemanet.org.br/a-genese/capitulo-xii
+- Smithsonian Human Origins Program, evolução humana: https://humanorigins.si.edu/education/introduction-human-evolution
+- Smithsonian, uma espécie humana mundial: https://humanorigins.si.edu/evidence/genetics/one-species-living-worldwide
+- National Academies of Sciences, Engineering, and Medicine, *Using Population Descriptors in Genetics and Genomics Research*: https://www.nationalacademies.org/read/26902/chapter/2
+- NASA Astrobiology, pesquisa sobre origem da vida: https://science.nasa.gov/universe/search-for-life/beginnings-life-on-our-world-and-others/
+- NET Bible, Gênesis 1:1–2:3, notas sobre *yôm*: https://classic.net.bible.org/passage.php?passage=Gen+1%3A1--2%3A3
+- NET Bible, Gênesis 2:7, *ʾādām/ʾădāmâ*: https://classic.net.bible.org/passage.php?passage=gen+2%3B3
+- NET Bible, Gênesis 2:21–22, *ṣēlāʿ*: https://classic.net.bible.org/passage.php?passage=gen+2%3A21%2C22
+- NET Bible, Gênesis 3: https://classic.net.bible.org/passage.php?passage=Gen+3
+- Brown–Driver–Briggs Hebrew Lexicon, *nāḥāš*: https://www.blueletterbible.org/lexicon/h5175/esv/wlc/0-1/
+- Mikhail G. Seleznev, estudo de *rāqîaʿ* em Gênesis 1, *Journal of Septuagint and Cognate Studies* 54 (2021): https://publications.hse.ru/pubs/share/direct/810293296.pdf
+- Paul H. Seely, “The Firmament and the Water Above”, *Westminster Theological Journal* 53 (1991): https://www.terre-plate.org/library/Book%20Collection/seely-firmament-wtj.pdf
+- Joel Baden, “An Unnoted Nuance in Genesis 2:21–22”, *Vetus Testamentum* 69 (2019): https://files01.core.ac.uk/download/534864782.pdf
+
+O estudo correspondente é `GENESE_BLOCO_D_V1.md`. As fontes científicas e linguísticas são usadas para auditoria crítica separada, sem atribuir ao autor do século XIX conhecimento posterior.
