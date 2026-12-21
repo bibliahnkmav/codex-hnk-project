@@ -97,3 +97,16 @@ Foi criado `docs/sources/biblia-hnk-mav/FILE_CLASSIFICATION_CATALOG_2026-12-21.m
 ## 11. Nova atualização observada na fonte durante a catalogação
 
 Na verificação final, a branch `main` avançou novamente para `caa686a29247df96aa75c6d23ce148cb0e64698d`. O commit altera somente `docs/pesquisa/A_GRACA_SALVADORA/INDICE_LEXICAL_ARAMAICO_BIBLICO_GRACA_SALVADORA.md`, registrando auditoria de Esdras 7:15. O catálogo classificatório permanece uma fotografia fiel do commit `3d5057f0f47c3117a6ea7b8373b169665346d2bb`; essa mudança posterior deve entrar em uma revisão incremental de proveniência, não ser inserida retroativamente na fotografia anterior. Nenhuma alteração foi feita no repositório-fonte.
+
+## 12. Leitura substantiva — primeira rodada
+
+Foi realizada leitura direta de:
+- princípios editoriais consolidados;
+- política de status, aprovação e versões;
+- quadro de status dos documentos;
+- DEC-2026-12-19-003, DEC-2026-12-20-004, DEC-2026-12-20-005 e DEC-2026-12-20-006;
+- especificação operacional TE/TD/FE v0.1.2 e templates TE, TD, FE e FE-NA;
+- textos aprovados e notas de status/consolidação dos Salmos 23 e 91;
+- README e CONTRIBUTING.
+
+O relatório substantivo está em `SUBSTANTIVE_SOURCE_REVIEW_2026-12-21.md`. Principais confirmações: a cadeia normativa é TE → TD → FE oficial; FE-NA é modalidade contextual opcional; templates não são estudos instanciados; Salmos 23 e 91 têm textos aprovados, mas TE/TD/FE oficiais NÃO_INICIADOS; materiais históricos não podem ser promovidos automaticamente; direitos de terceiros continuam bloqueando reprodução não autorizada. Esta rodada não equivale à leitura integral dos 135 arquivos.
