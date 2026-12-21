@@ -208,3 +208,8 @@ Snapshot `52390ad891846c2f1a90b13d40bd5d479b56901e`, árvore recursiva não trun
 ## 23. Snapshot após o registro consolidado de remediação
 
 Snapshot `967ed543159a154acf302b6698f52efe52ec2af6`, árvore recursiva não truncada: 3.216 entradas, 2.688 blobs, 528 diretórios e 41 caminhos relacionados. Acréscimo líquido de um registro de remediação da fonte. Conteúdo integral dos blobs CODEX permanece pendente.
+
+
+## 24. Snapshot após a 29ª rodada substantiva
+
+Snapshot `50a534b5527eade41d35c303da6398f6df86e735`, árvore recursiva não truncada: 3.217 entradas, 2.689 blobs, 528 diretórios e 42 caminhos relacionados. Acréscimo líquido de um relatório de auditoria crítica de Esdras 7:12–26. A leitura integral dos blobs CODEX permanece pendente.
