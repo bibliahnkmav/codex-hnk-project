@@ -42,7 +42,7 @@ As dez tarefas estão classificadas como PROPOSTA DE ROTEIRO — AGUARDANDO APRO
 
 ## 5. Regra operacional de histórico daqui em diante
 
-Toda conversa material do CODEX-HNK deverá ser registrada no repositório com:
+Toda conversa relacionada ao CODEX-HNK deverá ser registrada no repositório com:
 - data e assunto;
 - solicitação e determinações do proprietário;
 - decisões aprovadas e decisões não aprovadas;
