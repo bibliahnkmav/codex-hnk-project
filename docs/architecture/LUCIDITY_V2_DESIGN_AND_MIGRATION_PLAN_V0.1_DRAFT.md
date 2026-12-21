@@ -1,0 +1,156 @@
+# Lucidity V2 — Plano de especificação e migração V0.1 (DRAFT)
+
+- **Data:** 2026-12-21
+- **Estado:** RASCUNHO DE PLANEJAMENTO — NÃO NORMATIVO
+- **Base decisória:** DEC-2026-12-21-009
+- **Base técnica:** auditoria T04, achado F-01
+- **Escopo:** preparar especificação e plano de migração; não implementar.
+
+## 1. Objetivo
+
+Definir o trabalho necessário para projetar Lucidity V2 como contrato normativo único, resolvendo a divergência documentada entre o JSON Schema Lucidity V1 e o runtime V1, sem sobrescrever ou reinterpretar silenciosamente os artefatos e registros históricos V1.
+
+Este documento organiza a elaboração da especificação. Não é ainda a especificação normativa V2 e não decide campos finais, semântica, formatos ou mapeamentos não comprovados.
+
+## 2. Evidência de partida
+
+A auditoria T04 registra que o schema V1 exige:
+- `id`;
+- `kind`;
+- `statement`;
+- `status`;
+- `provenance`;
+- `epistemic`;
+- `audit`.
+
+A mesma auditoria registra que o runtime V1 emite:
+- `schemaVersion`;
+- `subjectId`;
+- `subjectType`;
+- `state`;
+- `axes`;
+- referências específicas (`sourceRefs`, `practiceRefs`, `evidenceRefs`, `interpretationRefs`, `contestationRefs`, `reviewRefs`, `canonRefs`);
+- `provenance`.
+
+A auditoria também registra que os testes existentes verificam o runtime isoladamente e não validam instâncias contra o JSON Schema. O README descreve identidade, statement, proveniência e audit version, enquanto o runtime permite registros sem proveniência e não cria metadados de auditoria.
+
+**Limite da evidência:** os fatos acima são transcritos da auditoria T04. A localização exata dos artefatos e a implementação atual deverão ser revalidadas diretamente no HEAD antes de fechar a especificação. A primeira tentativa de recuperação dos caminhos citados não retornou os arquivos; portanto, este plano não afirma inspeção direta atual do código.
+
+## 3. Princípios de projeto
+
+1. **Contrato único:** schema, runtime, tipos, documentação e consumidores deverão expressar a mesma versão e semântica.
+2. **Versionamento explícito:** V2 será identificável como versão incompatível quando houver quebra de contrato.
+3. **Preservação V1:** manter schema, runtime, documentação, fixtures e registros históricos V1 rastreáveis; não sobrescrever conteúdo histórico.
+4. **Migração auditável:** toda transformação deverá registrar origem, destino, versão da regra, resultado e eventuais perdas/ambiguidades.
+5. **Sem promoção automática:** migração técnica não altera autoridade, estado canônico, aprovação humana ou valor epistêmico.
+6. **Validação real:** instâncias produzidas pelo runtime V2 deverão ser validadas pelo schema V2, com testes de conformidade.
+7. **Compatibilidade declarada:** leitura V1, escrita V1, leitura V2, escrita V2 e migração serão capacidades separadas.
+8. **Falha segura:** dados inválidos ou não migráveis não poderão ser apresentados como registros V2 válidos.
+
+## 4. Etapas de elaboração
+
+### Fase A — Revalidar baseline e inventariar dependências
+
+- localizar os artefatos V1 no HEAD atual;
+- confirmar schema, runtime, tipos, README, exports e testes;
+- localizar todos os consumidores internos e externos identificáveis;
+- identificar persistência, APIs, jobs, fixtures, dados e fluxos de promoção que dependam do contrato;
+- registrar commit SHA, caminhos e evidências.
+
+**Saída:** inventário V1 com cobertura e lacunas explícitas.
+
+### Fase B — Definir semântica e contrato V2
+
+- definir identidade do registro e do sujeito;
+- definir tipo/espécie do objeto e conteúdo declarativo;
+- definir estado de ciclo de vida sem confundi-lo com autoridade, epistemologia ou aprovação;
+- definir proveniência e referências tipadas;
+- definir campos de epistemologia, auditoria e revisão, caso sejam mantidos;
+- definir vocabulários fechados, extensibilidade e campos obrigatórios;
+- documentar invariantes e transições permitidas.
+
+**Saída:** especificação normativa V2 e JSON Schema correspondente.
+
+### Fase C — Matriz de correspondência V1→V2
+
+Para cada campo V1 e conceito do runtime/schema:
+- origem e significado confirmado;
+- destino V2;
+- regra de transformação;
+- cardinalidade e nulabilidade;
+- default permitido (se houver);
+- tratamento de ausência;
+- perda ou ambiguidade;
+- decisão humana necessária.
+
+Nenhum campo poderá ser mapeado apenas por semelhança nominal. Campos sem correspondência deverão ser preservados em envelope histórico ou classificados como não migráveis até decisão explícita.
+
+**Saída:** matriz completa, incluindo casos sem mapeamento automático.
+
+### Fase D — Estratégia de coexistência e migração
+
+Avaliar, com base no inventário:
+- leitura de V1 e V2 em paralelo;
+- escrita apenas em V2 após gate de liberação;
+- migração em lote versus sob demanda;
+- execução idempotente e reprocessamento;
+- relatório de migração e quarentena de registros inválidos;
+- rollback sem perda dos originais;
+- política para consumidores ainda dependentes de V1.
+
+**Saída:** plano operacional de migração, sem executar migração nesta fase.
+
+### Fase E — Validação e testes
+
+Especificar testes para:
+- instâncias válidas e inválidas do schema;
+- equivalência entre runtime e schema;
+- campos obrigatórios e enums;
+- proveniência ausente ou incompleta;
+- referências inexistentes ou malformadas;
+- estados e transições inválidas;
+- round-trip quando aplicável;
+- migração determinística, idempotente e rastreável;
+- preservação integral dos registros de origem;
+- bloqueio de promoção/consumo quando a validação falhar.
+
+**Saída:** matriz de testes e critérios de aceite; nenhuma execução alegada antes de ocorrer.
+
+## 5. Decisões ainda necessárias no desenho V2
+
+A decisão DEC-009 fixa a direção de versionamento, mas não escolhe a semântica final dos campos. A especificação deverá trazer propostas justificadas para:
+- identidade do registro versus identidade do sujeito;
+- relação entre `kind` e `subjectType`;
+- relação entre `status` e `state`;
+- modelagem de `statement` e `axes`;
+- separação entre epistemologia, auditoria e revisão;
+- estrutura de proveniência e referências;
+- compatibilidade com registros sem proveniência;
+- política de extensibilidade e evolução futura.
+
+Essas propostas serão submetidas à aprovação do proprietário antes de se tornarem contrato normativo.
+
+## 6. Critérios para considerar o plano técnico pronto para aprovação
+
+- inventário de artefatos e consumidores com evidência verificável;
+- semântica V2 documentada sem colisões entre estado, autoridade e epistemologia;
+- schema e runtime propostos alinhados;
+- matriz V1→V2 completa ou com exceções explicitamente não migráveis;
+- coexistência, migração, rollback e quarentena definidos;
+- testes e critérios de aceite especificados;
+- riscos, dependências e mudanças incompatíveis declarados;
+- lista de arquivos e componentes que seriam alterados na implementação.
+
+## 7. Fora do escopo desta versão
+
+- alteração de código, schemas, tipos, APIs ou dados;
+- migração de registros reais;
+- mudança de decisões canônicas ou de autoridade;
+- remediação automática de F-02 a F-07;
+- certificação da T04 ou declaração de Lucidity operacional.
+
+## 8. Próximo passo
+
+Executar a Fase A: revalidar o baseline diretamente no repositório, localizar os artefatos V1 e inventariar consumidores. Depois, elaborar a proposta normativa e a matriz de migração para submissão ao proprietário.
+
+**Estado:** planejamento inicial documentado; especificação normativa V2 e implementação ainda não realizadas.
