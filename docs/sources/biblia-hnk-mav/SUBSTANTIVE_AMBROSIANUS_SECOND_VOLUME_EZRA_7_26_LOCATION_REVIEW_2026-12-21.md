@@ -90,3 +90,68 @@ A 36ª rodada produziu um avanço de localização material: **Ezra–Nehemiah p
 Não houve nova evidência textual ou paleográfica para decidir a segunda sanção. A sequência ܠܚܝ̈ܐ permanece confirmada somente na transcrição eletrônica ETCBC já consultada, sem confirmação visual. O aparato Leiden IV.4 ainda não foi consultado para o versículo.
 
 Nenhum texto canônico foi alterado, nenhum estudo TE/TD/FE foi iniciado ou aprovado e nenhuma escrita foi feita no repositório-fonte Bíblia HNK-MAV.
+
+
+---
+
+# Complemento — trigésima sétima rodada: localização codicológica e rota institucional
+
+**Data:** 2026-12-21
+
+## 9. Localizadores mais precisos para Ezra–Nehemiah
+
+A consulta ao estudo publicado de Liv Ingeborg Lied, *Invisible Manuscripts: Textual Scholarship and the Survival of 2 Baruch* (Mohr Siebeck, 2021), confirmou a divisão atual do Codex Ambrosianus em B.21 inf. e B.21 bis inf. e a distribuição dos livros entre os dois volumes: Ezra–Nehemiah está no segundo volume. A tabela publicada aparece na seção sobre a ordem dos livros do códice. A edição é de acesso aberto e informa a licença CC BY-NC-ND 4.0.
+
+Uma versão preliminar do estudo de Lied, disponível em acesso aberto, fornece localizadores codicológicos mais específicos: 4 Ezra termina em f. 276v; Ezra–Nehemiah começa em **f. 277r**, com título que o identifica como “segundo discurso do mesmo Ezra”; o título final do conjunto aparece em **f. 286v**. A informação está no artigo preliminar, e deve ser citada como tal, embora seja coerente com a organização do códice descrita no livro publicado. O artigo preliminar também identifica o início de Ezra–Nehemiah no f. 277r. Isso oferece uma faixa física para localizar o texto, mas não determina em qual fólio está o capítulo 7 nem, especificamente, o versículo 26.
+
+O estudo publicado registra que as imagens digitais do segundo volume são identificadas pelo catálogo como B21bis-inf e que a imagem 213 contém o paratexto “Of the Same Ezra, the Second Volume”. A imagem 213 é, portanto, um localizador concreto para o título/paratítulo, não uma imagem comprovada de Ezra 7:26. As referências bibliográficas às imagens remetem ao servidor histórico da Biblioteca Ambrosiana (http://213.21.172.25/0b02da8280112d9d), mas a rota não pôde ser aberta nesta sessão.
+
+Fontes:
+- Lied, *Invisible Manuscripts* (2021), tabela da ordem dos livros e nota sobre imagens digitais: https://viewer.content-select.com/viewer/media/get/37519
+- Lied, versão preliminar, *2 Baruch and the Syriac Codex Ambrosianus*: https://www.academia.edu/24876268/2_Baruch_and_the_Syriac_Codex_Ambrosianus_Draft_Version_
+- Localizador bibliográfico de imagem 213 e discussão do paratexto: https://viewer.content-select.com/viewer/media/get/37519#page=89
+
+## 10. Proveniência e cautela quanto ao registro Syriaca.org
+
+A ficha Syriaca.org de “Ezra (Peshitta version)” registra o Electronic Peshitta Text como baseado em “Milan, Ambrosian Library B. 21. Inf.”. Essa descrição deve ser preservada como a formulação do registro de proveniência. Ela não resolve, por si só, a divisão física atual do códice em B.21 inf. e B.21 bis inf. nem substitui a evidência codicológica de que Ezra–Nehemiah está no segundo volume. Para fins de localização material, prevalece a distinção entre os volumes documentada por Lied: o alvo de Ezra–Nehemiah é B.21 bis inf. A referência abreviada da ficha Syriaca não deve ser usada para afirmar que o livro canônico está no primeiro volume.
+
+Fonte: https://syriaca.org/work/15
+
+## 11. Rota institucional de consulta e solicitação de imagens
+
+A página oficial de contatos da Biblioteca Ambrosiana informa que questões sobre o acervo e os modos de consulta dos fundos da biblioteca devem ser encaminhadas a **direzione.biblioteca@ambrosiana.it**. Esse é o canal institucional apropriado para solicitar confirmação do identificador de catálogo de B.21 bis inf., manifest IIIF ou URL persistente do objeto digital, acesso à imagem 213 e à sequência de imagens de Ezra–Nehemiah, indicação do fólio/face/coluna que contém Ezra 7:26 e informação sobre consulta remota ou reprodução digital autorizada.
+
+A página oficial apresenta o endereço como contato para informações sobre o acervo e consulta da biblioteca; não foi enviada mensagem em nome do usuário nesta rodada.
+
+Fonte: https://www.ambrosiana.it/en/info/contacts/
+
+## 12. Verificação textual auxiliar — sem novo testemunho independente
+
+Foi consultada também uma página digital de Peshitta para Ezra 7. Ela exibe o versículo 7:26 com a sequência siríaca correspondente a “seja para a morte… ou para a vida… perda de bens… prisão”. A página, entretanto, não fornece na passagem consultada uma cadeia de proveniência independente que permita tratá-la como novo testemunho manuscrito ou como colação da imagem de B.21 bis inf. Portanto, ela serve apenas como recurso auxiliar de leitura; não altera o estado crítico da investigação nem substitui ETCBC, manuscrito ou aparato Leiden.
+
+Fonte auxiliar: https://apostoliccodex.com/scripture/peshitta/ezra
+
+## 13. Estado após a 37ª rodada
+
+| Questão | Estado |
+|---|---|
+| Volume de Ezra–Nehemiah | B.21 bis inf. |
+| Início do livro no códice | f. 277r (localizador em estudo preliminar de Lied) |
+| Fim do conjunto | f. 286v (localizador em estudo preliminar de Lied) |
+| Imagem digital 213 | Paratexto/título “segundo volume” de Ezra; não é imagem de 7:26 |
+| Sequência de imagens que contém Ezra 7:26 | Ainda não identificada |
+| Manifest IIIF/URL persistente | Não obtido |
+| Fólio de Ezra 7:26 | Não determinado |
+| Contato institucional para solicitar acesso | direzione.biblioteca@ambrosiana.it |
+| Texto eletrônico com a forma siríaca | ETCBC anteriormente consultado; página auxiliar não é testemunho independente |
+| Aparato Leiden IV.4 de Ezra 7:26 | Não consultado |
+| Confirmação paleográfica de ܠܚܝ̈ܐ | Não obtida |
+| Segunda sanção | Indeterminada |
+
+## 14. Conclusão da rodada
+
+A 37ª rodada consolidou a faixa codicológica do livro canônico de Esdras: Ezra–Nehemiah começa no fólio 277r e termina no conjunto cujo título final está no fólio 286v, segundo a versão preliminar do estudo de Lied. A imagem 213 do catálogo digital é citada como testemunho do paratexto que identifica Ezra–Nehemiah como o segundo volume de Ezra; não se deve confundi-la com a página do versículo investigado.
+
+Foi identificado o contato oficial da Biblioteca Ambrosiana para solicitar o objeto digital, o manifest IIIF e a localização do fólio. Nenhuma imagem de Ezra 7:26 foi inspecionada, nenhuma variante do aparato Leiden foi obtida e nenhuma confirmação paleográfica da sequência ܠܚܝ̈ܐ foi alcançada. A segunda sanção permanece indeterminada.
+
+Nenhum texto canônico foi alterado; nenhum estudo TE/TD/FE foi iniciado ou aprovado; nenhuma mensagem foi enviada à biblioteca; nenhuma escrita foi feita no repositório-fonte Bíblia HNK-MAV.
