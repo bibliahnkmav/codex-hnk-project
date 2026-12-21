@@ -95,7 +95,7 @@ A practice card/detail view contains:
 - pause/close guidance;
 - optional reflection prompt, only if the implementation can clearly present it as ephemeral until ADR-002 security gates pass; otherwise omit it from the first slice.
 
-For Kardecist study, identify its own source and framework. Do not label it biblical canon or merge its claims with Christian doctrine.
+For Kardecist study, identify its own source and framework. Do not mislabel its claims as belonging to another domain or merge distinct frameworks.
 
 ### Step 5 — Prática
 
@@ -245,7 +245,7 @@ An application event is not proof or disproof of the HNK ontology. It is a recor
 2. Can `@hnk/practice-contract` and current quest/journey runtime express the proposed steps without a second engine?
 3. What IndexedDB wrapper and migration mechanism already exist?
 4. Is the existing vault contract suitable for local-only private reflections, or does it assume a different security boundary?
-5. Which content schemas preserve HNK-MAV's three study models and separate Kardecist sources?
+5. Which content schemas preserve source provenance and keep Kardecist sources distinct?
 6. What offline behavior is already supported by `apps/web`?
 7. Which hosting target passes a deployment spike without destabilizing the existing Next.js app?
 
