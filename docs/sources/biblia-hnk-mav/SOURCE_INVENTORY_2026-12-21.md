@@ -206,3 +206,7 @@ Foi lido o Banco Mestre Central 0.1.0, datado de 18/12/2026, status BASE INICIAL
 ## 36. Leitura substantiva — vigésima sétima rodada
 
 Foram lidas Política de Status e Versões, Política de Backup e Continuidade, Plano Mestre v0.1.0, Status dos Documentos e Registro de Migração dos canônicos. Relatório: `SUBSTANTIVE_GOVERNANCE_STATUS_BACKUP_REVIEW_2026-12-21.md`. Achados: Status_Documentos ainda marca especificação v0.1.1 EM_REVISAO apesar da DEC-006 aprovar v0.1.2; Plano Mestre seção 11 contradiz atualização posterior que retificou TE dos Salmos como NÃO_INICIADO; política TEMPLATE confirma front matter TEMPLATE e instrução de instância RASCUNHO. Correções recomendadas à fonte, sem escrita.
+
+## 37. Leitura substantiva — vigésima oitava rodada
+
+Foram auditados Guia Mestre GPT, Guia Operacional GPT, README do pacote e Pacote Completo, comparando-os com especificação v0.1.2 e DEC-2026-12-20-006. Relatório: `SUBSTANTIVE_GPT_GUIDES_AND_PACKAGE_AUDIT_2026-12-21.md`. Achados: Guia Mestre cabeçalho 1.0.2 versus histórico 1.0.3; Guia Mestre e Guia Operacional preservam trechos em que FE deriva diretamente de TE, contradizendo cadeia aprovada TE→TD→FE; pacote consolidado permanece 0.1.1 e embute spec 0.1.1 EM_REVISAO, embora spec standalone 0.1.2 esteja APROVADA. Pacote GPT continua EM_REVISAO e precisa ser regenerado. Nenhuma escrita na fonte.
