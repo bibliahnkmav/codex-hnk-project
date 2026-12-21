@@ -159,3 +159,8 @@ Foram lidos inventários lexicais Fase 2 lotes 1/2, conferências hebraicas, con
 ## 21. Décima segunda rodada — atualização de Esdras 7:16–19 na fonte
 
 A branch fonte avançou 10 commits desde o HEAD `caa686a...` para `84350a3b19ee9d7d256ed1eb5686d84127c3a83a`. O diff alterou o piloto aramaico e o índice aramaico, acrescentando auditorias de Esdras 7:16–19 e síntese integrada de 7:12–19. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_ARAMAIC_EZRA_7_16_19_REVIEW_2026-12-21.md` (commit `e002bc7713e560cddc0cc2bb17bc487cdcaf66ed`). As linhas foram conferidas no navegador CAL, mas verbetes individuais, gramática independente, BHS/BHQ, LXX crítica e Peshitta permanecem pendentes. A pesquisa continua preliminar e não é TE oficial. Nenhuma escrita foi feita na fonte.
+
+
+## 22. Atualização da varredura de caminhos CODEX
+
+A varredura recursiva foi repetida no HEAD `d673daf5c50c803d2eaeffcc1197a033bcaca874`: 3.195 entradas (2.667 blobs e 528 diretórios), árvore não truncada; 23 caminhos com termos Bíblia/MAV, classificados no relatório `docs/audits/CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md` (atualizado no commit `550f316ee3be5b9b33b9b083ee8d5c0b93c8273b`). São quatro arquivos MAV ambíguos e dezenove artefatos de integração/proveniência. A varredura de conteúdo integral permanece pendente.
