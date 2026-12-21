@@ -169,3 +169,8 @@ A varredura recursiva foi repetida no HEAD `d673daf5c50c803d2eaeffcc1197a033bcac
 ## 23. Décima terceira rodada — governança editorial e Salmos 23/91
 
 Foram lidos princípios editoriais, políticas de status/versionamento e backup, decisões DEC-2026-12-18-001/002, DEC-2026-12-19-003 e DEC-2026-12-20-004/005/006, especificação operacional TE/TD/FE v0.1.2, textos aprovados dos Salmos 23 e 91, histórico do Salmo 23 e auditoria do estudo histórico do Salmo 91. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_AND_PSALMS_23_91_REVIEW_2026-12-21.md` (commit `1152c834086b337abe6a2f2c74025c25495954a4`). Confirma-se que ambos os textos estão aprovados, mas TE/TD/FE e FE-NA permanecem NÃO_INICIADOS. DEC-2026-12-20-006 aprova a especificação, não inicia estudos e não concede direitos de reprodução ao CODEX/Portal/terceiros. Nenhuma escrita na fonte.
+
+
+## 24. Décima quarta rodada — templates, checklist, protocolo e esquema conceitual
+
+Foram lidos TEMPLATE_TE/TD/FE/FE-NA, checklist, protocolo v1.0.1, revisão consolidada, README de estudos, README do Banco Mestre e esquema conceitual. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_TEMPLATES_AND_SCHEMA_REVIEW_2026-12-21.md` (commit `ac41123bc3f365867db84b0ff7979cdf867ce3f9`). A cadeia TE → TD → FE oficial e a FE-NA contextual estão coerentes. Achados: README ainda marca a especificação v0.1.2 como EM_REVISAO, embora DEC-2026-12-20-006 a aprove; TEMPLATE_TE usa status TEMPLATE no front matter mas “Status: RASCUNHO” no corpo; a revisão consolidada afirma README alinhado, divergindo do arquivo vigente. Nenhuma escrita na fonte.
