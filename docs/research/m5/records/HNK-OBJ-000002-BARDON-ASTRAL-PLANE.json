@@ -62,9 +62,9 @@
   ],
   "taxonomy": [
     {
-      "id": "HNK-CLS-000006",
+      "id": "HNK-CLS-000021",
       "dimension": "A",
-      "code": "A2;A5",
+      "code": "A2",
       "classified_element": "Conceito cosmológico e entidades/agentes alegados",
       "source_ref": "HNK-SRC-000002",
       "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
@@ -74,9 +74,21 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000007",
+      "id": "HNK-CLS-000022",
+      "dimension": "A",
+      "code": "A5",
+      "classified_element": "Conceito cosmológico e entidades/agentes alegados",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000023",
       "dimension": "B",
-      "code": "B2;B4",
+      "code": "B2",
       "classified_element": "Função cognitiva e orientadora atribuída ao mapa cosmológico pelo autor; inferência analítica parcial",
       "source_ref": "HNK-SRC-000002",
       "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
@@ -86,7 +98,19 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000008",
+      "id": "HNK-CLS-000024",
+      "dimension": "B",
+      "code": "B4",
+      "classified_element": "Função cognitiva e orientadora atribuída ao mapa cosmológico pelo autor; inferência analítica parcial",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000025",
       "dimension": "C",
       "code": "C1",
       "classified_element": "Modalidade textual/doutrinária do objeto estudado; não se classifica aqui a prática",
@@ -98,9 +122,9 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000009",
+      "id": "HNK-CLS-000026",
       "dimension": "D",
-      "code": "D1;D6;D7;D10",
+      "code": "D1",
       "classified_element": "Fonte primária da afirmação; interpretação cosmológica do autor; estatuto metafísico não corroborado e não resolvido",
       "source_ref": "HNK-SRC-000002",
       "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
@@ -110,7 +134,43 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000010",
+      "id": "HNK-CLS-000027",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Fonte primária da afirmação; interpretação cosmológica do autor; estatuto metafísico não corroborado e não resolvido",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000028",
+      "dimension": "D",
+      "code": "D7",
+      "classified_element": "Fonte primária da afirmação; interpretação cosmológica do autor; estatuto metafísico não corroborado e não resolvido",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000029",
+      "dimension": "D",
+      "code": "D10",
+      "classified_element": "Fonte primária da afirmação; interpretação cosmológica do autor; estatuto metafísico não corroborado e não resolvido",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000030",
       "dimension": "E",
       "code": "E-context",
       "classified_element": "Hermetismo moderno; obra de Franz Bardon; publicação original 1956; edição inglesa 1987",
