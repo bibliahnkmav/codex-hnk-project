@@ -368,3 +368,8 @@ A 28ª rodada identificou divergências no Guia Mestre (versão 1.0.2 no cabeça
 ## 31. Registro consolidado de remediação da fonte
 
 Criado `HNK_MAV_SOURCE_DOCUMENT_REMEDIATION_REGISTER_2026-12-21.md` (commit `1839305486c1eb07f116b8b66e2d6ee0b5468e42`), consolidando correções recomendadas na fonte para status da especificação, cadeia TE→TD→FE, Guias/Pacote GPT, README/Plano Mestre/TEMPLATE_TE e índice grego. Não foram aplicadas alterações na fonte independente. Snapshot CODEX: 3.216 entradas, 2.688 blobs, 528 diretórios e 41 caminhos relacionados.
+
+
+## 32. Auditoria crítica aramaica de Esdras 7:12–26
+
+A fonte avançou para HEAD `25de5d461c4d089c0dda08e3cebf410c45a4c31f`, com auditoria crítica do texto CAL, variantes TM/LXX, 1 Esdras, transcrição Peshitta e contexto aquemênida. Relatório `SUBSTANTIVE_ARAMAIC_CRITICAL_AUDIT_EZRA_7_12_26_REVIEW_2026-12-21.md`. Texto digital foi conferido, mas verbetes individuais e aparatos permanecem pendentes. Snapshot CODEX: 3.217 entradas, 2.689 blobs, 528 diretórios, 42 caminhos relacionados.
