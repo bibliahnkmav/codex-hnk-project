@@ -6,17 +6,11 @@ export type CatalogLifecycle = "DRAFT" | "IN_REVIEW" | "BLOCKED" | "READY" | "RE
 export type AdmissionLevel = "LISTED" | "PREVIEWABLE" | "EXECUTABLE";
 
 export type PracticeDomain =
-  | "BIBLICAL_CHRISTIAN"
   | "KARDECIST_STUDY"
   | "REFLECTION"
   | "INTELLECTUAL_DEVELOPMENT"
   | "PROFESSIONAL_DEVELOPMENT"
   | "HNK_CREATION";
-
-export type StudyModel =
-  | "TEOLOGICO_ESPIRITUAL"
-  | "TERAPEUTICO_DEVOCIONAL"
-  | "FOCADO_ESPIRITUALIDADE";
 
 export interface ImmutableSourceIdentityRef {
   repository: string;
@@ -47,15 +41,6 @@ export interface RightsDecisionRef {
   scope: string;
 }
 
-export interface BiblicalStudyModelRef {
-  model: StudyModel;
-  source: ImmutableSourceRef;
-  approval_ref: string;
-  role: "FOUNDATIONAL" | "DERIVED";
-  derived_from?: string;
-  foundation_ref?: string;
-}
-
 export interface ImmutableRuntimeDefinitionRef {
   repository: string;
   path: string;
@@ -79,7 +64,6 @@ export interface PracticeCatalogEntry {
   };
   source_refs: ImmutableSourceRef[];
   rights_decisions: RightsDecisionRef[];
-  study_models?: BiblicalStudyModelRef[];
   runtime_definition_ref: ImmutableRuntimeDefinitionRef;
   renderer_coverage_ref?: string;
   safety_review_ref?: string;
