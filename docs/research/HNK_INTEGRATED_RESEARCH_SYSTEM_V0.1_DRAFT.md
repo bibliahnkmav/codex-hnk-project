@@ -1,7 +1,7 @@
 # HNK — Sistema Integrado de Pesquisa, Classificação e Compatibilidade V0.1
 
 **Etapa:** M6 — consolidação  
-**Estado:** PROPOSTA CONSOLIDADA — AGUARDANDO APROVAÇÃO DO PROPRIETÁRIO  
+**Estado:** APROVADO PELO PROPRIETÁRIO — CONSOLIDAÇÃO METODOLÓGICA V0.1  
 **Data:** 2026-12-21  
 **Autoridade:** Proprietário HNK  
 **Base:** M2 Taxonomia V0.2; M3 Critérios de Compatibilidade V0.1; M4 Modelo e Governança do Registro V0.1; JSON Schema HNK Research Record V0.1; M5 Teste Comparativo aprovado no escopo documental.  
@@ -326,17 +326,14 @@ A aprovação de um relatório metodológico não promove automaticamente cada r
 | M4 — Governança V0.1 | Aprovada | Autoridade, estados e qualidade |
 | M4 — JSON Schema V0.1 | Publicado | Contrato estrutural |
 | M5 — Relatório V0.1 | Aprovado no escopo documental | Evidência do teste comparativo e lições |
-| Este documento M6 V0.1 | Rascunho consolidado | Guia integrado; aguarda aprovação |
+| Este documento M6 V0.1 | APROVADO PELO PROPRIETÁRIO | Guia integrado; consolidação metodológica aprovada em 2026-12-21, sem alteração dos contratos de origem |
 
 Em caso de conflito, não corrigir silenciosamente um artefato anterior por meio deste guia. Abrir proposta de alteração, indicar impacto, preservar histórico e solicitar aprovação do proprietário.
 
-## 14. Critérios de conclusão da M6
+## 14. Aprovação e limites da M6
 
-A M6 poderá ser considerada concluída quando:
-1. o proprietário revisar e aprovar o documento consolidado no escopo explícito;
-2. a matriz de rastreabilidade entre M2, M3, M4 e M5 estiver consistente;
-3. as lacunas e propostas futuras estiverem claramente separadas das regras vigentes;
-4. o índice central apontar para os documentos de origem e para a consolidação;
-5. o histórico da conversa e os commits estiverem publicados e verificados.
+O proprietário aprovou expressamente a consolidação metodológica M6 V0.1 em 2026-12-21 (`AS`). A aprovação confirma o guia integrado como consolidação metodológica dos artefatos M2–M5, respeitada a precedência dos documentos normativos de origem.
 
-**Estado atual:** proposta consolidada publicada para revisão. Não constitui implementação de software, alteração de schema, aprovação doutrinária, autorização de prática ou incorporação canônica.
+A aprovação não autoriza implementação de software, alteração de schema, testes de runtime, aprovação doutrinária de tradições ou objetos, execução de práticas, incorporação canônica ou escrita nos repositórios Bíblia HNK-MAV e HNK-KODE. As propostas da seção 11 permanecem pendentes de avaliação e aprovação próprias.
+
+**Estado:** M6 concluída no escopo de consolidação metodológica. Próximas atividades dependem de autorização explícita e de gates próprios.
