@@ -1,0 +1,264 @@
+{
+  "schema_version": "HNK-RESEARCH-RECORD-0.1",
+  "object": {
+    "id": "HNK-OBJ-000001",
+    "title": "Oração ensinada por Jesus — Mateus 6:9–13",
+    "tradition": "Cristianismo bíblico",
+    "author": "Evangelho segundo Mateus; autor humano não identificado no registro",
+    "object_type": "practice_method",
+    "description": "Unidade textual de oração ensinada por Jesus, dirigida ao Pai; inclui santificação do nome, vinda do Reino, submissão à vontade divina, pedido de sustento, perdão e livramento.",
+    "historical_context": "Texto grego do Novo Testamento; Mateus 6:5–13 fornece o contexto imediato sobre a prática da oração e a crítica à ostentação.",
+    "original_language": "Grego koiné",
+    "related_sources": [
+      "HNK-SRC-000001"
+    ],
+    "scope": "Teste documental delimitado à fonte, edição e localização identificadas; não representa automaticamente a tradição inteira.",
+    "rights_status": "Texto bíblico antigo; edição SBLGNT possui direitos próprios. Não republicar a edição integral; usar referência e citação curta.",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00"
+  },
+  "scope": "M5 — teste comparativo controlado do modelo M2/M3/M4; análise documental sem execução de práticas.",
+  "sources": [
+    {
+      "id": "HNK-SRC-000001",
+      "author": "Evangelho segundo Mateus; autor humano não identificado no registro",
+      "title": "The Greek New Testament: SBL Edition — Matthew 6:9–13",
+      "work": "Evangelho segundo Mateus 6:9–13",
+      "edition": "SBL Greek New Testament (SBLGNT), edição digital",
+      "publisher": "Society of Biblical Literature / Logos; disponibilização Bible Gateway",
+      "publication_date": "2010 (edição SBLGNT)",
+      "language": "Grego koiné",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "source_type": "primary",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A9-13&version=SBLGNT",
+      "rights_status": "Texto bíblico antigo; edição SBLGNT possui direitos próprios. Não republicar a edição integral; usar referência e citação curta.",
+      "integrity_limitations": "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas.",
+      "consulted_at": "2026-12-21T20:00:00-03:00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HNK-CLM-000001",
+      "statement": "O texto de Mateus 6:9–13 apresenta uma oração dirigida ao Pai celestial e orientada à santificação do nome, ao Reino, à vontade divina, ao sustento, ao perdão e ao livramento.",
+      "claim_type": "textual",
+      "source_refs": [
+        "HNK-SRC-000001"
+      ],
+      "supporting_material": [
+        "A fonte identificada contém a formulação descrita no registro."
+      ],
+      "counterevidence": [],
+      "interpretations": [
+        "Documenta o conteúdo da unidade textual na edição grega consultada; a avaliação teológica do texto não se reduz à confirmação documental."
+      ],
+      "epistemic_status": "DOCUMENTED",
+      "confidence": "Alta quanto à descrição textual; avaliação teológica limitada ao objeto e aos fundamentos declarados.",
+      "limitations": [
+        "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas."
+      ]
+    }
+  ],
+  "taxonomy": [
+    {
+      "id": "HNK-CLS-000001",
+      "dimension": "A",
+      "code": "A4",
+      "classified_element": "Oração como prática/método descrito na unidade textual de Mateus 6:9–13.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "A unidade apresenta uma oração ensinada por Jesus. A classificação A4 descreve o método textual contido na passagem; não afirma execução, eficácia ou representação de toda a prática cristã.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000002",
+      "dimension": "B",
+      "code": "B1",
+      "classified_element": "Relação dirigida ao Pai celestial.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "O destinatário e a relação filial aparecem no próprio texto; o enquadramento como função relacional B1 é a classificação analítica desse conteúdo.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000003",
+      "dimension": "B",
+      "code": "B4",
+      "classified_element": "Orientação para a santificação do nome, a vinda do Reino e a vontade divina.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Os pedidos e imperativos da oração são textuais; a atribuição da função orientadora B4 é inferência limitada a esses segmentos, não a toda oração cristã.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000004",
+      "dimension": "B",
+      "code": "B6",
+      "classified_element": "Expressão verbal de pedidos e reconhecimento da relação com o Pai.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "A formulação verbal está documentada na fonte; a classificação como função expressiva é inferência analítica vinculada à forma e aos segmentos identificados.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000005",
+      "dimension": "B",
+      "code": "B8",
+      "classified_element": "Pedido explícito de livramento do mal.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "O pedido de livramento consta do texto; a classificação como função protetiva descreve o conteúdo do pedido, não comprova proteção como efeito automático.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000006",
+      "dimension": "B",
+      "code": "B9",
+      "classified_element": "Pedido de perdão e referência ao perdão concedido aos outros.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "A passagem trata de perdão; a classificação restauradora é uma interpretação delimitada ao perdão/reconciliação, sem inferir resultado terapêutico garantido.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000007",
+      "dimension": "C",
+      "code": "C1",
+      "classified_element": "Modalidade verbal/textual da unidade consultada.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "A fonte analisada é uma unidade textual grega. C1 classifica a modalidade do objeto textual, sem pressupor modalidade contemplativa ou cerimonial.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000009",
+      "dimension": "D",
+      "code": "D1",
+      "classified_element": "SBLGNT como fonte primária para a forma textual consultada.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "A edição identificada é a fonte primária do conteúdo textual analisado; isso não resolve por si só questões de crítica textual ou interpretação.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000010",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Interpretação teológica/analítica de segmentos específicos.",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "A classificação interpretativa pertence ao analista e deve ser vinculada aos segmentos: relação com o Pai, orientação, expressão, livramento e perdão.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    }
+  ],
+  "epistemic_assessments": [
+    {
+      "id": "HNK-EPI-000001",
+      "claim_ref": "HNK-CLM-000001",
+      "assessment": "Documenta o conteúdo da unidade textual na edição grega consultada; a avaliação teológica do texto não se reduz à confirmação documental.",
+      "evidence_refs": [
+        "HNK-SRC-000001"
+      ],
+      "counterevidence_refs": [],
+      "confidence": "Alta quanto à descrição textual; avaliação teológica limitada ao objeto e aos fundamentos declarados.",
+      "limitations": [
+        "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas."
+      ],
+      "reviewer": "Analista HNK — avaliação preliminar"
+    }
+  ],
+  "compatibility_assessments": [
+    {
+      "id": "HNK-CMP-000001",
+      "scope": "Compatibilidade do objeto específico: Oração ensinada por Jesus — Mateus 6:9–13",
+      "result": "K1",
+      "criteria": [
+        "T02",
+        "T04",
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "convergences": [
+        "O destinatário é o Pai celestial; o conteúdo subordina a vontade humana à vontade divina."
+      ],
+      "tensions": [],
+      "incompatibilities": [],
+      "objections": [
+        "Não generalizar a conclusão para a tradição inteira."
+      ],
+      "rationale": "K1 limitado ao objeto textual específico: oração ao Pai, sem invocação de entidades ou substituição da autoridade bíblica. Isso é coerente com a identidade cristã de referência e com o exemplo preliminar da M3. Não é aprovação automática de qualquer prática chamada oração.",
+      "confidence": "Alta quanto à descrição textual; avaliação teológica limitada ao objeto e aos fundamentos declarados.",
+      "limitations": [
+        "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas."
+      ],
+      "reviewer": "Analista HNK — proposta não decisória",
+      "authority": null
+    }
+  ],
+  "governance": {
+    "status": "APPROVED",
+    "decision_ref": "HNK-DEC-000006",
+    "authority": "Proprietário HNK",
+    "decision_date": "2026-12-21",
+    "approved_scope": "Aprovação documental das classificações e justificativas revisadas pela Matriz HNK V0.2 nos cinco objetos M5; não constitui aprovação doutrinária nem autorização de aplicação.",
+    "rationale": "Aprovado pelo proprietário (AS) após revisão versionada e relatório do piloto documental.",
+    "conditions": [
+      "Aprovação restrita ao escopo documental descrito em DEC-2026-12-21-010.",
+      "Nenhuma prática, ritual, evocação, invocação ou comunicação mediúnica autorizada.",
+      "Resultados de compatibilidade K permanecem delimitados ao objeto e fonte examinados.",
+      "Pendências de cotejo textual e direitos permanecem válidas."
+    ]
+  },
+  "application": {
+    "authorized": false,
+    "purpose": null,
+    "scope": "Nenhuma prática ou aplicação autorizada por este registro.",
+    "audience": null,
+    "responsible": null,
+    "risk_assessment": "Não avaliado como aplicação, pois a pesquisa é exclusivamente documental.",
+    "consent_requirements": [],
+    "safeguards": [
+      "Não executar práticas ou rituais nesta etapa."
+    ],
+    "stop_conditions": [
+      "Interromper qualquer tentativa de converter este registro em instrução operacional sem aprovação própria."
+    ],
+    "approval_ref": null
+  },
+  "provenance": {
+    "model_version": "HNK-RESEARCH-RECORD-0.1",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:30:00-03:00",
+    "analyst": "Analista HNK — elaboração assistida; decisão reservada ao proprietário",
+    "revision_history": [
+      "V0.1 — registro de teste comparativo M5; sujeito à revisão do proprietário.",
+      "V0.2-REVIEW — revisão proposta após piloto da Matriz HNK V0.2; não aprovada nem promovida; M5 V0.1 preservada como histórico.",
+      "V0.2 — promovido e aprovado no escopo documental pelo proprietário em 2026-12-21; ver DEC-2026-12-21-010 (HNK-DEC-000006)."
+    ],
+    "related_records": [
+      "M2 V0.2",
+      "M3 V0.1",
+      "M4 V0.1",
+      "HNK_MATRIX_V0.2_DOCUMENTARY_PILOT_REPORT",
+      "DEC-2026-12-21-010-M5-RECORDS-V0.2-APPROVAL"
+    ]
+  }
+}
