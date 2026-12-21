@@ -182,3 +182,7 @@ Foram lidos protocolo de base textual/índices linguísticos e registro de fonte
 ## 30. Leitura substantiva — vigésima primeira rodada
 
 Foram auditados os índices lexicais hebraico e grego. Relatório: `SUBSTANTIVE_HEBREW_GREEK_INDEX_AUDIT_2026-12-21.md`. O índice hebraico mantém corretamente referências candidatas em status LOCALIZADA, sem certificação individual. No índice grego, a seção NT inclui referências do AT em πνεῦμα (a separar como paralelos/candidatas LXX), e a família ἀνακαίνωσις/ἀνακαινόω aparece duplicada com transliteração corrompida “anak aí nōsis”. Correções recomendadas à fonte; nenhuma escrita realizada.
+
+## 31. Leitura substantiva — vigésima segunda rodada
+
+Foram lidos os modelos de referência TE, TD e FE e o fluxo oficial de produção. Relatório: `SUBSTANTIVE_STUDY_REFERENCE_MODELS_REVIEW_2026-12-21.md`. Os modelos sintéticos e o fluxo estão alinhados à especificação v0.1.2 e à cadeia TE → TD → FE oficial; FE-NA é modalidade contextual adicional. Nenhum conflito substantivo foi identificado. Nenhum estudo foi iniciado e nenhuma escrita na fonte.
