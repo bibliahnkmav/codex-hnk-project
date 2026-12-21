@@ -180,18 +180,6 @@
       "attribution_origin": "analyst_inferred",
       "responsible": "Analista HNK — proposta de pesquisa",
       "status": "CLASSIFIED"
-    },
-    {
-      "id": "HNK-CLS-000091",
-      "dimension": "E",
-      "code": "E-context",
-      "classified_element": "Umbanda no Rio de Janeiro em 1932; Leal de Souza; Diário de Notícias; vocabulário histórico do artigo",
-      "source_ref": "HNK-SRC-000005",
-      "locator": "Página digitalizada do jornal; artigo XXII, linhas do título e do texto inicial",
-      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
-      "attribution_origin": "analyst_inferred",
-      "responsible": "Analista HNK — proposta de pesquisa",
-      "status": "CLASSIFIED"
     }
   ],
   "epistemic_assessments": [
