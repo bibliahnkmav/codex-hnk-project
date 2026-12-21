@@ -103,7 +103,11 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [צ Tsadi — A Reflexiva](LETTERS/21-TSADI-PROPOSAL.md)
 - [ק Qof — A Restauradora](LETTERS/22-QOF-PROPOSAL.md)
 
-## Propostas em elaboração\n\n\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
+## Pendências editoriais
+
+Nenhuma. As 22 fichas foram aprovadas editorialmente.
+
+## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
 
