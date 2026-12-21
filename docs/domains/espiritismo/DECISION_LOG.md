@@ -795,3 +795,16 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - README e BIBLIOGRAPHY_REGISTER atualizados.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco A — Introdução e Primeira Parte, capítulos I–III.
+
+
+## Bloco A de A Gênese — 2026-12-20
+
+- Estudada a Introdução à primeira edição e a Primeira Parte, capítulos I–III: Caráter da revelação espírita (62 itens), Deus (37 itens) e O bem e o mal (24 itens).
+- A tese de Kardec de uma terceira revelação foi distinguida do contexto joanino de João 14–16. O termo grego `paráklētos` é identificado em João 14:26 como o Espírito Santo; o discurso de despedida relaciona sua missão a lembrar e testemunhar o ensino de Jesus. A aplicação kardecista ao Espiritismo foi registrada como interpretação posterior, não como sentido imediato comprovado do texto.
+- A proposta kardecista de controle universal do ensino dos Espíritos foi registrada como método alegado pelo autor, sem autoridade constitucional automática sobre CODEX ROOT ou decisões humanas.
+- Os argumentos sobre existência/atributos de Deus foram descritos como argumentos filosófico-teológicos; a analogia do fluido divino permaneceu hipótese, não substância científica.
+- No capítulo III, preservada a distinção entre mal moral e males independentes da vontade, com salvaguarda explícita para não atribuir doenças, flagelos naturais ou sofrimento a culpa individual. As hipóteses sobre instinto permanecem hipóteses conforme o próprio capítulo.
+- Publicado `GENESE_BLOCO_A_V1.md`; README e estudo estrutural atualizados.
+- Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes. A controvérsia da quinta edição francesa continua em dossiê paralelo.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco B — Primeira Parte, capítulos IV–VI: papel da Ciência na Gênese, antigos e modernos sistemas do mundo e uranografia geral.
