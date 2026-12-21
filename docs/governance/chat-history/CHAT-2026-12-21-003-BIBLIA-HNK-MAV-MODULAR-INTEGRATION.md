@@ -139,3 +139,8 @@ CI: run `50815082541` (HNK Practice catalog validation) **SUCCESS**, com typeche
 Foram lidos DEC-001/002, política de backup, status dos documentos, README do Banco Mestre, esquema conceitual, README do modelo de dados e complemento de quadros do Documento Mestre v1.0. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_DATA_MODEL_REVIEW_2026-12-21.md` (commit `ea19329d9284bfc7709b21c8cc9b43f043b094e7`).
 
 A leitura confirma GitHub como fonte oficial, Markdown como formato canônico, distinção de passagem/conteúdo/content_type/study_model/versão/status e cadeia TE→TD→FE. O modelo é conceitual, não implementação. Identificada linha desatualizada em STATUS_DOS_DOCUMENTOS: v0.1.1 EM_REVISAO, embora DEC-006 e revisão consolidada aprovem v0.1.2. O CODEX registra o conflito sem editar a fonte. Nenhuma escrita na fonte.
+
+
+## 18. Nona rodada — minutas e modelos históricos
+
+Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 (todos EM_REVISAO), além do fluxo e modelos históricos TE/TD/FE. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_DRAFTS_AND_HISTORICAL_MODELS_REVIEW_2026-12-21.md` (commit `5d295b95f9d47cd9f3d599c8ed443174353a071f`). As minutas não são normas aprovadas; a especificação operacional v0.1.2 aprovada por DEC-006 prevalece para o fluxo atual. Templates atuais são referência operacional, modelos antigos permanecem históricos. Nenhuma escrita na fonte.
