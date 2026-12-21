@@ -188,3 +188,8 @@ Snapshot `0e862a483aebb244af3eae7d4345a17e12070b9e`, árvore recursiva não trun
 ## 19. Snapshot após a 25ª rodada substantiva
 
 Snapshot `b92645a104b300b968800654446a1604297179f2`, árvore recursiva não truncada: 3.210 entradas, 2.682 blobs, 528 diretórios e 36 caminhos relacionados. Acréscimo líquido de um relatório de revisão das fontes históricas PDD/Documento Mestre 1.0. A leitura integral do conteúdo CODEX permanece pendente.
+
+
+## 20. Snapshot após a 26ª rodada substantiva
+
+Snapshot `7bd60c4aa02a35020221da17a43ea898221a878d`, árvore recursiva não truncada: 3.211 entradas, 2.683 blobs, 528 diretórios e 37 caminhos relacionados. Acréscimo líquido de um relatório sobre o Banco Mestre Central histórico. A leitura integral dos blobs CODEX permanece pendente.
