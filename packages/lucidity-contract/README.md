@@ -27,3 +27,19 @@ The contract makes provenance and epistemic state observable. It does **not** de
 PROPOSED ≠ IMPLEMENTED ≠ TESTED ≠ VERIFIED ≠ RELEASED.
 
 This package is a contract layer. Runtime enforcement and UI are separate milestones.
+
+## Human review and canon decision
+
+The optional `review` object preserves the human review reference, reviewer,
+recorded review time, bounded outcome, explicit human signal and rationale.
+A review does not itself change epistemic status or grant canon authority.
+
+The separate `canonDecision` object records an explicit decision reference,
+canon reference, TW authority, decision time and `APPROVED` outcome. A record
+with `status=HNK_APPROVED` must include this decision. The runtime never creates
+these values automatically. Existing records must not be backfilled with
+invented reviewers, timestamps or references.
+
+The JSON Schema remains normative; runtime validation mirrors its review and
+canon-decision constraints. These additions are optional for records not marked
+`HNK_APPROVED`.
