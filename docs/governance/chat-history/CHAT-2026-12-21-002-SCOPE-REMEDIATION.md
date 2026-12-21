@@ -66,3 +66,42 @@ Permanecem sem alteração os quatro arquivos MAV cuja relação com a Bíblia H
 - Referências residuais de catálogo, produto, código e testes: inventariadas parcialmente; aguardam plano complementar.
 - Quatro arquivos MAV ambíguos: aguardam classificação do proprietário.
 - Tarefa 01: ainda não concluída; não avançar para a tarefa 02 até resolver os resíduos e limites pendentes.
+
+
+## 7. Aprovação complementar e execução — 2026-12-21
+
+O proprietário respondeu **AS** ao plano complementar para remover referências e dependências da Bíblia HNK-MAV encontradas em produto, Portal, catálogo, contratos e documentação técnica.
+
+### 7.1 Produto e Portal
+
+- Product Brief e First Journey foram atualizados para retirar estudo bíblico, modelos TE/TD/FE e dependências da Bíblia HNK-MAV.
+- O Portal `/practice` deixou de exibir o domínio `BIBLICAL_CHRISTIAN`; os demais cinco domínios foram preservados.
+- A especificação de produto mantém espiritualidade cristã em sentido geral, sem estudo editorial bíblico HNK-MAV.
+
+### 7.2 Catálogo e contratos
+
+- Tipos, validação, admissão e testes do pacote `@hnk/practice-catalog` foram atualizados para remover o domínio bíblico, os modelos de estudo e a dependência de tradução/fonte externa.
+- O schema do catálogo foi elevado de 2.0.0 para 3.0.0 por incompatibilidade de contrato. Não havia registros ativos no catálogo.
+- A fixture de teste passou a usar fonte neutra do domínio Kardecista; testes genéricos de direitos, fonte imutável, renderização, privacidade e segurança foram preservados.
+- Os documentos de contrato e desenho do catálogo foram reescritos como especificações genéricas ativas; regras antigas de integração foram marcadas como supersedidas.
+
+### 7.3 Outros documentos e arquivos retirados
+
+- Atualizados: `HNK_PRACTICE_DAY_INDEPENDENT_RUNTIME_BOUNDARY_V0.md`, `HNK_PRACTICE_TECHNICAL_FEASIBILITY_AUDIT_V0.md`, `HNK_PRACTICE_FIRST_IMPLEMENTATION_SLICE_PLAN_V0.md`, `HNK_PRACTICE_IMPLEMENTATION_PREFLIGHT_AND_PORTAL_SHELL_V0.md`, `HNK_PRACTICE_RUNTIME_TECHNICAL_AUDIT_V0.md`, `HNK_PRACTICE_ARCHITECTURE_CAPABILITIES_GAPS_MATRIX_V1_2026-12-20.md`.
+- Removidos: `docs/content/PSALM_23_EDITORIAL_DELIBERATION_PROPOSAL_V0.md` e `docs/content/PSALM_23_PRELIMINARY_TEXTUAL_AUDIT_V0.md`.
+
+### 7.4 Testes
+
+- GitHub Actions run `50799999521`: catálogo, typecheck, 12 testes unitários e typecheck da rota Portal — **SUCCESS**.
+- GitHub Actions run `50799999490`: Day 001 Web E2E — **FAILURE** na instalação de dependências do workspace; etapas de build e E2E não foram executadas. Não é declarado E2E aprovado.
+
+### 7.5 Referências preservadas e limites
+
+- Contratos Day 010–060 contêm confirmações de oração/orientação associadas a referências de Salmos, sem referência ao repositório HNK-MAV, sem texto HNK-MAV e sem modelos editoriais do projeto independente. Permaneceram intactos para preservar contratos Day existentes; eventual remoção de toda referência bíblica genérica exige decisão específica.
+- Quatro arquivos MAV ambíguos permanecem intactos.
+- A pesquisa de código do GitHub não forneceu resultados utilizáveis. A árvore atual contém 2.635 caminhos; foram examinados arquivos direcionados de produto, Portal, catálogo, contratos e documentação, mas não foi possível ler integralmente todos os blobs. A varredura integral continua pendente.
+- Nenhuma operação foi executada no repositório independente `bibliahnkmav/biblia-hnk-mav`.
+
+## 8. Estado após a remediação complementar
+
+A remediação aprovada de produto, Portal, catálogo, contratos e documentos editoriais identificados foi executada. A tarefa 01 permanece aberta apenas para concluir a varredura integral possível e resolver as classificações pendentes (quatro arquivos MAV ambíguos e referências genéricas de Salmos nos contratos Day). Não avançar à tarefa 02 antes da conclusão formal da tarefa 01.
