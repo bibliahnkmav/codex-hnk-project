@@ -1,7 +1,10 @@
 # HNK Project Chats Consolidation — 2026-09-29
 
-Status: CANON/PROJECT SYNTHESIS
-Scope: latest HNK CODEX project chats reviewed in Project Knowledge
+**Status atual do documento:** SÍNTESE HISTÓRICA — NÃO É AUTORIDADE OPERACIONAL ATUAL SEM RECONCILIAÇÃO COM DECISÕES POSTERIORES.
+**Data do snapshot:** 2026-09-29
+**Escopo original:** últimas conversas do projeto HNK CODEX recuperadas no Project Knowledge àquela data.
+
+> Nota de precedência: este documento preserva o estado e as formulações recuperadas em 29/09/2026. Decisões posteriores e documentos vigentes do CODEX-HNK prevalecem. Em particular, não se deve interpretar a antiga formulação de CODEX como proprietário do conteúdo editorial bíblico como regra atual: Bíblia HNK-MAV permanece projeto independente; DEC-2026-12-21-007 rege a consulta e uso modular seletivo, sem escrita no repositório-fonte. A autoridade linguística e as fronteiras do ecossistema devem ser verificadas no mapa de autoridade atual. Conteúdo deste snapshot não promove automaticamente conceitos a cânone.
 
 ## 1. Canonical ecosystem boundary
 

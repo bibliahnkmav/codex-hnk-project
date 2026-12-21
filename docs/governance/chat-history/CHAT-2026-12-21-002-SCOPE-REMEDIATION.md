@@ -4,7 +4,7 @@
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
 - **Data:** 2026-12-21
 - **Tipo:** aprovação de remediação e execução documental
-- **Status:** AS recebido; sete itens iniciais tratados; remediação complementar pendente de delimitação/aprovação.
+- **Status:** registro histórico da remediação executada sob a interpretação de escopo então vigente; a exclusão absoluta foi posteriormente corrigida pela DEC-2026-12-21-007.
 
 ## 1. Aprovação do proprietário
 
@@ -118,3 +118,8 @@ A regra de exclusão total de consulta e incorporação descrita nas seções an
 - Nenhuma escrita foi realizada no repositório-fonte.
 - As alterações de remediação descritas neste histórico não foram revertidas automaticamente; serão reavaliadas individualmente.
 - A tarefa 01 permanece aberta até classificação da fonte, revisão dos materiais ambíguos, reavaliação das mudanças anteriores e conclusão da varredura do CODEX.
+
+
+## 10. Nota de supersessão — DEC-2026-12-21-007
+
+As seções 1 a 8 registram fielmente a remediação executada quando a instrução do proprietário era interpretada como exclusão total de referências e uso. Essa interpretação foi posteriormente corrigida pelo proprietário: a Bíblia HNK-MAV continua independente e seu repositório-fonte permanece sem escrita pelo CODEX, mas consulta e incorporação modular seletiva são permitidas sob proveniência, status editorial, aprovação, direitos e histórico. A DEC-2026-12-21-007 é a regra vigente. A seção 9 registra essa correção, e a Tarefa 01 reavaliou a fronteira e concluiu com limites documentados. Este histórico não deve ser usado como instrução operacional atual para exclusão total.

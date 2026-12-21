@@ -10,14 +10,30 @@ Este índice reúne registros duráveis do projeto. Determinações do propriet�
 | 2026-12-21 | [CHAT-2026-12-21-002-SCOPE-REMEDIATION.md](chat-history/CHAT-2026-12-21-002-SCOPE-REMEDIATION.md) | Remediação de produto, Portal, catálogo e contratos | Executada sob entendimento anterior; reavaliações documentadas |
 | 2026-12-21 | [CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md](chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md) | Integração modular da Bíblia HNK-MAV | DEC-007 aprovada; fonte independente e somente leitura |
 | 2026-12-21 | [CHAT-2026-12-21-004-T01-CLOSURE.md](chat-history/CHAT-2026-12-21-004-T01-CLOSURE.md) | Encerramento da Tarefa 01 | Concluída com limites documentados; Tarefa 02 liberada |\n| 2026-12-21 | [CHAT-2026-12-21-005-T02-HISTORY-RECOVERY.md](chat-history/CHAT-2026-12-21-005-T02-HISTORY-RECOVERY.md) | Recuperação e reconciliação do histórico | Snapshot parcial; Tarefa 02 em andamento |
+| 2026-12-21 | [CHAT-2026-12-21-004-T01-CLOSURE.md](chat-history/CHAT-2026-12-21-004-T01-CLOSURE.md) | Encerramento da Tarefa 01 | Concluída com limites documentados; Tarefa 02 liberada |
+| 2026-12-21 | [CHAT-2026-12-21-005-T02-HISTORY-RECONCILIATION.md](chat-history/CHAT-2026-12-21-005-T02-HISTORY-RECONCILIATION.md) | Recuperação e reconciliação do histórico | T02 concluída com lacunas documentadas |
 
 ## Decisões e governança
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
 | 2026-12-21 | [DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md](DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md) | Integração modular com fonte externa somente leitura | Aprovada |
-| 2026-12-21 | [ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md](ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md) | Roteiro de dez tarefas | Aprovado; T01 concluída; T02 liberada |
+| 2026-12-21 | [ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md](ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md) | Roteiro de dez tarefas | Aprovado; T01 e T02 concluídas com limites; T03 aguardando avanço |
 | 2026-12-21 | [HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md](HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md) | Autoridades e fronteiras entre projetos HNK | Referência de governança |
+
+## Sínteses históricas e evidência derivada de conversas
+
+| Data | Registro | Assunto | Estado |
+|---|---|---|---|
+| 2026-09-29 | [2026-09-29-project-chat-consolidation.md](../reports/2026-09-29-project-chat-consolidation.md) | Síntese histórica de conversas do ecossistema HNK | Snapshot histórico; decisões posteriores prevalecem |
+| Sem data de chat individual | [INTERNAL-BATCH-003-PROJECT-CHAT-REVIEW.md](../library/INTERNAL-BATCH-003-PROJECT-CHAT-REVIEW.md) | Evidência candidata recuperada de projetos/chats para o corpus interno 7×7 | Fonte derivada; não é transcrição nem promoção canônica |
+
+## Reconciliação e auditoria de histórico
+
+| Data | Registro | Assunto | Estado |
+|---|---|---|---|
+| 2026-12-21 | [CHAT_DECISION_RECONCILIATION_T02_2026-12-21.md](CHAT_DECISION_RECONCILIATION_T02_2026-12-21.md) | Matriz de decisões, propostas, execução, evidências e lacunas da T02 | Concluída com lacunas documentadas |
+| 2026-12-20 | [PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md](PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md) | Registro central de decisões e auditoria de sincronização | Atualizado com a supersessão DEC-007 |
 
 ## Auditorias e registros de fronteira
 
@@ -42,3 +58,11 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 4. Atualizar este índice junto do registro de conversa.
 5. Não apresentar resumos parciais como leitura integral de chats indisponíveis.
 6. Não incluir credenciais, segredos ou dados pessoais sensíveis.
+
+
+## CHAT-2026-12-21-006 — Tarefa 03: governança e arquitetura V2
+
+- **Arquivo:** [CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md](chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md)
+- **Estado:** CONCLUÍDA COM DECISÕES ARQUITETURAIS PENDENTES; proposta V2 e dossiê publicados.
+- **Conteúdo:** aprovação de início da T03, conferência da proposta inspirada no *Liber KKK*, consolidação de governança e decisões arquiteturais ainda não aprovadas.
+- **Regra:** a matriz 5×5 permanece proposta; nenhuma prática foi executada ou autorizada.

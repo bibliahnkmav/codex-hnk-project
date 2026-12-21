@@ -7,7 +7,7 @@
 **Authority:** Project owner  
 **Important:** This record distinguishes confirmed decisions, proposals, implementation facts, and unresolved questions. It does not promote drafts or technical findings into owner-approved decisions.
 
-> **Scope correction (2026-12-21):** Historical references in this register to Bible HNK-MAV, biblical studies, biblical source authority, translation, or Portal/catalog admission are superseded for current CODEX-HNK operation by §3. They remain only as historical audit evidence. No Bible-related task may be resumed from those records.
+> **Scope correction — current rule:** This register contains historical HNK-MAV references that must be read together with the later owner decision `DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md`. The former exclusion of consultation and modular use is superseded. Current rule: the Bible HNK-MAV repository remains independent and read-only to CODEX; selective modular reference/use is permitted under provenance, editorial status, explicit approval, rights and traceability gates. No authority transfers and no automatic mirroring or canon promotion occur. Bible editorial work and source-repository writes remain outside CODEX scope.
 
 ## 1. Binding synchronization policy
 
@@ -86,15 +86,15 @@ Recovered direction:
 
 **Repository coverage:** `docs/domains/espiritismo/` contains the charter, decision log, source policy, doctrinal map, bibliography, concept registries and audits. The domain charter remains proposed/pending human approval. The decision log records ESP-DEC-009 (incubation without automatic canon promotion) as an audit recommendation awaiting owner confirmation; do not silently upgrade it to a final owner decision.
 
-## 3. Owner scope boundary — independent projects (2026-12-21)
+## 3. Historical scope boundary — corrected by DEC-2026-12-21-007
 
-**CURRENT AND CONTROLLING DECISION:** Bíblia HNK-MAV is wholly independent of CODEX-HNK. No Bible HNK-MAV editorial, textual, translation, study, source-audit, maintenance, synchronization, catalog, Portal, or operational work is to be performed in CODEX-HNK. CODEX-HNK must not modify the independent repository `bibliahnkmav/biblia-hnk-mav`, directly or indirectly.
+The statements in this section preserve the owner's earlier 2026-12-21 scope instruction as historical evidence. They are **not the current rule in their original absolute form**.
 
-This decision supersedes the earlier integration relationship described in this register and all CODEX-HNK plans, contracts, catalog rules, product requirements, and implementation assumptions that treated Bible HNK-MAV as a CODEX domain, source, dependency, or content provider.
+The controlling correction is `DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md`: Bíblia HNK-MAV remains an independent project, its source repository must not be modified by CODEX-HNK, and CODEX may consult and selectively incorporate relevant material into its own modular structures when provenance, authorship, editorial status, explicit approval, rights and history are preserved. Automatic full mirroring, automatic canon promotion and transfer of editorial authority are not permitted.
 
-The prior sections and follow-up records concerning HNK-MAV are retained only as historical evidence of superseded proposals and past work. They are not current instructions, approvals, or authorization to continue integration. In particular, the earlier source/translation relationship, catalog admission decisions, and cross-project TE/TD/FE review no longer define CODEX-HNK scope.
+The independence boundary remains binding: CODEX-HNK does not take over Bible editorial work, translation decisions, source maintenance or publication authority. The modular-use authorization does not make Bíblia HNK-MAV a CODEX domain or dependency and does not authorize writes to its repository.
 
-This exclusion statement is the only permitted governance-level reference to the Bible project in CODEX-HNK: it records a negative boundary, not content, doctrine, source material, or an integration contract.
+The earlier absolute exclusion language below is retained only as a record of the superseded interpretation; it must not be used as an operational instruction.
 
 ## 4. Chat-derived work and findings requiring careful classification
 
@@ -421,3 +421,37 @@ Latest known HNK-MAV records:
 - Conceptual data schema with delivery_context/content_variant; commit `bb9670d93cd972f566a11efa6532735ccf8ecf72`.
 
 This approval does not start any official study, alter canonical biblical text, grant external reproduction/distribution rights, or admit content into CODEX-HNK Portal. Salmo 23 and Salmo 91 studies remain NOT_INICIADO.
+
+
+## 13. Historical scope wording superseded — DEC-2026-12-21-007
+
+On 2026-12-21 the owner expressly approved the modular integration correction recorded in DEC-007. This supersedes the absolute exclusion wording in the original §3 and any earlier status statements that prohibit consultation or selective use. It does not supersede project independence, the no-write rule for the source repository, editorial authority, rights checks, or provenance requirements. The chat records CHAT-001 and CHAT-002 are historical records and must be read with their explicit supersession notes and CHAT-003/DEC-007.
+
+
+
+## 14. Tarefa 03 — consolidação de governança e avaliação da arquitetura V2
+
+**Data de início:** 2026-12-21  
+**Aprovação:** AS explícito do proprietário  
+**Estado:** CONCLUÍDA COM DECISÕES ARQUITETURAIS PENDENTES — proposta V2 e dossiê publicados; decisões finais reservadas ao proprietário.
+
+A Tarefa 03 foi iniciada após o encerramento delimitado da Tarefa 02. Foram publicados:
+
+- `docs/architecture/CODEX_HNK_ARCHITECTURE_EVOLUTION_V2.md` — proposta de evolução arquitetural, não canônica;
+- `docs/governance/T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md` — consolidação de governança, matriz de autoridade, glossário de estados e avaliação crítica;
+- `docs/governance/HNK_CENTRAL_DECISION_INDEX_V1.md` — índice central de navegação e precedência;
+- `docs/governance/chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md` — registro desta etapa.
+
+A conferência documental e bibliográfica confirma que o *Liber KKK*, de Peter J. Carroll, organiza cinco operações em cinco níveis. Isso confirma a estrutura do texto-fonte, não a universalidade da taxonomia, a realidade de alegações metafísicas ou a eficácia das operações.
+
+**Classificação vigente:**
+- Arquitetura V2: PROPOSTA / EM AVALIAÇÃO.
+- Matriz 5 operações × 5 níveis: PROPOSTA / NÃO APROVADA.
+- Matriz de compatibilidade teológica e espiritual: PROPOSTA.
+- Prioridade Evocação e Invocação: proposta de sequência documental.
+- Agentes-HNK e dimensão astral-virtual: conceitos não definidos; capacidades não implementadas.
+- Constituição de Lucidez V1 e mapa de autoridade: permanecem vigentes, sem alteração.
+
+**Lacuna constitucional registrada:** a Constituição de Lucidez V1 consultada contém a Lei Máxima do Amor e referência aos ensinamentos de Deus–Jesus, mas não formaliza em cláusula identitária todos os elementos da posição cristã pentecostal recuperada em “Aprovação e próxima etapa.txt”. A declaração permanece documentada como posição do criador em fonte de conversa; sua incorporação constitucional exige decisão expressa e revisão própria.
+
+A AS de início não autorizou prática espiritual, promoção canônica, alteração constitucional, mudança de autoridade entre projetos ou escrita em HNK-KODE/Bíblia HNK-MAV. A primeira fase permaneceu documental, histórica, conceitual e comparativa. A T03 foi encerrada com os entregáveis publicados e as decisões reservadas apresentadas ao proprietário; o encerramento da avaliação não aprova a matriz 5×5 nem os demais elementos V2.
