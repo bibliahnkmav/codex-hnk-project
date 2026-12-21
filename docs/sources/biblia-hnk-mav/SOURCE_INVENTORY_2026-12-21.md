@@ -194,3 +194,7 @@ Foram lidas as minutas PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.
 ## 33. Leitura substantiva — vigésima quarta rodada
 
 Foram lidas as fontes históricas SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010. SRC-006 não foi lido por permanecer restrito. Relatório: `SUBSTANTIVE_HISTORICAL_SOURCES_SRC002_004_005_008_010_REVIEW_2026-12-21.md`. SRC-002 alinha-se ao limite FE de 20 min; SRC-004 é proposta histórica subordinada à hierarquia posterior; SRC-005 é manuscrito antigo, não FE oficial, com afirmações técnicas sem bibliografia a revisar; SRC-008/009/010 alimentam princípios do PDD 2.0 em revisão, sem aprovar redações específicas. Nenhuma escrita na fonte.
+
+## 34. Leitura substantiva — vigésima quinta rodada
+
+Foram lidas as transcrições Markdown do PDD aprovado de 15/12/2026, Documento Mestre 1.0 e quadros complementares. Relatório: `SUBSTANTIVE_HISTORICAL_PDD_DM1_REVIEW_2026-12-21.md`. PDD e DM1 são fontes históricas aprovadas em seus escopos; DM1 não contém a arquitetura posterior TE/TD/FE obrigatória, formalizada em DEC-003 e especificação v0.1.2. PDD 2.0 e DM2.0 permanecem EM_REVISAO. DOCX não foi reaberto nesta rodada; hashes/cotejos estão nos relatórios da fonte. Nenhuma escrita na fonte.
