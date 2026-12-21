@@ -62,9 +62,9 @@
   ],
   "taxonomy": [
     {
-      "id": "HNK-CLS-000011",
+      "id": "HNK-CLS-000041",
       "dimension": "A",
-      "code": "A2;A4",
+      "code": "A2",
       "classified_element": "Conceito de invocação e método descrito pela fonte",
       "source_ref": "HNK-SRC-000003",
       "locator": "Appendix 1, pp. 155–159, definição de invocation",
@@ -74,9 +74,21 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000012",
+      "id": "HNK-CLS-000042",
+      "dimension": "A",
+      "code": "A4",
+      "classified_element": "Conceito de invocação e método descrito pela fonte",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000043",
       "dimension": "B",
-      "code": "B2;B5",
+      "code": "B2",
       "classified_element": "Finalidades cognitivas/inspiracionais e transformadoras atribuídas pelo autor",
       "source_ref": "HNK-SRC-000003",
       "locator": "Appendix 1, pp. 155–159, definição de invocation",
@@ -86,9 +98,21 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000013",
+      "id": "HNK-CLS-000044",
+      "dimension": "B",
+      "code": "B5",
+      "classified_element": "Finalidades cognitivas/inspiracionais e transformadoras atribuídas pelo autor",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000045",
       "dimension": "C",
-      "code": "C3;C4;C7",
+      "code": "C3",
       "classified_element": "Modalidades simbólica, imagética/mental e sequencial/ritual no enquadramento do texto",
       "source_ref": "HNK-SRC-000003",
       "locator": "Appendix 1, pp. 155–159, definição de invocation",
@@ -98,9 +122,33 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000014",
+      "id": "HNK-CLS-000046",
+      "dimension": "C",
+      "code": "C4",
+      "classified_element": "Modalidades simbólica, imagética/mental e sequencial/ritual no enquadramento do texto",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000047",
+      "dimension": "C",
+      "code": "C7",
+      "classified_element": "Modalidades simbólica, imagética/mental e sequencial/ritual no enquadramento do texto",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000048",
       "dimension": "D",
-      "code": "D1;D6;D7;D10",
+      "code": "D1",
       "classified_element": "Fonte primária; interpretação autoral; alegações de eficácia e estados de consciência não corroborados aqui",
       "source_ref": "HNK-SRC-000003",
       "locator": "Appendix 1, pp. 155–159, definição de invocation",
@@ -110,7 +158,43 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000015",
+      "id": "HNK-CLS-000049",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Fonte primária; interpretação autoral; alegações de eficácia e estados de consciência não corroborados aqui",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000050",
+      "dimension": "D",
+      "code": "D7",
+      "classified_element": "Fonte primária; interpretação autoral; alegações de eficácia e estados de consciência não corroborados aqui",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000051",
+      "dimension": "D",
+      "code": "D10",
+      "classified_element": "Fonte primária; interpretação autoral; alegações de eficácia e estados de consciência não corroborados aqui",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000052",
       "dimension": "E",
       "code": "E-context",
       "classified_element": "Magia do Caos; Peter J. Carroll; Liber Kaos, 1992; vocabulário específico de invocation",
