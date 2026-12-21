@@ -333,3 +333,8 @@ A 21ª rodada registrou inconsistências no índice grego: referências do AT so
 ## 24. Modelos de referência TE/TD/FE
 
 A 22ª rodada examinou os modelos de referência e o fluxo de produção da fonte; o relatório `SUBSTANTIVE_STUDY_REFERENCE_MODELS_REVIEW_2026-12-21.md` (commit `c3e7c56d80a733e931867a5874577ecce9aab169`) não identificou conflito substantivo com a especificação v0.1.2. Snapshot CODEX: 3.207 entradas, 2.679 blobs, 528 diretórios e 33 caminhos relacionados; conteúdo integral dos blobs permanece pendente.
+
+
+## 25. Minutas PDD/Documento Mestre/Manual
+
+A 23ª rodada confirmou que PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 permanecem EM_REVISAO; versões históricas aprovadas continuam válidas. As minutas são coerentes entre si e com a especificação TE/TD/FE, mas não são normas aprovadas. Relatório `SUBSTANTIVE_GOVERNANCE_DRAFTS_REVIEW_2026-12-21.md` (commit `9cd5aa0a3553cd64fa56798a6e7f827e4e6c30b9`). Snapshot CODEX: 3.208 entradas, 2.680 blobs, 528 diretórios e 34 caminhos relacionados.
