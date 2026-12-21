@@ -251,3 +251,13 @@ A pesquisa textual/arquivística já possui dossiês específicos sobre:
 - Corrigida a leitura de cometas: núcleos sólidos de gelo, poeira e rocha; a tese de que a Terra os atravessaria como névoa é obsoleta. A interpretação do dilúvio como evento regional foi identificada como posição de Kardec, não como sentido bíblico único ou consenso geológico.
 - Próxima etapa: Bloco D — Primeira Parte, capítulos X–XII: gênese orgânica, espiritual e mosaica.
 - Cotejo francês-português, revisão item a item e verificação material de variantes permanecem pendentes.
+
+
+## Adendo — Bloco D concluído (2026-12-20)
+
+- Publicado `GENESE_BLOCO_D_V1.md`, cobrindo a Primeira Parte, capítulos X–XII: Gênese orgânica (30 itens), Gênese espiritual (49 itens) e Gênese mosaica (26 itens).
+- No capítulo X, separadas geração espontânea clássica e pesquisa contemporânea sobre abiogênese; princípio vital e eletricidade animal foram classificados como conceitos históricos, não mecanismos científicos atuais.
+- No capítulo XI, a teoria da raça adâmica e a hierarquia de grupos humanos foram identificadas como racistas e cientificamente inválidas. Registrada a analogia colonial da Nova Caledônia como linguagem paternalista e colonialista, não modelo ético HNK.
+- No capítulo XII, auditados os termos hebraicos *yôm*, *rāqîaʿ*, *hāʾādām/ʾădāmâ*, *ṣēlāʿ* e *nāḥāš*. A interpretação de Kardec sobre serpente/adivinho e exílio planetário foi separada do sentido textual e das questões lexicais em debate.
+- Próxima etapa: Bloco E — Segunda Parte, capítulos XIII–XV: caracteres dos milagres, fluidos e milagres do Evangelho.
+- Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes.
