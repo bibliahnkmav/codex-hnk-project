@@ -158,3 +158,8 @@ Snapshot `08ef093c25c421bc8d033c96baba011fb4b9f94e`, árvore recursiva não trun
 ## 13. Snapshot após a 19ª rodada substantiva
 
 Snapshot `70847a00719eb10a9f3ce94736d4155db3f1bef9`, árvore recursiva não truncada: 3.204 entradas, 2.676 blobs, 528 diretórios e 30 caminhos relacionados. Comparado ao snapshot anterior, acréscimo de um relatório de revisão das matrizes hebraicas. A cobertura de nomes/caminhos não equivale à leitura integral dos blobs; conteúdo integral permanece pendente.
+
+
+## 14. Snapshot após a 20ª rodada substantiva
+
+Snapshot `65c8e6a8dba654ef500c44f6a1887c4adeb4804b`, árvore recursiva não truncada: 3.205 entradas, 2.677 blobs, 528 diretórios e 31 caminhos relacionados. Comparado ao snapshot anterior, acréscimo de um relatório de protocolo textual/licenças e um relatório de matrizes hebraicas já refletido na sequência de atualização; a contagem vigente é a retornada pela árvore. A leitura integral do conteúdo permanece pendente.
