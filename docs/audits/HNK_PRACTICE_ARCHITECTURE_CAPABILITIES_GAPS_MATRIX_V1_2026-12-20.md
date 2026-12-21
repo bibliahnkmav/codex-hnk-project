@@ -79,14 +79,14 @@ This audit does not change the existing owner-approved direction:
 4. Do not store private reflection in generic progress or persist it before ADR-002 identity, encryption, recovery/loss, deletion and security gates pass.
 5. Do not claim offline support without explicit end-to-end evidence for the exact flow and assets.
 6. Do not award generic XP, canonical Day completion, rank or seals without a separate governing authorization.
-7. Preserve Christian/Biblical and Kardecist source separation and HNK-MAV editorial authority.
+7. Preserve the identity, source provenance, and boundaries of each CODEX-HNK-owned domain.
 8. Keep product specifications in their actual Draft for product review state until the owner explicitly approves them.
 
 ## 6. Recommended next implementation order
 
 1. Resolve ADR wording inconsistencies without changing the accepted technical decisions or gates.
 2. Decide and implement the versioned cross-domain catalog/admission boundary, including source/version/approval provenance.
-3. Choose one low-risk first practice with complete required renderer coverage and approved content; if approved HNK-MAV content and rights are not available, use a neutral engineering fixture.
+3. Choose one low-risk practice based on a CODEX-HNK-governed source with complete renderer coverage and verified rights; otherwise use a neutral engineering fixture.
 4. Connect the practice to the existing Quest Runtime and demonstrate start, pause, resume, early exit and return to Portal.
 5. Implement the generic IndexedDB `QuestSnapshotStore` adapter with schema/migration, atomicity, quota, corruption, blocked upgrade and deletion behavior.
 6. Add versioned progress export/import and tests if included in the release scope.
