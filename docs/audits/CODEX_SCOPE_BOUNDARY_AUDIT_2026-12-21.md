@@ -279,3 +279,12 @@ Os quatro arquivos MAV ambíguos também devem ser reclassificados, agora com co
 Os quatro arquivos MAV ambíguos foram examinados e classificados em `docs/audits/MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md`. Eles foram preservados como corpus de pesquisa MAV e propostas arquiteturais CODEX; não são cópias do conteúdo editorial do repositório Bíblia HNK-MAV.
 
 A leitura de README, CHANGELOG, CONTRIBUTING e DEC-2026-12-20-006 do repositório-fonte revelou que os materiais de terceiros exigem autorização/licença compatível, os metadados do repositório não declaram licença pública e a decisão DEC-006 não concede direitos de reprodução/distribuição ao CODEX-HNK ou Portal. Até resolver direitos por componente, limitar a incorporação a referências, metadados, proveniência e análises originais; não copiar integralmente textos/estudos.
+
+
+## 15. Nova fotografia da árvore e varredura de caminhos — 2026-12-21
+
+A árvore recursiva atual foi consultada no snapshot `63ae369c9b80ff805bb0bf19c74a79b5358050f1`, com `truncated: false`: 3.185 entradas, sendo 2.659 blobs e 526 diretórios. A auditoria anterior registrava 2.635 caminhos em snapshot anterior; os números não são comparáveis sem considerar a evolução do repositório.
+
+A varredura de caminhos por `mav|biblical|bible|biblia|psalm|salmo|scripture|spirituality|espiritualidade` encontrou 17 caminhos, todos classificados em `docs/audits/CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md`. Quatro são os arquivos MAV ambíguos já preservados; os demais são artefatos de decisão, inventário, auditoria e integração modular. Os quatro arquivos bíblicos/editoriais retirados continuam ausentes do snapshot atual.
+
+A busca textual de conteúdo por sete termos retornou zero resultados não utilizáveis. Isso não comprova ausência de ocorrências. A leitura integral dos 2.659 blobs não foi realizada; a varredura de conteúdo permanece pendente. Tarefa 01 continua aberta e a tarefa 02 não pode começar.
