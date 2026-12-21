@@ -1,0 +1,261 @@
+{
+  "schema_version": "HNK-RESEARCH-RECORD-0.1",
+  "object": {
+    "id": "HNK-OBJ-000003",
+    "title": "Definição de invocação no Liber KKK",
+    "tradition": "Magia do Caos",
+    "author": "Peter J. Carroll",
+    "object_type": "doctrine_concept",
+    "description": "No apêndice Liber KKK de Liber Kaos, invocação é definida pelo autor como sintonia deliberada da consciência e do inconsciente com um núcleo arquetípico ou significativo de pensamento; o texto associa a operação a estados de inspiração ou possessão. O registro descreve a definição, sem detalhar ou recomendar execução.",
+    "historical_context": "Obra de magia do caos publicada em 1992; apêndice 1, Liber KKK. A edição consultada declara copyright de 1992.",
+    "original_language": "Inglês",
+    "related_sources": [
+      "HNK-SRC-000003"
+    ],
+    "scope": "Teste documental delimitado à fonte, edição e localização identificadas; não representa automaticamente a tradição inteira.",
+    "rights_status": "Obra protegida por direitos autorais; cópia digital em repositório de terceiros. Direitos de acesso/reprodução não verificados. Não reproduzir conteúdo extenso.",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00"
+  },
+  "scope": "M5 — teste comparativo controlado do modelo M2/M3/M4; análise documental sem execução de práticas.",
+  "sources": [
+    {
+      "id": "HNK-SRC-000003",
+      "author": "Peter J. Carroll",
+      "title": "Liber Kaos",
+      "work": "Liber Kaos, Appendix 1 — Liber KKK",
+      "edition": "Primeira edição, 1992",
+      "publisher": "Weiser Books / Red Wheel/Weiser",
+      "publication_date": "1992",
+      "language": "Inglês",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "source_type": "primary",
+      "url": "https://libraryofagartha.com/Occultism/Magian%20Jewish%20Occultism/Other%20Left%20Hand%20Path/Peter%20Carrol/Peter-Carroll-Liber-Kaos-1-eBook-PDF.pdf",
+      "rights_status": "Obra protegida por direitos autorais; cópia digital em repositório de terceiros. Direitos de acesso/reprodução não verificados. Não reproduzir conteúdo extenso.",
+      "integrity_limitations": "Fonte protegida por direitos autorais; a análise usa paráfrase. O objeto é uma definição específica do apêndice, não toda a Magia do Caos. Nenhuma prática foi executada ou recomendada.",
+      "consulted_at": "2026-12-21T20:00:00-03:00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HNK-CLM-000003",
+      "statement": "Carroll define invocação como sintonia deliberada com um núcleo arquetípico ou significativo de pensamento e afirma que ela pode produzir estados de inspiração ou possessão.",
+      "claim_type": "interpretive",
+      "source_refs": [
+        "HNK-SRC-000003"
+      ],
+      "supporting_material": [
+        "A fonte identificada contém a formulação descrita no registro."
+      ],
+      "counterevidence": [],
+      "interpretations": [
+        "Documenta a definição e a afirmação do autor; não comprova eficácia, ontologia arquetípica ou a natureza dos estados descritos."
+      ],
+      "epistemic_status": "DOCUMENTED",
+      "confidence": "Moderada para a identificação da diferença conceitual; baixa para generalizações sobre a tradição.",
+      "limitations": [
+        "Fonte protegida por direitos autorais; a análise usa paráfrase.",
+        "O objeto é uma definição específica do apêndice, não toda a Magia do Caos.",
+        "Nenhuma prática foi executada ou recomendada."
+      ]
+    }
+  ],
+  "taxonomy": [
+    {
+      "id": "HNK-CLS-000041",
+      "dimension": "A",
+      "code": "A2",
+      "classified_element": "Conceito de invocação conforme a definição de Peter J. Carroll.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "A unidade é a definição autoral registrada no apêndice Liber KKK; não deve ser fundida com o método descrito nem generalizada para toda a Magia do Caos.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000042",
+      "dimension": "A",
+      "code": "A4",
+      "classified_element": "Método de invocação descrito na definição — subobjeto distinto do conceito.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "A fonte descreve um método, mas o registro permanece documental. A classificação não representa execução, experiência ou recomendação operacional.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000043",
+      "dimension": "B",
+      "code": "B2",
+      "classified_element": "Função cognitiva/inspiracional associada pelo autor à definição.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "A fonte associa a operação a inspiração e a um núcleo de pensamento; B2 é classificação analítica do conteúdo autoral, não confirmação de eficácia ou mecanismo.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000044",
+      "dimension": "B",
+      "code": "B5",
+      "classified_element": "Possível função transformadora — classificação parcial e inferencial.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "O piloto admite B5 somente se a finalidade estiver declarada ou se a inferência for justificada. Neste recorte, a transformação não está suficientemente estabelecida como finalidade; manter como parcial e reavaliável.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "PARTIALLY_CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000048",
+      "dimension": "D",
+      "code": "D1",
+      "classified_element": "Liber KKK em Liber Kaos como fonte primária da definição autoral.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "A fonte primária documenta o que Carroll define como invocação; não comprova ocorrência, eficácia ou explicação metafísica.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000049",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Interpretação e enquadramento autoral do conceito.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "O conteúdo é a interpretação apresentada pelo autor; deve ser distinguido de uma validação independente das afirmações associadas.",
+      "attribution_origin": "source_declared",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000051",
+      "dimension": "D",
+      "code": "D10",
+      "classified_element": "Eficácia, ocorrência de estados de consciência e explicação metafísica — questões não resolvidas neste registro.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "O texto, isoladamente, não resolve a eficácia ou a explicação das experiências associadas. D10 se refere a essas questões específicas, não à existência da definição textual.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000053",
+      "dimension": "C",
+      "code": "C1",
+      "classified_element": "Modalidade textual da definição consultada.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "C1 descreve a fonte textual que define o conceito. As modalidades do método descrito (C3, C4 ou C7) não são mantidas sem localização e evidência específicas no trecho correspondente.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de revisão documental",
+      "status": "CLASSIFIED"
+    }
+  ],
+  "epistemic_assessments": [
+    {
+      "id": "HNK-EPI-000003",
+      "claim_ref": "HNK-CLM-000003",
+      "assessment": "Documenta a definição e a afirmação do autor; não comprova eficácia, ontologia arquetípica ou a natureza dos estados descritos.",
+      "evidence_refs": [
+        "HNK-SRC-000003"
+      ],
+      "counterevidence_refs": [],
+      "confidence": "Moderada para a identificação da diferença conceitual; baixa para generalizações sobre a tradição.",
+      "limitations": [
+        "Fonte protegida por direitos autorais; a análise usa paráfrase.",
+        "O objeto é uma definição específica do apêndice, não toda a Magia do Caos.",
+        "Nenhuma prática foi executada ou recomendada."
+      ],
+      "reviewer": "Analista HNK — avaliação preliminar"
+    }
+  ],
+  "compatibility_assessments": [
+    {
+      "id": "HNK-CMP-000003",
+      "scope": "Compatibilidade do objeto específico: Definição de invocação no Liber KKK",
+      "result": "K3",
+      "criteria": [
+        "T03",
+        "T04",
+        "E01",
+        "E02",
+        "E03",
+        "I01",
+        "I02"
+      ],
+      "convergences": [],
+      "tensions": [
+        "Uso técnico de invocação com significado distinto do uso cristão.",
+        "Possibilidade de estados descritos como possessão, sem equivalência demonstrada com ação do Espírito Santo."
+      ],
+      "incompatibilities": [],
+      "objections": [
+        "Não generalizar a conclusão para a tradição inteira."
+      ],
+      "rationale": "A definição e os pressupostos operacionais diferem da invocação cristã de Deus e não podem ser equiparados à oração ou à atuação do Espírito Santo. A associação com estados de possessão e com categorias arquetípicas cria tensão teológica e institucional. O objeto delimitado não permite condenar ou classificar toda a tradição como incompatível.",
+      "confidence": "Moderada para a identificação da diferença conceitual; baixa para generalizações sobre a tradição.",
+      "limitations": [
+        "Fonte protegida por direitos autorais; a análise usa paráfrase.",
+        "O objeto é uma definição específica do apêndice, não toda a Magia do Caos.",
+        "Nenhuma prática foi executada ou recomendada."
+      ],
+      "reviewer": "Analista HNK — proposta não decisória",
+      "authority": null
+    }
+  ],
+  "governance": {
+    "status": "APPROVED",
+    "decision_ref": "HNK-DEC-000006",
+    "authority": "Proprietário HNK",
+    "decision_date": "2026-12-21",
+    "approved_scope": "Aprovação documental das classificações e justificativas revisadas pela Matriz HNK V0.2 nos cinco objetos M5; não constitui aprovação doutrinária nem autorização de aplicação.",
+    "rationale": "Aprovado pelo proprietário (AS) após revisão versionada e relatório do piloto documental.",
+    "conditions": [
+      "Aprovação restrita ao escopo documental descrito em DEC-2026-12-21-010.",
+      "Nenhuma prática, ritual, evocação, invocação ou comunicação mediúnica autorizada.",
+      "Resultados de compatibilidade K permanecem delimitados ao objeto e fonte examinados.",
+      "Pendências de cotejo textual e direitos permanecem válidas."
+    ]
+  },
+  "application": {
+    "authorized": false,
+    "purpose": null,
+    "scope": "Nenhuma prática ou aplicação autorizada por este registro.",
+    "audience": null,
+    "responsible": null,
+    "risk_assessment": "Não avaliado como aplicação, pois a pesquisa é exclusivamente documental.",
+    "consent_requirements": [],
+    "safeguards": [
+      "Não executar práticas ou rituais nesta etapa."
+    ],
+    "stop_conditions": [
+      "Interromper qualquer tentativa de converter este registro em instrução operacional sem aprovação própria."
+    ],
+    "approval_ref": null
+  },
+  "provenance": {
+    "model_version": "HNK-RESEARCH-RECORD-0.1",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:30:00-03:00",
+    "analyst": "Analista HNK — elaboração assistida; decisão reservada ao proprietário",
+    "revision_history": [
+      "V0.1 — registro de teste comparativo M5; sujeito à revisão do proprietário.",
+      "V0.2-REVIEW — revisão proposta após piloto da Matriz HNK V0.2; não aprovada nem promovida; M5 V0.1 preservada como histórico.",
+      "V0.2 — promovido e aprovado no escopo documental pelo proprietário em 2026-12-21; ver DEC-2026-12-21-010 (HNK-DEC-000006)."
+    ],
+    "related_records": [
+      "M2 V0.2",
+      "M3 V0.1",
+      "M4 V0.1",
+      "HNK_MATRIX_V0.2_DOCUMENTARY_PILOT_REPORT",
+      "DEC-2026-12-21-010-M5-RECORDS-V0.2-APPROVAL"
+    ]
+  }
+}
