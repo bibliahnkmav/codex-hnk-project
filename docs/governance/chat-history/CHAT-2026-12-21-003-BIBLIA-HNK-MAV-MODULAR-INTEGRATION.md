@@ -67,3 +67,17 @@ Foi criado `docs/audits/CODEX_BIBLE_HNK_MAV_REMEDIATION_REASSESSMENT_2026-12-21.
 - `docs/implementation/HNK_PRACTICE_IMPLEMENTATION_PREFLIGHT_AND_PORTAL_SHELL_V0.md`.
 
 Os Product Brief e First Journey permanecem como drafts genéricos; o Portal e o schema não foram alterados nesta revisão. A opção específica de estudo bíblico e a modelagem TE/TD/FE exigem decisão de produto e schema versionado, com migração e testes. Os gates de direitos, aprovação, proveniência e renderer permanecem fail-closed.
+
+## 9. Leitura substantiva da fonte — primeira rodada
+
+Foi feita leitura direta dos princípios editoriais consolidados, política de status/versões, status dos documentos, DEC-003 a DEC-006, especificação TE/TD/FE v0.1.2, templates TE/TD/FE/FE-NA, textos aprovados e notas de status dos Salmos 23 e 91, além de README e CONTRIBUTING.
+
+O relatório completo desta rodada está em `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SOURCE_REVIEW_2026-12-21.md` (commit `b7e9c2ccc01aa993e81a6bd69e3fb387cc022b6a`). Conclusões verificadas:
+- TE → TD → FE oficial é a cadeia metodológica obrigatória;
+- FE-NA é modalidade contextual opcional, não quarto modelo-base;
+- TEMPLATE não significa estudo instanciado ou aprovado;
+- os textos dos Salmos 23 e 91 estão aprovados, mas os estudos TE/TD/FE oficiais permanecem NÃO_INICIADOS;
+- estudos históricos/exploratórios não podem ser promovidos automaticamente a TE;
+- DEC-006 não concede direitos de reprodução/distribuição ao CODEX/Portal/terceiros.
+
+A leitura não abrangeu integralmente os 135 arquivos. A fonte foi consultada somente para leitura; nenhum commit ou alteração foi realizado nela. A tarefa 01 permanece aberta.
