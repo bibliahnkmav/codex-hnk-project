@@ -126,3 +126,7 @@ Foram lidas as transcrições do PDD atualizado de 15/12/2026 e do Documento Mes
 ## 16. Leitura substantiva — sexta rodada: fontes SRC e reconciliações
 
 Foram lidos SRC-001, SRC-005, SRC-008, cópias reconciliadas SRC-005/SRC-008 e auditorias de fechamento/integridade/estrutura SRC-001 a SRC-010. Relatório: `SUBSTANTIVE_SOURCE_TRANSCRIPTS_REVIEW_2026-12-21.md`. SRC-001 é estudo histórico, não TE; SRC-005 é manuscrito de palestra, não FE oficial; SRC-008 é discussão histórica, não aprovação isolada; SRC-006 permanece restrito; SRC-003 e SRC-007 têm transcrições com limites de equivalência; Banco Mestre histórico não foi migrado integralmente. SRC-002, SRC-004, SRC-009 e SRC-010 ainda não foram lidos integralmente nesta rodada. Nenhuma escrita na fonte.
+
+## 17. Leitura substantiva — sétima rodada
+
+Foram lidos integralmente SRC-002, SRC-004, SRC-009 e SRC-010. O relatório está em `SUBSTANTIVE_SRC_002_004_009_010_REVIEW_2026-12-21.md`. SRC-002 é planejamento histórico de mensagem de até 20 minutos; a regra atual de FE está formalizada em DEC-005/especificação. SRC-004 é proposta histórica de integração Bíblia/NA/terapia; a hierarquia posterior prevalece. SRC-009 e SRC-010 são propostas históricas sobre acessibilidade e familiaridade bíblica; não substituem texto canônico nem decisões controladas. Com esta rodada, SRC-001 a SRC-010 possuem classificação substantiva inicial, exceto a leitura contextual integral do SRC-006, que permanece restrito. Nenhuma escrita na fonte.
