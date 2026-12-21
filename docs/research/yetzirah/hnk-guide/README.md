@@ -3,7 +3,7 @@
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
-**Estado:** EM DESENVOLVIMENTO — 15 DE 22 FICHAS APROVADAS  
+**Estado:** EM DESENVOLVIMENTO — 16 DE 22 FICHAS APROVADAS  
 **Última atualização:** 2026-12-21
 
 ## Finalidade
@@ -50,7 +50,7 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | ז | Zayin | APROVADA |
 | ח | Chet | APROVADA |
 | ט | Tet | APROVADA |
-| י | Yod | PENDENTE |
+| י | Yod — A Vinculadora | APROVADA |
 | ל | Lamed | PENDENTE |
 | נ | Nun | PENDENTE |
 | ס | Samekh | PENDENTE |
@@ -58,7 +58,7 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | צ | Tsadi | PENDENTE |
 | ק | Qof | PENDENTE |
 
-**Contagem editorial:** 15 fichas aprovadas; 7 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
+**Contagem editorial:** 16 fichas aprovadas; 6 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
 
 ## Recensão e correspondências
 
@@ -96,7 +96,7 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ח Chet — A Comunicadora](LETTERS/14-CHET.md)
 - [ט Tet — A Apreciadora](LETTERS/15-TET.md)
 
-## Propostas em elaboração\n\n- [י Yod — A Vinculadora (proposta, não aprovada)](LETTERS/16-YOD-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
+## Propostas em elaboração\n\n- [י Yod — A Vinculadora](LETTERS/16-YOD-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
 
