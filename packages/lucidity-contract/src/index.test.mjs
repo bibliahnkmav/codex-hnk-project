@@ -1,33 +1,40 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {
-  assertLucidityRecord,
-  createLucidityRecord,
-  legacyUnclassified
-} from './index.mjs';
+import { assertLucidityRecord, createLucidityRecord } from './index.mjs';
 
-test('legacy content is explicitly unclassified without inferred authority', () => {
-  const record = legacyUnclassified('day-001');
-  assert.equal(record.state, 'LEGACY_UNCLASSIFIED');
-  assert.equal(record.provenance.classification, 'explicitly-not-inferred');
+const valid = () => ({
+  id: 'record-1', kind: 'HYPOTHESIS', statement: 'A hypothesis awaiting examination.',
+  status: 'UNRESOLVED',
+  provenance: { origin: 'test-fixture', author: 'HNK', enteredBy: 'TW', recordedAt: '2026-12-21T12:00:00Z', sourceRefs: [] },
+  epistemic: { belief: 'May merit consideration.', doubt: 'No conclusion is established.', proofScope: 'NONE', evidenceRefs: [], alternativeHypotheses: [] },
+  audit: { createdAt: '2026-12-21T12:00:00Z', version: 1 }
+});
+
+test('accepts a valid unresolved documentary V1 record', () => {
+  const record = createLucidityRecord(valid());
   assert.equal(assertLucidityRecord(record), true);
 });
 
-test('evidence state requires an evidence reference', () => {
-  const record = createLucidityRecord({ subjectId: 'claim-1', state: 'EVIDENCE_ATTACHED' });
-  assert.throws(() => assertLucidityRecord(record), /requires evidenceRefs/);
+test('rejects missing provenance and unknown fields', () => {
+  const missing = valid(); delete missing.provenance.recordedAt;
+  assert.throws(() => assertLucidityRecord(missing), /missing provenance.recordedAt/);
+  const extra = valid(); extra.subjectId = 'legacy-field';
+  assert.throws(() => assertLucidityRecord(extra), /unknown record property/);
 });
 
-test('canon approval requires review and canon references', () => {
-  const invalid = createLucidityRecord({ subjectId: 'claim-2', state: 'CANON_APPROVED', reviewRefs: ['review-1'] });
-  assert.throws(() => assertLucidityRecord(invalid), /requires reviewRefs and canonRefs/);
+test('does not permit approval without explicit TW authority', () => {
+  const record = valid(); record.status = 'HNK_APPROVED'; record.authority = { approvedBy: 'SYSTEM' };
+  assert.throws(() => assertLucidityRecord(record), /approvedBy=TW/);
+});
 
-  const valid = createLucidityRecord({
-    subjectId: 'claim-2',
-    state: 'CANON_APPROVED',
-    reviewRefs: ['review-1'],
-    canonRefs: ['canon-1'],
-    axes: ['BELIEVE', 'DOUBT', 'PROVE']
-  });
-  assert.equal(assertLucidityRecord(valid), true);
+test('requires predecessor for superseded records and preserves canon constraints', () => {
+  const superseded = valid(); superseded.status = 'SUPERSEDED';
+  assert.throws(() => assertLucidityRecord(superseded), /audit.supersedes/);
+  const canon = valid(); canon.kind = 'CANON';
+  assert.throws(() => assertLucidityRecord(canon), /CANON requires/);
+});
+
+test('accepts canonical approval only with explicit authority', () => {
+  const record = valid(); record.kind = 'CANON'; record.status = 'HNK_APPROVED'; record.authority = { approvedBy: 'TW' };
+  assert.equal(assertLucidityRecord(record), true);
 });
