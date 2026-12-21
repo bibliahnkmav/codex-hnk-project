@@ -97,13 +97,13 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ז Zayin — A Identificadora](LETTERS/13-ZAYIN.md)
 - [ח Chet — A Comunicadora](LETTERS/14-CHET.md)
 - [ט Tet — A Apreciadora](LETTERS/15-TET.md)
-- [י Yod — A Vinculadora](LETTERS/16-YOD-PROPOSAL.md)
-- [ל Lamed — A Realizadora](LETTERS/17-LAMED-PROPOSAL.md)
-- [נ Nun — A Dinamizadora](LETTERS/18-NUN-PROPOSAL.md)
-- [ס Samekh — A Assertiva](LETTERS/19-SAMEKH-PROPOSAL.md)
-- [ע Ayin — A Jubilosa](LETTERS/20-AYIN-PROPOSAL.md)
-- [צ Tsadi — A Reflexiva](LETTERS/21-TSADI-PROPOSAL.md)
-- [ק Qof — A Restauradora](LETTERS/22-QOF-PROPOSAL.md)
+- [י Yod — A Vinculadora](LETTERS/16-YOD.md)
+- [ל Lamed — A Realizadora](LETTERS/17-LAMED.md)
+- [נ Nun — A Dinamizadora](LETTERS/18-NUN.md)
+- [ס Samekh — A Assertiva](LETTERS/19-SAMEKH.md)
+- [ע Ayin — A Jubilosa](LETTERS/20-AYIN.md)
+- [צ Tsadi — A Reflexiva](LETTERS/21-TSADI.md)
+- [ק Qof — A Restauradora](LETTERS/22-QOF.md)
 
 ## Pendências editoriais
 
