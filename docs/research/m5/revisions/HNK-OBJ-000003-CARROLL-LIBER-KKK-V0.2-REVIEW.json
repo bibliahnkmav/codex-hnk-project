@@ -107,7 +107,7 @@
       "justification": "O piloto admite B5 somente se a finalidade estiver declarada ou se a inferência for justificada. Neste recorte, a transformação não está suficientemente estabelecida como finalidade; manter como parcial e reavaliável.",
       "attribution_origin": "analyst_inferred",
       "responsible": "Analista HNK — proposta de pesquisa",
-      "status": "CLASSIFIED"
+      "status": "PARTIALLY_CLASSIFIED"
     },
     {
       "id": "HNK-CLS-000048",
@@ -155,6 +155,18 @@
       "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
       "attribution_origin": "analyst_inferred",
       "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000053",
+      "dimension": "C",
+      "code": "C1",
+      "classified_element": "Modalidade textual da definição consultada.",
+      "source_ref": "HNK-SRC-000003",
+      "locator": "Appendix 1, pp. 155–159, definição de invocation",
+      "justification": "C1 descreve a fonte textual que define o conceito. As modalidades do método descrito (C3, C4 ou C7) não são mantidas sem localização e evidência específicas no trecho correspondente.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de revisão documental",
       "status": "CLASSIFIED"
     }
   ],
