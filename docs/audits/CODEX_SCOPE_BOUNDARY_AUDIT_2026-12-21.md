@@ -343,3 +343,8 @@ A 23ª rodada confirmou que PDD 2.0, Documento Mestre 2.0 e Manual de Publicaç�
 ## 26. Fontes históricas SRC-002/004/005/008/009/010
 
 A 24ª rodada examinou seis fontes históricas. SRC-005 permanece manuscrito não oficial, com claims técnicos sem bibliografia a revisar; SRC-006 continua restrito e não foi lido; SRC-008/009/010 informam princípios incorporados no PDD 2.0 EM_REVISAO. Relatório `SUBSTANTIVE_HISTORICAL_SOURCES_SRC002_004_005_008_010_REVIEW_2026-12-21.md` (commit `1c3f46cc8467eb66abfe24dd5dd961d1628528b2`). Snapshot CODEX: 3.209 entradas, 2.681 blobs, 528 diretórios e 35 caminhos relacionados.
+
+
+## 27. Fontes normativas históricas PDD/Documento Mestre 1.0
+
+A 25ª rodada revisou as transcrições históricas do PDD aprovado de 15/12/2026 e Documento Mestre 1.0. Os documentos permanecem fontes históricas aprovadas em seus escopos; a arquitetura TE/TD/FE foi formalizada posteriormente e não deve ser retroprojetada sobre DM1. Relatório `SUBSTANTIVE_HISTORICAL_PDD_DM1_REVIEW_2026-12-21.md` (commit `9daa04ce14798d1abf4df5acf61d412ece59e5fc`). Snapshot CODEX: 3.210 entradas, 2.682 blobs, 528 diretórios e 36 caminhos relacionados.
