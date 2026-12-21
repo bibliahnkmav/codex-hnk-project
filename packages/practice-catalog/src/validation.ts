@@ -75,7 +75,7 @@ export function validatePracticeCatalogEntry(input: unknown): string[] {
     "renderer_coverage_ref", "safety_review_ref", "admission",
   ], "entry", errors);
 
-  if (input.schema_version !== PRACTICE_CATALOG_SCHEMA_VERSION) errors.push("unsupported schema_version (expected 2.0.0)");
+  if (input.schema_version !== PRACTICE_CATALOG_SCHEMA_VERSION) errors.push("unsupported schema_version (expected 3.0.0)");
   if (!nonEmpty(input.practice_id)) errors.push("practice_id is required");
   if (!nonEmpty(input.catalog_version)) errors.push("catalog_version is required");
   if (!LIFECYCLES.has(String(input.lifecycle))) errors.push("unknown lifecycle");
