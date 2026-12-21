@@ -153,3 +153,8 @@ Comparado ao snapshot anterior `c4b0e1e781d573af5d1b56d4dadf71380131038b`, acré
 ## 12. Snapshot após a 18ª rodada de revalidação da fronteira
 
 Snapshot `08ef093c25c421bc8d033c96baba011fb4b9f94e`, árvore recursiva não truncada: 3.203 entradas, 2.675 blobs, 528 diretórios e 29 caminhos com termos relacionados. Comparado ao snapshot anterior, acréscimo de um relatório de auditoria da fronteira modular. A busca de conteúdo permanece inconclusiva e a leitura integral dos blobs segue pendente.
+
+
+## 13. Snapshot após a 19ª rodada substantiva
+
+Snapshot `70847a00719eb10a9f3ce94736d4155db3f1bef9`, árvore recursiva não truncada: 3.204 entradas, 2.676 blobs, 528 diretórios e 30 caminhos relacionados. Comparado ao snapshot anterior, acréscimo de um relatório de revisão das matrizes hebraicas. A cobertura de nomes/caminhos não equivale à leitura integral dos blobs; conteúdo integral permanece pendente.
