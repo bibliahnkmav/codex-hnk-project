@@ -298,3 +298,8 @@ Nova leitura recursiva em `main` no snapshot `d673daf5c50c803d2eaeffcc1197a033bc
 ## 17. Atualização da auditoria — 13ª/14ª rodadas e busca de conteúdo
 
 A revisão substantiva avançou para governança editorial, Salmos 23/91, templates, checklist, protocolo e esquema conceitual. Relatórios: `SUBSTANTIVE_GOVERNANCE_AND_PSALMS_23_91_REVIEW_2026-12-21.md` e `SUBSTANTIVE_TEMPLATES_AND_SCHEMA_REVIEW_2026-12-21.md`. O novo snapshot da árvore CODEX em `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b` tem 3.198 entradas (2.670 blobs, 528 diretórios), sem truncamento, e 24 caminhos com termos relacionados. Busca GitHub de conteúdo retornou zero resultados com `incomplete_results=true`; não permite concluir ausência de referências. A leitura integral dos blobs continua pendente. Tarefa 1 permanece aberta.
+
+
+## 18. Atualização da árvore após as rodadas 15 e 16
+
+Snapshot atual `c4b0e1e781d573af5d1b56d4dadf71380131038b`: 3.201 entradas, 2.673 blobs, 528 diretórios, sem truncamento; 27 caminhos com termos relacionados. A varredura é de nomes/caminhos; conteúdo integral dos blobs permanece pendente. Busca de código GitHub retornou zero resultados com `incomplete_results=true`, não sendo evidência de ausência. Relatório de varredura atualizado em `CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md` (commit `799be24f4c7f623d8c2ac81732500e5a5be41073`).
