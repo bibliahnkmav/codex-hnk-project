@@ -74,7 +74,7 @@
     {
       "id": "HNK-CLS-000002",
       "dimension": "B",
-      "code": "B1;B4;B6;B8;B9",
+      "code": "B1",
       "classified_element": "Relação com Deus, orientação, expressão, proteção e restauração/perdão; funções atribuídas pelo conteúdo, não inferidas como efeitos garantidos",
       "source_ref": "HNK-SRC-000001",
       "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
@@ -85,8 +85,56 @@
     },
     {
       "id": "HNK-CLS-000003",
+      "dimension": "B",
+      "code": "B4",
+      "classified_element": "Relação com Deus, orientação, expressão, proteção e restauração/perdão; funções atribuídas pelo conteúdo, não inferidas como efeitos garantidos",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000004",
+      "dimension": "B",
+      "code": "B6",
+      "classified_element": "Relação com Deus, orientação, expressão, proteção e restauração/perdão; funções atribuídas pelo conteúdo, não inferidas como efeitos garantidos",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000005",
+      "dimension": "B",
+      "code": "B8",
+      "classified_element": "Relação com Deus, orientação, expressão, proteção e restauração/perdão; funções atribuídas pelo conteúdo, não inferidas como efeitos garantidos",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000006",
+      "dimension": "B",
+      "code": "B9",
+      "classified_element": "Relação com Deus, orientação, expressão, proteção e restauração/perdão; funções atribuídas pelo conteúdo, não inferidas como efeitos garantidos",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000007",
       "dimension": "C",
-      "code": "C1;C5",
+      "code": "C1",
       "classified_element": "Modalidade verbal/textual e contemplativa/reflexiva; a passagem não descreve uma cerimônia material",
       "source_ref": "HNK-SRC-000001",
       "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
@@ -96,9 +144,21 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000004",
+      "id": "HNK-CLS-000008",
+      "dimension": "C",
+      "code": "C5",
+      "classified_element": "Modalidade verbal/textual e contemplativa/reflexiva; a passagem não descreve uma cerimônia material",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000009",
       "dimension": "D",
-      "code": "D1;D6",
+      "code": "D1",
       "classified_element": "Fonte textual primária para o conteúdo; interpretação analítica da função e do contexto",
       "source_ref": "HNK-SRC-000001",
       "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
@@ -108,7 +168,19 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000005",
+      "id": "HNK-CLS-000010",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Fonte textual primária para o conteúdo; interpretação analítica da função e do contexto",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000011",
       "dimension": "E",
       "code": "E-context",
       "classified_element": "Judaísmo do Segundo Templo e contexto literário de Mateus; grego koiné; unidade 6:9–13",
