@@ -46,9 +46,9 @@ Therefore, the generic Portal catalog must not invent a Day number or reuse Day-
 
 ## 4. Content and source gate
 
-This shell selects no external source content. Any future practice must use material legitimately governed within CODEX-HNK, with immutable provenance, approval, rights, and domain classification verified before listing, preview, or execution.
+This shell selects no external source content. Any future practice must use a source legitimately governed by its source authority and admitted through CODEX-HNK's catalog gates. External sources, including Bíblia HNK-MAV, may be referenced modularly under DEC-2026-12-21-007. Immutable provenance, exact-version approval, rights for the intended use, safety review, and domain classification must be verified before listing, preview, or execution.
 
-The independent Bíblia HNK-MAV project and its content, studies, translation, editorial process, and repository are outside CODEX-HNK scope. No content from that project may be imported, copied, audited, translated, synchronized, or used as a dependency. If no eligible CODEX-HNK source is available, engineering fixtures must remain neutral and must not be presented as authored domain content.
+The Bíblia HNK-MAV remains an independent editorial project and its repository is read-only for CODEX-HNK. Its materials may be consulted, referenced, audited for provenance, and incorporated modularly under DEC-2026-12-21-007. This shell still selects no external source content. Any later copy/adaptation requires explicit rights clearance for each component and must preserve source identity, approval status, and attribution. If no eligible source is available, engineering fixtures must remain neutral and must not be presented as authored domain content.
 
 Kardecist materials, when introduced, retain their own source and domain labels and must not be silently blended with other domains.
 
