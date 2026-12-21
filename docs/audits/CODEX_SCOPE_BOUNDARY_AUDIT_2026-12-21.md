@@ -358,3 +358,8 @@ A 26ª rodada revisou `BANCO_MESTRE_CENTRAL_FONTE_HISTORICA.md` (v0.1.0, 18/12, 
 ## 29. Políticas e status da fonte
 
 A 27ª rodada identificou desatualização de `STATUS_DOS_DOCUMENTOS.md`: especificação v0.1.2 foi aprovada pela DEC-2026-12-20-006, mas o quadro ainda a lista como v0.1.1 EM_REVISAO. O Plano Mestre seção 11 também conserva pendência antiga sobre TE dos Salmos, superada pela atualização posterior que declara NÃO_INICIADO. Relatório `SUBSTANTIVE_GOVERNANCE_STATUS_BACKUP_REVIEW_2026-12-21.md` (commit `5925538d7be5abe509b615701834fd203569e76d`). Snapshot CODEX: 3.214 entradas, 2.686 blobs, 528 diretórios, 39 caminhos relacionados.
+
+
+## 30. Guias GPT e pacote operacional
+
+A 28ª rodada identificou divergências no Guia Mestre (versão 1.0.2 no cabeçalho vs 1.0.3 no histórico), trechos antigos que mantêm FE derivado diretamente do TE e pacote consolidado 0.1.1 que embute especificação 0.1.1 EM_REVISAO, embora a especificação standalone v0.1.2 esteja APROVADA. O pacote para Fontes GPT permanece EM_REVISAO e precisa ser regenerado. Relatório `SUBSTANTIVE_GPT_GUIDES_AND_PACKAGE_AUDIT_2026-12-21.md` (commit `8b6fc4a4685f945aeb7c332fdb24d1619fea57c5`). Snapshot CODEX: 3.215 entradas, 2.687 blobs, 528 diretórios e 40 caminhos relacionados.
