@@ -7,6 +7,8 @@
 **Authority:** Project owner  
 **Important:** This record distinguishes confirmed decisions, proposals, implementation facts, and unresolved questions. It does not promote drafts or technical findings into owner-approved decisions.
 
+> **Scope correction (2026-12-21):** Historical references in this register to Bible HNK-MAV, biblical studies, biblical source authority, translation, or Portal/catalog admission are superseded for current CODEX-HNK operation by §3. They remain only as historical audit evidence. No Bible-related task may be resumed from those records.
+
 ## 1. Binding synchronization policy
 
 The project owner has directed that **all material CODEX-HNK decisions and project conclusions must be recorded in the official repository; none may remain exclusively in ChatGPT conversations**.
@@ -84,24 +86,15 @@ Recovered direction:
 
 **Repository coverage:** `docs/domains/espiritismo/` contains the charter, decision log, source policy, doctrinal map, bibliography, concept registries and audits. The domain charter remains proposed/pending human approval. The decision log records ESP-DEC-009 (incubation without automatic canon promotion) as an audit recommendation awaiting owner confirmation; do not silently upgrade it to a final owner decision.
 
-## 3. Newly clarified biblical-source relationship — owner decision from 2026-12-20
+## 3. Owner scope boundary — independent projects (2026-12-21)
 
-The project owner explicitly clarified:
+**CURRENT AND CONTROLLING DECISION:** Bíblia HNK-MAV is wholly independent of CODEX-HNK. No Bible HNK-MAV editorial, textual, translation, study, source-audit, maintenance, synchronization, catalog, Portal, or operational work is to be performed in CODEX-HNK. CODEX-HNK must not modify the independent repository `bibliahnkmav/biblia-hnk-mav`, directly or indirectly.
 
-> The biblical text of HNK-MAV is the official biblical text of HNK and will subsequently be translated into HNK-KODE.
+This decision supersedes the earlier integration relationship described in this register and all CODEX-HNK plans, contracts, catalog rules, product requirements, and implementation assumptions that treated Bible HNK-MAV as a CODEX domain, source, dependency, or content provider.
 
-Record this relationship precisely:
+The prior sections and follow-up records concerning HNK-MAV are retained only as historical evidence of superseded proposals and past work. They are not current instructions, approvals, or authorization to continue integration. In particular, the earlier source/translation relationship, catalog admission decisions, and cross-project TE/TD/FE review no longer define CODEX-HNK scope.
 
-- **Bíblia HNK-MAV:** the official biblical source text for HNK (**BIBLICAL SOURCE CANON**), with independent editorial authority and an exclusively Christian scope.
-- **CODEX-HNK:** recognizes and references that official source in its biblical domain and practice architecture. CODEX-HNK does not acquire editorial authority over HNK-MAV.
-- **HNK-KODE:** receives a derived biblical-language translation (**BIBLICAL LANGUAGE TRANSLATION**) from the approved HNK-MAV source text. It does not redefine, replace or silently amend the source text.
-- Each HNK-KODE biblical translation must be traceable to the exact HNK-MAV content identity, version and source reference from which it was translated.
-- Translation must preserve the source meaning, context, depth, promises and spiritual force. Translation review may identify issues or propose improvements, but cannot automatically alter the HNK-MAV source.
-- Any source-text change remains under HNK-MAV's independent editorial governance. Any translation change remains under the applicable HNK-KODE language governance, while preserving source traceability.
-- The Bible HNK-MAV's autonomy is editorial autonomy; it does not mean its text is merely an optional reference. Its approved biblical text is the HNK's official biblical source.
-- This authority relationship does not itself grant CODEX-HNK or HNK-KODE permission to copy or redistribute HNK-MAV content. Rights/permission and exact-version gates remain separate.
-
-**Historical audit finding — resolved in the follow-up recorded below:** at the time of the initial audit, the authority map and system hierarchy did not explicitly encode the official HNK-MAV source / HNK-KODE derived translation relationship. The focused CODEX-HNK integration contract and cross-references have now been published; corresponding contracts in the independent HNK-MAV and HNK-KODE repositories remain separate follow-up work.
+This exclusion statement is the only permitted governance-level reference to the Bible project in CODEX-HNK: it records a negative boundary, not content, doctrine, source material, or an integration contract.
 
 ## 4. Chat-derived work and findings requiring careful classification
 
