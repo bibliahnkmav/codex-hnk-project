@@ -118,3 +118,8 @@ Confirmações: SRC-001 é estudo histórico do Salmo 91, não TE; SRC-005 é ma
 ## 14. Sétima rodada — leitura dos SRC-002, SRC-004, SRC-009 e SRC-010
 
 Foram lidos integralmente SRC-002, SRC-004, SRC-009 e SRC-010. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SRC_002_004_009_010_REVIEW_2026-12-21.md` (commit `fefc7c39895b5b37c9e46b33644547f9c337bc52`). SRC-002 é planejamento histórico de duração; SRC-004 é proposta histórica de integração Bíblia/NA/terapia; SRC-009/010 são propostas históricas de acessibilidade/familiaridade. As decisões posteriores formalizadas prevalecem. Com isso, SRC-001 a SRC-010 têm classificação substantiva inicial, exceto a leitura contextual integral do SRC-006, restrito. A migração integral do Banco Mestre continua pendente. Nenhuma escrita na fonte.
+
+
+## 15. Varredura da árvore CODEX por caminhos — nova fotografia
+
+A árvore recursiva do CODEX foi consultada no snapshot `63ae369c9b80ff805bb0bf19c74a79b5358050f1`, com 3.185 entradas: 2.659 blobs e 526 diretórios, sem truncamento. A varredura de nomes/caminhos identificou 17 caminhos com termos relacionados à Bíblia/MAV, todos classificados em `docs/audits/CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md` (commit `69f1d201831ed46b96e9d669241971755fc83ec8`). Os quatro arquivos MAV ambíguos permanecem preservados; os demais são artefatos de integração/proveniência. A busca textual do conector retornou zero resultados não utilizáveis para sete termos, portanto não comprova ausência de referências em conteúdo. A leitura integral dos 2.659 blobs permanece pendente. A Tarefa 1 não está encerrada.
