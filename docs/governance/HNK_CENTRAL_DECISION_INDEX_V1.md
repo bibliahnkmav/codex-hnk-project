@@ -33,7 +33,7 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | Registro | Estado | Limite |
 |---|---|---|
 | [Architecture Evolution V2](../architecture/CODEX_HNK_ARCHITECTURE_EVOLUTION_V2.md) | PROPOSTA / NÃO CANÔNICA | Documento para avaliação; matriz 5×5 e critérios ainda não aprovados. |
-| [T03 — Governança e avaliação V2](T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md) | EM EXECUÇÃO | Consolida autoridade, estados, riscos, recomendações e decisões reservadas. |
+| [T03 — Governança e avaliação V2](T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md) | CONCLUÍDA COM DECISÕES PENDENTES | Consolida autoridade, estados, riscos, recomendações e decisões reservadas. |
 | [CHAT-006 — Registro de T03](chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md) | REGISTRO DE ETAPA | Aprovação de início e execução documental da T03. |
 
 ## 4. Glossário operacional de estados
