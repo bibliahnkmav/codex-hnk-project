@@ -219,3 +219,8 @@ Foram lidos os índices lexicais hebraico e grego. Relatório: `docs/sources/bib
 ## 33. Vigésima segunda rodada — modelos de referência TE/TD/FE
 
 Foram lidos MODELO_TEOLOGICO_ESPIRITUAL, MODELO_TERAPEUTICO_DEVOCIONAL, MODELO_FOCADO_ESPIRITUALIDADE e FLUXO_DE_PRODUCAO. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_STUDY_REFERENCE_MODELS_REVIEW_2026-12-21.md` (commit `c3e7c56d80a733e931867a5874577ecce9aab169`). Não foi identificado conflito substantivo com a especificação v0.1.2; os modelos de referência são sínteses, enquanto templates e especificação contêm detalhes operacionais. Nenhuma escrita na fonte.
+
+
+## 34. Vigésima terceira rodada — minutas de governança editorial e publicação
+
+Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_DRAFTS_REVIEW_2026-12-21.md` (commit `9cd5aa0a3553cd64fa56798a6e7f827e4e6c30b9`). Os três permanecem EM_REVISAO; versões históricas aprovadas continuam válidas. Coerência geral confirmada, sem promoção de minuta a norma. Nenhuma escrita na fonte.
