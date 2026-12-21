@@ -123,3 +123,12 @@ Foram lidos integralmente SRC-002, SRC-004, SRC-009 e SRC-010. Relatório: `docs
 ## 15. Varredura da árvore CODEX por caminhos — nova fotografia
 
 A árvore recursiva do CODEX foi consultada no snapshot `63ae369c9b80ff805bb0bf19c74a79b5358050f1`, com 3.185 entradas: 2.659 blobs e 526 diretórios, sem truncamento. A varredura de nomes/caminhos identificou 17 caminhos com termos relacionados à Bíblia/MAV, todos classificados em `docs/audits/CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md` (commit `69f1d201831ed46b96e9d669241971755fc83ec8`). Os quatro arquivos MAV ambíguos permanecem preservados; os demais são artefatos de integração/proveniência. A busca textual do conector retornou zero resultados não utilizáveis para sete termos, portanto não comprova ausência de referências em conteúdo. A leitura integral dos 2.659 blobs permanece pendente. A Tarefa 1 não está encerrada.
+
+
+## 16. Reavaliação do catálogo e resultado CI — schema 3.0.0
+
+A revisão de Product Brief, First Journey, contrato/design de admissão, Portal e código do catálogo está em `docs/audits/HNK_PRACTICE_MODULAR_BIBLE_INTEGRATION_REASSESSMENT_2026-12-21.md` (atualizado no commit `215fac5b9af94109f398af4b1bc04eeaab4ac62e`). O Product Brief/First Journey permanecem genéricos e Draft; Portal mantém cinco domínios sem domínio bíblico; o catálogo está vazio; schema 3.0.0 suporta referências externas e direitos, mas ainda não codifica domínio de estudo bíblico nem TE→TD→FE. Isso fica para Tarefas 4 e 8.
+
+Foi encontrado resíduo de validação: `study_models` havia sido removido de `types.ts`, mas ainda era aceito pela lista de chaves em `validation.ts`. Removido em `c3bb2f04223750c3fa670f35f77f2f90954c3688` e adicionado teste de rejeição em `64ce3e875d1b3229770887be99f5c2723551faf6`.
+
+CI: run `50815082541` (HNK Practice catalog validation) **SUCCESS**, com typecheck, 13 testes unitários e typecheck Portal; run `50815081103` (Day 001 Web E2E) **FAILURE** na instalação de dependências, com `ERR_PNPM_NO_LOCKFILE`; build e E2E foram ignorados. O lockfile está versionado no commit; a causa exata da mensagem do runner permanece pendente. Não declarar E2E aprovado.
