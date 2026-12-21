@@ -174,3 +174,7 @@ A fonte avançou dois commits de `ebf18c5649818c041069682e9943c055e413b8cf` para
 ## 28. Leitura substantiva — décima nona rodada
 
 Foram lidas as cinco matrizes contextuais hebraicas do OSHB/WLC v2.2: Gênesis, Torá, históricos, poéticos/sapienciais e proféticos, para H5315 נֶפֶשׁ, H7307 רוּחַ, H3820 לֵב e H3824 לֵבָב. Relatório: `SUBSTANTIVE_HEBREW_CONTEXT_MATRICES_REVIEW_2026-12-21.md`. Extrações de tokens/referências são automatizadas; classificações são preliminares, sem colação crítica ou auditoria morfológica completa. Daniel aramaico, LXX e Peshitta permanecem trilhas separadas. Não é TE oficial nem decisão antropológica. Nenhuma escrita na fonte.
+
+## 29. Leitura substantiva — vigésima rodada
+
+Foram lidos protocolo de base textual/índices linguísticos e registro de fontes digitais, incluindo limites do CAL, BHSA, OSHB/WLC, MorphGNT/SBLGNT, Rahlfs LXX Morphology, WHM e Mova/Elamur. Relatório: `SUBSTANTIVE_TEXTUAL_PROTOCOL_AND_CORPUS_RIGHTS_REVIEW_2026-12-21.md`. A pesquisa exige separação de corpora e status por ocorrência; licenças variam por texto e camada de anotação. BHSA CC BY-NC, MorphGNT EULA/CC BY-SA, OSHB CC BY 4.0; outras fontes exigem verificação. Nenhuma escrita na fonte.
