@@ -134,3 +134,17 @@ Consulta recursiva no HEAD `c4b0e1e781d573af5d1b56d4dadf71380131038b`, árvore n
 | Caminhos com termos relacionados | 27 |
 
 Comparado ao snapshot anterior `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b`, houve acréscimo líquido de 3 arquivos, todos relatórios de auditoria/proveniência da integração modular. Os 27 caminhos são nomes classificados, não leitura integral de seus conteúdos. A busca de código segue sem resultados utilizáveis (`incomplete_results=true`); a leitura integral dos 2.673 blobs permanece pendente.
+
+
+## 11. Snapshot após a 17ª rodada substantiva
+
+Consulta recursiva no HEAD `17071ed480ad53c2e431c767ea7cefa989b42897`, árvore não truncada:
+
+| Tipo | Quantidade |
+|---|---:|
+| Entradas totais | 3.202 |
+| Arquivos (blobs) | 2.674 |
+| Diretórios | 528 |
+| Caminhos com termos relacionados | 28 |
+
+Comparado ao snapshot anterior `c4b0e1e781d573af5d1b56d4dadf71380131038b`, acréscimo líquido de um arquivo, o novo relatório de síntese do rescrito aramaico. A cobertura continua sendo de caminhos/nome, não de leitura integral de conteúdo. A busca de código retornou zero resultados com `incomplete_results=true`; não permite afirmar ausência de referências.
