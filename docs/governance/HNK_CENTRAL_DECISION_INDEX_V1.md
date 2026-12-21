@@ -54,6 +54,13 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-013 — Aprovação M5 e início M6](chat-history/CHAT-2026-12-21-013-M5-APPROVAL-AND-M6-CONSOLIDATION.md) | REGISTRO PUBLICADO | AS aprova M5 no escopo documental e autoriza início da consolidação M6. |
 | [CHAT-014 — Aprovação M6 e encerramento da consolidação](chat-history/CHAT-2026-12-21-014-M6-APPROVAL-AND-CLOSEOUT.md) | REGISTRO PUBLICADO | AS aprova a consolidação metodológica M6 V0.1, com limites explícitos e sem autorização de implementação ou aplicação. |
 
+## 3B. Revisão do roadmap pós-M6
+
+| Registro | Estado | Limite |
+|---|---|---|
+| [CHAT-015 — Autorização para revisão do roadmap](chat-history/CHAT-2026-12-21-015-ROADMAP-REVIEW-AUTHORIZATION.md) | REGISTRO PUBLICADO | AS interpretado contextualmente autoriza apenas revisão documental do roadmap, sem execução. |
+| [CHAT-016 — Revisão do roadmap e encaminhamento T04](chat-history/CHAT-2026-12-21-016-ROADMAP-REVIEW-AND-T04-HANDOFF.md) | REVISÃO CONCLUÍDA; DECISÃO PENDENTE | Recomenda gate decisório do proprietário sobre F-01/Lucidity antes de qualquer remediação técnica. |
+
 ## 4. Auditoria do núcleo e contratos
 
 | Registro | Estado | Limite |
