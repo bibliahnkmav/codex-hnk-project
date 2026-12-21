@@ -49,16 +49,15 @@ Do not show a streak, missed-day warning, countdown, compulsory checklist, or gu
 
 Initial choices:
 1. Espiritualidade cristã
-2. Estudo bíblico
-3. Estudo kardecista
-4. Reflexão e autoconhecimento
-5. Conhecimento e aprendizagem
-6. Desenvolvimento profissional
-7. Criação HNK
+2. Estudo kardecista
+3. Reflexão e autoconhecimento
+4. Conhecimento e aprendizagem
+5. Desenvolvimento profissional
+6. Criação HNK
 
 Each choice has a plain-language description and its source/tradition label. The user may choose **Ainda não sei — mostrar uma prática simples**.
 
-**Important distinction:** Christian biblical study and Kardecist study are separate paths. A comparative study may be offered later as a clearly labeled activity, never as an implicit blend.
+**Domain distinction:** Each path retains its own identity and sources. Any cross-domain comparison must be a clearly labeled activity, never an implicit blend.
 
 **Acceptance:** The user can choose one path or ask for a simple suggestion; no path is preselected on the user's behalf.
 
@@ -96,20 +95,12 @@ A practice card/detail view contains:
 - pause/close guidance;
 - optional reflection prompt, only if the implementation can clearly present it as ephemeral until ADR-002 security gates pass; otherwise omit it from the first slice.
 
-For a biblical practice, the content architecture must preserve the HNK-MAV study sequence:
-1. **Teológico-Espiritual:** foundational analysis, including textual, linguistic, historical, and theological grounding as applicable.
-2. **Terapêutico-Devocional:** official individual reading, reflection, and spiritual application.
-3. **Focado para Espiritualidade:** concise support material for a preacher or short talk of up to 20 minutes.
-
-The theological-spiritual study grounds the other two. A short practice may select a small portion of an approved study, but it must not rewrite or weaken the underlying biblical meaning.
-
 For Kardecist study, identify its own source and framework. Do not label it biblical canon or merge its claims with Christian doctrine.
 
 ### Step 5 — Prática
 
 The user follows one clear action. Examples depend on the selected domain:
 - Christian spirituality: a voluntary prayer or quiet contemplation centered on Jesus.
-- Biblical study: read a selected passage and consult the approved study model.
 - Kardecist study: read a sourced excerpt and note the author's claim separately from personal interpretation.
 - Reflection: respond to an optional, non-diagnostic prompt.
 - Learning: study one concept and explain it in the user's own words.
@@ -216,7 +207,7 @@ The first journey is accepted when:
 3. The user can choose a domain or request a simple suggestion.
 4. The user can continue without selecting a duration.
 5. Practice content exposes purpose, source, and clear instructions.
-6. Christian and Kardecist study paths remain distinct and explicitly sourced.
+6. Each practice domain retains its own identity and source references.
 7. A user can pause, shorten, skip optional reflection, or end without penalty.
 8. Private reflection is not persisted in the first slice; any temporary field is clearly marked ephemeral and excluded from all storage and telemetry.
 9. A resumable session survives a browser reload on the same device, subject to storage availability.
