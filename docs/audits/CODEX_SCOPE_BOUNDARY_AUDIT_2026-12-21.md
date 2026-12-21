@@ -373,3 +373,8 @@ Criado `HNK_MAV_SOURCE_DOCUMENT_REMEDIATION_REGISTER_2026-12-21.md` (commit `183
 ## 32. Auditoria crítica aramaica de Esdras 7:12–26
 
 A fonte avançou para HEAD `25de5d461c4d089c0dda08e3cebf410c45a4c31f`, com auditoria crítica do texto CAL, variantes TM/LXX, 1 Esdras, transcrição Peshitta e contexto aquemênida. Relatório `SUBSTANTIVE_ARAMAIC_CRITICAL_AUDIT_EZRA_7_12_26_REVIEW_2026-12-21.md`. Texto digital foi conferido, mas verbetes individuais e aparatos permanecem pendentes. Snapshot CODEX: 3.217 entradas, 2.689 blobs, 528 diretórios, 42 caminhos relacionados.
+
+
+## 33. Avanço independente da branch main
+
+O CODEX main recebeu PR #70, adicionando catálogo visual de Sefer Yetzirah em `docs/research/yetzirah/`. O novo caminho não pertence à fronteira Bíblia HNK-MAV. Snapshot atual: 3.218 entradas, 2.690 blobs, 528 diretórios, 42 caminhos relacionados; árvore não truncada. A leitura integral dos blobs segue pendente.
