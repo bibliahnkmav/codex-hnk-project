@@ -43,6 +43,10 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [M2 — Taxonomia HNK V0.2](../research/HNK_TAXONOMY_V0.2_M2_APPROVED.md) | APROVADA | Taxonomia documental e analítica; não comprova verdade metafísica nem autoriza práticas. |
 | [M3 — Critérios de Compatibilidade Teológica e Institucional V0.1](HNK_COMPATIBILITY_CRITERIA_M3_V0.1_APPROVED.md) | APROVADA | Metodologia de avaliação; cada objeto exige análise específica. |
 | [DEC-008 — Aprovação da M3](DEC-2026-12-21-008-M3-APPROVAL.md) | APROVADA E REGISTRADA | Aprova somente o escopo metodológico descrito; não aprova tradições, práticas ou a matriz 5×5 como cânone. |
+| [M4 — Modelo de Registro de Pesquisa V0.1](../research/HNK_RESEARCH_RECORD_MODEL_V0.1.md) | APROVADO E PUBLICADO | Modelo de cinco blocos; separa descrição, taxonomia, avaliação epistêmica, compatibilidade, governança e aplicação autorizada. |
+| [M4 — Governança do Registro de Pesquisa V0.1](HNK_RESEARCH_RECORD_GOVERNANCE_V0.1.md) | APROVADA E PUBLICADA | Define autoridade, estados independentes, qualidade, direitos, segurança e versionamento. |
+| [M4 — JSON Schema V0.1](../schemas/HNK_RESEARCH_RECORD_SCHEMA_V0.1.json) | PUBLICADO | Contrato estrutural de dados; não determina verdade, doutrina, compatibilidade ou autorização. |
+| [CHAT-010 — Aprovação e publicação da M4](chat-history/CHAT-2026-12-21-010-M4-APPROVAL-AND-PUBLICATION.md) | REGISTRO PUBLICADO | AS do proprietário e artefatos efetivamente publicados. |
 
 ## 4. Auditoria do núcleo e contratos
 
