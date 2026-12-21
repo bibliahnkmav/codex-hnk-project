@@ -348,3 +348,8 @@ A 24ª rodada examinou seis fontes históricas. SRC-005 permanece manuscrito nã
 ## 27. Fontes normativas históricas PDD/Documento Mestre 1.0
 
 A 25ª rodada revisou as transcrições históricas do PDD aprovado de 15/12/2026 e Documento Mestre 1.0. Os documentos permanecem fontes históricas aprovadas em seus escopos; a arquitetura TE/TD/FE foi formalizada posteriormente e não deve ser retroprojetada sobre DM1. Relatório `SUBSTANTIVE_HISTORICAL_PDD_DM1_REVIEW_2026-12-21.md` (commit `9daa04ce14798d1abf4df5acf61d412ece59e5fc`). Snapshot CODEX: 3.210 entradas, 2.682 blobs, 528 diretórios e 36 caminhos relacionados.
+
+
+## 28. Banco Mestre Central histórico
+
+A 26ª rodada revisou `BANCO_MESTRE_CENTRAL_FONTE_HISTORICA.md` (v0.1.0, 18/12, base inicial em consolidação). A nota sobre ausência de texto integral aprovado do Salmo 23 é histórica e foi superada por arquivo aprovado posterior; a taxonomia de conteúdo TB/NE/CB/ATE/EA/MP/REF/GUIA não deve ser mapeada automaticamente para os modelos atuais. Relatório `SUBSTANTIVE_MASTER_REGISTER_HISTORICAL_REVIEW_2026-12-21.md` (commit `526ccd2122ee46f7f73465c039a07d1e2c83d732`). Snapshot CODEX: 3.211 entradas, 2.683 blobs, 528 diretórios e 37 caminhos relacionados.
