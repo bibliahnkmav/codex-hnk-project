@@ -113,3 +113,8 @@ O PDD é referência histórica aprovada, mas sua vigência consolidada permanec
 Foram examinados SRC-001, SRC-005, SRC-008, as cópias reconciliadas SRC-005/SRC-008 e as auditorias documentais de fechamento, integridade e estrutura SRC-001 a SRC-010. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SOURCE_TRANSCRIPTS_REVIEW_2026-12-21.md` (commit `e1c735e025e65683e50db314d8b1524d4f9f260f`).
 
 Confirmações: SRC-001 é estudo histórico do Salmo 91, não TE; SRC-005 é manuscrito/proposta, não FE oficial; SRC-008 é discussão histórica, não aprovação isolada; SRC-006 permanece restrito; SRC-003/007 têm transcrições com limites de equivalência; o Banco Mestre histórico não foi migrado integralmente. SRC-002, SRC-004, SRC-009 e SRC-010 ainda não foram lidos integralmente nesta rodada. Nenhuma escrita foi feita na fonte.
+
+
+## 14. Sétima rodada — leitura dos SRC-002, SRC-004, SRC-009 e SRC-010
+
+Foram lidos integralmente SRC-002, SRC-004, SRC-009 e SRC-010. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SRC_002_004_009_010_REVIEW_2026-12-21.md` (commit `fefc7c39895b5b37c9e46b33644547f9c337bc52`). SRC-002 é planejamento histórico de duração; SRC-004 é proposta histórica de integração Bíblia/NA/terapia; SRC-009/010 são propostas históricas de acessibilidade/familiaridade. As decisões posteriores formalizadas prevalecem. Com isso, SRC-001 a SRC-010 têm classificação substantiva inicial, exceto a leitura contextual integral do SRC-006, restrito. A migração integral do Banco Mestre continua pendente. Nenhuma escrita na fonte.
