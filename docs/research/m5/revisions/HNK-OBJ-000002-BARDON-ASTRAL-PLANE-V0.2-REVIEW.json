@@ -156,18 +156,6 @@
       "attribution_origin": "analyst_inferred",
       "responsible": "Analista HNK — proposta de pesquisa",
       "status": "CLASSIFIED"
-    },
-    {
-      "id": "HNK-CLS-000030",
-      "dimension": "E",
-      "code": "E-context",
-      "classified_element": "Hermetismo moderno; obra de Franz Bardon; publicação original 1956; edição inglesa 1987",
-      "source_ref": "HNK-SRC-000002",
-      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
-      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
-      "attribution_origin": "analyst_inferred",
-      "responsible": "Analista HNK — proposta de pesquisa",
-      "status": "CLASSIFIED"
     }
   ],
   "epistemic_assessments": [
