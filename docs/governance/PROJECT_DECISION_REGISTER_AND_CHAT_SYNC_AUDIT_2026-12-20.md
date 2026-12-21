@@ -408,3 +408,23 @@ No official TE, TD, FE or FE-NA study was initiated; Salmos 23 and 91 remain NÃ
 
 
 Protocol verification note: the version-history table formatting was corrected after read-back; latest HNK-MAV protocol commit: `1b370bf84a69580a52a8836eec9718851ef102fa`.
+
+
+## Owner approval and canonical identity migration — 2026-12-20
+
+The owner replied **AS** to the consolidated HNK-MAV operational package. This was recorded as explicit approval of SPEC-ESTUDOS-HNK-001 v0.1.2 and its harmonized operational package, under HNK-MAV decision `DEC-2026-12-20-006` (commit `66a7dd81f62da78e39986e0019b82eb806164cdc`).
+
+Approved decisions:
+- FE-NA remains an optional contextual modality, represented as `study_model: FOCADO_ESPIRITUALIDADE`, `delivery_context: NA_RECOVERY`, `content_variant: FE-NA`; it is not a fourth mandatory base model.
+- `TEMPLATE` identifies a template artifact, not an instantiated study's editorial status.
+- Existing canonical text identity/version reconciliation must use primary editorial evidence, preserve legacy identifiers and a mapping/provenance register, and never infer content_id/version from filenames, passage IDs, commit dates or approval status.
+- HNK-MAV created `00_GOVERNANCA/REGISTROS/REGISTRO_MIGRACAO_IDENTIDADE_VERSAO_TEXTOS_CANONICOS.md` (commit `3b770e02df051b2e1464cdf4bf3c4e1088bfb8b0`). Initial inventory records Salmo 23 and Salmo 91 content_id as PENDENTE_DE_IDENTIFICACAO and editorial version as VERSAO_NAO_DETERMINADA pending primary evidence.
+
+Latest known HNK-MAV records:
+- Spec v0.1.2 approved; final status reconciliation commit `be94598557fc4cb4895958767d3805df36680891`.
+- Consolidated review approved; final status reconciliation commit `226a1eab09c4afdc675db294ea952f96fb293964`.
+- FE-NA template metadata harmonized; commit `a1963fcd13d33d01fe8f04c72f6138d448bc06ca`.
+- Status/version policy with template semantics and migration rules; commit `9e670cd5ddedba0ee4e53ecd3c259a09e03ecd09`.
+- Conceptual data schema with delivery_context/content_variant; commit `bb9670d93cd972f566a11efa6532735ccf8ecf72`.
+
+This approval does not start any official study, alter canonical biblical text, grant external reproduction/distribution rights, or admit content into CODEX-HNK Portal. Salmo 23 and Salmo 91 studies remain NOT_INICIADO.
