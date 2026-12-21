@@ -4,7 +4,7 @@
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
 - **Data:** 2026-12-21
 - **Tipo:** determinação de escopo + solicitação de roteiro
-- **Status:** fronteira de escopo determinada pelo proprietário; roteiro publicado como proposta aguardando aprovação.
+- **Status:** registro histórico preservado; a formulação inicial de exclusão ampla foi posteriormente delimitada e supersedida pela DEC-2026-12-21-007.
 
 ## 1. Determinações do proprietário
 
@@ -85,3 +85,17 @@ Foram lidos os materiais de contexto enviados ao projeto:
 A proposta V2 foi incluída na tarefa 03 do roteiro como matéria a avaliar. Não foi aprovada como arquitetura canônica nesta conversa.
 
 A recuperação de arquivos enviados não equivale à leitura integral de todos os chats históricos da conta/projeto GPT. A limitação permanece registrada.
+
+
+## 9. Nota de supersessão — DEC-2026-12-21-007
+
+A formulação da seção 1 registra fielmente uma determinação inicial de separação entre projetos, mas não deve ser lida hoje como proibição absoluta de consultar, referenciar ou incorporar materiais da Bíblia HNK-MAV no CODEX-HNK.
+
+A decisão posterior **DEC-2026-12-21-007 — Integração modular da Bíblia HNK-MAV**, aprovada pelo proprietário, esclareceu a fronteira vigente:
+- a Bíblia HNK-MAV continua independente e seu repositório permanece somente leitura para o CODEX-HNK;
+- o CODEX pode consultar e admitir seletivamente materiais pertinentes como fontes externas modulares;
+- cada uso exige proveniência exata, status editorial, evidência de aprovação, direitos compatíveis com o uso pretendido e rastreabilidade;
+- referência ou adaptação não transfere autoridade editorial nem promove automaticamente o material a cânone CODEX;
+- não há espelhamento integral automático nem escrita no repositório-fonte.
+
+Assim, a seção 1 permanece como histórico da determinação inicial; em caso de conflito operacional, prevalece a DEC-2026-12-21-007 e os documentos vigentes que a implementam. A regra de independência entre os projetos permanece válida; a antiga leitura de exclusão absoluta de materiais foi supersedida.
