@@ -226,3 +226,13 @@ A estrutura editorial registrada neste documento permanece a mesma. A base franc
 - Incluídas salvaguardas contra estigma, culpabilização de familiares, romantização do suicídio, condenação de pessoas falecidas e atribuição de deficiência, doença, pobreza ou violência a dívida espiritual.
 - Com os Blocos A–F, as duas partes e os 19 capítulos da edição FEB de controle estão cobertos por sínteses iniciais. Isso não significa revisão item a item, cotejo francês ou verificação documental de todos os relatos concluídos.
 - Próxima etapa: Bloco G — consolidação integral inicial dos seis blocos, matriz de conceitos, temas transversais, salvaguardas e pendências.
+
+
+## Adendo — consolidação integral inicial dos Blocos A–F (2026-12-20)
+
+- Publicado `CEU_E_INFERNO_CONSOLIDACAO_INTEGRAL_V1.md`, integrando os onze capítulos doutrinários e os oito capítulos de exemplos da estrutura FEB de controle.
+- Consolidada a matriz dos quinze conceitos ESP, mapa de dependências pedagógicas, temas transversais, salvaguardas e seis decisões do proprietário ainda pendentes.
+- Inventariados 66 exemplos nos capítulos II–VIII da Segunda Parte; o capítulo I — O passamento — contém 15 itens teóricos e não integra essa contagem.
+- A consolidação preserva a divergência entre a primeira edição francesa de 1865 (12 capítulos doutrinários) e a quarta edição de 1869 (11 capítulos), bem como a incerteza sobre a base francesa integral da tradução FEB.
+- **Estado:** todas as seções da obra têm sínteses iniciais; revisão item a item, cotejo francês-português, verificação de fontes históricas e validação humana permanecem pendentes.
+- Próxima etapa: revisão fina por fonte e capítulo, começando pela identificação dos testemunhos franceses e auditoria dos exemplos da Segunda Parte.
