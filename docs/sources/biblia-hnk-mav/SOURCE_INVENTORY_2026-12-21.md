@@ -89,3 +89,7 @@ A consulta ao README, CHANGELOG e CONTRIBUTING confirmou que:
 Na verificação final desta sessão, a branch `main` do repositório-fonte já apontava para o commit `3d5057f0f47c3117a6ea7b8373b169665346d2bb`, posterior ao commit de captura `29c8ed7e97a867b9de629f0c161ffe212577a059`. A diferença observada é uma atualização de `docs/pesquisa/A_GRACA_SALVADORA/INDICE_LEXICAL_ARAMAICO_BIBLICO_GRACA_SALVADORA.md` (auditoria de Esdras 7:14).
 
 O inventário permanece corretamente vinculado ao commit de captura original; não foi reescrito para simular uma captura do novo HEAD. A atualização posterior é uma mudança no repositório-fonte observada durante a sessão e não foi executada pelo CODEX-HNK. Para uma próxima sincronização, comparar o commit `29c8ed7e97a867b9de629f0c161ffe212577a059` com `3d5057f0f47c3117a6ea7b8373b169665346d2bb` e registrar a nova fotografia separadamente.
+
+## 10. Catálogo classificatório individual
+
+Foi criado `docs/sources/biblia-hnk-mav/FILE_CLASSIFICATION_CATALOG_2026-12-21.md`, com uma linha para cada um dos 135 arquivos, caminho original, blob SHA, tamanho, classe funcional e estado preliminar. A classificação usa metadados e localização; não afirma leitura integral dos 135 documentos nem validação substantiva de cada afirmação. Status de aprovação continua dependente de evidência explícita no documento e nas decisões.
