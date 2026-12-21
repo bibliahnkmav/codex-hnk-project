@@ -215,3 +215,13 @@ Fontes contemporâneas de saúde e prevenção do suicídio, usadas para salvagu
 - Organização Mundial da Saúde, “Suicide — Questions and Answers”: https://www.who.int/news-room/questions-and-answers/item/suicide
 
 As fontes oficiais descrevem o suicídio como fenômeno complexo e multifatorial, vedando explicações causais simplistas. O HNK utiliza essa informação apenas para impedir estigma, culpabilização e substituição de cuidado clínico por explicações espirituais. O estudo correspondente é `CEU_E_INFERNO_BLOCO_F_V1.md`.
+
+
+## Adendo — estrutura essencial de A Gênese (2026-12-20)
+
+- A edição FEB de controle permanece a 53ª edição, 8ª impressão, Edição Histórica, novembro de 2019, tradução de Guillon Ribeiro da 5ª edição francesa, ISBN 978-85-7328-732-5, 409 páginas.
+- O índice de estudo CEMA informa uma versão de consulta com 53ª edição, 15ª impressão, abril de 2026. Essa impressão não deve ser confundida com a edição FEB de controle de 2019.
+- A estrutura de consulta está organizada em 3 partes, 18 capítulos e 646 itens: Parte I (capítulos I–XII, 391 itens), Parte II (XIII–XV, 135 itens), Parte III (XVI–XVIII, 120 itens).
+- Publicado o estudo estrutural `GENESE_ESTUDO_ESTRUTURAL_V1.md`, com plano de cobertura essencial por Blocos A–G.
+- A ficha FEB declara a tradução a partir da 5ª edição francesa. A divergência cronológica entre testemunhos com folha de rosto de 1869 e o registro BnF com depósito legal de 1872 permanece aberta; nenhum exemplar foi escolhido como cânone.
+- A pesquisa de proveniência, brochuras de 1878, cadeia de matrizes e variantes dos capítulos VII/XV continua nos dossiês especializados, sem bloquear a cobertura essencial.
