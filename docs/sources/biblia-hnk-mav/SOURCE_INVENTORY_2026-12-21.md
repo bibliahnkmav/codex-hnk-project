@@ -110,3 +110,7 @@ Foi realizada leitura direta de:
 - README e CONTRIBUTING.
 
 O relatório substantivo está em `SUBSTANTIVE_SOURCE_REVIEW_2026-12-21.md`. Principais confirmações: a cadeia normativa é TE → TD → FE oficial; FE-NA é modalidade contextual opcional; templates não são estudos instanciados; Salmos 23 e 91 têm textos aprovados, mas TE/TD/FE oficiais NÃO_INICIADOS; materiais históricos não podem ser promovidos automaticamente; direitos de terceiros continuam bloqueando reprodução não autorizada. Esta rodada não equivale à leitura integral dos 135 arquivos.
+
+## 13. Leitura substantiva — segunda rodada
+
+Foram lidos diretamente o Guia Mestre GPT e Histórico v1.0.2, Banco Mestre Central — Fonte Histórica v0.1.0, Plano Mestre v0.1.0, Protocolo de Produção v1.0.1, Checklist de Produção/Revisão/Aprovação e Revisão Consolidada do Pacote Operacional. O relatório complementar está em `SUBSTANTIVE_GOVERNANCE_AND_PROCESS_REVIEW_2026-12-21.md`. A leitura identificou conflito temporal no Plano Mestre: sua seção 11 ainda descreve TE do Salmo 23 como EM_REVISAO, enquanto a retificação posterior, o quadro de status e DEC-2026-12-20-006 mantêm TE/TD/FE como NÃO_INICIADOS. Também identificou a seção 13 do Banco Mestre Central antigo como superada quanto à localização do texto integral aprovado do Salmo 23. Ambos devem ser tratados como registros históricos; o CODEX não editará a fonte. SRC-006 e o Banco Mestre integral que o incorpora permanecem restritos. Nenhuma alteração foi feita no repositório-fonte.
