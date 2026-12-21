@@ -249,3 +249,8 @@ Foram lidas políticas de status/versionamento e backup, Plano Mestre, Status do
 ## 39. Vigésima oitava rodada — guias GPT e pacote consolidado
 
 Foram auditados Guia Mestre, Guia Operacional, README do pacote e Pacote Completo contra spec v0.1.2/DEC-006. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GPT_GUIDES_AND_PACKAGE_AUDIT_2026-12-21.md` (commit `8b6fc4a4685f945aeb7c332fdb24d1619fea57c5`). Achados: versão do Guia Mestre 1.0.2 vs histórico 1.0.3; dependência FE→TE ainda aparece em trechos antigos; Guia Operacional e pacote consolidado permanecem v0.1.1 com especificação embutida v0.1.1 EM_REVISAO, em conflito com spec standalone v0.1.2 APROVADA. Pacote para GPT não deve ser tratado como final. Nenhuma escrita na fonte.
+
+
+## 40. Registro consolidado de remediação documental da fonte
+
+Criado `docs/audits/HNK_MAV_SOURCE_DOCUMENT_REMEDIATION_REGISTER_2026-12-21.md` (commit `1839305486c1eb07f116b8b66e2d6ee0b5468e42`). Consolida achados das rodadas 14/21/27/28 sobre status da especificação, cadeia FE, versões/guias/pacote GPT, README/Plano Mestre/TEMPLATE_TE e índice grego. Nenhuma correção foi aplicada no repositório-fonte.
