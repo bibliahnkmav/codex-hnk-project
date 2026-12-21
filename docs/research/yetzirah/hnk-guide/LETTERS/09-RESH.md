@@ -14,12 +14,12 @@ Para esta ficha, adota-se a versão curta do *Sefer Yetzirah*, conforme a linha 
 | Correspondência | Resh |
 |---|---|
 | Qualidade | Semente |
-| Oposto | Esterilidade |
+| Oposto | Desolação |
 | Astro | Mercúrio |
 | Dia | Sexta-feira |
 | Parte do corpo | Narina esquerda |
 
-A tradução da qualidade/oposição pode variar entre tabelas e traduções. “Esterilidade” é empregada aqui como polo contrário a “semente”; em outras apresentações aparece “desolação”. Não se deve apagar essa nuance lexical nem confundir a tabela comparativa com a redação de cada testemunho.
+A tradução da qualidade/oposição pode variar entre tabelas e traduções. “Desolação” acompanha mais de perto a tradução adotada de Kaplan para o polo contrário de “semente”. “Esterilidade” pode ser mencionada como interpretação explicativa da ausência de semente ou fruto, mas não como tradução direta do termo nesta ficha. A nuance lexical não deve ser confundida com a redação de cada testemunho.
 
 ## 2. Camada interpretativa
 
