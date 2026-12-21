@@ -4,7 +4,7 @@ Este índice reúne os registros duráveis de todas as conversas relacionadas ao
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
-| 2026-12-21 | [CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md](chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md) | Correção da fronteira e aprovação da integração modular da Bíblia HNK-MAV | Decisão aprovada; inventário inicial registrado; classificação e incorporação pendentes |
+| 2026-12-21 | [CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md](chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md) | Correção da fronteira e aprovação da integração modular da Bíblia HNK-MAV | Decisão aprovada; primeira leitura substantiva registrada; classificação restante pendente |
 | 2026-12-21 | [CHAT-2026-12-21-002-SCOPE-REMEDIATION.md](chat-history/CHAT-2026-12-21-002-SCOPE-REMEDIATION.md) | AS e remediação complementar de produto, Portal, catálogo e contratos | Remediação executada sob entendimento anterior; reavaliação agora necessária |
 | 2026-12-21 | [CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md](chat-history/CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md) | Fronteira de escopo, AS do roteiro de dez tarefas e auditoria da tarefa 01 | Histórico preservado; trechos de exclusão total supersedidos |
 
@@ -12,7 +12,8 @@ Este índice reúne os registros duráveis de todas as conversas relacionadas ao
 |---|---|---|---|
 | 2026-12-21 | [DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md](DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md) | Decisão normativa de integração modular com fonte externa somente leitura | Aprovada |
 | 2026-12-21 | [SOURCE_INVENTORY_2026-12-21.md](../sources/biblia-hnk-mav/SOURCE_INVENTORY_2026-12-21.md) | Inventário inicial da árvore Bíblia HNK-MAV | Fotografia de referência e direitos registrados |
-| 2026-12-21 | [FILE_CLASSIFICATION_CATALOG_2026-12-21.md](../sources/biblia-hnk-mav/FILE_CLASSIFICATION_CATALOG_2026-12-21.md) | Catálogo individual dos 135 arquivos da fonte | Classificação funcional preliminar; leitura substantiva pendente |
+| 2026-12-21 | [FILE_CLASSIFICATION_CATALOG_2026-12-21.md](../sources/biblia-hnk-mav/FILE_CLASSIFICATION_CATALOG_2026-12-21.md) | Catálogo individual dos 135 arquivos da fonte | Classificação funcional preliminar; leitura substantiva parcial em andamento |
+| 2026-12-21 | [SUBSTANTIVE_SOURCE_REVIEW_2026-12-21.md](../sources/biblia-hnk-mav/SUBSTANTIVE_SOURCE_REVIEW_2026-12-21.md) | Primeira leitura substantiva de normas, decisões, metodologia e Salmos 23/91 | Primeira rodada registrada; leitura dos demais grupos pendente |
 | 2026-12-21 | [MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md](../audits/MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md) | Classificação dos quatro arquivos MAV anteriormente ambíguos | Classificados e preservados; propostas continuam não aprovadas |
 | 2026-12-21 | [CODEX_BIBLE_HNK_MAV_REMEDIATION_REASSESSMENT_2026-12-21.md](../audits/CODEX_BIBLE_HNK_MAV_REMEDIATION_REASSESSMENT_2026-12-21.md) | Reavaliação da remediação de escopo e disposições para Portal, catálogo e runtime | Revisão inicial; schema e produto pendentes |
 | 2026-12-21 | [CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md](../audits/CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md) | Auditoria de fronteira e reavaliação da remediação | Atualizada; tarefa 01 em andamento |
