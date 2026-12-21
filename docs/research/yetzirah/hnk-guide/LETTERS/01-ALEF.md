@@ -1,0 +1,35 @@
+# א Alef — A Integradora
+
+**Estado:** APROVADA  
+**Grupo:** 3 Mães  
+**Transliteração:** Alef  
+**Valor numérico:** 1  
+**Elemento:** Ar
+
+## Camada textual
+
+Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especialmente vv. 2–6, Alef integra as três letras Mães. A passagem apresenta o Ar como elemento intermediário entre Fogo e Água. As correspondências registradas nessa tradução para Alef incluem Ar, espaço/Ar, tempo temperado e corpo/peito.
+
+A redação e a numeração de versículos devem ser cotejadas com a recensão específica; não se presume identidade de segmentação entre testemunhos.
+
+## O que o texto não afirma diretamente
+
+O texto não denomina Alef “A Integradora” nem fornece a lista de capacidades abaixo. Esses elementos são desenvolvimento editorial HNK.
+
+## Camada HNK
+
+**Personalidade simbólica:** A Integradora.  
+**Princípio central:** mediação, integração e equilíbrio entre forças distintas.
+
+### Capacidades HNK
+- **Mediação:** estabelecer relação entre princípios distintos.
+- **Equilibração:** buscar proporção entre forças opostas.
+- **Integração:** permitir que elementos diferentes cooperem.
+- **Harmonização:** favorecer relações ordenadas entre partes.
+- **Articulação:** conectar componentes em uma unidade.
+
+**Função distintiva:** Alef relaciona e equilibra princípios; não representa, por si só, Fogo ou Água.
+
+**Síntese HNK:** INTEGRAR · EQUILIBRAR · ARTICULAR.
+
+**Nota:** a síntese não estabelece uma sequência cronológica de criação no texto antigo.
