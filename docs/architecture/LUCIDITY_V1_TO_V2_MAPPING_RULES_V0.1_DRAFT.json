@@ -1,0 +1,188 @@
+{
+  "mappingVersion": "HNK-LUCIDITY-V1-TO-V2-MAPPING-0.1-DRAFT",
+  "status": "DRAFT_NOT_NORMATIVE",
+  "sourceFamilies": [
+    "DOCUMENTAL_V1",
+    "OPERATIONAL_LEGACY_V1"
+  ],
+  "globalRules": [
+    "Preserve the original V1 payload immutably and calculate SHA-256 before transformation.",
+    "Never infer author, origin, timestamp, evidence, review, human signal or authority.",
+    "Never map V1 status/state by lexical similarity alone.",
+    "Keep record identity distinct from subject identity.",
+    "Quarantine ambiguous, invalid, incomplete or lossy cases unless an approved rule explicitly covers them.",
+    "Do not reconstruct historical events from a current-state snapshot."
+  ],
+  "rules": [
+    {
+      "id": "D-ID-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "id",
+      "targetPath": "recordId",
+      "action": "COPY_IF_NONEMPTY_AND_UNIQUE",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "No semantic loss; collisions require namespace decision."
+    },
+    {
+      "id": "O-SUBJECT-001",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "subjectId",
+      "targetPath": "subject.subjectId",
+      "action": "COPY_IF_NONEMPTY",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Not a recordId."
+    },
+    {
+      "id": "O-SUBJECT-002",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "subjectType",
+      "targetPath": "subject.subjectType",
+      "action": "COPY_IF_NONEMPTY",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Preserve original vocabulary; no guessed enum."
+    },
+    {
+      "id": "D-KIND-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "kind",
+      "targetPath": "kind",
+      "action": "COPY_IF_EXACT_V2_ENUM",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Unsupported values retained in source envelope."
+    },
+    {
+      "id": "D-STATEMENT-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "statement",
+      "targetPath": "statement",
+      "action": "COPY_EXACT_NONEMPTY",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "No semantic rewrite."
+    },
+    {
+      "id": "D-STATUS-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "status",
+      "targetPath": "epistemic.epistemicStatus",
+      "action": "NO_AUTOMATIC_MAPPING",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "V1 status conflates epistemic and authority meanings."
+    },
+    {
+      "id": "D-STATUS-002",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "status=HNK_APPROVED|SUPERSEDED|REJECTED",
+      "targetPath": "authorityStatus",
+      "action": "REVIEW_REQUIRED_WITH_DECISION_EVIDENCE",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Status alone is not authority evidence."
+    },
+    {
+      "id": "O-STATE-001",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "state",
+      "targetPath": "epistemic/review/authority/lifecycle",
+      "action": "NO_AUTOMATIC_MAPPING",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Requires exact state semantics, refs and verified event history."
+    },
+    {
+      "id": "O-AXES-001",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "axes",
+      "targetPath": "epistemic.axes",
+      "action": "COPY_AFTER_SHAPE_AND_BASIS_VALIDATION",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "If basis absent preserve raw only in immutable envelope."
+    },
+    {
+      "id": "D-EPISTEMIC-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "epistemic",
+      "targetPath": "epistemic",
+      "action": "FIELDWISE_COPY_NO_REINTERPRETATION",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Unsupported proofScope requires explicit adjudication."
+    },
+    {
+      "id": "D-PROVENANCE-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "provenance",
+      "targetPath": "provenance",
+      "action": "FIELDWISE_COPY_ALL_REQUIRED_FIELDS",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "No defaults for missing fields."
+    },
+    {
+      "id": "O-PROVENANCE-001",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "provenance",
+      "targetPath": "provenance_and_source_envelope",
+      "action": "COPY_KNOWN_KEYS_PRESERVE_UNKNOWN_RAW",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Unknown bridge flags retained losslessly in source payload."
+    },
+    {
+      "id": "D-REFS-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "provenance.sourceRefs|epistemic.evidenceRefs",
+      "targetPath": "references.sources|references.evidence",
+      "action": "CONVERT_STRINGS_TO_TYPED_REFS",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Version/digest remain absent if unavailable."
+    },
+    {
+      "id": "O-REFS-001",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "sourceRefs|evidenceRefs|practiceRefs|reviewRefs|canonRefs",
+      "targetPath": "references.*",
+      "action": "PRESERVE_TYPED_REF_OBJECTS",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Unknown ref type remains in envelope."
+    },
+    {
+      "id": "D-REVIEW-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "review",
+      "targetPath": "review+reviewStatus",
+      "action": "COPY_IF_ALL_REQUIRED_FIELDS_VALID",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Review does not grant authority."
+    },
+    {
+      "id": "D-CANON-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "authority+canonDecision",
+      "targetPath": "authorityDecision+authorityStatus",
+      "action": "REVIEW_EXPLICIT_TW_DECISION_AND_REFERENCES",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Never infer from status alone."
+    },
+    {
+      "id": "D-AUDIT-001",
+      "sourceFamily": "DOCUMENTAL_V1",
+      "sourcePath": "audit",
+      "targetPath": "audit",
+      "action": "FIELDWISE_COPY_VALIDATED",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Preserve version and timestamps."
+    },
+    {
+      "id": "O-EVENTS-001",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "verified event log",
+      "targetPath": "Lucidity Event V2",
+      "action": "RECONSTRUCT_ONLY_FROM_COMPLETE_ORDERED_LOG",
+      "onFailure": "DO_NOT_RECONSTRUCT",
+      "lossOrAmbiguity": "Snapshot cannot recreate missing event history."
+    }
+  ],
+  "outcomes": [
+    "MIGRATED",
+    "MIGRATED_WITH_LOSS",
+    "QUARANTINED",
+    "NOT_MIGRATABLE"
+  ],
+  "implementationStatus": "NOT_IMPLEMENTED",
+  "note": "Rule catalogue for specification review only; not executable migration code."
+}
