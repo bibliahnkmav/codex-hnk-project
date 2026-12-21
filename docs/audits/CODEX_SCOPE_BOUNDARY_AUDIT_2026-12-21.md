@@ -288,3 +288,8 @@ A árvore recursiva atual foi consultada no snapshot `63ae369c9b80ff805bb0bf19c7
 A varredura de caminhos por `mav|biblical|bible|biblia|psalm|salmo|scripture|spirituality|espiritualidade` encontrou 17 caminhos, todos classificados em `docs/audits/CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md`. Quatro são os arquivos MAV ambíguos já preservados; os demais são artefatos de decisão, inventário, auditoria e integração modular. Os quatro arquivos bíblicos/editoriais retirados continuam ausentes do snapshot atual.
 
 A busca textual de conteúdo por sete termos retornou zero resultados não utilizáveis. Isso não comprova ausência de ocorrências. A leitura integral dos 2.659 blobs não foi realizada; a varredura de conteúdo permanece pendente. Tarefa 01 continua aberta e a tarefa 02 não pode começar.
+
+
+## 16. Atualização da árvore após os novos relatórios substantivos
+
+Nova leitura recursiva em `main` no snapshot `d673daf5c50c803d2eaeffcc1197a033bcaca874` encontrou 3.195 entradas (2.667 blobs e 528 diretórios), sem truncamento. A varredura de caminhos encontrou 23 nomes com termos Bíblia/MAV, todos classificados em `CODEX_SCOPE_FULL_TREE_PATH_SCAN_2026-12-21.md`: quatro arquivos MAV ambíguos preservados e dezenove artefatos de decisão/auditoria/proveniência da integração. A varredura de conteúdo continua pendente; busca de código não retornou resultados utilizáveis. Nenhuma evidência de conteúdo bíblico fonte foi identificada por nome de caminho.
