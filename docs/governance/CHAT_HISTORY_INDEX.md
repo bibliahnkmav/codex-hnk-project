@@ -4,7 +4,9 @@ Este índice reúne os registros duráveis de todas as conversas relacionadas ao
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
-| 2026-12-21 | [CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md](chat-history/CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md) | Fronteira de escopo, regra de histórico e solicitação do roteiro de dez tarefas | Registrado; roteiro proposto, aguardando aprovação |
+| 2026-12-21 | [CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md](chat-history/CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md) | Fronteira de escopo, AS do roteiro de dez tarefas e auditoria da tarefa 01 | Registrado; roteiro aprovado; auditoria inicial concluída; remediação pendente |
+
+| 2026-12-21 | [CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md](../audits/CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md) | Inventário de documentos e referências que precisam ser excluídos do escopo CODEX-HNK | Auditoria concluída; limpeza aguardando aprovação específica |
 
 ## Procedimento
 
