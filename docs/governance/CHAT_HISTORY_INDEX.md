@@ -20,6 +20,13 @@ Este índice reúne registros duráveis do projeto. Determinações do propriet�
 | 2026-12-21 | [ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md](ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md) | Roteiro de dez tarefas | Aprovado; T01 e T02 concluídas com limites; T03 aguardando avanço |
 | 2026-12-21 | [HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md](HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md) | Autoridades e fronteiras entre projetos HNK | Referência de governança |
 
+## Sínteses históricas e evidência derivada de conversas
+
+| Data | Registro | Assunto | Estado |
+|---|---|---|---|
+| 2026-09-29 | [2026-09-29-project-chat-consolidation.md](../reports/2026-09-29-project-chat-consolidation.md) | Síntese histórica de conversas do ecossistema HNK | Snapshot histórico; decisões posteriores prevalecem |
+| Sem data de chat individual | [INTERNAL-BATCH-003-PROJECT-CHAT-REVIEW.md](../library/INTERNAL-BATCH-003-PROJECT-CHAT-REVIEW.md) | Evidência candidata recuperada de projetos/chats para o corpus interno 7×7 | Fonte derivada; não é transcrição nem promoção canônica |
+
 ## Reconciliação e auditoria de histórico
 
 | Data | Registro | Assunto | Estado |
