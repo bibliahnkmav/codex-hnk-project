@@ -87,6 +87,11 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-024 — Matriz Analítica HNK V0.2](chat-history/CHAT-2026-12-21-024-HNK-MATRIX-V0.2.md) | REGISTRO PUBLICADO | Registra elaboração e publicação da proposta V0.2, antes da aprovação. |
 | [CHAT-025 — Aprovação da Matriz Analítica HNK V0.2](chat-history/CHAT-2026-12-21-025-HNK-MATRIX-V0.2-APPROVAL.md) | APROVAÇÃO DOCUMENTAL REGISTRADA | AS aprova o modelo analítico e de navegação; piloto documental recomendado; implementação e práticas continuam sem autorização. |\n| [Relatório do Piloto Documental da Matriz HNK V0.2](../research/m5/HNK_MATRIX_V0.2_DOCUMENTARY_PILOT_REPORT.md) | PILOTO CONCLUÍDO — APTO COM AJUSTES | Aplica a matriz aos cinco objetos M5; identifica ajustes operacionais sem alterar M2–M6 ou os registros originais. |\n| [CHAT-026 — Piloto Documental da Matriz HNK V0.2](chat-history/CHAT-2026-12-21-026-HNK-MATRIX-V0.2-PILOT.md) | REGISTRO PUBLICADO | Registra AS para o piloto, execução, achados, limites e próximo gate de aprovação.
 
+
+| [Revisão Versionada dos Registros M5 — Matriz HNK V0.2](../research/m5/revisions/HNK_M5_V0.2_VERSIONED_REVIEW_REPORT.md) | CINCO CÓPIAS DE REVISÃO PREPARADAS — AGUARDAM APROVAÇÃO | Aplica os ajustes do piloto; preserva os cinco registros M5 V0.1, schema M4 e estados de pesquisa. |
+| [CHAT-027 — Revisão Versionada M5 V0.2](chat-history/CHAT-2026-12-21-027-M5-V0.2-VERSIONED-REVIEW.md) | REGISTRO PUBLICADO | Registra AS, cinco cópias de revisão, verificações e limites; promoção permanece pendente. |
+
+
 ## 4. Auditoria do núcleo e contratos
 
 | Registro | Estado | Limite |
