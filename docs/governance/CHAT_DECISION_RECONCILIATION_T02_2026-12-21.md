@@ -115,7 +115,7 @@ Os identificadores de workflows e os estados descritos no registro central perma
 
 1. O registro central de decisões continha linguagem de exclusão absoluta incompatível com DEC-007. A seção 3 foi reclassificada como fronteira histórica e corrigida para apontar DEC-007 como regra vigente.
 2. O cabeçalho de CHAT-002 e uma nota adicional agora identificam sua remediação como execução histórica sob a interpretação então vigente, posteriormente supersedida pela DEC-007.
-3. O roadmap foi atualizado para indicar T02 EM ANDAMENTO, com inventário e primeira reconciliação documental iniciados.
+3. O roadmap foi atualizado para registrar T02 como CONCLUÍDA COM LACUNAS DOCUMENTADAS, após inventário da árvore recursiva completa e inclusão das sínteses/evidências derivadas encontradas fora de `chat-history/`.
 
 Nenhuma decisão original foi apagada. A correção preserva o histórico e evita que uma interpretação supersedida volte a orientar o trabalho.
 
@@ -131,13 +131,11 @@ Nenhuma decisão original foi apagada. A correção preserva o histórico e evit
 - Arquivos de marcador com nomes como `_DONE`, `_FINAL`, `_READY` ou semelhantes na pasta de governança não são, por si, transcrições ou decisões e não foram contados como chats.
 - A auditoria não revisou semanticamente todos os arquivos do repositório; limitou-se aos registros centrais relacionados à reconciliação.
 
-## 7. Próximas ações para concluir a Tarefa 02
+## 7. Encerramento da Tarefa 02 e manutenção futura
 
-1. Se o proprietário disponibilizar exportação dos chats faltantes, inventariar por data/título e comparar com esta matriz.
-2. Adicionar registros individuais somente para conversas materiais cuja origem e conteúdo estejam recuperáveis; marcar reconstruções como reconstruções.
-3. Atualizar a matriz com links para commits/issues/PRs específicos quando a referência estiver comprovada.
-4. Fazer leitura final do índice e dos registros individuais para detectar contradições remanescentes.
-5. Fechar T02 apenas quando os materiais acessíveis estiverem indexados e as lacunas explícitas permanecerem documentadas.
+Os critérios de encerramento foram atendidos dentro do conjunto de fontes acessíveis: registros de conversa, arquivos fornecidos, sínteses históricas, evidências derivadas e documentos centrais foram inventariados e indexados; decisões aprovadas foram separadas de propostas; contradições operacionais identificadas foram corrigidas com preservação do histórico; e lacunas de transcrição foram explicitadas.
+
+Se o proprietário disponibilizar posteriormente uma exportação adicional de chats, ela deverá ser tratada como nova fonte: inventariar por data/título, comparar com esta matriz, criar registros individuais quando houver conteúdo material recuperável e marcar reconstruções como reconstruções. Referências a commits/issues/PRs só devem ser acrescentadas quando comprovadas. Essa manutenção futura não invalida o encerramento delimitado desta etapa.
 
 ## 8. Integridade
 
