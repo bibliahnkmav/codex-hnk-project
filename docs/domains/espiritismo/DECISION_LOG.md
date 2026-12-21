@@ -771,3 +771,14 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Revisão item a item, cotejo francês-português e verificação documental dos relatos permanecem pendentes.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco G — consolidação integral inicial de `O Céu e o Inferno`, reunindo os Blocos A–F, matriz de conceitos, temas transversais, salvaguardas e pendências.
+
+
+## Consolidação integral inicial de O Céu e o Inferno — 2026-12-20
+
+- Criado `CEU_E_INFERNO_CONSOLIDACAO_INTEGRAL_V1.md`, reunindo os Blocos A–F e a arquitetura completa da edição FEB de controle: 11 capítulos na Primeira Parte e 8 na Segunda Parte.
+- Consolidada a matriz dos quinze conceitos ESP, mapa de dependências pedagógicas, temas transversais, salvaguardas e pendências.
+- Inventariados 66 exemplos nos capítulos II–VIII da Segunda Parte: 17 felizes, 6 medianos, 10 sofredores, 9 suicidas, 5 criminosos arrependidos, 5 endurecidos e 14 expiações terrestres. O capítulo I — O passamento — é exposição teórica com 15 itens e não entra nessa contagem.
+- Preservada a divergência entre a primeira edição francesa de 1865 (12 capítulos doutrinários) e a quarta de 1869 (11), e a incerteza sobre a base francesa integral da tradução FEB.
+- Atualizados README e estudo estrutural. A consolidação não declara revisão item a item, cotejo francês ou verificação dos relatos concluídos.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: revisão fina por fonte e capítulo, começando pela identificação dos testemunhos franceses e auditoria dos exemplos da Segunda Parte.
