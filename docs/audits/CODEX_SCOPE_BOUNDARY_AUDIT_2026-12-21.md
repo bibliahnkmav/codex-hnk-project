@@ -273,3 +273,9 @@ Os quatro arquivos MAV ambíguos também devem ser reclassificados, agora com co
 - Inventário da fonte: **INICIAL; classificação dos 135 blobs pendente**.
 - Reavaliação das alterações anteriores no CODEX: **PENDENTE**.
 - Tarefa 01: **EM ANDAMENTO**; não iniciar tarefa 02 até conclusão formal.
+
+### 14.5 Classificação e direitos
+
+Os quatro arquivos MAV ambíguos foram examinados e classificados em `docs/audits/MAV_AMBIGUOUS_FILES_CLASSIFICATION_2026-12-21.md`. Eles foram preservados como corpus de pesquisa MAV e propostas arquiteturais CODEX; não são cópias do conteúdo editorial do repositório Bíblia HNK-MAV.
+
+A leitura de README, CHANGELOG, CONTRIBUTING e DEC-2026-12-20-006 do repositório-fonte revelou que os materiais de terceiros exigem autorização/licença compatível, os metadados do repositório não declaram licença pública e a decisão DEC-006 não concede direitos de reprodução/distribuição ao CODEX-HNK ou Portal. Até resolver direitos por componente, limitar a incorporação a referências, metadados, proveniência e análises originais; não copiar integralmente textos/estudos.
