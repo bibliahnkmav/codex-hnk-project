@@ -167,6 +167,9 @@ The next governance step is to consolidate the current operational package for e
 
 The HNK-MAV repository now contains `02_ESTUDOS/REVISAO_CONSOLIDADA_PACOTE_OPERACIONAL_TE_TD_FE_2026-12-20.md`, commit `45db2c8cfa5910b8db392e1894392ac4eb1a051e`. It records the completed template/checklist/protocol audit, aligned documents, unchanged study states and unresolved owner decisions: FE-NA metadata representation; canonical text content_id/version mapping; and the distinction between template artifact status and instantiated-study editorial status.
 
-The production protocol was subsequently versioned as v1.0.1 and its version table/gates were corrected; latest HNK-MAV commit for that file: `a9e983efcd5178ec6d8dfc1879d1b38462aa29b7`. It remains APROVADO_PELO_RESPONSAVEL and is technically published. This protocol status does not change SPEC-ESTUDOS-HNK-001 v0.1.2, which remains EM_REVISAO.
+The production protocol was subsequently versioned as v1.0.1 and its version table/gates were corrected; latest HNK-MAV commit for that file: `1b370bf84a69580a52a8836eec9718851ef102fa`. It remains APROVADO_PELO_RESPONSAVEL and is technically published. This protocol status does not change SPEC-ESTUDOS-HNK-001 v0.1.2, which remains EM_REVISAO.
 
 The consolidated review is **AGUARDANDO_DECISAO_DO_RESPONSAVEL**. No biblical study, text alteration, rights grant or CODEX catalog admission resulted from this work.
+
+
+Protocol verification note: the version-history table formatting was corrected after read-back; the latest protocol commit is `1b370bf84a69580a52a8836eec9718851ef102fa`.
