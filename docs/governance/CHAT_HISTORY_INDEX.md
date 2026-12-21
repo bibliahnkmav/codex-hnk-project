@@ -4,10 +4,15 @@ Este índice reúne os registros duráveis de todas as conversas relacionadas ao
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
-| 2026-12-21 | [CHAT-2026-12-21-002-SCOPE-REMEDIATION.md](chat-history/CHAT-2026-12-21-002-SCOPE-REMEDIATION.md) | AS e remediação complementar de produto, Portal, catálogo e contratos | Remediação executada; varredura integral e classificações pendentes |
-| 2026-12-21 | [CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md](chat-history/CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md) | Fronteira de escopo, AS do roteiro de dez tarefas e auditoria da tarefa 01 | Registrado; roteiro aprovado; auditoria inicial concluída; remediação pendente |
+| 2026-12-21 | [CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md](chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md) | Correção da fronteira e aprovação da integração modular da Bíblia HNK-MAV | Decisão aprovada; inventário inicial registrado; classificação e incorporação pendentes |
+| 2026-12-21 | [CHAT-2026-12-21-002-SCOPE-REMEDIATION.md](chat-history/CHAT-2026-12-21-002-SCOPE-REMEDIATION.md) | AS e remediação complementar de produto, Portal, catálogo e contratos | Remediação executada sob entendimento anterior; reavaliação agora necessária |
+| 2026-12-21 | [CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md](chat-history/CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md) | Fronteira de escopo, AS do roteiro de dez tarefas e auditoria da tarefa 01 | Histórico preservado; trechos de exclusão total supersedidos |
 
-| 2026-12-21 | [CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md](../audits/CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md) | Inventário de documentos e referências que precisam ser excluídos do escopo CODEX-HNK | Remediação aprovada e executada; varredura integral e classificações pendentes |
+| Data | Registro | Assunto | Estado |
+|---|---|---|---|
+| 2026-12-21 | [DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md](DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md) | Decisão normativa de integração modular com fonte externa somente leitura | Aprovada |
+| 2026-12-21 | [SOURCE_INVENTORY_2026-12-21.md](../sources/biblia-hnk-mav/SOURCE_INVENTORY_2026-12-21.md) | Inventário inicial da árvore Bíblia HNK-MAV | Parcial; 135 arquivos a classificar |
+| 2026-12-21 | [CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md](../audits/CODEX_SCOPE_BOUNDARY_AUDIT_2026-12-21.md) | Auditoria de fronteira e reavaliação da remediação | Atualizada; tarefa 01 em andamento |
 
 ## Procedimento
 
