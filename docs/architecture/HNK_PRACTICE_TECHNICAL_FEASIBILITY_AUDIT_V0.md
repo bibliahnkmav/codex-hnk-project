@@ -74,7 +74,7 @@ The current contracts do not yet establish a complete generic, anonymous, local-
 
 **Assessment**
 - Reuse its loading/validation patterns and canonical source handling.
-- Do not add personal development, biblical study, Kardecist study, or general reflection as fake numbered Days.
+- Do not add generic non-Day practice domains as fake numbered Days.
 - The Portal needs an approved catalog/index for practice content. Determine whether this should be a governed extension of Quest Library or a thin product catalog referencing existing Quest Definitions and source registries.
 
 ### 2.5 @hnk/journey-contract
