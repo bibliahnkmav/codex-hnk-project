@@ -318,3 +318,8 @@ A 18ª rodada reexaminou contratos, produto, Portal, catálogo, tipos e autorida
 ## 21. Atualização — matrizes hebraicas da fonte
 
 A 19ª rodada registrou no CODEX a revisão das cinco matrizes contextuais hebraicas OSHB/WLC v2.2 para quatro lemas. O relatório `SUBSTANTIVE_HEBREW_CONTEXT_MATRICES_REVIEW_2026-12-21.md` (commit `5918d5f8bd11dfbdb51b86ae52e8414b9b0278da`) preserva status automatizado/preliminar, licenças e pendências críticas. Snapshot CODEX: 3.204 entradas, 2.676 blobs, 528 diretórios, 30 caminhos relacionados. Varredura integral do conteúdo continua pendente.
+
+
+## 22. Atualização — protocolo textual e licenças de corpus
+
+A 20ª rodada registrou a separação obrigatória entre hebraico, aramaico bíblico, NT grego, LXX e Peshitta, bem como restrições por licença/camada de anotação. Relatório `SUBSTANTIVE_TEXTUAL_PROTOCOL_AND_CORPUS_RIGHTS_REVIEW_2026-12-21.md` (commit `020bab652c125afc9ea9c9727137546e00a29e07`). Snapshot atual CODEX: 3.205 entradas, 2.677 blobs, 528 diretórios e 31 caminhos relacionados; conteúdo integral dos blobs permanece pendente.
