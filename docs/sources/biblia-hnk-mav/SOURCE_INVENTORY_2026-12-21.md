@@ -359,3 +359,18 @@ A rechecagem codicológica mantém Ezra–Nehemiah no segundo volume B.21 bis in
 Nenhuma mensagem foi enviada, nenhuma solicitação foi feita, nenhuma reprodução foi pedida, nenhum estudo TE/TD/FE foi iniciado ou aprovado e nenhuma alteração foi feita no repositório-fonte Bíblia HNK-MAV.
 
 Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_41ST_ROUND_BOSEB_ACCESS_AND_AMBROSIANA_IIIF_RECHECK_2026-12-21.md`. Fontes: https://bibliotheques.icp.fr/opac/library/BOSEB/ICPBO ; https://bibliotheques.icp.fr/opac/article/conditions-dacces/serv_acces ; https://bibliotheques.icp.fr/opac/news/nouvelles-informations-a-compter-de-mars/48 ; https://www.reseau-valdo.fr/bibliotheques-du-reseau/bibliotheque-boseb/ ; https://ccfr.bnf.fr/portailccfr/ark:/16871/00210155 ; https://sebina.icp.fr/sebina/repository/opac/acquisitionsBOSEBavril-mai2024.pdf ; https://viewer.content-select.com/viewer/media/get/37519 .
+
+
+## 57. Leitura substantiva — quadragésima segunda rodada: catálogo BOSEB, PEB e acesso ao Leiden IV.4
+
+As buscas públicas direcionadas ao catálogo ICP/BOSEB pelo ISBN 9789004184305, título e cota 4915 PES 4,4 não retornaram ficha individual verificável do fascículo. A página institucional confirma serviços e perfil da biblioteca, mas não mostrou estado de circulação, exemplar ou disponibilidade. A lista de aquisições de abril–maio de 2024 continua sendo a evidência específica de que o volume foi adquirido/registrado naquela ocasião; não comprova presença atual.
+
+A BOSEB lista o empréstimo entre bibliotecas (PEB) como serviço geral, mas não publica evidência consultada nesta rodada de que o fascículo IV.4 possa ser emprestado ou de que páginas do aparato possam ser fornecidas digitalmente. A consulta no local sem empréstimo domiciliar permanece como regra geral divulgada. A página de ciências bíblicas do ICP lista recursos Brill sob autenticação ICP; isso não prova acesso remoto público ou acesso de leitor externo ao conteúdo específico.
+
+A divergência de endereço permanece: página operacional ICP/BOSEB indica 74 rue de Vaugirard; registro CCFr/BnF indica 21 rue d'Assas. A atualização institucional de 5/5/2026 informa horários habituais de segunda a quinta, 9h–19h, e sexta, 9h–18h, mas não foi localizada programação específica para dezembro de 2026. Não planejar deslocamento sem confirmação institucional do endereço, horário e disponibilidade do fascículo.
+
+Nenhuma evidência nova sobre Esdras 7:26 foi obtida. Nenhum objeto/manifest IIIF ou imagem de B.21 bis inf. foi identificado; fólio/face/coluna/linhas não determinados; aparato Leiden IV.4 não consultado; **ܠܚܝ̈ܐ** permanece apenas na transcrição ETCBC, sem confirmação paleográfica; segunda sanção indeterminada.
+
+Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_42ND_ROUND_BOSEB_CATALOG_PEB_AND_ACCESS_RECHECK_EZRA_7_26_2026-12-21.md`. Commit do relatório: `9ee5e2db505d6b581a75e346e07b9c2b2e1ed02c`. Fontes: https://bibliotheques.icp.fr/opac/library/BOSEB/ICPBO ; https://bibliotheques.icp.fr/opac/article/serv_acces ; https://bibliotheques.icp.fr/opac/news/nouvelles-informations-a-compter-de-mars/48 ; https://bibliotheques.icp.fr/opac/article/sciences-bibliques/disc_science_biblique ; https://ccfr.bnf.fr/portailccfr/ark:/16871/00210155 ; https://sebina.icp.fr/sebina/repository/opac/acquisitionsBOSEBavril-mai2024.pdf ; https://syriaca.org/cbss/59WDZ8UT .
+
+Nenhuma mensagem foi enviada, nenhuma solicitação foi feita, nenhuma reprodução foi pedida, nenhum estudo TE/TD/FE foi iniciado ou aprovado e nenhuma alteração foi feita no repositório-fonte Bíblia HNK-MAV.
