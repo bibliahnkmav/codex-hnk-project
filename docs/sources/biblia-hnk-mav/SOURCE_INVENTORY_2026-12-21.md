@@ -374,3 +374,18 @@ Nenhuma evidência nova sobre Esdras 7:26 foi obtida. Nenhum objeto/manifest III
 Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_42ND_ROUND_BOSEB_CATALOG_PEB_AND_ACCESS_RECHECK_EZRA_7_26_2026-12-21.md`. Commit do relatório: `9ee5e2db505d6b581a75e346e07b9c2b2e1ed02c`. Fontes: https://bibliotheques.icp.fr/opac/library/BOSEB/ICPBO ; https://bibliotheques.icp.fr/opac/article/serv_acces ; https://bibliotheques.icp.fr/opac/news/nouvelles-informations-a-compter-de-mars/48 ; https://bibliotheques.icp.fr/opac/article/sciences-bibliques/disc_science_biblique ; https://ccfr.bnf.fr/portailccfr/ark:/16871/00210155 ; https://sebina.icp.fr/sebina/repository/opac/acquisitionsBOSEBavril-mai2024.pdf ; https://syriaca.org/cbss/59WDZ8UT .
 
 Nenhuma mensagem foi enviada, nenhuma solicitação foi feita, nenhuma reprodução foi pedida, nenhum estudo TE/TD/FE foi iniciado ou aprovado e nenhuma alteração foi feita no repositório-fonte Bíblia HNK-MAV.
+
+
+## 58. Leitura substantiva — quadragésima terceira rodada: holdings Hekima e acesso externo ao Leiden IV.4
+
+O catálogo oficial da Hekima University College Library, registro 424486, associa o ISBN 9789004184305 a pt. 4, fasc. 4, Ezra and Nehemia. O conteúdo incompleto distingue esse fascículo de pt. 4, fasc. 3 (Apocalypse of Baruch / 4 Esdras). A tabela de holdings mostra dois itens na JST Library General Stacks, BS 711 OLD, status Available, barcodes 98412 e 98413, mas não discrimina quais fascículos físicos compõem cada item. Logo, a identificação bibliográfica do IV.4 está confirmada; sua disponibilidade física específica ainda não.
+
+O Manual de Política da Hekima (2019) permite que leitores externos usem a biblioteca para pesquisa/referência, sem empréstimo, mediante registro em cada visita. A página atual informa que a JST Library fica ao longo da Joseph Kangethe Road, Nairobi, e publica horário de dias úteis 8h–18h e sábados 9h–13h, além do contato library.support@hekima.ac.ke. A confirmação de regra vigente, entrada, horário e presença do fascículo é necessária antes de qualquer visita.
+
+A FAQ atual orienta estudantes remotos a verificar versão eletrônica ou solicitar cópia digital de capítulo de livro físico. Não estende explicitamente esse serviço a pesquisadores externos. Portanto, não há autorização pública confirmada para digitalização parcial destinada ao CODEX-HNK.
+
+A BOSEB continua com aquisição histórica registrada na cota 4915 PES 4,4, sem ficha individual ou disponibilidade atual verificadas. Nenhum aparato de Ezra 7:26 foi consultado, nenhuma imagem de B.21 bis inf. foi obtida, fólio/face/coluna/linhas continuam não determinados, **ܠܚܝ̈ܐ** permanece apenas ETCBC sem confirmação paleográfica e a segunda sanção permanece indeterminada.
+
+Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_43RD_ROUND_HEKIMA_HOLDINGS_AND_EXTERNAL_RESEARCH_ACCESS_EZRA_7_26_2026-12-21.md`. Commit do relatório: `48b8f522da5202f1b1b4d4e131d38adfd60d8615`. Fontes: https://library.hekima.ac.ke/cgi-bin/koha/opac-detail.pl?biblionumber=424486 ; https://hekima.ac.ke/wp-content/uploads/2023/09/HUC-Library-Policy.pdf ; https://hekima.ac.ke/library/ ; https://sebina.icp.fr/sebina/repository/opac/acquisitionsBOSEBavril-mai2024.pdf ; https://bibliotheques.icp.fr/opac/article/sciences-bibliques/disc_science_biblique ; https://www.icp.fr/a-propos-de-licp/bibliotheques .
+
+Nenhuma mensagem foi enviada, nenhuma cópia/reprodução foi solicitada, nenhum estudo TE/TD/FE foi iniciado ou aprovado e nenhuma alteração foi feita no repositório-fonte Bíblia HNK-MAV.
