@@ -1,0 +1,718 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bibliahnkmav/codex-hnk-project/blob/main/docs/schemas/HNK_RESEARCH_RECORD_SCHEMA_V0.1.json",
+  "title": "HNK Research Record V0.1",
+  "description": "Estrutura de intercâmbio para registros de pesquisa HNK. Não determina verdade, compatibilidade ou autorização.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "object",
+    "scope",
+    "sources",
+    "claims",
+    "taxonomy",
+    "epistemic_assessments",
+    "compatibility_assessments",
+    "governance",
+    "application",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "HNK-RESEARCH-RECORD-0.1"
+    },
+    "object": {
+      "$ref": "#/$defs/object"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      }
+    },
+    "taxonomy": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/taxonomy"
+      }
+    },
+    "epistemic_assessments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/epistemic"
+      }
+    },
+    "compatibility_assessments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/compatibility"
+      }
+    },
+    "governance": {
+      "$ref": "#/$defs/governance"
+    },
+    "application": {
+      "$ref": "#/$defs/application"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    }
+  },
+  "$defs": {
+    "object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "tradition",
+        "object_type",
+        "description",
+        "scope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^HNK-OBJ-[0-9]{6}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tradition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "object_type": {
+          "enum": [
+            "proposition",
+            "doctrine_concept",
+            "experience",
+            "practice_method",
+            "alleged_entity_agent",
+            "symbol_representation",
+            "document_source",
+            "system_institution",
+            "alleged_result"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "historical_context": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "original_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "related_sources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^HNK-SRC-[0-9]{6}$"
+          }
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rights_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "source_type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^HNK-SRC-[0-9]{6}$"
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "work": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_type": {
+          "enum": [
+            "primary",
+            "secondary",
+            "historical_record",
+            "testimony",
+            "personal_experience",
+            "other"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "rights_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "integrity_limitations": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "consulted_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "statement",
+        "claim_type",
+        "source_refs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^HNK-CLM-[0-9]{6}$"
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claim_type": {
+          "type": "string"
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^HNK-SRC-[0-9]{6}$"
+          }
+        },
+        "supporting_material": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "counterevidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "interpretations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "epistemic_status": {
+          "enum": [
+            "DOCUMENTED",
+            "CORROBORATED",
+            "REPORTED",
+            "INTERPRETED",
+            "HYPOTHETICAL",
+            "CONTESTED",
+            "UNRESOLVED"
+          ]
+        },
+        "confidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "taxonomy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "dimension",
+        "code",
+        "classified_element",
+        "justification",
+        "attribution_origin",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^HNK-CLS-[0-9]{6}$"
+        },
+        "dimension": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ]
+        },
+        "code": {
+          "type": "string"
+        },
+        "classified_element": {
+          "type": "string"
+        },
+        "source_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "justification": {
+          "type": "string"
+        },
+        "attribution_origin": {
+          "enum": [
+            "source_declared",
+            "analyst_inferred",
+            "mixed",
+            "undetermined"
+          ]
+        },
+        "responsible": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "CLASSIFIED",
+            "PARTIALLY_CLASSIFIED",
+            "NOT_ASSESSED",
+            "NOT_APPLICABLE",
+            "NO_MATCH",
+            "INCOMPARABLE",
+            "DISPUTED",
+            "AWAITING_SOURCE"
+          ]
+        }
+      }
+    },
+    "epistemic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "claim_ref",
+        "assessment"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^HNK-EPI-[0-9]{6}$"
+        },
+        "claim_ref": {
+          "type": "string",
+          "pattern": "^HNK-CLM-[0-9]{6}$"
+        },
+        "assessment": {
+          "type": "string"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "counterevidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "confidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "scope",
+        "result",
+        "criteria",
+        "rationale"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^HNK-CMP-[0-9]{6}$"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "enum": [
+            "K1",
+            "K2",
+            "K3",
+            "K4",
+            "K5"
+          ]
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(T0[1-5]|E0[1-3]|I0[1-2])$"
+          }
+        },
+        "convergences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tensions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "incompatibilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "objections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "governance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "IN_RESEARCH",
+            "DOCUMENTED",
+            "CLASSIFIED",
+            "ASSESSED",
+            "RECOMMENDED",
+            "APPROVED",
+            "REJECTED",
+            "DEFERRED",
+            "BLOCKED",
+            "ARCHIVED"
+          ]
+        },
+        "decision_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^HNK-DEC-[0-9]{6}$"
+        },
+        "authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "approved_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rationale": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "application": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authorized"
+      ],
+      "properties": {
+        "authorized": {
+          "type": "boolean"
+        },
+        "purpose": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "audience": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "responsible": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "risk_assessment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "consent_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "safeguards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stop_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "approval_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^HNK-DEC-[0-9]{6}$"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model_version",
+        "created_at"
+      ],
+      "properties": {
+        "model_version": {
+          "const": "HNK-RESEARCH-RECORD-0.1"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "analyst": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision_history": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "related_records": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
