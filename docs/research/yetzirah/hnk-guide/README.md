@@ -3,7 +3,7 @@
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
-**Estado:** EM DESENVOLVIMENTO — 8 DE 22 FICHAS APROVADAS  
+**Estado:** EM DESENVOLVIMENTO — 10 DE 22 FICHAS APROVADAS  
 **Última atualização:** 2026-12-21
 
 ## Finalidade
@@ -39,8 +39,8 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | ד | Dalet | APROVADA |
 | כ | Kaf | APROVADA |
 | פ | Pe | APROVADA |
-| ר | Resh | PENDENTE |
-| ת | Tav | PENDENTE |
+| ר | Resh | APROVADA |
+| ת | Tav | APROVADA |
 
 ### 12 Simples
 | Letra | Nome | Estado |
@@ -58,7 +58,7 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | צ | Tsadi | PENDENTE |
 | ק | Qof | PENDENTE |
 
-**Contagem editorial:** 8 fichas aprovadas; 14 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
+**Contagem editorial:** 10 fichas aprovadas; 12 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
 
 ## Recensão e correspondências
 
@@ -89,7 +89,7 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ג Gimel — A Provedora](LETTERS/05-GIMEL.md)
 - [ד Dalet — A Fecundadora](LETTERS/06-DALET.md)
 - [כ Kaf — A Próspera](LETTERS/07-KAF.md)
-- [פ Pe — A Benevolente](LETTERS/08-PE.md)
+- [פ Pe — A Benevolente](LETTERS/08-PE.md)\n- [ר Resh — A Germinadora](LETTERS/09-RESH.md)\n- [ת Tav — A Soberana](LETTERS/10-TAV.md)
 
 ## Fontes de trabalho e documentos relacionados
 
