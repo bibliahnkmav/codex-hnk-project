@@ -224,3 +224,8 @@ Foram lidos MODELO_TEOLOGICO_ESPIRITUAL, MODELO_TERAPEUTICO_DEVOCIONAL, MODELO_F
 ## 34. Vigésima terceira rodada — minutas de governança editorial e publicação
 
 Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_DRAFTS_REVIEW_2026-12-21.md` (commit `9cd5aa0a3553cd64fa56798a6e7f827e4e6c30b9`). Os três permanecem EM_REVISAO; versões históricas aprovadas continuam válidas. Coerência geral confirmada, sem promoção de minuta a norma. Nenhuma escrita na fonte.
+
+
+## 35. Vigésima quarta rodada — fontes históricas SRC
+
+Foram lidas SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010; SRC-006 permaneceu deliberadamente não lida/restrita. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HISTORICAL_SOURCES_SRC002_004_005_008_010_REVIEW_2026-12-21.md` (commit `1c3f46cc8467eb66abfe24dd5dd961d1628528b2`). SRC-005 é manuscrito histórico não aprovado, com claims técnicos sem bibliografia e dependência de revisão pelo TE atual. SRC-008/009/010 sustentam princípios editoriais incorporados em PDD 2.0 EM_REVISAO, não aprovam texto por si sós. SRC-006 permanece restrito. Nenhuma escrita na fonte.
