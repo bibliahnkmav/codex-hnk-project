@@ -3,25 +3,27 @@
 - **Data:** 2026-12-21
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
 - **Status:** ROTEIRO APROVADO PELO PROPRIETÁRIO (AS, 2026-12-21)
-- **Escopo:** exclusivamente CODEX-HNK.
-- **Regra:** nenhuma tarefa deste roteiro autoriza alterações em repositórios de projetos independentes.
+- **Escopo:** CODEX-HNK, com uso autorizado de fontes externas sob proveniência.
+- **Regra:** nenhuma tarefa autoriza escrita em repositórios-fonte independentes.
 
-## Regra de fronteira registrada nesta conversa
+## Fronteira vigente — correção aprovada em 2026-12-21
 
-O proprietário determinou que o projeto Bíblia HNK-MAV é independente e que atividades, produção editorial, estudos, decisões ou manutenção desse projeto não serão executados no CODEX-HNK nem por meio dele. O repositório independente da Bíblia também não será alterado pelo CODEX-HNK. Esta regra limita o escopo deste roteiro; não cria tarefa de integração ou transferência de conteúdo.
+A Bíblia HNK-MAV permanece projeto independente e seu repositório original `bibliahnkmav/biblia-hnk-mav` deve permanecer intacto. O CODEX-HNK está autorizado e deve consultar, utilizar e incorporar materiais relevantes desse repositório em módulos e estruturas próprias, pela estratégia **modular**, não por espelhamento integral automático.
 
-## As 10 tarefas propostas
+A decisão `DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md` supersede a regra anterior de exclusão total. Toda incorporação deve preservar autoria, status editorial, aprovação, proveniência (repo, caminho, commit SHA, blob SHA), direitos e histórico. Nenhum material é promovido automaticamente a cânone CODEX. Nenhuma escrita será realizada no repositório Bíblia HNK-MAV. HNK-KODE permanece projeto conectado e independente.
 
-### 1. Higienizar a fronteira de escopo do repositório CODEX-HNK
-**Objetivo:** auditar os arquivos e registros já existentes que tratam de projetos externos fora do escopo CODEX-HNK, identificar materiais que não deveriam estar neste repositório e propor sua retirada ou realocação sem tocar nos repositórios de origem.  
-**Entregável:** inventário de arquivos, decisão de destino e plano de limpeza com preservação de histórico.  
-**Critério de conclusão:** nenhum trabalho editorial ou operacional de projeto externo permanece sendo desenvolvido no CODEX-HNK; alterações destrutivas só após aprovação específica.
+## As 10 tarefas prioritárias
 
-**Estado em 2026-12-21:** EM ANDAMENTO. A auditoria direcionada e a remediação aprovada de documentos, Product Brief, First Journey, Portal, catálogo e contratos foram executadas. A validação automatizada do catálogo e da rota Portal passou. Permanecem pendentes a varredura integral de todos os blobs do monorepo e a classificação de quatro arquivos MAV ambíguos; referências genéricas a Salmos em contratos Day foram preservadas por não apresentarem vínculo HNK-MAV e aguardam eventual decisão específica. A tarefa 01 não está encerrada e a tarefa 02 não deve começar antes da conclusão formal.
+### 1. Higienizar e corrigir a fronteira de escopo do CODEX-HNK
+**Objetivo:** auditar os materiais do CODEX relacionados a projetos independentes, preservar o que deve ser referência externa com proveniência e retirar apenas o que não pertence ao escopo, sem tocar no repositório-fonte.
+**Entregáveis:** inventário de arquivos e trechos, classificação de destino, registro da decisão de fronteira e plano de remediação com preservação de histórico.
+**Critério de conclusão:** fronteiras, autoridade, fontes externas, direitos e proveniência estão explícitos; materiais anteriores foram reavaliados sem rollback indiscriminado; varredura integral possível e ambiguidades documentadas.
+
+**Estado em 2026-12-21:** EM ANDAMENTO. A remediação aprovada de produto, Portal, catálogo e contratos foi executada sob o entendimento anterior de exclusão total. A nova decisão modular exige reavaliar individualmente essas mudanças, preservando melhorias técnicas independentes. A árvore da Bíblia HNK-MAV foi consultada em modo somente leitura (160 caminhos, 135 arquivos, 25 diretórios; commit `29c8ed7e97a867b9de629f0c161ffe212577a059`). A decisão e o inventário inicial foram registrados. Permanecem pendentes a classificação individual dos 135 arquivos-fonte, a reclassificação dos quatro arquivos MAV ambíguos, a reavaliação de Product Brief/First Journey/Portal/catálogo/contratos e a varredura integral dos blobs do CODEX. A tarefa 01 não está encerrada; a tarefa 02 não deve começar antes da conclusão formal.
 
 ### 2. Completar a recuperação e sincronização do histórico de conversas
-**Objetivo:** revisar os chats disponíveis do projeto, confrontar cada decisão, proposta, aprovação, pendência e execução com os registros do repositório.  
-**Entregáveis:** índice de chats, registros individuais por conversa, matriz chat → decisão/arquivo/issue/commit e lista de lacunas.  
+**Objetivo:** revisar os chats disponíveis do projeto, confrontar cada decisão, proposta, aprovação, pendência e execução com os registros do repositório.
+**Entregáveis:** índice de chats, registros individuais por conversa, matriz chat → decisão/arquivo/issue/commit e lista de lacunas.
 **Critério de conclusão:** todo chat acessível foi inventariado; conversas não disponibilizadas integralmente ficam explicitamente marcadas como lacuna, sem reconstrução inventada.
 
 ### 3. Consolidar a governança e avaliar a evolução arquitetural V2
@@ -31,41 +33,41 @@ O proprietário determinou que o projeto Bíblia HNK-MAV é independente e que a
 **Critério de conclusão:** decisões aprovadas, propostas, implementadas, testadas, liberadas, adiadas e rejeitadas aparecem claramente separadas e rastreáveis; nenhuma proposta arquitetural é promovida sem AS explícito.
 
 ### 4. Auditar e estabilizar o núcleo canônico e os contratos
-**Objetivo:** revisar contratos, schemas, registries, provenance, evidence, canon resolver, Lucidity e limites entre fonte, hipótese, evidência, decisão humana e cânone.  
-**Entregáveis:** matriz de integridade dos contratos, dependências, incompatibilidades, testes existentes e lacunas.  
+**Objetivo:** revisar contratos, schemas, registries, provenance, evidence, canon resolver, Lucidity e limites entre fonte, hipótese, evidência, decisão humana e cânone.
+**Entregáveis:** matriz de integridade dos contratos, dependências, incompatibilidades, testes existentes e lacunas.
 **Critério de conclusão:** contratos críticos têm versão, responsável, consumidores, validação automatizada e política de mudança documentados.
 
 ### 5. Fechar a arquitetura de linguagem, símbolos e correspondências
-**Objetivo:** revisar HNK-KODE como projeto conectado e independente, além dos contratos de glifos, fonemas, correspondências, identidade visual e semântica que pertencem ao CODEX-HNK.  
-**Entregáveis:** mapa de interfaces e responsabilidades, inventário de correspondências e plano de compatibilidade versionada.  
+**Objetivo:** revisar HNK-KODE como projeto conectado e independente, além dos contratos de glifos, fonemas, correspondências, identidade visual e semântica que pertencem ao CODEX-HNK.
+**Entregáveis:** mapa de interfaces e responsabilidades, inventário de correspondências e plano de compatibilidade versionada.
 **Critério de conclusão:** o CODEX define apenas suas interfaces e autoridade; responsabilidades internas do HNK-KODE permanecem no projeto próprio.
 
 ### 6. Concluir a incubação e a revisão da vertente Espírita/Kardecista
-**Objetivo:** revisar o charter, política de fontes, mapa doutrinário, registro de conceitos, dependências e questões reservadas ao proprietário, sem promover automaticamente drafts a cânone.  
-**Entregáveis:** revisão documental com proveniência, matriz de questões pendentes e propostas de decisão explícitas.  
+**Objetivo:** revisar o charter, política de fontes, mapa doutrinário, registro de conceitos, dependências e questões reservadas ao proprietário, sem promover automaticamente drafts a cânone.
+**Entregáveis:** revisão documental com proveniência, matriz de questões pendentes e propostas de decisão explícitas.
 **Critério de conclusão:** cada ponto tem fonte, status e autoridade definidos; nenhuma decisão doutrinária é presumida a partir de texto reconstruído ou material publicado.
 
 ### 7. Validar o corpus kardecista e sua proveniência textual
-**Objetivo:** avançar na verificação das cinco obras da Codificação, confrontando edições, originais franceses, traduções, bibliografia, variantes e referências de capítulo/item/questão.  
-**Entregáveis:** matriz obra/edição/testemunho, registro de variantes e relatório de referências verificadas e pendentes.  
+**Objetivo:** avançar na verificação das cinco obras da Codificação, confrontando edições, originais franceses, traduções, bibliografia, variantes e referências de capítulo/item/questão.
+**Entregáveis:** matriz obra/edição/testemunho, registro de variantes e relatório de referências verificadas e pendentes.
 **Critério de conclusão:** afirmações e sínteses ficam ligadas a fontes identificáveis; divergências e incertezas permanecem visíveis.
 
 ### 8. Finalizar a especificação de produto do HNK Practice e do Portal
-**Objetivo:** transformar os documentos de produto ainda em Draft em uma especificação revisável, independente de conteúdo de projetos externos, e definir uma primeira experiência de ponta a ponta.  
-**Entregáveis:** Product Brief, jornada inicial, critérios de acessibilidade, privacidade, navegação, duração flexível e encerramento.  
-**Critério de conclusão:** o proprietário aprova o escopo e os critérios antes da implementação; nenhum conteúdo externo é incorporado sem autorização própria.
+**Objetivo:** transformar os documentos de produto ainda em Draft em uma especificação revisável, definir a experiência ponta a ponta e avaliar fontes externas autorizadas, inclusive materiais Bíblia HNK-MAV quando pertinentes e aprovados para esse uso.
+**Entregáveis:** Product Brief, jornada inicial, critérios de acessibilidade, privacidade, navegação, duração flexível e encerramento; política de conteúdo externo e proveniência.
+**Critério de conclusão:** o proprietário aprova escopo e critérios antes da implementação; nenhum conteúdo externo é incorporado ao catálogo/runtime sem classificação, direitos, proveniência e aprovação de uso.
 
 ### 9. Implementar a base técnica de execução e continuidade
-**Objetivo:** integrar o catálogo versionado ao QuestRuntime existente, implementar o adaptador IndexedDB genérico para QuestSnapshotStore e definir exportação/importação versionada de progresso não íntimo.  
-**Entregáveis:** implementação, migrações, tratamento de quota/corrupção/concorrência, retomada e testes.  
+**Objetivo:** integrar o catálogo versionado ao QuestRuntime existente, implementar o adaptador IndexedDB genérico para QuestSnapshotStore e definir exportação/importação versionada de progresso não íntimo.
+**Entregáveis:** implementação, migrações, tratamento de quota/corrupção/concorrência, retomada e testes.
 **Critério de conclusão:** não existe segundo runtime; reflexões privadas continuam fora da persistência até que os gates do Vault sejam aprovados.
 
 ### 10. Executar QA completo e preparar a liberação controlada
-**Objetivo:** validar tipos, build, testes unitários, integração, browser E2E, regressões, acessibilidade, privacidade, segurança e comportamento offline somente nos fluxos efetivamente testados.  
-**Entregáveis:** relatório por commit, comandos, ambiente, logs, resultados, defeitos, gates de release e plano de implantação.  
+**Objetivo:** validar tipos, build, testes unitários, integração, browser E2E, regressões, acessibilidade, privacidade, segurança e comportamento offline somente nos fluxos efetivamente testados.
+**Entregáveis:** relatório por commit, comandos, ambiente, logs, resultados, defeitos, gates de release e plano de implantação.
 **Critério de conclusão:** nenhuma capacidade é declarada pronta por inferência; aprovação, implementação, teste, implantação e operação permanecem estados distintos.
 
-## Ordem recomendada de execução
+## Ordem recomendada
 
 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10.
 
@@ -73,10 +75,11 @@ As tarefas 6 e 7 podem avançar em paralelo após a governança e a proveniênci
 
 ## Regras de execução
 
-- Este roteiro é uma proposta e não está aprovado automaticamente por sua publicação.
+- Este roteiro foi aprovado pelo proprietário; cada etapa subsequente exige a aprovação correspondente.
 - **AS** significa aprovação da etapa apresentada e autorização para avançar à próxima.
 - **MS** significa MERGED, quando houver uma operação de merge autorizada.
 - A preferência vigente é publicar diretamente em `main` quando houver autorização para a mudança específica; não abrir PR por padrão.
 - Nenhum status será promovido sem evidência.
 - Cada conversa material deve receber registro próprio e ser indexada.
 - Não registrar segredos, credenciais, dados pessoais sensíveis ou conteúdo privado desnecessário.
+- O repositório-fonte Bíblia HNK-MAV é somente leitura para o CODEX-HNK.
