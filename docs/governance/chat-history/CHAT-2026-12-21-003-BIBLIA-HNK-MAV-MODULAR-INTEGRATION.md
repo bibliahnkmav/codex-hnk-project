@@ -239,3 +239,8 @@ Foram lidas as transcrições do PDD aprovado de 15/12/2026, Documento Mestre 1.
 ## 37. Vigésima sexta rodada — Banco Mestre Central histórico
 
 Foi lido `BANCO_MESTRE_CENTRAL_FONTE_HISTORICA.md` (v0.1.0, 18/12, base inicial em consolidação). Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_MASTER_REGISTER_HISTORICAL_REVIEW_2026-12-21.md` (commit `526ccd2122ee46f7f73465c039a07d1e2c83d732`). O status antigo do Salmo 23 está superado pelo texto aprovado posterior; a taxonomia antiga não deve ser mapeada automaticamente para TE/TD/FE. Nenhuma escrita na fonte.
+
+
+## 38. Vigésima sétima rodada — status, backup e Plano Mestre
+
+Foram lidas políticas de status/versionamento e backup, Plano Mestre, Status dos Documentos e Registro de Migração Canônica. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_STATUS_BACKUP_REVIEW_2026-12-21.md` (commit `5925538d7be5abe509b615701834fd203569e76d`). Achados: quadro de status ainda declara especificação v0.1.1 EM_REVISAO, embora DEC-006 aprove v0.1.2; Plano Mestre seção 11 contém pendência histórica superada sobre TE dos Salmos; política de template confirma `status: TEMPLATE` e RASCUNHO apenas ao instanciar. Nenhuma escrita na fonte.
