@@ -1,0 +1,265 @@
+{
+  "schema_version": "HNK-RESEARCH-RECORD-0.1",
+  "object": {
+    "id": "HNK-OBJ-000002",
+    "title": "Alegação cosmológica sobre habitantes do plano astral",
+    "tradition": "Sistema hermético de Franz Bardon",
+    "author": "Franz Bardon",
+    "object_type": "doctrine_concept",
+    "description": "Na seção teórica sobre o plano astral, Bardon descreve o plano como povoado por mortos, elementares, larvas e seres associados aos quatro elementos. O objeto testado é a afirmação cosmológica do autor, não a execução dos exercícios do livro.",
+    "historical_context": "Obra de treinamento hermético publicada originalmente em 1956; edição inglesa consultada: 1987, tradução de A. Radspieler.",
+    "original_language": "Alemão (obra original); inglês (edição consultada)",
+    "related_sources": [
+      "HNK-SRC-000002"
+    ],
+    "scope": "Teste documental delimitado à fonte, edição e localização identificadas; não representa automaticamente a tradição inteira.",
+    "rights_status": "Obra protegida por direitos autorais; PDF localizado em repositório de terceiros. Direitos de acesso/reprodução não verificados. Não reproduzir conteúdo extenso.",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00"
+  },
+  "scope": "M5 — teste comparativo controlado do modelo M2/M3/M4; análise documental sem execução de práticas.",
+  "sources": [
+    {
+      "id": "HNK-SRC-000002",
+      "author": "Franz Bardon",
+      "title": "Initiation Into Hermetics",
+      "work": "Initiation Into Hermetics, Parte I, capítulo 12 — The Astral Plane",
+      "edition": "Edição inglesa de 1987; primeira edição alemã de 1956",
+      "publisher": "Dieter Ruggeberg; primeira edição Verlag H. Bauer",
+      "publication_date": "1956; edição consultada 1987",
+      "language": "Alemão (obra original); inglês (edição consultada)",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "source_type": "primary",
+      "url": "https://www.rexresearch1.com/Books/BardonInitiationHermetics.pdf",
+      "rights_status": "Obra protegida por direitos autorais; PDF localizado em repositório de terceiros. Direitos de acesso/reprodução não verificados. Não reproduzir conteúdo extenso.",
+      "integrity_limitations": "A edição consultada é tradução inglesa; não foi cotejada com o alemão original. O objeto é uma afirmação de capítulo teórico, não o sistema completo Bardon. A fonte não demonstra empiricamente suas afirmações metafísicas.",
+      "consulted_at": "2026-12-21T20:00:00-03:00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HNK-CLM-000002",
+      "statement": "Bardon afirma que o plano astral é habitado por diferentes classes de seres, incluindo mortos e entidades associadas aos elementos.",
+      "claim_type": "metaphysical",
+      "source_refs": [
+        "HNK-SRC-000002"
+      ],
+      "supporting_material": [
+        "A fonte identificada contém a formulação descrita no registro."
+      ],
+      "counterevidence": [],
+      "interpretations": [
+        "A fonte documenta que Bardon ensina essa cosmologia; não constitui evidência independente da existência dos seres ou do plano descrito."
+      ],
+      "epistemic_status": "DOCUMENTED",
+      "confidence": "Moderada para a identificação da tensão no objeto delimitado; baixa para qualquer conclusão sobre o sistema inteiro.",
+      "limitations": [
+        "A edição consultada é tradução inglesa; não foi cotejada com o alemão original.",
+        "O objeto é uma afirmação de capítulo teórico, não o sistema completo Bardon.",
+        "A fonte não demonstra empiricamente suas afirmações metafísicas."
+      ]
+    }
+  ],
+  "taxonomy": [
+    {
+      "id": "HNK-CLS-000021",
+      "dimension": "A",
+      "code": "A2",
+      "classified_element": "Conceito cosmológico do plano astral conforme a exposição de Franz Bardon.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "A unidade classificada é o conceito cosmológico apresentado no capítulo 12; a classificação registra o ensino do autor, não a existência objetiva do plano.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000022",
+      "dimension": "A",
+      "code": "A5",
+      "classified_element": "Classes de seres que Bardon apresenta como habitantes do plano astral — subobjeto alegado.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "A fonte descreve categorias de habitantes. A5 identifica essas entidades como conteúdo alegado e unidade analítica separável; não constitui comprovação ontológica.",
+      "attribution_origin": "source_declared",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000023",
+      "dimension": "B",
+      "code": "B2",
+      "classified_element": "Função cognitiva do mapa cosmológico, caso considerada como organização explicativa.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "A obra apresenta uma descrição sistemática do plano; atribuir função cognitiva é inferência sobre a organização explicativa, não finalidade explicitamente confirmada neste recorte.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000024",
+      "dimension": "B",
+      "code": "B4",
+      "classified_element": "Função orientadora do mapa cosmológico — atribuição provisória.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "A função orientadora não está demonstrada como finalidade explícita no recorte. Mantida apenas como inferência delimitada, sujeita a revisão após exame contextual mais amplo.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000025",
+      "dimension": "C",
+      "code": "C1",
+      "classified_element": "Modalidade textual da exposição teórica consultada.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "C1 descreve a fonte textual que apresenta a cosmologia. Não classifica como prática as modalidades de exercícios descritos em outras partes da obra.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000026",
+      "dimension": "D",
+      "code": "D1",
+      "classified_element": "Obra de Bardon como fonte primária do que o autor ensina.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "A fonte primária sustenta a afirmação de que Bardon apresenta essa cosmologia; não demonstra a verdade independente do conteúdo metafísico.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000027",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Interpretação cosmológica atribuída ao autor.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "A cosmologia é apresentada por Bardon; sua organização e significado são registrados como interpretação autoral, sem validação metafísica independente.",
+      "attribution_origin": "source_declared",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000029",
+      "dimension": "D",
+      "code": "D10",
+      "classified_element": "Existência independente do plano astral e das classes de seres descritas — questão não resolvida neste escopo.",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "A fonte documenta o ensino, mas não resolve a existência independente do plano ou dos seres. D10 qualifica essa questão específica; não é um juízo sobre a obra inteira.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000030",
+      "dimension": "E",
+      "code": "E-context",
+      "classified_element": "Hermetismo moderno; obra de Franz Bardon; publicação original 1956; edição inglesa 1987",
+      "source_ref": "HNK-SRC-000002",
+      "locator": "Parte I, capítulo 12, especialmente a seção sobre os habitantes do plano astral",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    }
+  ],
+  "epistemic_assessments": [
+    {
+      "id": "HNK-EPI-000002",
+      "claim_ref": "HNK-CLM-000002",
+      "assessment": "A fonte documenta que Bardon ensina essa cosmologia; não constitui evidência independente da existência dos seres ou do plano descrito.",
+      "evidence_refs": [
+        "HNK-SRC-000002"
+      ],
+      "counterevidence_refs": [],
+      "confidence": "Moderada para a identificação da tensão no objeto delimitado; baixa para qualquer conclusão sobre o sistema inteiro.",
+      "limitations": [
+        "A edição consultada é tradução inglesa; não foi cotejada com o alemão original.",
+        "O objeto é uma afirmação de capítulo teórico, não o sistema completo Bardon.",
+        "A fonte não demonstra empiricamente suas afirmações metafísicas."
+      ],
+      "reviewer": "Analista HNK — avaliação preliminar"
+    }
+  ],
+  "compatibility_assessments": [
+    {
+      "id": "HNK-CMP-000002",
+      "scope": "Compatibilidade do objeto específico: Alegação cosmológica sobre habitantes do plano astral",
+      "result": "K3",
+      "criteria": [
+        "T04",
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "convergences": [],
+      "tensions": [
+        "Ontologia e hierarquia do plano astral não derivam da unidade bíblica examinada e não podem ser assimiladas a ela por semelhança terminológica."
+      ],
+      "incompatibilities": [],
+      "objections": [
+        "Não generalizar a conclusão para a tradição inteira."
+      ],
+      "rationale": "A cosmologia apresenta categorias e uma estrutura do mundo espiritual que não podem ser identificadas automaticamente com a cosmologia bíblica. Há tensão que exige delimitação e comparação teológica mais ampla; o trecho isolado não basta para declarar incompatibilidade total do sistema ou de todos os seus elementos.",
+      "confidence": "Moderada para a identificação da tensão no objeto delimitado; baixa para qualquer conclusão sobre o sistema inteiro.",
+      "limitations": [
+        "A edição consultada é tradução inglesa; não foi cotejada com o alemão original.",
+        "O objeto é uma afirmação de capítulo teórico, não o sistema completo Bardon.",
+        "A fonte não demonstra empiricamente suas afirmações metafísicas."
+      ],
+      "reviewer": "Analista HNK — proposta não decisória",
+      "authority": null
+    }
+  ],
+  "governance": {
+    "status": "IN_RESEARCH",
+    "decision_ref": null,
+    "authority": "Proprietário HNK — autoridade decisória reservada",
+    "decision_date": null,
+    "approved_scope": null,
+    "rationale": "Registro de teste M5 em estado de pesquisa; ainda não aprovado pelo proprietário.",
+    "conditions": [
+      "Revisão humana do proprietário antes de qualquer promoção de estado.",
+      "Nenhuma aplicação prática autorizada."
+    ]
+  },
+  "application": {
+    "authorized": false,
+    "purpose": null,
+    "scope": "Nenhuma prática ou aplicação autorizada por este registro.",
+    "audience": null,
+    "responsible": null,
+    "risk_assessment": "Não avaliado como aplicação, pois a pesquisa é exclusivamente documental.",
+    "consent_requirements": [],
+    "safeguards": [
+      "Não executar práticas ou rituais nesta etapa."
+    ],
+    "stop_conditions": [
+      "Interromper qualquer tentativa de converter este registro em instrução operacional sem aprovação própria."
+    ],
+    "approval_ref": null
+  },
+  "provenance": {
+    "model_version": "HNK-RESEARCH-RECORD-0.1",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00",
+    "analyst": "Analista HNK — elaboração assistida; decisão reservada ao proprietário",
+    "revision_history": [
+      "V0.1 — registro de teste comparativo M5; sujeito à revisão do proprietário.",
+      "V0.2-REVIEW — revisão proposta após piloto da Matriz HNK V0.2; não aprovada nem promovida; M5 V0.1 preservada como histórico."
+    ],
+    "related_records": [
+      "M2 V0.2",
+      "M3 V0.1",
+      "M4 V0.1",
+      "HNK_MATRIX_V0.2_DOCUMENTARY_PILOT_REPORT"
+    ]
+  }
+}
