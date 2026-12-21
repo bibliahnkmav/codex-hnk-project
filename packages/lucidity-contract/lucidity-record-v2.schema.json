@@ -1,0 +1,574 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hnk.local/schemas/lucidity-record-v2.schema.json",
+  "title": "HNK Lucidity Record V2 (candidate)",
+  "description": "Draft candidate; not normative until owner approval. Record identity differs from subject identity. No epistemic or authority inference.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "recordId",
+    "kind",
+    "statement",
+    "epistemic",
+    "provenance",
+    "references",
+    "reviewStatus",
+    "authorityStatus",
+    "lifecycleStatus",
+    "audit"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "HNK-LUCIDITY-RECORD-V2"
+    },
+    "recordId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "subjectId",
+        "subjectType"
+      ],
+      "properties": {
+        "subjectId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subjectType": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "kind": {
+      "enum": [
+        "DATA",
+        "SOURCE",
+        "TESTIMONY",
+        "HYPOTHESIS",
+        "EXPERIMENT",
+        "EVIDENCE",
+        "CONTRADICTION",
+        "CANON_CANDIDATE",
+        "CANON",
+        "REJECTED",
+        "UNRESOLVED"
+      ]
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "epistemic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "epistemicStatus",
+        "belief",
+        "doubt",
+        "proofScope"
+      ],
+      "properties": {
+        "epistemicStatus": {
+          "enum": [
+            "NOT_ASSESSED",
+            "OBSERVED",
+            "REPORTED",
+            "CANDIDATE",
+            "UNDER_TEST",
+            "SUPPORTED",
+            "CONTESTED",
+            "UNRESOLVED"
+          ]
+        },
+        "belief": {
+          "type": "string",
+          "minLength": 1
+        },
+        "doubt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "proofScope": {
+          "enum": [
+            "NONE",
+            "PERSONAL",
+            "OPERATIONAL",
+            "DOCUMENTARY",
+            "EXPERIMENTAL",
+            "REPLICATED",
+            "HISTORICAL",
+            "SCIENTIFIC",
+            "SPIRITUAL_TESTIMONY"
+          ]
+        },
+        "axes": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "BELIEVE": {
+              "$ref": "#/$defs/axis"
+            },
+            "DOUBT": {
+              "$ref": "#/$defs/axis"
+            },
+            "PROVE": {
+              "$ref": "#/$defs/axis"
+            }
+          }
+        },
+        "evidenceRefs": {
+          "$ref": "#/$defs/refArray"
+        },
+        "alternativeHypotheses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "wouldChangeConclusion": {
+          "type": "string"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "author",
+        "enteredBy",
+        "recordedAt"
+      ],
+      "properties": {
+        "origin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "enteredBy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recordedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sourceRefs": {
+          "$ref": "#/$defs/refArray"
+        },
+        "migration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sourceFamily",
+            "sourceSchemaVersion",
+            "sourceDigest",
+            "ruleSetVersion"
+          ],
+          "properties": {
+            "sourceFamily": {
+              "enum": [
+                "DOCUMENTAL_V1",
+                "OPERATIONAL_LEGACY_V1"
+              ]
+            },
+            "sourceSchemaVersion": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sourceDigest": {
+              "type": "string",
+              "pattern": "^[a-fA-F0-9]{64}$"
+            },
+            "ruleSetVersion": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "references": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sources",
+        "practices",
+        "evidence",
+        "interpretations",
+        "contestations",
+        "reviews",
+        "canon"
+      ],
+      "properties": {
+        "sources": {
+          "$ref": "#/$defs/refArray"
+        },
+        "practices": {
+          "$ref": "#/$defs/refArray"
+        },
+        "evidence": {
+          "$ref": "#/$defs/refArray"
+        },
+        "interpretations": {
+          "$ref": "#/$defs/refArray"
+        },
+        "contestations": {
+          "$ref": "#/$defs/refArray"
+        },
+        "reviews": {
+          "$ref": "#/$defs/refArray"
+        },
+        "canon": {
+          "$ref": "#/$defs/refArray"
+        }
+      }
+    },
+    "reviewStatus": {
+      "enum": [
+        "NOT_SUBMITTED",
+        "PENDING",
+        "REVIEWED",
+        "NEEDS_MORE_EVIDENCE",
+        "REJECTED_AT_SCOPE"
+      ]
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gateRef",
+        "reviewer",
+        "reviewedAt",
+        "outcome",
+        "explicitHumanSignal",
+        "rationale"
+      ],
+      "properties": {
+        "gateRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "outcome": {
+          "enum": [
+            "ACCEPT_AS_DESCRIPTIVE_SUMMARY",
+            "KEEP_AS_HYPOTHESIS",
+            "REQUEST_MORE_EVIDENCE",
+            "REJECT_AS_UNSUPPORTED_AT_SCOPE"
+          ]
+        },
+        "explicitHumanSignal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unresolvedQuestions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "authorityStatus": {
+      "enum": [
+        "NONE",
+        "CANDIDATE",
+        "HNK_APPROVED",
+        "HNK_REJECTED",
+        "SUPERSEDED"
+      ]
+    },
+    "authorityDecision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decisionRef",
+        "decidedBy",
+        "decidedAt",
+        "outcome",
+        "scope"
+      ],
+      "properties": {
+        "decisionRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decidedBy": {
+          "const": "TW"
+        },
+        "decidedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "outcome": {
+          "enum": [
+            "APPROVED",
+            "REJECTED",
+            "SUPERSEDED"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonRef": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonVersion": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "lifecycleStatus": {
+      "enum": [
+        "ACTIVE",
+        "ARCHIVED",
+        "WITHDRAWN"
+      ]
+    },
+    "audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "createdAt",
+        "version"
+      ],
+      "properties": {
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "supersedes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "createdFrom": {
+          "enum": [
+            "NATIVE_V2",
+            "MIGRATION_V1",
+            "ADAPTER"
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "axis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "basis"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "PRESENT",
+            "ABSENT",
+            "UNASSESSED"
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "refType",
+        "refId"
+      ],
+      "properties": {
+        "refType": {
+          "enum": [
+            "SOURCE",
+            "PRACTICE",
+            "EVIDENCE",
+            "INTERPRETATION",
+            "CONTESTATION",
+            "REVIEW",
+            "CANON",
+            "CLAIM_DOSSIER",
+            "OTHER"
+          ]
+        },
+        "refId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "refArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      },
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "authorityStatus": {
+            "const": "HNK_APPROVED"
+          }
+        },
+        "required": [
+          "authorityStatus"
+        ]
+      },
+      "then": {
+        "required": [
+          "authorityDecision"
+        ],
+        "properties": {
+          "authorityDecision": {
+            "properties": {
+              "decidedBy": {
+                "const": "TW"
+              },
+              "outcome": {
+                "const": "APPROVED"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "authorityStatus": {
+            "const": "HNK_REJECTED"
+          }
+        },
+        "required": [
+          "authorityStatus"
+        ]
+      },
+      "then": {
+        "required": [
+          "authorityDecision"
+        ],
+        "properties": {
+          "authorityDecision": {
+            "properties": {
+              "outcome": {
+                "const": "REJECTED"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "authorityStatus": {
+            "const": "SUPERSEDED"
+          }
+        },
+        "required": [
+          "authorityStatus"
+        ]
+      },
+      "then": {
+        "required": [
+          "authorityDecision"
+        ],
+        "properties": {
+          "authorityDecision": {
+            "properties": {
+              "outcome": {
+                "const": "SUPERSEDED"
+              }
+            }
+          },
+          "audit": {
+            "required": [
+              "supersedes"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "review"
+        ]
+      },
+      "then": {
+        "properties": {
+          "reviewStatus": {
+            "const": "REVIEWED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "reviewStatus": {
+            "const": "REVIEWED"
+          }
+        },
+        "required": [
+          "reviewStatus"
+        ]
+      },
+      "then": {
+        "required": [
+          "review"
+        ]
+      }
+    }
+  ]
+}
