@@ -1,0 +1,70 @@
+# CODEX-HNK — Índice Central de Decisões V1
+
+- **Data:** 2026-12-21
+- **Estado:** ÍNDICE OPERACIONAL — NÃO SUBSTITUI OS REGISTROS DE ORIGEM
+- **Autoridade:** Proprietário do HNK
+- **Repositório:** `bibliahnkmav/codex-hnk-project`
+
+## Finalidade
+
+Centralizar a navegação entre decisões, documentos fundacionais, contratos de autoridade e propostas em avaliação. O índice não cria decisões, não promove drafts e não substitui o registro específico de cada domínio.
+
+## 1. Fundamentos e governança
+
+| Registro | Estado | Função |
+|---|---|---|
+| [Constituição de Lucidez V1](HNK_CONSTITUICAO_LUCIDEZ_V1.md) | FUNDACIONAL / VIGENTE | Princípios, epistemologia, autoridade, privacidade, evidência, correção e limites da IA. |
+| [Mapa de Autoridade do Ecossistema V1](HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md) | VIGENTE | Responsabilidades e fronteiras entre CODEX-HNK e projetos conectados. |
+| [Governança do Repositório CODEX V1](CODEX_HNK_REPOSITORY_GOVERNANCE_V1.md) | VIGENTE | Repositório operacional, publicação, proveniência e controle de mudanças. |
+| [Registro Central de Decisões e Auditoria de Sincronização](PROJECT_DECISION_REGISTER_AND_CHAT_SYNC_AUDIT_2026-12-20.md) | REGISTRO CENTRAL | Decisões recuperadas, histórico, aprovações e pendências. |
+| [Reconciliação de Conversas — T02](CHAT_DECISION_RECONCILIATION_T02_2026-12-21.md) | CONCLUÍDA COM LACUNAS | Matriz de decisões e evidências de conversas acessíveis. |
+| [Roadmap das 10 Tarefas](ROADMAP_10_TAREFAS_CODEX_HNK_2026-12-21.md) | APROVADO | Sequência e gates de avanço. |
+
+## 2. Decisões específicas e fronteiras
+
+| Registro | Estado | Limite |
+|---|---|---|
+| [DEC-007 — Integração modular Bíblia HNK-MAV](DEC-2026-12-21-007-BIBLIA-HNK-MAV-INTEGRACAO-MODULAR.md) | APROVADA | Consulta/uso modular com proveniência, status, aprovação e direitos; sem escrita na fonte ou transferência de autoridade. |
+| [Decisão de incubação Espírita/Kardecista](ESPIRITISMO_DOMAIN_ADMISSION_DECISION_V1.md) | INCUBAÇÃO DOCUMENTAL | Não equivale a aprovação doutrinária final nem promoção canônica. |
+| ADR-001 a ADR-004 | ACCEPTED PELO PROPRIETÁRIO | Decisões técnicas aceitas; gates de implementação/teste permanecem. |
+
+## 3. Arquitetura V2
+
+| Registro | Estado | Limite |
+|---|---|---|
+| [Architecture Evolution V2](../architecture/CODEX_HNK_ARCHITECTURE_EVOLUTION_V2.md) | PROPOSTA / NÃO CANÔNICA | Documento para avaliação; matriz 5×5 e critérios ainda não aprovados. |
+| [T03 — Governança e avaliação V2](T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md) | EM EXECUÇÃO | Consolida autoridade, estados, riscos, recomendações e decisões reservadas. |
+| [CHAT-006 — Registro de T03](chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md) | REGISTRO DE ETAPA | Aprovação de início e execução documental da T03. |
+
+## 4. Glossário operacional de estados
+
+- **PROPOSTA:** objeto apresentado para avaliação; não é aprovado nem canônico.
+- **EM REVISÃO:** objeto em análise; não significa aprovação parcial.
+- **APROVADO:** decisão explícita do proprietário no escopo registrado; não comprova implementação.
+- **IMPLEMENTADO:** alteração existe no repositório ou código; não comprova teste ou liberação.
+- **TESTADO:** há evidência identificável de execução; não equivale a aprovação de conteúdo.
+- **LIBERADO/OPERACIONAL:** gates de release e evidência operacional correspondentes foram satisfeitos.
+- **ADIADO:** avanço suspenso por decisão registrada; não é rejeição definitiva.
+- **REJEITADO:** alternativa recusada por autoridade competente; justificativa e histórico são preservados.
+- **NÃO RESOLVIDO:** faltam evidências ou decisão; não preencher por suposição.
+
+## 5. Regras de precedência
+
+1. Decisão posterior e explícita do proprietário prevalece sobre formulação histórica incompatível, com a supersessão registrada.
+2. A Constituição de Lucidez governa princípios gerais; decisões específicas podem detalhar aplicação, mas não alteram a Constituição por inferência.
+3. O mapa de autoridade determina fronteiras entre projetos; integração não transfere autoria ou autoridade.
+4. O registro central é índice e trilha de auditoria; a decisão de domínio permanece em seu documento próprio.
+5. Proposta, implementação, teste e liberação são estados diferentes.
+6. A matriz 5×5 permanece proposta até aprovação expressa.
+7. AS aprova a etapa/avanço correspondente. MS significa merge quando houver PR excepcionalmente necessário; não é requisito para commit direto autorizado em `main`.
+
+## 6. Manutenção
+
+Toda decisão material nova deve:
+- receber identificador e data;
+- apontar autoridade e fonte;
+- indicar estado e escopo;
+- registrar alternativas, razões e limites;
+- apontar documentos afetados;
+- preservar histórico e proveniência;
+- ser adicionada a este índice sem substituir o documento de origem.
