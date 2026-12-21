@@ -83,3 +83,8 @@ As tarefas 6 e 7 podem avançar em paralelo após a governança e a proveniênci
 - Cada conversa material deve receber registro próprio e ser indexada.
 - Não registrar segredos, credenciais, dados pessoais sensíveis ou conteúdo privado desnecessário.
 - O repositório-fonte Bíblia HNK-MAV é somente leitura para o CODEX-HNK.
+
+
+## Atualização operacional da Tarefa 01 — 2026-12-21
+
+A diretriz `docs/audits/T01_SCOPE_RESET_AND_CLOSURE_CRITERIA_2026-12-21.md` delimita a conclusão da tarefa. A atividade restante é exclusivamente a coerência interna do CODEX: identificar instruções operacionais ainda baseadas na antiga exclusão total, preservar seu valor histórico e classificar referências residuais por função. O diretório `docs/sources/biblia-hnk-mav/` fica congelado como histórico; não haverá novas pesquisas editoriais bíblicas nessa tarefa. Não estão autorizadas exclusões/movimentações em massa nem alterações de schema, catálogo, Portal ou runtime. A Tarefa 01 permanece EM ANDAMENTO; Tarefa 02 não iniciada. A Tarefa 03 permanece reservada à avaliação da arquitetura V2 e da proposta inspirada estruturalmente no Liber KKK, sem promoção automática da matriz 5×5 a cânone.
