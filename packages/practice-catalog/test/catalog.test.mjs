@@ -16,7 +16,7 @@ const source = (content_id) => ({
   approval_ref: `approval:${content_id}`,
 });
 const entry = () => ({
-  schema_version: "2.0.0",
+  schema_version: "3.0.0",
   practice_id: "hnk.practice.example",
   catalog_version: "1.0.0",
   lifecycle: "READY",
