@@ -3,7 +3,7 @@
 - **Data:** 2026-12-21
 - **Projeto:** CODEX-HNK
 - **Tipo:** consolidação de governança e avaliação arquitetural
-- **Status:** EM EXECUÇÃO; proposta V2 e dossiê inicial publicados
+- **Status:** CONCLUÍDA COM DECISÕES ARQUITETURAIS PENDENTES; proposta V2 e dossiê publicados
 - **Aprovação:** AS recebido para iniciar T03
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
 
@@ -50,4 +50,4 @@ A AS de início não aprovou:
 Esses pontos permanecem PROPOSTA ou NÃO RESOLVIDO, aguardando deliberação expressa.
 
 ## 6. Integridade
-Nenhuma prática foi executada. Nenhum código ou agente espiritual foi implementado. Nenhuma alteração foi feita na Constituição de Lucidez ou no mapa de autoridade. Nenhuma escrita ocorreu em HNK-KODE ou Bíblia HNK-MAV. A Tarefa 03 permanece em execução até concluir a revisão e classificar as decisões pendentes.
+Nenhuma prática foi executada. Nenhum código ou agente espiritual foi implementado. Nenhuma alteração foi feita na Constituição de Lucidez ou no mapa de autoridade. Nenhuma escrita ocorreu em HNK-KODE ou Bíblia HNK-MAV. A Tarefa 03 foi encerrada com os entregáveis publicados e as decisões pendentes claramente classificadas. O encerramento não aprova a matriz 5×5 nem os demais elementos V2.
