@@ -18,7 +18,7 @@ The independent Bíblia HNK-MAV project and all of its editorial, textual, study
 
 ## 3. Record model
 
-The implemented TypeScript contract is defined in `packages/practice-catalog/src/types.ts`. A catalog entry contains:
+The implemented TypeScript contract is schema version 3.0.0 and is defined in `packages/practice-catalog/src/types.ts`. A catalog entry contains:
 
 - schema version, stable practice ID, catalog version, lifecycle, domain, title, and summary;
 - flexible duration guidance;
