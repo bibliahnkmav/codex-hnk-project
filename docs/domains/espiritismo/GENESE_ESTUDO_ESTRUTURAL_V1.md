@@ -232,3 +232,12 @@ A pesquisa textual/arquivística já possui dossiês específicos sobre:
 - Incluídas salvaguardas contra culpabilização de vítimas por doenças, flagelos naturais ou sofrimento.
 - Próxima etapa: Bloco B — Primeira Parte, capítulos IV–VI: papel da Ciência na Gênese, sistemas do mundo e uranografia geral.
 - Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes.
+
+
+## Adendo — Bloco B concluído (2026-12-20)
+
+- Publicado `GENESE_BLOCO_B_V1.md`, cobrindo a Primeira Parte, capítulos IV–VI: Papel da Ciência na Gênese (17 itens), Antigos e modernos sistemas do mundo (14 itens) e Uranografia geral (61 itens, 14 subtítulos).
+- O capítulo VI foi identificado no próprio índice CEMA como texto extraído de comunicações de 1862–1863 assinadas “Galileu”, transmitidas pelo médium C. F. (Camille Flammarion). A atribuição espiritual foi distinguida da autoria histórica de Galileo Galilei.
+- Corrigidos dois pontos históricos do capítulo V: o telescópio foi inventado nos Países Baixos em 1608 e Galileu construiu/aprimorou seu instrumento em 1609; as constelações não são apenas “inexistentes”, pois hoje a IAU define 88 regiões celestes, embora os padrões de estrelas sejam projeções e em geral não tenham conexão física.
+- A cosmologia do capítulo VI foi separada do conhecimento científico atual: éter, espaço infinito, formação de mundos e vida universal foram tratados como hipóteses históricas/doutrinárias, não como ciência comprovada. A NASA registra universo com idade estimada em 13,8 bilhões de anos e nenhuma evidência confirmada de vida fora da Terra até o momento.
+- Próxima etapa: Bloco C — Primeira Parte, capítulos VII–IX. Integrar os dossiês já existentes do capítulo VII, sem repetir a investigação arquivística completa.
