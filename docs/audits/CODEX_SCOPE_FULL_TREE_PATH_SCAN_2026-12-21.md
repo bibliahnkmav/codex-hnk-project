@@ -120,3 +120,17 @@ Consulta recursiva no HEAD `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b`, árvore n
 Comparação com snapshot anterior `d673daf5c50c803d2eaeffcc1197a033bcaca874`: acréscimo líquido de 3 entradas (3 arquivos, sem novos diretórios), todos relatórios de auditoria/proveniência da integração modular. A lista de 24 caminhos está no resultado da consulta desta atualização; inclui quatro arquivos MAV ambíguos já classificados e vinte artefatos de governança, auditoria e proveniência da integração.
 
 A busca de código GitHub foi tentada para `HNK-MAV`, `BIBLICAL_CHRISTIAN`, `Salmo 23`, `Salmo 91`, `Bíblia HNK-MAV`, `TE TD FE` e `biblia-hnk-mav`; retornou zero resultados com `incomplete_results=true`. Portanto, não constitui evidência de ausência de referências no conteúdo. A varredura integral dos 2.670 blobs permanece pendente; esta auditoria cobre nomes/caminhos e documentos já examinados, não todo o conteúdo textual.
+
+
+## 10. Snapshot após a 15ª e 16ª rodadas substantivas
+
+Consulta recursiva no HEAD `c4b0e1e781d573af5d1b56d4dadf71380131038b`, árvore não truncada:
+
+| Tipo | Quantidade |
+|---|---:|
+| Entradas totais | 3.201 |
+| Arquivos (blobs) | 2.673 |
+| Diretórios | 528 |
+| Caminhos com termos relacionados | 27 |
+
+Comparado ao snapshot anterior `4960ebfd7045d83cacd6c8e34cf0fe0dc0bca21b`, houve acréscimo líquido de 3 arquivos, todos relatórios de auditoria/proveniência da integração modular. Os 27 caminhos são nomes classificados, não leitura integral de seus conteúdos. A busca de código segue sem resultados utilizáveis (`incomplete_results=true`); a leitura integral dos 2.673 blobs permanece pendente.
