@@ -132,3 +132,10 @@ A revisão de Product Brief, First Journey, contrato/design de admissão, Portal
 Foi encontrado resíduo de validação: `study_models` havia sido removido de `types.ts`, mas ainda era aceito pela lista de chaves em `validation.ts`. Removido em `c3bb2f04223750c3fa670f35f77f2f90954c3688` e adicionado teste de rejeição em `64ce3e875d1b3229770887be99f5c2723551faf6`.
 
 CI: run `50815082541` (HNK Practice catalog validation) **SUCCESS**, com typecheck, 13 testes unitários e typecheck Portal; run `50815081103` (Day 001 Web E2E) **FAILURE** na instalação de dependências, com `ERR_PNPM_NO_LOCKFILE`; build e E2E foram ignorados. O lockfile está versionado no commit; a causa exata da mensagem do runner permanece pendente. Não declarar E2E aprovado.
+
+
+## 17. Oitava rodada — decisões de infraestrutura e modelo de dados
+
+Foram lidos DEC-001/002, política de backup, status dos documentos, README do Banco Mestre, esquema conceitual, README do modelo de dados e complemento de quadros do Documento Mestre v1.0. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_DATA_MODEL_REVIEW_2026-12-21.md` (commit `ea19329d9284bfc7709b21c8cc9b43f043b094e7`).
+
+A leitura confirma GitHub como fonte oficial, Markdown como formato canônico, distinção de passagem/conteúdo/content_type/study_model/versão/status e cadeia TE→TD→FE. O modelo é conceitual, não implementação. Identificada linha desatualizada em STATUS_DOS_DOCUMENTOS: v0.1.1 EM_REVISAO, embora DEC-006 e revisão consolidada aprovem v0.1.2. O CODEX registra o conflito sem editar a fonte. Nenhuma escrita na fonte.
