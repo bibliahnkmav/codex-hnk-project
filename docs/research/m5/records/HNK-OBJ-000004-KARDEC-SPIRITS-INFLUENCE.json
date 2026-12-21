@@ -62,9 +62,9 @@
   ],
   "taxonomy": [
     {
-      "id": "HNK-CLS-000016",
+      "id": "HNK-CLS-000061",
       "dimension": "A",
-      "code": "A1;A2",
+      "code": "A1",
       "classified_element": "Proposição específica e conceito doutrinário sobre influência espiritual",
       "source_ref": "HNK-SRC-000004",
       "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
@@ -74,9 +74,21 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000017",
+      "id": "HNK-CLS-000062",
+      "dimension": "A",
+      "code": "A2",
+      "classified_element": "Proposição específica e conceito doutrinário sobre influência espiritual",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000063",
       "dimension": "B",
-      "code": "B2;B4",
+      "code": "B2",
       "classified_element": "Função cognitiva e orientadora no sistema explicativo da obra; origem da atribuição ligada à fonte",
       "source_ref": "HNK-SRC-000004",
       "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
@@ -86,7 +98,19 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000018",
+      "id": "HNK-CLS-000064",
+      "dimension": "B",
+      "code": "B4",
+      "classified_element": "Função cognitiva e orientadora no sistema explicativo da obra; origem da atribuição ligada à fonte",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000065",
       "dimension": "C",
       "code": "C1",
       "classified_element": "Modalidade textual/doutrinária do objeto",
@@ -98,9 +122,9 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000019",
+      "id": "HNK-CLS-000066",
       "dimension": "D",
-      "code": "D1;D4;D6;D7;D10",
+      "code": "D1",
       "classified_element": "Fonte primária da proposição; resposta atribuída a interlocutores espirituais; interpretação doutrinária; estatuto metafísico não corroborado",
       "source_ref": "HNK-SRC-000004",
       "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
@@ -110,7 +134,55 @@
       "status": "CLASSIFIED"
     },
     {
-      "id": "HNK-CLS-000020",
+      "id": "HNK-CLS-000067",
+      "dimension": "D",
+      "code": "D4",
+      "classified_element": "Fonte primária da proposição; resposta atribuída a interlocutores espirituais; interpretação doutrinária; estatuto metafísico não corroborado",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000068",
+      "dimension": "D",
+      "code": "D6",
+      "classified_element": "Fonte primária da proposição; resposta atribuída a interlocutores espirituais; interpretação doutrinária; estatuto metafísico não corroborado",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000069",
+      "dimension": "D",
+      "code": "D7",
+      "classified_element": "Fonte primária da proposição; resposta atribuída a interlocutores espirituais; interpretação doutrinária; estatuto metafísico não corroborado",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000070",
+      "dimension": "D",
+      "code": "D10",
+      "classified_element": "Fonte primária da proposição; resposta atribuída a interlocutores espirituais; interpretação doutrinária; estatuto metafísico não corroborado",
+      "source_ref": "HNK-SRC-000004",
+      "locator": "Questão 459; seção 'Influência oculta dos Espíritos sobre nossos pensamentos e nossas ações'",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000071",
       "dimension": "E",
       "code": "E-context",
       "classified_element": "Espiritismo kardecista; Allan Kardec; Le Livre des Esprits; questão 459; tradução portuguesa IPEAK 2026",
