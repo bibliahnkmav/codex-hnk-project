@@ -170,3 +170,7 @@ A fonte avançou dois commits de `65359d58fdd5e4f6233c54ab3a5ce21adb7dd59d` para
 ## 27. Atualização da fonte — HEAD f716339b (síntese de Esdras 7:12–26)
 
 A fonte avançou dois commits de `ebf18c5649818c041069682e9943c055e413b8cf` para `f716339ba22e9b01c0da817e9baea3031412f816`. O piloto aramaico e o índice lexical receberam síntese literária, administrativa, lexical e histórico-teológica do rescrito 7:12–26. Relatório: `SUBSTANTIVE_ARAMAIC_EZRA_7_12_26_SYNTHESIS_REVIEW_2026-12-21.md`. A síntese distingue a voz do rescrito (7:12–26) da interpretação narrativa de Ezra (7:27–28); as pendências críticas e históricas permanecem abertas. Não é TE oficial. Nenhuma escrita na fonte.
+
+## 28. Leitura substantiva — décima nona rodada
+
+Foram lidas as cinco matrizes contextuais hebraicas do OSHB/WLC v2.2: Gênesis, Torá, históricos, poéticos/sapienciais e proféticos, para H5315 נֶפֶשׁ, H7307 רוּחַ, H3820 לֵב e H3824 לֵבָב. Relatório: `SUBSTANTIVE_HEBREW_CONTEXT_MATRICES_REVIEW_2026-12-21.md`. Extrações de tokens/referências são automatizadas; classificações são preliminares, sem colação crítica ou auditoria morfológica completa. Daniel aramaico, LXX e Peshitta permanecem trilhas separadas. Não é TE oficial nem decisão antropológica. Nenhuma escrita na fonte.
