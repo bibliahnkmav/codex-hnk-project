@@ -3,7 +3,7 @@
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
-**Estado:** EM DESENVOLVIMENTO — 16 DE 22 FICHAS APROVADAS  
+**Estado:** EM DESENVOLVIMENTO — 17 DE 22 FICHAS APROVADAS  
 **Última atualização:** 2026-12-21
 
 ## Finalidade
@@ -51,14 +51,14 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | ח | Chet | APROVADA |
 | ט | Tet | APROVADA |
 | י | Yod — A Vinculadora | APROVADA |
-| ל | Lamed | PENDENTE |
+| ל | Lamed — A Realizadora | APROVADA |
 | נ | Nun | PENDENTE |
 | ס | Samekh | PENDENTE |
 | ע | Ayin | PENDENTE |
 | צ | Tsadi | PENDENTE |
 | ק | Qof | PENDENTE |
 
-**Contagem editorial:** 16 fichas aprovadas; 6 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
+**Contagem editorial:** 17 fichas aprovadas; 5 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
 
 ## Recensão e correspondências
 
@@ -96,8 +96,9 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [ח Chet — A Comunicadora](LETTERS/14-CHET.md)
 - [ט Tet — A Apreciadora](LETTERS/15-TET.md)
 - [י Yod — A Vinculadora](LETTERS/16-YOD-PROPOSAL.md)
+- [ל Lamed — A Realizadora](LETTERS/17-LAMED-PROPOSAL.md)
 
-## Propostas em elaboração\n\n- [ל Lamed — A Realizadora (proposta, não aprovada)](LETTERS/17-LAMED-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
+## Propostas em elaboração\n\n- [נ Nun — proposta em elaboração](LETTERS/18-NUN-PROPOSAL.md)\n\nAs propostas são preservadas no repositório para continuidade do trabalho, mas não integram a contagem de fichas aprovadas até receberem deliberação editorial explícita.\n\n## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
 
