@@ -3,7 +3,7 @@
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
-**Estado:** EM DESENVOLVIMENTO — 11 DE 22 FICHAS APROVADAS  
+**Estado:** EM DESENVOLVIMENTO — 12 DE 22 FICHAS APROVADAS  
 **Última atualização:** 2026-12-21
 
 ## Finalidade
@@ -46,7 +46,7 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | Letra | Nome | Estado |
 |---|---|---|
 | ה | He | APROVADA |
-| ו | Vav | PENDENTE |
+| ו | Vav | APROVADA |
 | ז | Zayin | PENDENTE |
 | ח | Chet | PENDENTE |
 | ט | Tet | PENDENTE |
@@ -58,7 +58,7 @@ Nenhuma personalidade HNK ou lista de capacidades deve ser apresentada como decl
 | צ | Tsadi | PENDENTE |
 | ק | Qof | PENDENTE |
 
-**Contagem editorial:** 11 fichas aprovadas; 11 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
+**Contagem editorial:** 12 fichas aprovadas; 10 ainda não aprovadas. A ordem de trabalho segue a sequência 3/7/12. A aprovação de uma ficha não aprova automaticamente as seguintes.
 
 ## Recensão e correspondências
 
@@ -91,6 +91,7 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 - [כ Kaf — A Próspera](LETTERS/07-KAF.md)
 - [פ Pe — A Benevolente](LETTERS/08-PE.md)\n- [ר Resh — A Germinadora](LETTERS/09-RESH.md)\n- [ת Tav — A Soberana](LETTERS/10-TAV.md)
 - [ה He — A Perceptiva](LETTERS/11-HE.md)
+- [ו Vav — A Ouvinte](LETTERS/12-VAV.md)
 
 ## Fontes de trabalho e documentos relacionados
 
