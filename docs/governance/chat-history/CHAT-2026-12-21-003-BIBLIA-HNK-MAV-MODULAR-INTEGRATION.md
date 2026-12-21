@@ -88,3 +88,14 @@ A leitura não abrangeu integralmente os 135 arquivos. A fonte foi consultada so
 Foram lidos o Guia Mestre GPT e Histórico v1.0.2, Banco Mestre Central — Fonte Histórica v0.1.0, Plano Mestre v0.1.0, Protocolo de Produção v1.0.1, Checklist e Revisão Consolidada do Pacote Operacional. O relatório está em `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_AND_PROCESS_REVIEW_2026-12-21.md` (commit `ee2c961b7a8ffec69c738060097671934692ee72`).
 
 Foram identificados dois conflitos temporais em documentos-fonte antigos: (1) Plano Mestre seção 11 ainda chama o TE do Salmo 23 de EM_REVISAO, contrariando a retificação posterior e DEC-006, que mantêm os estudos oficiais NÃO_INICIADOS; (2) Banco Mestre Central histórico diz não localizar texto integral aprovado do Salmo 23, informação superada pelo arquivo canônico posterior e sua nota de status. Ambos são preservados como históricos; nenhuma edição será feita pelo CODEX no repositório-fonte. SRC-006 e o Banco Mestre integral que o incorpora permanecem restritos. A Tarefa 1 continua aberta.
+
+
+## 11. Terceira e quarta rodadas — Salmos e pesquisa linguística
+
+Foram examinadas as auditorias históricas dos Salmos 23 e 91 e os índices/protocolos de pesquisa lexical. Relatórios:
+- `docs/sources/biblia-hnk-mav/SUBSTANTIVE_PSALMS_23_91_AUDIT_REVIEW_2026-12-21.md` (commit `73faa41c61aa3641736182959ed1d212e1eab1fa`);
+- `docs/sources/biblia-hnk-mav/SUBSTANTIVE_LEXICAL_RESEARCH_REVIEW_2026-12-21.md` (commit `1ae6fa26dc0ede8fa8c3d1e57c2c570ea548dd29`).
+
+As auditorias confirmam que os textos dos Salmos 23 e 91 estão aprovados, mas os estudos oficiais permanecem NÃO_INICIADOS; não há conjunto independente de comentários de rodapé concluído para o Salmo 23; materiais históricos não são TE/TD/FE oficiais. Os índices hebraico e grego estão em triagem de referências candidatas; o índice aramaico contém extração piloto parcial. Nenhum desses dados deve ser tratado como concordância lexical validada. As fontes digitais possuem licenças distintas e restrições, inclusive CC BY-NC e EULA em alguns conjuntos, exigindo avaliação antes de redistribuição.
+
+Nenhuma escrita foi realizada no repositório Bíblia HNK-MAV. A Tarefa 1 permanece aberta; leitura de transcrições originais/reconciliadas e varredura integral do CODEX continuam pendentes.
