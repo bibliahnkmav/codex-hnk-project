@@ -36,6 +36,14 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [T03 — Governança e avaliação V2](T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md) | CONCLUÍDA COM DECISÕES PENDENTES | Consolida autoridade, estados, riscos, recomendações e decisões reservadas. |
 | [CHAT-006 — Registro de T03](chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md) | REGISTRO DE ETAPA | Aprovação de início e execução documental da T03. |
 
+## 3A. Pesquisa integrada e compatibilidade HNK
+
+| Registro | Estado | Limite |
+|---|---|---|
+| [M2 — Taxonomia HNK V0.2](../research/HNK_TAXONOMY_V0.2_M2_APPROVED.md) | APROVADA | Taxonomia documental e analítica; não comprova verdade metafísica nem autoriza práticas. |
+| [M3 — Critérios de Compatibilidade Teológica e Institucional V0.1](HNK_COMPATIBILITY_CRITERIA_M3_V0.1_APPROVED.md) | APROVADA | Metodologia de avaliação; cada objeto exige análise específica. |
+| [DEC-008 — Aprovação da M3](DEC-2026-12-21-008-M3-APPROVAL.md) | APROVADA E REGISTRADA | Aprova somente o escopo metodológico descrito; não aprova tradições, práticas ou a matriz 5×5 como cânone. |
+
 ## 4. Auditoria do núcleo e contratos
 
 | Registro | Estado | Limite |
