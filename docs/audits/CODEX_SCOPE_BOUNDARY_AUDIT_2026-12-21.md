@@ -363,3 +363,8 @@ A 27ª rodada identificou desatualização de `STATUS_DOS_DOCUMENTOS.md`: especi
 ## 30. Guias GPT e pacote operacional
 
 A 28ª rodada identificou divergências no Guia Mestre (versão 1.0.2 no cabeçalho vs 1.0.3 no histórico), trechos antigos que mantêm FE derivado diretamente do TE e pacote consolidado 0.1.1 que embute especificação 0.1.1 EM_REVISAO, embora a especificação standalone v0.1.2 esteja APROVADA. O pacote para Fontes GPT permanece EM_REVISAO e precisa ser regenerado. Relatório `SUBSTANTIVE_GPT_GUIDES_AND_PACKAGE_AUDIT_2026-12-21.md` (commit `8b6fc4a4685f945aeb7c332fdb24d1619fea57c5`). Snapshot CODEX: 3.215 entradas, 2.687 blobs, 528 diretórios e 40 caminhos relacionados.
+
+
+## 31. Registro consolidado de remediação da fonte
+
+Criado `HNK_MAV_SOURCE_DOCUMENT_REMEDIATION_REGISTER_2026-12-21.md` (commit `1839305486c1eb07f116b8b66e2d6ee0b5468e42`), consolidando correções recomendadas na fonte para status da especificação, cadeia TE→TD→FE, Guias/Pacote GPT, README/Plano Mestre/TEMPLATE_TE e índice grego. Não foram aplicadas alterações na fonte independente. Snapshot CODEX: 3.216 entradas, 2.688 blobs, 528 diretórios e 41 caminhos relacionados.
