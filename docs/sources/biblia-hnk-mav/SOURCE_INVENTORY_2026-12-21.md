@@ -238,7 +238,7 @@ Achado adicional: Syriaca.org identifica o Electronic Peshitta Text de Ezra como
 Relatório registrado no CODEX-HNK, commit `187d79fc5b944d8832d26ef2d3e05bcd005baf56`. Nenhuma escrita foi feita no repositório-fonte da Bíblia HNK-MAV.
 
 
-## 42. Leitura substantiva — vigésima nona rodada: conferência textual eletrônica da Peshitta em Esdras 7:26
+## 42. Leitura substantiva — vigésima oitava rodada: conferência textual eletrônica da Peshitta em Esdras 7:26
 
 A rodada consultou diretamente os arquivos `plain/0.1/Ezra.txt`, `plain/0.2/Ezra.txt` e `source/0.2/Ezra` do ETCBC/Peshitta, além da documentação de proveniência/licença. A sequência siríaca correspondente a `ܠܚܝ̈ܐ` está presente nas duas versões eletrônicas e no arquivo WIT de origem 0.2; a glosa lexical básica “vida” é sustentada por léxicos/glossários siríacos. A forma é semanticamente inesperada como sanção autônoma e seu sentido contextual não foi resolvido. As diferenças entre ETCBC 0.1 e 0.2 em outras palavras de 7:26 são diferenças entre versões de dados/transcrições, não variantes manuscritas demonstradas.
 
