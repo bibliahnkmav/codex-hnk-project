@@ -193,3 +193,8 @@ Snapshot `b92645a104b300b968800654446a1604297179f2`, árvore recursiva não trun
 ## 20. Snapshot após a 26ª rodada substantiva
 
 Snapshot `7bd60c4aa02a35020221da17a43ea898221a878d`, árvore recursiva não truncada: 3.211 entradas, 2.683 blobs, 528 diretórios e 37 caminhos relacionados. Acréscimo líquido de um relatório sobre o Banco Mestre Central histórico. A leitura integral dos blobs CODEX permanece pendente.
+
+
+## 21. Snapshot após a 27ª rodada substantiva
+
+Snapshot `120ee8bd1c43ab826b0254d2de4eb3f6a540cbf7`, árvore recursiva não truncada: 3.214 entradas, 2.686 blobs, 528 diretórios e 39 caminhos relacionados. Acréscimo líquido de um relatório de auditoria de políticas/status/backup. A leitura integral do conteúdo CODEX permanece pendente.
