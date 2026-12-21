@@ -3,7 +3,7 @@
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
-**Estado:** EM DESENVOLVIMENTO — 22 DE 22 FICHAS APROVADAS  
+**Estado:** CONCLUÍDO — PRIMEIRA RODADA EDITORIAL; 22 DE 22 FICHAS APROVADAS  
 **Última atualização:** 2026-12-21
 
 ## Finalidade
@@ -75,8 +75,8 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 | ד Dalet | Sabedoria / insensatez | Marte | Terça-feira | Ouvido direito |
 | כ Kaf | Riqueza / pobreza | Sol | Quarta-feira | Ouvido esquerdo |
 | פ Pe | Graça / fealdade | Vênus | Quinta-feira | Narina direita |
-| ר Resh | Semente / esterilidade | Mercúrio | Sexta-feira | Narina esquerda |
-| ת Tav | Domínio / servidão | Lua | Sábado | Boca |
+| ר Resh | Semente / desolação | Mercúrio | Sexta-feira | Narina esquerda |
+| ת Tav | Domínio / subjugação | Lua | Sábado | Boca |
 
 **Controle de versão:** a tabela acima registra a linha de trabalho da versão curta adotada nas fichas. Antes de publicação acadêmica definitiva, cada locus deverá ser cotejado diretamente com a edição utilizada e com o aparato recensional. A versão do Gra apresenta atribuições diferentes; consultar a matriz recensional nos documentos de pesquisa do diretório pai.
 
@@ -106,6 +106,12 @@ As correspondências das versões curta, longa e Gra/Saadia não podem ser combi
 ## Pendências editoriais
 
 Nenhuma. As 22 fichas foram aprovadas editorialmente.
+
+
+
+### Nota terminológica — partes do corpo nas doze Simples
+
+As transliterações *hemsess*, *kivah* e *korkeban*, preservadas na tabela de correspondências da versão curta conforme Kaplan, apresentam dificuldade de identificação anatômica. Não devem ser convertidas automaticamente em nomes de órgãos humanos modernos. A tradução e a identificação desses termos variam entre autores; qualquer equivalência deverá ser documentada como proposta filológica, não como certeza textual. Até que haja cotejo específico com a edição e o aparato utilizados, o guia preserva as formas transliteradas e mantém a questão aberta.
 
 ## Fontes de trabalho e documentos relacionados
 
