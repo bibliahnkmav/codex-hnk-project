@@ -353,3 +353,8 @@ A 25ª rodada revisou as transcrições históricas do PDD aprovado de 15/12/202
 ## 28. Banco Mestre Central histórico
 
 A 26ª rodada revisou `BANCO_MESTRE_CENTRAL_FONTE_HISTORICA.md` (v0.1.0, 18/12, base inicial em consolidação). A nota sobre ausência de texto integral aprovado do Salmo 23 é histórica e foi superada por arquivo aprovado posterior; a taxonomia de conteúdo TB/NE/CB/ATE/EA/MP/REF/GUIA não deve ser mapeada automaticamente para os modelos atuais. Relatório `SUBSTANTIVE_MASTER_REGISTER_HISTORICAL_REVIEW_2026-12-21.md` (commit `526ccd2122ee46f7f73465c039a07d1e2c83d732`). Snapshot CODEX: 3.211 entradas, 2.683 blobs, 528 diretórios e 37 caminhos relacionados.
+
+
+## 29. Políticas e status da fonte
+
+A 27ª rodada identificou desatualização de `STATUS_DOS_DOCUMENTOS.md`: especificação v0.1.2 foi aprovada pela DEC-2026-12-20-006, mas o quadro ainda a lista como v0.1.1 EM_REVISAO. O Plano Mestre seção 11 também conserva pendência antiga sobre TE dos Salmos, superada pela atualização posterior que declara NÃO_INICIADO. Relatório `SUBSTANTIVE_GOVERNANCE_STATUS_BACKUP_REVIEW_2026-12-21.md` (commit `5925538d7be5abe509b615701834fd203569e76d`). Snapshot CODEX: 3.214 entradas, 2.686 blobs, 528 diretórios, 39 caminhos relacionados.
