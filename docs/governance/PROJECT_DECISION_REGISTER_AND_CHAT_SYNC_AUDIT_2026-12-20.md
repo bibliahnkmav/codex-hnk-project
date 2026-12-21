@@ -388,3 +388,20 @@ HNK-MAV commits:
 - FE reference model: `fca32367bf50ed99ab356d70ec47c15a0f3b9250`
 
 The TE, TD, FE and FE-NA templates themselves were audited and did not require changes for this dependency correction. The HNK-MAV specification remains version 0.1.2 and **EM_REVISAO**. No study was initiated, no biblical text was altered, and no rights were granted. The next step is to present the consolidated operational package for the owner's explicit editorial decision; the earlier recorded gap about locating templates/checklists is superseded by this completed audit.
+
+
+## 20. HNK-MAV operational package consolidation — 2026-12-20
+
+The template/checklist audit is complete and the document alignment work is recorded in §19. A consolidated decision brief was created in the official HNK-MAV repository:
+
+`02_ESTUDOS/REVISAO_CONSOLIDADA_PACOTE_OPERACIONAL_TE_TD_FE_2026-12-20.md` — commit `45db2c8cfa5910b8db392e1894392ac4eb1a051e`.
+
+The brief keeps SPEC-ESTUDOS-HNK-001 v0.1.2 at **EM_REVISAO** and requests explicit owner disposition on:
+1. Whether to approve the operational specification or request further adjustments.
+2. How FE-NA is represented as an optional contextual modality without becoming a fourth mandatory base study model.
+3. How permanent content IDs and editorial versions are assigned/resolved for existing approved biblical text records.
+4. Confirmation that TEMPLATE describes a template artifact, not an editorial approval status for an instantiated study.
+
+The production protocol was aligned and versioned v1.0.1; latest HNK-MAV commit for it is `a9e983efcd5178ec6d8dfc1879d1b38462aa29b7`. Its protocol status is APROVADO_PELO_RESPONSAVEL / technically published; it does not approve the separate operational specification.
+
+No official TE, TD, FE or FE-NA study was initiated; Salmos 23 and 91 remain NÃO_INICIADO for all study models. No biblical text was altered, no rights were granted, and no CODEX-HNK catalog content was admitted.
