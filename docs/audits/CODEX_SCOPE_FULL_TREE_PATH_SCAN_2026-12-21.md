@@ -183,3 +183,8 @@ Snapshot `a0c27083416252e18f880c84c7fb38aa854753c1`, árvore recursiva não trun
 ## 18. Snapshot após a 24ª rodada substantiva
 
 Snapshot `0e862a483aebb244af3eae7d4345a17e12070b9e`, árvore recursiva não truncada: 3.209 entradas, 2.681 blobs, 528 diretórios e 35 caminhos relacionados. Comparado ao snapshot anterior, acréscimo de um relatório de revisão de fontes históricas SRC. A leitura integral dos blobs CODEX continua pendente.
+
+
+## 19. Snapshot após a 25ª rodada substantiva
+
+Snapshot `b92645a104b300b968800654446a1604297179f2`, árvore recursiva não truncada: 3.210 entradas, 2.682 blobs, 528 diretórios e 36 caminhos relacionados. Acréscimo líquido de um relatório de revisão das fontes históricas PDD/Documento Mestre 1.0. A leitura integral do conteúdo CODEX permanece pendente.
