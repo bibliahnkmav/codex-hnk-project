@@ -106,3 +106,10 @@ Nenhuma escrita foi realizada no repositório Bíblia HNK-MAV. A Tarefa 1 perman
 Foram lidos diretamente o PDD atualizado de 15/12/2026 (transcrição com SHA do DOCX original), o Documento Mestre de Estudos v1.0 (transcrição com SHA do DOCX original) e o estudo-base histórico do Salmo 23. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_HISTORICAL_DOCUMENTS_REVIEW_2026-12-21.md` (commit `43d0c9b9366078cce52f459d30d7b67cd0fab565`).
 
 O PDD é referência histórica aprovada, mas sua vigência consolidada permanece em revisão. O Documento Mestre v1.0 é metodologia histórica aprovada em seu escopo original, com foco especial em recuperação; a arquitetura posterior TE → TD → FE oficial e FE-NA contextual deve prevalecer em novos conteúdos. O estudo-base do Salmo 23 é manuscrito expositivo histórico, não TE/TD/FE oficial. Afirmações clínicas/científicas exigem fontes verificáveis e atuais; afirmações específicas de NA exigem literatura oficial. Nenhuma alteração foi feita no repositório-fonte.
+
+
+## 13. Sexta rodada — fontes SRC e reconciliações
+
+Foram examinados SRC-001, SRC-005, SRC-008, as cópias reconciliadas SRC-005/SRC-008 e as auditorias documentais de fechamento, integridade e estrutura SRC-001 a SRC-010. Relatório: `docs/sources/biblia-hnk-mav/SUBSTANTIVE_SOURCE_TRANSCRIPTS_REVIEW_2026-12-21.md` (commit `e1c735e025e65683e50db314d8b1524d4f9f260f`).
+
+Confirmações: SRC-001 é estudo histórico do Salmo 91, não TE; SRC-005 é manuscrito/proposta, não FE oficial; SRC-008 é discussão histórica, não aprovação isolada; SRC-006 permanece restrito; SRC-003/007 têm transcrições com limites de equivalência; o Banco Mestre histórico não foi migrado integralmente. SRC-002, SRC-004, SRC-009 e SRC-010 ainda não foram lidos integralmente nesta rodada. Nenhuma escrita foi feita na fonte.
