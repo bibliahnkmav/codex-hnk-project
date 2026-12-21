@@ -242,3 +242,19 @@ As fontes oficiais descrevem o suicídio como fenômeno complexo e multifatorial
 - Jacqueline Feke, “Geocentricity”, Oxford Research Encyclopedia: https://academic.oup.com/edited-volume/61673/chapter-abstract/548095222.
 
 O estudo correspondente é `GENESE_BLOCO_B_V1.md`. As fontes modernas são usadas apenas para auditoria crítica separada, não para reescrever ou atribuir retroativamente conhecimento atual a Kardec.
+
+
+## Adendo — geologia, formação da Terra e ciclos orbitais para A Gênese, Bloco C (2026-12-20)
+
+- CEMA, capítulo VII — Esboço geológico da Terra: https://cemanet.org.br/a-genese/capitulo-vii
+- CEMA, capítulo VIII — Teorias sobre a formação da Terra: https://cemanet.org.br/a-genese/capitulo-viii
+- CEMA, capítulo IX — Revoluções do globo: https://cemanet.org.br/a-genese/capitulo-ix
+- International Commission on Stratigraphy, International Chronostratigraphic Chart: https://stratigraphy.org/chart
+- USGS Geologic Names Committee, *Divisions of Geologic Time*, Fact Sheet 2026–3023: https://pubs.usgs.gov/publication/fs20263023
+- USGS, “How old is Earth?”: https://www.usgs.gov/youth-and-education-in-science/introduction
+- NASA Science, formação do Sistema Solar por disco protoplanetário e acreção: https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/
+- NASA Science, ciclos orbitais de Milankovitch: https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/
+- NASA Science, estrutura física dos cometas: https://science.nasa.gov/solar-system/comets/facts/
+- NASA/JPL, monitoramento de objetos próximos da Terra e impactos: https://cneos.jpl.nasa.gov/faq/index.html
+
+O estudo correspondente é `GENESE_BLOCO_C_V1.md`. A auditoria moderna é mantida separada da exposição de Kardec; não se atribui ao autor do século XIX conhecimento científico posterior.
