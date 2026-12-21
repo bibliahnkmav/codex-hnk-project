@@ -134,3 +134,7 @@ Foram lidos integralmente SRC-002, SRC-004, SRC-009 e SRC-010. O relatório est�
 ## 18. Leitura substantiva — oitava rodada
 
 Foram lidos DEC-001, DEC-002, política de backup/continuidade, STATUS_DOS_DOCUMENTOS, README do Banco Mestre, esquema conceitual e README do modelo de dados e complemento de quadros do Documento Mestre v1.0. Relatório: `SUBSTANTIVE_GOVERNANCE_DATA_MODEL_REVIEW_2026-12-21.md`. Foram confirmadas a autoridade do GitHub como fonte oficial, Markdown como formato canônico, a distinção entre passagem/conteúdo/tipo/modelo/versão/status e a cadeia TE→TD→FE. O modelo de dados é conceitual, não implementação. Foi identificada divergência temporal: STATUS_DOS_DOCUMENTOS ainda registra a especificação TE/TD/FE v0.1.1 EM_REVISAO, enquanto DEC-006 e revisão posterior aprovam v0.1.2. Nenhuma alteração foi feita na fonte.
+
+## 19. Leitura substantiva — nona rodada
+
+Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 (todos minutas EM_REVISAO), além do fluxo e modelos históricos TE/TD/FE. Relatório: `SUBSTANTIVE_DRAFTS_AND_HISTORICAL_MODELS_REVIEW_2026-12-21.md`. As minutas não são normas aprovadas; a especificação operacional v0.1.2 e DEC-006 prevalecem para o fluxo TE→TD→FE oficial/FE-NA. Os modelos históricos são compatíveis em linhas gerais, mas os templates atuais são a referência operacional. Nenhuma escrita na fonte.
