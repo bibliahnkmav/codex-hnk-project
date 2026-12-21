@@ -93,23 +93,20 @@ Before a practice is listed as executable, every required phase must have a regi
 
 Optional phases without a renderer may be marked unavailable only if the existing directive/skip semantics explicitly permit that behavior. The first implementation should prefer a phase set with complete renderer coverage.
 
-## 6. Source, domain, and editorial provenance
+## 6. Source, domain, and provenance
 
-The runtime definition is not the source of editorial authority. The future Portal catalog must independently record:
+The runtime definition is not the source of editorial or domain authority. The future Portal catalog must independently record:
 
 - stable practice ID and content version;
-- domain/tradition identifier;
+- CODEX-HNK domain identifier;
 - content package/source references and source edition/version;
-- editorial approval state and approver/reference;
-- the three HNK-MAV study model references where the practice is biblical:
-  1. Teológico-Espiritual (foundational);
-  2. Terapêutico-Devocional (distinct derived model);
-  3. Focado para Espiritualidade (distinct concise preacher support).
-- clear separation between biblical text, translation notes, interpretation, study, and application.
+- source approval state and approver/reference where applicable;
+- immutable provenance for all source material;
+- rights evidence for the intended use.
 
-Christian/Biblical and Kardecist material must remain separately sourced and classified. No Kardecist content is to be represented as Christian/Biblical canon, and no silent syncretism is permitted.
+The independent Bíblia HNK-MAV project is outside CODEX-HNK scope. Its content, studies, translations, editorial workflow, and repository must not be referenced or integrated by this runtime boundary. A runtime definition must not be used to import or operationalize material from that project.
 
-No passage, translation, or study content is selected or approved by this technical design. If an approved HNK-MAV package cannot be identified, use a neutral engineering fixture only.
+Kardecist materials, when introduced, retain their own source and domain labels. Cross-domain comparisons must be explicit and must not silently merge claims.
 
 ## 7. Non-regression requirements
 
