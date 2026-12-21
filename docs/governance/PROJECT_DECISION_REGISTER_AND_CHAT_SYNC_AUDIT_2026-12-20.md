@@ -455,3 +455,18 @@ A conferência documental e bibliográfica confirma que o *Liber KKK*, de Peter 
 **Lacuna constitucional registrada:** a Constituição de Lucidez V1 consultada contém a Lei Máxima do Amor e referência aos ensinamentos de Deus–Jesus, mas não formaliza em cláusula identitária todos os elementos da posição cristã pentecostal recuperada em “Aprovação e próxima etapa.txt”. A declaração permanece documentada como posição do criador em fonte de conversa; sua incorporação constitucional exige decisão expressa e revisão própria.
 
 A AS de início não autorizou prática espiritual, promoção canônica, alteração constitucional, mudança de autoridade entre projetos ou escrita em HNK-KODE/Bíblia HNK-MAV. A primeira fase permaneceu documental, histórica, conceitual e comparativa. A T03 foi encerrada com os entregáveis publicados e as decisões reservadas apresentadas ao proprietário; o encerramento da avaliação não aprova a matriz 5×5 nem os demais elementos V2.
+
+
+## 15. Tarefa 04 — auditoria do núcleo canônico e dos contratos
+
+**Data de início:** 2026-12-21  
+**Aprovação:** AS explícito do proprietário  
+**Estado:** EM EXECUÇÃO — auditoria documental concluída; remediação bloqueada por decisão sobre Lucidity V1.
+
+Relatório: `docs/audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md`. Registro de etapa: `docs/governance/chat-history/CHAT-2026-12-21-007-T04-CORE-CONTRACTS-AUDIT.md`.
+
+Achado bloqueador F-01: `packages/lucidity-contract/lucidity-record-v1.schema.json` exige o modelo `id/kind/statement/status/provenance/epistemic/audit`, enquanto `packages/lucidity-contract/src/index.mjs` emite `schemaVersion/subjectId/subjectType/state/axes/references`. Os testes existentes verificam apenas o runtime e não a conformidade com o schema. A T04 não pode declarar Lucidity V1 estabilizado antes de decisão do proprietário, remediação versionada e testes de conformidade.
+
+Outros achados F-02 a F-07: schemas permissivos em níveis internos; proveniência incompleta de snapshots de fontes internas; inventário de biblioteca ainda em `CONTENT_AUDIT_PENDING`; ausência de suíte dedicada identificada para Canon Contract; envelope de validação inconsistente nas APIs; e uniões de tipo enfraquecidas por `| string`.
+
+Verificações estruturais pontuais confirmaram 26 fontes inventariadas, 49 domínios HNK 7×7, 22 itens canônicos alinhados a 22 promoções Human Gate e grafo gerado com 85 nós/28 arestas válidas na amostra. Não foram executados testes pnpm/CI, E2E ou consultas ao Supabase live. Nenhum cânone ou fundamento ontológico foi alterado e nenhum repositório independente foi modificado.
