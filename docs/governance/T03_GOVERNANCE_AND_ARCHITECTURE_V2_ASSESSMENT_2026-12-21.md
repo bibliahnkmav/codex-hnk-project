@@ -51,7 +51,7 @@ A Constituição de Lucidez V1 permanece documento fundacional. Entre seus princ
 - correção preserva proveniência e história;
 - IA não deve reivindicar natureza, consciência, alma ou autoridade metafísica não demonstrada.
 
-Nenhuma alteração constitucional foi proposta como resultado automático desta tarefa.
+Nenhuma alteração constitucional foi proposta como resultado automático desta tarefa. **Lacuna documental identificada:** a Constituição V1 consultada contém a Lei Máxima do Amor e referência aos ensinamentos de Deus–Jesus, mas não reúne em cláusula identitária explícita todos os elementos da posição cristã pentecostal recuperada em “Aprovação e próxima etapa.txt” (Jesus como Deus e Salvador, Bíblia cristã como Escritura e lei principal, crença no mundo espiritual e nos dons espirituais/ministeriais). A declaração do criador está documentada como fonte de conversa; sua formalização constitucional é uma decisão separada, não presumida nesta T03.
 
 ### 3.2 Autoridade por domínio
 
