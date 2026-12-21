@@ -834,3 +834,17 @@ Testemunhos digitais e texto-base preliminar do capítulo VII — atualização 
 - Cotejo francês-português, revisão item a item e verificação material das variantes permanecem pendentes. A controvérsia da quinta edição continua em dossiê paralelo.
 - As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
 - Próxima etapa: Bloco D — Primeira Parte, capítulos X–XII: gênese orgânica, espiritual e mosaica.
+
+
+## Bloco D de A Gênese — 2026-12-20
+
+- Estudada a Primeira Parte, capítulos X–XII: Gênese orgânica (30 itens), Gênese espiritual (49 itens) e Gênese mosaica (26 itens).
+- No capítulo X, distinguida geração espontânea clássica (refutada para condições ordinárias atuais) da pesquisa contemporânea sobre abiogênese na Terra primitiva. O princípio vital e a eletricidade animal foram classificados como conceitos históricos, não mecanismos científicos atuais.
+- A teoria de evolução corporal foi comparada com a evolução humana moderna, baseada em fósseis, anatomia e genética; a hipótese de Kardec de Espíritos ocupando corpos simiescos foi mantida como hipótese metafísica, não ciência.
+- No capítulo XI, as afirmações de origens humanas separadas e hierarquia entre grupos chamados “negros”, “mongólicos” e “caucásicos” foram identificadas como racistas e cientificamente inválidas. A analogia colonial da Nova Caledônia e a linguagem de missão civilizadora foram explicitamente rejeitadas como modelo ético HNK.
+- A tese de que catástrofes realizariam renovação espiritual coletiva foi tratada como teleologia doutrinária, sem legitimar mortes em massa ou justificar desastres.
+- No capítulo XII, examinados *yôm*, *rāqîaʿ*, *hāʾādām/ʾădāmâ*, *ṣēlāʿ* e *nāḥāš*. A interpretação kardecista de “serpente” como “adivinho” foi classificada como proposta especulativa; a teoria de exílio planetário de Adão e Eva foi distinguida do texto bíblico.
+- Publicado `GENESE_BLOCO_D_V1.md`; README, estudo estrutural e registro bibliográfico atualizados.
+- Cotejo francês-português, revisão item a item e validação histórica permanecem pendentes. A controvérsia da quinta edição continua em dossiê paralelo.
+- As seis decisões substantivas do proprietário permanecem pendentes. Constituição de Lucidez, Bíblia HNK-MAV e HNK-KODE permanecem inalterados; nenhum conteúdo foi transferido à Bíblia HNK-MAV.
+- Próxima etapa: Bloco E — Segunda Parte, capítulos XIII–XV: caracteres dos milagres, fluidos e milagres do Evangelho.
