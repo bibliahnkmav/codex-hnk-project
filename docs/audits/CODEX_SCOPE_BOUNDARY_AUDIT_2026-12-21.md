@@ -308,3 +308,8 @@ Snapshot atual `c4b0e1e781d573af5d1b56d4dadf71380131038b`: 3.201 entradas, 2.673
 ## 19. Atualização após a síntese aramaica Esdras 7:12–26
 
 A fonte Bíblia HNK-MAV avançou para HEAD `f716339ba22e9b01c0da817e9baea3031412f816`, com síntese literária/administrativa do rescrito. O CODEX registrou a análise em `SUBSTANTIVE_ARAMAIC_EZRA_7_12_26_SYNTHESIS_REVIEW_2026-12-21.md`. Árvore CODEX no snapshot `17071ed480ad53c2e431c767ea7cefa989b42897`: 3.202 entradas, 2.674 blobs, 528 diretórios, sem truncamento; 28 caminhos relacionados. A leitura integral dos blobs continua pendente.
+
+
+## 20. Revalidação dirigida da fronteira modular
+
+A 18ª rodada reexaminou contratos, produto, Portal, catálogo, tipos e autoridade. Relatório `CODEX_MODULAR_BIBLE_BOUNDARY_REVALIDATION_2026-12-21.md` (commit `574ad9f1dd326e18f28f9ee43811080d7ad9db56`) confirma que a exclusão total foi superada pela DEC-007; integração modular permitida, sem conteúdo bíblico listado no catálogo. Domínio/schema permanecem pendentes das Tarefas 4 e 8. Snapshot da árvore: 3.203 entradas, 2.675 blobs, 528 diretórios, 29 caminhos relacionados; conteúdo integral ainda não varrido.
