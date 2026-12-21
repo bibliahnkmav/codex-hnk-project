@@ -130,3 +130,7 @@ Foram lidos SRC-001, SRC-005, SRC-008, cópias reconciliadas SRC-005/SRC-008 e a
 ## 17. Leitura substantiva — sétima rodada
 
 Foram lidos integralmente SRC-002, SRC-004, SRC-009 e SRC-010. O relatório está em `SUBSTANTIVE_SRC_002_004_009_010_REVIEW_2026-12-21.md`. SRC-002 é planejamento histórico de mensagem de até 20 minutos; a regra atual de FE está formalizada em DEC-005/especificação. SRC-004 é proposta histórica de integração Bíblia/NA/terapia; a hierarquia posterior prevalece. SRC-009 e SRC-010 são propostas históricas sobre acessibilidade e familiaridade bíblica; não substituem texto canônico nem decisões controladas. Com esta rodada, SRC-001 a SRC-010 possuem classificação substantiva inicial, exceto a leitura contextual integral do SRC-006, que permanece restrito. Nenhuma escrita na fonte.
+
+## 18. Leitura substantiva — oitava rodada
+
+Foram lidos DEC-001, DEC-002, política de backup/continuidade, STATUS_DOS_DOCUMENTOS, README do Banco Mestre, esquema conceitual e README do modelo de dados e complemento de quadros do Documento Mestre v1.0. Relatório: `SUBSTANTIVE_GOVERNANCE_DATA_MODEL_REVIEW_2026-12-21.md`. Foram confirmadas a autoridade do GitHub como fonte oficial, Markdown como formato canônico, a distinção entre passagem/conteúdo/tipo/modelo/versão/status e a cadeia TE→TD→FE. O modelo de dados é conceitual, não implementação. Foi identificada divergência temporal: STATUS_DOS_DOCUMENTOS ainda registra a especificação TE/TD/FE v0.1.1 EM_REVISAO, enquanto DEC-006 e revisão posterior aprovam v0.1.2. Nenhuma alteração foi feita na fonte.
