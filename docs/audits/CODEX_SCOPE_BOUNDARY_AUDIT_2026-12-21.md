@@ -313,3 +313,8 @@ A fonte Bíblia HNK-MAV avançou para HEAD `f716339ba22e9b01c0da817e9baea3031412
 ## 20. Revalidação dirigida da fronteira modular
 
 A 18ª rodada reexaminou contratos, produto, Portal, catálogo, tipos e autoridade. Relatório `CODEX_MODULAR_BIBLE_BOUNDARY_REVALIDATION_2026-12-21.md` (commit `574ad9f1dd326e18f28f9ee43811080d7ad9db56`) confirma que a exclusão total foi superada pela DEC-007; integração modular permitida, sem conteúdo bíblico listado no catálogo. Domínio/schema permanecem pendentes das Tarefas 4 e 8. Snapshot da árvore: 3.203 entradas, 2.675 blobs, 528 diretórios, 29 caminhos relacionados; conteúdo integral ainda não varrido.
+
+
+## 21. Atualização — matrizes hebraicas da fonte
+
+A 19ª rodada registrou no CODEX a revisão das cinco matrizes contextuais hebraicas OSHB/WLC v2.2 para quatro lemas. O relatório `SUBSTANTIVE_HEBREW_CONTEXT_MATRICES_REVIEW_2026-12-21.md` (commit `5918d5f8bd11dfbdb51b86ae52e8414b9b0278da`) preserva status automatizado/preliminar, licenças e pendências críticas. Snapshot CODEX: 3.204 entradas, 2.676 blobs, 528 diretórios, 30 caminhos relacionados. Varredura integral do conteúdo continua pendente.
