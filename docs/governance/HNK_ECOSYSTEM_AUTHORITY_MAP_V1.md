@@ -57,16 +57,3 @@ Execução local pode ser usada quando necessária, mas não constitui gate padr
 ## 6. Não duplicação
 
 Cada objeto deve ter uma fonte de verdade primária. Repositórios consumidores devem preferir contratos, referências e proveniência a cópias integrais de árvores de conhecimento mantidas por outro repositório.
-
-
-## 7. Fonte bíblica oficial do HNK e tradução HNK-KODE
-
-A relação bíblica oficial do ecossistema está definida em `docs/architecture/HNK_BIBLICAL_SOURCE_AND_TRANSLATION_BOUNDARY_V1.md`.
-
-- **Bíblia HNK-MAV** é o **CÂNON-FONTE BÍBLICO**: seu texto bíblico aprovado é o texto-fonte bíblico oficial do HNK. A HNK-MAV mantém autonomia e autoridade editorial independentes.
-- **CODEX-HNK** registra e integra essa fonte na arquitetura e nas práticas do HNK. Não edita nem governa o texto bíblico da HNK-MAV.
-- **HNK-KODE** desenvolve a **TRADUÇÃO LINGUÍSTICA BÍBLICA** derivada do texto aprovado da HNK-MAV. Cada unidade traduzida deve apontar para a versão e identidade exatas do texto-fonte.
-- A tradução deve preservar significado, contexto, conteúdo teológico, promessas, profundidade e força espiritual, sem converter interpretação em texto-fonte.
-- A autoridade editorial, a identidade/versionamento da fonte e a permissão de reprodução ou distribuição são controles separados.
-
-A regra de não duplicação permanece: consumidores devem preferir referências imutáveis, metadados e proveniência a cópias integrais não autorizadas do texto-fonte.
