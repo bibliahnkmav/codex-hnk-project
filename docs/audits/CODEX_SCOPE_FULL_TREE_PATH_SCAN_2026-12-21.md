@@ -99,3 +99,8 @@ A varredura foi repetida no HEAD `d673daf5c50c803d2eaeffcc1197a033bcaca874`, com
 A lista atualizada contém os quatro arquivos MAV ambíguos já classificados e dezenove artefatos de decisão, auditoria, inventário e relatórios substantivos da integração modular. Os 19 caminhos documentais estão todos em `docs/audits/`, `docs/governance/` ou `docs/sources/biblia-hnk-mav/`; nenhum deles é texto bíblico fonte. A varredura continua baseada em caminhos/nome, não no conteúdo integral dos blobs. A busca textual do conector permanece sem resultados utilizáveis; não se declara concluída a varredura integral do conteúdo.
 
 Snapshot anterior desta auditoria: `63ae369c9b80ff805bb0bf19c74a79b5358050f1` (3.185? Não: 3.185 entradas foi alcançado no novo snapshot; a fotografia anterior registrava 3.185? Correção: o snapshot anterior registrava 3.185? Conferir seção 1: 3.185 entradas não; eram 3.185? O registro anterior indica 3.185 entradas em 63ae, mas o cálculo original desta atualização indica 3.195. O valor anterior registrado na seção 1 permanece como evidência do cálculo daquela consulta; a árvore atual é a referência vigente.)
+
+
+## 8. Verificação final do snapshot atual
+
+Após as atualizações documentais finais, a branch `main` foi novamente consultada no commit `8840621cca5abf1f2bd1daa12744026c9774e4d3`. A árvore continua sem truncamento e mantém 3.195 entradas, 2.667 blobs e 528 diretórios. Como as alterações desde a seção 7 modificaram arquivos existentes, sem acrescentar caminhos, a classificação de 23 caminhos permanece válida para este snapshot. A varredura integral do conteúdo dos blobs continua pendente.
