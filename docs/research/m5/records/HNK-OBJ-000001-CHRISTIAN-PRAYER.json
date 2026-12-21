@@ -1,0 +1,210 @@
+{
+  "schema_version": "HNK-RESEARCH-RECORD-0.1",
+  "object": {
+    "id": "HNK-OBJ-000001",
+    "title": "Oração ensinada por Jesus — Mateus 6:9–13",
+    "tradition": "Cristianismo bíblico",
+    "author": "Evangelho segundo Mateus; autor humano não identificado no registro",
+    "object_type": "practice_method",
+    "description": "Unidade textual de oração ensinada por Jesus, dirigida ao Pai; inclui santificação do nome, vinda do Reino, submissão à vontade divina, pedido de sustento, perdão e livramento.",
+    "historical_context": "Texto grego do Novo Testamento; Mateus 6:5–13 fornece o contexto imediato sobre a prática da oração e a crítica à ostentação.",
+    "original_language": "Grego koiné",
+    "related_sources": [
+      "HNK-SRC-000001"
+    ],
+    "scope": "Teste documental delimitado à fonte, edição e localização identificadas; não representa automaticamente a tradição inteira.",
+    "rights_status": "Texto bíblico antigo; edição SBLGNT possui direitos próprios. Não republicar a edição integral; usar referência e citação curta.",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00"
+  },
+  "scope": "M5 — teste comparativo controlado do modelo M2/M3/M4; análise documental sem execução de práticas.",
+  "sources": [
+    {
+      "id": "HNK-SRC-000001",
+      "author": "Evangelho segundo Mateus; autor humano não identificado no registro",
+      "title": "The Greek New Testament: SBL Edition — Matthew 6:9–13",
+      "work": "Evangelho segundo Mateus 6:9–13",
+      "edition": "SBL Greek New Testament (SBLGNT), edição digital",
+      "publisher": "Society of Biblical Literature / Logos; disponibilização Bible Gateway",
+      "publication_date": "2010 (edição SBLGNT)",
+      "language": "Grego koiné",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "source_type": "primary",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew+6%3A9-13&version=SBLGNT",
+      "rights_status": "Texto bíblico antigo; edição SBLGNT possui direitos próprios. Não republicar a edição integral; usar referência e citação curta.",
+      "integrity_limitations": "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas.",
+      "consulted_at": "2026-12-21T20:00:00-03:00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "HNK-CLM-000001",
+      "statement": "O texto de Mateus 6:9–13 apresenta uma oração dirigida ao Pai celestial e orientada à santificação do nome, ao Reino, à vontade divina, ao sustento, ao perdão e ao livramento.",
+      "claim_type": "textual",
+      "source_refs": [
+        "HNK-SRC-000001"
+      ],
+      "supporting_material": [
+        "A fonte identificada contém a formulação descrita no registro."
+      ],
+      "counterevidence": [],
+      "interpretations": [
+        "Documenta o conteúdo da unidade textual na edição grega consultada; a avaliação teológica do texto não se reduz à confirmação documental."
+      ],
+      "epistemic_status": "DOCUMENTED",
+      "confidence": "Alta quanto à descrição textual; avaliação teológica limitada ao objeto e aos fundamentos declarados.",
+      "limitations": [
+        "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas."
+      ]
+    }
+  ],
+  "taxonomy": [
+    {
+      "id": "HNK-CLS-000001",
+      "dimension": "A",
+      "code": "A4",
+      "classified_element": "Oração como prática/metodologia textual ensinada no texto",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000002",
+      "dimension": "B",
+      "code": "B1;B4;B6;B8;B9",
+      "classified_element": "Relação com Deus, orientação, expressão, proteção e restauração/perdão; funções atribuídas pelo conteúdo, não inferidas como efeitos garantidos",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "mixed",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000003",
+      "dimension": "C",
+      "code": "C1;C5",
+      "classified_element": "Modalidade verbal/textual e contemplativa/reflexiva; a passagem não descreve uma cerimônia material",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000004",
+      "dimension": "D",
+      "code": "D1;D6",
+      "classified_element": "Fonte textual primária para o conteúdo; interpretação analítica da função e do contexto",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; atribuição limitada ao trecho/objeto estudado.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    },
+    {
+      "id": "HNK-CLS-000005",
+      "dimension": "E",
+      "code": "E-context",
+      "classified_element": "Judaísmo do Segundo Templo e contexto literário de Mateus; grego koiné; unidade 6:9–13",
+      "source_ref": "HNK-SRC-000001",
+      "locator": "Mateus 6:9–13; contexto imediato 6:5–13",
+      "justification": "Classificação preliminar fundamentada no objeto e na fonte delimitados; campos contextuais descritivos, não uma categoria fechada.",
+      "attribution_origin": "analyst_inferred",
+      "responsible": "Analista HNK — proposta de pesquisa",
+      "status": "CLASSIFIED"
+    }
+  ],
+  "epistemic_assessments": [
+    {
+      "id": "HNK-EPI-000001",
+      "claim_ref": "HNK-CLM-000001",
+      "assessment": "Documenta o conteúdo da unidade textual na edição grega consultada; a avaliação teológica do texto não se reduz à confirmação documental.",
+      "evidence_refs": [
+        "HNK-SRC-000001"
+      ],
+      "counterevidence_refs": [],
+      "confidence": "Alta quanto à descrição textual; avaliação teológica limitada ao objeto e aos fundamentos declarados.",
+      "limitations": [
+        "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas."
+      ],
+      "reviewer": "Analista HNK — avaliação preliminar"
+    }
+  ],
+  "compatibility_assessments": [
+    {
+      "id": "HNK-CMP-000001",
+      "scope": "Compatibilidade do objeto específico: Oração ensinada por Jesus — Mateus 6:9–13",
+      "result": "K1",
+      "criteria": [
+        "T02",
+        "T04",
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "convergences": [
+        "O destinatário é o Pai celestial; o conteúdo subordina a vontade humana à vontade divina."
+      ],
+      "tensions": [],
+      "incompatibilities": [],
+      "objections": [
+        "Não generalizar a conclusão para a tradição inteira."
+      ],
+      "rationale": "K1 limitado ao objeto textual específico: oração ao Pai, sem invocação de entidades ou substituição da autoridade bíblica. Isso é coerente com a identidade cristã de referência e com o exemplo preliminar da M3. Não é aprovação automática de qualquer prática chamada oração.",
+      "confidence": "Alta quanto à descrição textual; avaliação teológica limitada ao objeto e aos fundamentos declarados.",
+      "limitations": [
+        "A edição digital consultada informa variantes textuais no v. 13; o acréscimo da doxologia final varia entre tradições manuscritas."
+      ],
+      "reviewer": "Analista HNK — proposta não decisória",
+      "authority": null
+    }
+  ],
+  "governance": {
+    "status": "IN_RESEARCH",
+    "decision_ref": null,
+    "authority": "Proprietário HNK — autoridade decisória reservada",
+    "decision_date": null,
+    "approved_scope": null,
+    "rationale": "Registro de teste M5 em estado de pesquisa; ainda não aprovado pelo proprietário.",
+    "conditions": [
+      "Revisão humana do proprietário antes de qualquer promoção de estado.",
+      "Nenhuma aplicação prática autorizada."
+    ]
+  },
+  "application": {
+    "authorized": false,
+    "purpose": null,
+    "scope": "Nenhuma prática ou aplicação autorizada por este registro.",
+    "audience": null,
+    "responsible": null,
+    "risk_assessment": "Não avaliado como aplicação, pois a pesquisa é exclusivamente documental.",
+    "consent_requirements": [],
+    "safeguards": [
+      "Não executar práticas ou rituais nesta etapa."
+    ],
+    "stop_conditions": [
+      "Interromper qualquer tentativa de converter este registro em instrução operacional sem aprovação própria."
+    ],
+    "approval_ref": null
+  },
+  "provenance": {
+    "model_version": "HNK-RESEARCH-RECORD-0.1",
+    "created_at": "2026-12-21T20:00:00-03:00",
+    "updated_at": "2026-12-21T20:00:00-03:00",
+    "analyst": "Analista HNK — elaboração assistida; decisão reservada ao proprietário",
+    "revision_history": [
+      "V0.1 — registro de teste comparativo M5; sujeito à revisão do proprietário."
+    ],
+    "related_records": [
+      "M2 V0.2",
+      "M3 V0.1",
+      "M4 V0.1"
+    ]
+  }
+}
