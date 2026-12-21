@@ -138,3 +138,7 @@ Foram lidos DEC-001, DEC-002, política de backup/continuidade, STATUS_DOS_DOCUM
 ## 19. Leitura substantiva — nona rodada
 
 Foram lidos PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 (todos minutas EM_REVISAO), além do fluxo e modelos históricos TE/TD/FE. Relatório: `SUBSTANTIVE_DRAFTS_AND_HISTORICAL_MODELS_REVIEW_2026-12-21.md`. As minutas não são normas aprovadas; a especificação operacional v0.1.2 e DEC-006 prevalecem para o fluxo TE→TD→FE oficial/FE-NA. Os modelos históricos são compatíveis em linhas gerais, mas os templates atuais são a referência operacional. Nenhuma escrita na fonte.
+
+## 20. Leitura substantiva — décima rodada
+
+Foram lidos o Histórico de Desenvolvimento, Plano de Pesquisa Preliminar, Inventário Bíblico Mestre Fase 1 e auditorias preliminares dos lotes lexicais 1 e 2 da pesquisa “A Graça Salvadora”. Relatório: `SUBSTANTIVE_SOTERIOLOGY_RESEARCH_REVIEW_2026-12-21.md`. A tese permanece hipótese; inventários e auditorias são preliminares e não validam todas as ocorrências; o histórico é reconstruído, não transcrição literal integral. A pesquisa pode ser referenciada como módulo de pesquisa governada, sem promoção a doutrina ou estudo oficial. Nenhuma escrita na fonte.
