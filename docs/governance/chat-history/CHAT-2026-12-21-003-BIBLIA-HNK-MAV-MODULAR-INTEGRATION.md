@@ -81,3 +81,10 @@ O relatório completo desta rodada está em `docs/sources/biblia-hnk-mav/SUBSTAN
 - DEC-006 não concede direitos de reprodução/distribuição ao CODEX/Portal/terceiros.
 
 A leitura não abrangeu integralmente os 135 arquivos. A fonte foi consultada somente para leitura; nenhum commit ou alteração foi realizado nela. A tarefa 01 permanece aberta.
+
+
+## 10. Segunda rodada substantiva — governança e produção
+
+Foram lidos o Guia Mestre GPT e Histórico v1.0.2, Banco Mestre Central — Fonte Histórica v0.1.0, Plano Mestre v0.1.0, Protocolo de Produção v1.0.1, Checklist e Revisão Consolidada do Pacote Operacional. O relatório está em `docs/sources/biblia-hnk-mav/SUBSTANTIVE_GOVERNANCE_AND_PROCESS_REVIEW_2026-12-21.md` (commit `ee2c961b7a8ffec69c738060097671934692ee72`).
+
+Foram identificados dois conflitos temporais em documentos-fonte antigos: (1) Plano Mestre seção 11 ainda chama o TE do Salmo 23 de EM_REVISAO, contrariando a retificação posterior e DEC-006, que mantêm os estudos oficiais NÃO_INICIADOS; (2) Banco Mestre Central histórico diz não localizar texto integral aprovado do Salmo 23, informação superada pelo arquivo canônico posterior e sua nota de status. Ambos são preservados como históricos; nenhuma edição será feita pelo CODEX no repositório-fonte. SRC-006 e o Banco Mestre integral que o incorpora permanecem restritos. A Tarefa 1 continua aberta.
