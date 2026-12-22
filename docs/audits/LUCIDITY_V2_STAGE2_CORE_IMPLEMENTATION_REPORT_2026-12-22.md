@@ -11,15 +11,15 @@
 
 A Etapa 2 foi implementada de forma aditiva no pacote `packages/lucidity-contract`. A execução de CI concluiu com sucesso:
 
-- Workflow: [Lucidity V2 contract validation — run 30](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51046702206)
-- Commit testado: `17bfa01cd6d3d54a6ce4628c2af9b67bf914c113`
+- Workflow: [Lucidity V2 contract validation — run 31](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51046826563)
+- Commit testado: `30983f62df1496b8e40d4dcd5a34401de817eb94`
 - Resultado geral do workflow: SUCCESS.
 - Schemas/fixtures V2: **21 testes aprovados, 0 falhas**.
 - Núcleo V2: **24 testes aprovados, 0 falhas**.
 - Verificação de tipos TypeScript: concluída sem erros.
 - Suíte V1 informativa: **5 aprovados, 2 falhas**; falhas preexistentes já registradas na Etapa 1, sem alteração de V1.
 
-A suíte V1 está em etapa `continue-on-error` e não é gate bloqueante V2. Portanto, SUCCESS do workflow significa que todos os gates V2 passaram; não significa que a suíte V1 ficou verde.
+A execução final foi repetida após a limpeza do entrypoint de declaração redundante, no commit acima. A suíte V1 está em etapa `continue-on-error` e não é gate bloqueante V2. Portanto, SUCCESS do workflow significa que todos os gates V2 passaram; não significa que a suíte V1 ficou verde.
 
 ## 2. Artefatos implementados
 
