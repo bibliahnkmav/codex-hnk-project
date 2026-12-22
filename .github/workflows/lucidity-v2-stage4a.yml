@@ -45,10 +45,6 @@ jobs:
           mkdir -p node_modules
           ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/ajv" node_modules/ajv
           ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/ajv-formats" node_modules/ajv-formats
-          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/fast-uri" node_modules/fast-uri
-          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/fast-deep-equal" node_modules/fast-deep-equal
-          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/fast-json-stable-stringify" node_modules/fast-json-stable-stringify
-          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/json-schema-traverse" node_modules/json-schema-traverse
       - name: Validate normative V2 schemas and fixtures
         run: pnpm --filter @hnk/lucidity-contract test:v2-contract
       - name: Test V2 Record/Event core and Store
