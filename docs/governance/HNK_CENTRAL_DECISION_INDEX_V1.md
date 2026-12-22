@@ -91,9 +91,11 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-034 — Validação formal Lucidity V2](chat-history/CHAT-2026-12-22-034-LUCIDITY-V2-STAGE1-SCHEMA-VALIDATION.md) | REGISTRO PUBLICADO | Registra autorização AS, execução, resultados V2, falhas informativas V1 e gates ainda não autorizados. |
 | [Proposta de autorização Lucidity V2 — Etapa 2](../architecture/LUCIDITY_V2_STAGE2_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md) | DRAFT — AGUARDA DECISÃO | Propõe tipos públicos V2 e núcleo de parsing/validação Record/Event; preserva V1 e exclui event store, integrações e migração. |
 | [CHAT-035 — Proposta de autorização da Etapa 2](chat-history/CHAT-2026-12-22-035-LUCIDITY-V2-STAGE2-AUTHORIZATION-PROPOSAL.md) | REGISTRO PUBLICADO | Registra AS para elaboração da proposta, publicação e limites da decisão. |
-| [Lucidity V2 — tipos públicos e núcleo Record/Event](../../packages/lucidity-contract/src/v2.d.mts) | IMPLEMENTAÇÃO PUBLICADA — CI PENDENTE | Tipos fechados V2 e restrições condicionais alinhadas ao contrato V0.3; não altera V1. |
-| [Lucidity V2 — API de validação/parsing](../../packages/lucidity-contract/src/v2.mjs) | IMPLEMENTAÇÃO PUBLICADA — CI PENDENTE | Factory Ajv explícita, validação Record/Event e parsing sem normalização ou mutação. |
-| [CHAT-036 — Implementação da Etapa 2](chat-history/CHAT-2026-12-22-036-LUCIDITY-V2-STAGE2-IMPLEMENTATION.md) | REGISTRO PUBLICADO | Registra autorização AS, escopo implementado, testes e resultado de CI quando disponível. |
+| [Lucidity V2 — tipos públicos e núcleo Record/Event](../../packages/lucidity-contract/src/v2.d.mts) | IMPLEMENTAÇÃO CONCLUÍDA — CI APROVADO | Tipos fechados V2 e restrições condicionais alinhadas ao contrato V0.3; não altera V1. |
+| [Lucidity V2 — API de validação/parsing](../../packages/lucidity-contract/src/v2.mjs) | IMPLEMENTAÇÃO CONCLUÍDA — CI APROVADO | Factory Ajv explícita, validação Record/Event e parsing sem normalização ou mutação. |
+| [CHAT-036 — Implementação da Etapa 2](chat-history/CHAT-2026-12-22-036-LUCIDITY-V2-STAGE2-IMPLEMENTATION.md) | REGISTRO PUBLICADO | Registra autorização AS, implementação, CI SUCCESS e limites preservados. |
+| [DEC-012 — Autorização da Etapa 2 Lucidity V2](DEC-2026-12-22-012-LUCIDITY-V2-STAGE2-AUTHORIZATION.md) | APROVADA | Autoriza tipos públicos e núcleo Record/Event V2; exclui Etapas 3–5, integrações e migração. |
+| [Relatório de implementação Lucidity V2 — Etapa 2](../audits/LUCIDITY_V2_STAGE2_CORE_IMPLEMENTATION_REPORT_2026-12-22.md) | ETAPA 2 CONCLUÍDA — CI V2 APROVADO | 21 testes schema, 24 testes de núcleo, TypeScript aprovado; duas falhas V1 informativas preservadas. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
