@@ -193,6 +193,10 @@ A extração integral do artigo de Bar-Asher permite ler as unidades §ג1–§�
 
 O apêndice de Bar-Asher começa na página impressa 312. Na p. 315, a edição apresenta “שלש אמות אש רוח מים...” e a correspondência céu/fogo, ar/sopro e terra/água, com sopro mediando entre fogo e água. A cláusula seguinte contém OCR corrompido e permanece sem reconstrução. A indicação anterior de pp. 245–252 como paginação do apêndice foi revogada. [Relatório XXXIX-G, seção 2.10](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Passagem das Três Mães e aparato — p. 315
+
+A página impressa 315 [85] do apêndice de Bar-Asher foi conferida no PDF institucional. O texto contém “שלש אמות אש רוח מים...” e duas ocorrências de “חקק מכריע בינתים”. O aparato registra variantes importantes nos itens §57 e §§59–62, inclusive a adição “אש רוח ומים” por S após “אמש”. A leitura OCR “בוכר” e a cláusula “אותם בטבעת ומחולל...” permanecem sem normalização até inspeção da imagem. [Relatório XXXIX-G, seção 2.11](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
