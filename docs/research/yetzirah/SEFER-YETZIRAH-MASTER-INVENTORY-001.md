@@ -183,6 +183,10 @@ A tabela sinótica registra as decisões terminológicas provisórias para רו�
 
 Foi criada uma proposta de tradução de estudo com texto hebraico do testemunho eletrônico Hagalil, tradução portuguesa por unidade e comparação estrutural com Part I, Gra e Saadyana. O documento está explicitamente marcado como PROPOSTA NÃO APROVADA. A identificação recensional do testemunho Hagalil e o cotejo com Hayman/Bar-Asher ainda estão pendentes. Ver `SEFER-YETZIRAH-THREE-MOTHERS-CRITICAL-TRANSLATION-STAGE-XXXIX-F-001.md`.
 
+## 6.8 Fase XXXIX-G — colação crítica das Três Mães
+
+A versão XXXIX-F foi aprovada como preliminar de trabalho, não como tradução crítica final. Iniciada a colação com os testemunhos-base de Hayman: K (Short, Parma 2784.14), A (Long, Vaticano 299) e C (Saadyana/rolo da Genizá de Cambridge). As identificações e a metodologia estão confirmadas; a leitura direta das páginas sinóticas do capítulo III ainda está pendente, pois o preview público consultado não as disponibiliza. A matriz não será preenchida por inferência. Ver `SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md`.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
