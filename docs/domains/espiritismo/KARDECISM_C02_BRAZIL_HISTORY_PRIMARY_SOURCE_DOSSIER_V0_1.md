@@ -807,3 +807,37 @@ O n.º 3 articula debate médico e saúde mental, circulação internacional de 
 **Pendências:** localizar os artigos originais do *Jornal do Commercio* de 1874–1875; resolver a referência à p. 117; cotejar “Vista espiritual” e “Theoria dos fluidos” com as obras de Kardec; identificar as fontes francesas do relato de Kirkup e dos Aissaouas; avançar para o n.º 4 (abril de 1875).
 
 **Estado dos fascículos:** n.º 1 — leitura mediada por transcrições acadêmicas, leitura direta integral pendente; n.º 2 — leitura direta realizada; n.º 3 — leitura direta realizada, com divergência bibliográfica registrada; n.ºs 4–6 — leitura direta pendente.
+
+
+### 5.13 Quarto fascículo (abril de 1875): pesquisa mediada e correção de referência
+
+**Identificação bibliográfica:** *Revista Espírita — Publicação mensal de estudos psychologicos*, ano I, n.º 4, abril de 1875. A existência e a identificação deste fascículo são confirmadas pelo inventário dos seis números preservado no IAPSOP e pela bibliografia de fontes primárias da tese de Alessandro Santos da Rocha (UEM, 2014). O PDF da Hemeroteca correspondente foi localizado pelo endereço https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00004.pdf, mas não pôde ser aberto nesta rodada pela ferramenta de consulta; também não foi possível baixar o arquivo diretamente. **Portanto, esta seção não constitui leitura direta do fac-símile.**
+
+Fontes de controle:
+- IAPSOP, registro do periódico e lista dos seis fascículos: https://iapsop.com/archive/materials/revista_espirita_rio_de_janeiro/
+- Hemeroteca Digital, fascículo n.º 4: https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00004.pdf
+- ROCHA, Alessandro Santos da. *A imprensa espírita e suas estratégias pedagógicas em fins do Império brasileiro (1869–1882).* Tese (Doutorado em Educação), UEM, 2014, especialmente pp. 124–125 e referências às páginas do periódico: https://ppe.uem.br/teses-e-dissertacoes-1/teses-1/2014/2014-alessandro-santos-da-rocha.pdf
+
+#### Conteúdo recuperado por referência acadêmica
+
+1. **Vida futura e observação espiritual (p. 129).** Rocha transcreve passagem atribuída ao n.º 4, abril de 1875, p. 129, segundo a qual a vida futura deixaria de ser hipótese e passaria a ser apresentada como realidade observável; o estado das almas após a morte seria resultado de observação, não apenas sistema especulativo. O trecho integra a estratégia argumentativa do periódico de reivindicar para o Espiritismo um estatuto de conhecimento apoiado na observação dos fenômenos e nos relatos de seus supostos protagonistas. É autodescrição epistemológica do periódico, não validação científica independente da sobrevivência após a morte.
+
+2. **Ciência, progresso intelectual e progresso moral (p. 118).** A mesma tese cita o n.º 4, abril de 1875, p. 118, afirmando que a ciência do século XIX havia produzido progresso intelectual e material, mas que a sociedade ainda precisava avançar moralmente. A passagem é mobilizada por Rocha em sua análise da noção de progresso nos periódicos espíritas. Como a fonte primária não foi conferida diretamente nesta etapa, a formulação deve permanecer como transcrição mediada pela tese.
+
+3. **Controvérsia com o *Jornal do Commercio* e a referência à página 117.** A tese de Rocha registra as expressões “epidemia das mais perigosas que a febre amarela” e “fábrica de doidos”, atribuindo-as a crítica do *Jornal do Commercio* e remetendo a *Revista Espírita*, março de 1875, n.º 3, p. 117. Entretanto, o fac-símile do n.º 3 examinado diretamente nesta pesquisa termina na paginação impressa 108. A sequência material torna provável que a página 117 pertença ao n.º 4, iniciado após a página 108, e não ao n.º 3. Assim, há forte indício de erro na indicação do número/mês na referência secundária, embora a localização exata da passagem ainda dependa da conferência visual do n.º 4.
+
+**Correção metodológica:** a seção 5.12 permanece correta ao registrar que a página 117 não aparece no fac-símile do n.º 3. A hipótese mais provável passa a ser que a passagem esteja no n.º 4, abril de 1875. Até a leitura direta da p. 117 do quarto fascículo, não atribuir a citação como verificada no original nem corrigir silenciosamente a referência de Rocha.
+
+#### O que esta etapa permite concluir
+
+O material acadêmico consultado indica que o quarto fascículo prosseguia a construção de uma linguagem pública que articulava observação, ciência, vida futura e progresso moral. A revista não apenas divulgava conceitos doutrinários: procurava responder a críticas e apresentar sua interpretação da existência espiritual como conhecimento observacional. Essa pretensão deve ser estudada historicamente como projeto epistemológico e retórico do grupo, sem confundi-la com reconhecimento científico contemporâneo.
+
+#### Pendências específicas
+
+- Abrir e examinar diretamente o PDF do n.º 4, abril de 1875, especialmente pp. 117–118 e 129.
+- Confirmar se a página 117 contém a referência ao *Jornal do Commercio* e identificar o texto completo, sua autoria editorial e o contexto.
+- Localizar no próprio *Jornal do Commercio* os artigos originais que empregaram as expressões citadas.
+- Examinar as demais páginas do fascículo e inventariar títulos, seções, assinaturas, comunicações atribuídas e continuações de artigos anteriores.
+- Verificar a paginação impressa e a sequência material entre os fascículos n.º 3 e n.º 4.
+
+**Estado dos fascículos após esta etapa:** n.º 1 — leitura mediada por transcrições acadêmicas; n.º 2 e n.º 3 — leitura direta realizada; n.º 4 — identificação bibliográfica confirmada e conteúdo parcial recuperado por tese acadêmica, leitura direta pendente; n.ºs 5 e 6 — leitura direta pendente.
