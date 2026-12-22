@@ -106,3 +106,46 @@ Nenhuma ficha de Alef, Mem ou Shin é alterada por este relatório. A tabela é 
 - Bar-Asher, Avishai. “The Earliest Version of Sefer Yeirah: Text, Format, Structure, and Genre”, *Aleph* 23(1–2), 2023, pp. 7–50. Registro acadêmico: https://cris.huji.ac.il/en/publications/the-earliest-version-of-sefer-yeirah-text-format-structure-and-ge/
 
 **Conclusão:** tabela sinótica preliminar concluída. A colação integral das três recensões e do testemunho da Genizá permanece aberta. Nenhuma ficha HNK aprovada foi modificada.
+
+## 10. Cotejo ampliado da recensão Longa e da Saadyana — §§23–26
+
+**Atualização de pesquisa:** foi possível consultar a edição e o comentário de Hayman em reprodução digital pesquisável, incluindo as colunas sinóticas e notas dos §§23–26. Isto permite corrigir a limitação descrita na versão inicial desta tabela. Ainda assim, a reprodução digital não substitui a inspeção independente dos manuscritos.
+
+### §23 — balança
+Hayman apresenta o mesmo enunciado nas três colunas principais: “Three primary letters: Alef, Mem, Shin. Their basis is the scale of acquittal and the scale of guilt, and the language of law holds the balance between them.” A tradução editorial de Hayman preserva a imagem de dois pratos e o elemento que decide/equilibra. A ordem da expressão hebraica e as variantes são registradas no aparato; não se deve harmonizar automaticamente com outros loci nos quais a ordem mérito/culpa aparece invertida.
+
+### §24 — segredo, selos e origem dos elementos
+- **Short (K):** Hayman imprime fogo, água e ar; a cláusula subsequente diz que são divididos em masculino e feminino. O aparato registra variantes e acréscimos de outros manuscritos curtos.
+- **Long (A):** conserva fogo, água e ar e a divisão em masculino e feminino, com variante de formulação “wrapped up”/envolvido.
+- **Saadyana (C):** divide o material em 24a e 24b. Em 24a, as 22 letras são apresentadas como fundamento e as Três Mães como grande segredo do qual procedem fogo, ar e água, dos quais tudo foi criado. Em 24b, Alef-Mem-Shin são seladas em masculino e feminino, acompanhadas da sentença “o fogo evapora a água”.
+- **Nota crítica:** não reduzir o parágrafo a uma linha evolutiva simples Short → Long → Saadyana. Hayman rejeita uma genealogia linear rígida entre recensões.
+
+### §25 — hierarquia e mediação dos elementos
+- **Short (K):** “Três: fogo, água e ar; fogo acima, água abaixo e ar entre eles. Sinal disso: o fogo evapora a água.”
+- **Long (A):** “O descendente do céu é fogo; o descendente do ar é o Espírito; o descendente da terra é água; fogo acima, água abaixo, e o ar é o elemento equilibrador.” O comentário e o aparato registram variantes e a relação com o texto curto.
+- **Saadyana (C):** Hayman imprime uma forma mais breve, próxima do núcleo “fogo, água e ar; fogo acima, água abaixo e ar entre eles”, com a sentença sobre evaporação.
+- **Consequência:** a versão Longa explicita uma cosmologia de descendências (céu/fogo, ar/Espírito, terra/água) que não deve ser inserida na Short como se fosse sua redação.
+
+### §26 — Mem, Shin e Alef
+Hayman observa que, na Longa, §26 tem posição fixa no capítulo 3, dentro do bloco 23–36 das Três Mães, e começa com uma rubrica recorrente. A Saadyana preserva a sequência §§25–26 em seu capítulo 3:2. Na Short, a posição é variável nos manuscritos e pode ocorrer duplicação. O enunciado associa Mem à elevação, Shin ao sibilar e Alef ao princípio que decide/equilibra. A tradução “Alef é o espírito que decide entre eles” deve ser apresentada como tradução interpretativa da redação e não como equivalência lexical automática entre Alef e “espírito”.
+
+### 10.1. Correção metodológica importante
+A nota anterior que sugeria uma trajetória simples de crescimento “Short → Long → Saadyana” é excessivamente linear e deve ser desconsiderada. Hayman afirma expressamente que a situação manuscrita não admite uma solução simples; embora a ordem dos capítulos e parágrafos da Saadyana seja secundária em relação à Longa e à Curta, em vários parágrafos a Saadyana pode preservar leituras mais próximas do texto mais antigo recuperável. Portanto, comparar leitura por leitura é mais seguro do que construir uma árvore genealógica rígida.
+
+## 11. Estado da colação após a consulta de Hayman
+
+| Unidade | Short | Long | Saadyana | Estado |
+|---|---|---|---|---|
+| §23 | Balança mérito/culpa | Mesmo núcleo | Mesmo núcleo | Comparação das colunas disponível |
+| §24 | Fogo, água, ar; masculino/feminino | Fogo, água, ar; formulação variante | 24a/24b, com redistribuição | Comparação das colunas disponível |
+| §25 | Fogo acima, água abaixo, ar entre; evaporação | Descendências céu/fogo, ar/Espírito, terra/água | Forma breve, próxima do núcleo curto | Comparação das colunas disponível |
+| §26 | Posição manuscrita instável | Posição fixa em cap. 3 | Sequência 25–26 em 3:2 | Distribuição descrita por Hayman |
+
+**Limite:** “comparação das colunas disponível” refere-se à edição sinótica consultada, não à nova colação dos códices. A transcrição diplomática e a inspeção paleográfica dos manuscritos originais continuam pendentes.
+
+## 12. Fontes adicionais
+
+- Hayman, edição digital pesquisável, §§23–26 e notas: https://www.scribd.com/doc/92433457/Hayman-A-Peter-Sefer-Yesira-Edition-Translation-and-Text-critical-Commentary-TSAJ-104-Tubingen-2004-split
+- Saadia Gaon, *Sefer Yetzirah* e excertos do comentário, trad. inglesa a partir de Lambert: https://www.themathesontrust.org/papers/judaism/saadia.pdf
+- Zohar Online, texto e tradução do Capítulo III, com notas lexicais e textuais: https://www.zoharonline.org/sefer-yetzirah/english/text/chapter-3/
+
