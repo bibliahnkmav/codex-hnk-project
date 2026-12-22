@@ -72,16 +72,18 @@ export function applyLucidityChangeSet(source,changes) {
   return root;
 }
 function validate(fn,value,label){const r=fn(value);if(r===true||r?.valid===true)return;fail('SCHEMA_VALIDATION_FAILED',label+' failed schema validation.',{errors:r?.errors??fn.errors??[]});}
-function hashPayload(record,event){return lucidityStateDigest({record,event});}
+function hashPayload(record,event,context={}){return lucidityStateDigest({record,event,context});}
 
 export class LuciditySqliteStore {
+  #db;
   constructor({path,validateRecord,validateEvent,busyTimeoutMs=5000}) {
     need(typeof path==='string'&&path.length,'STORE_PATH_REQUIRED','Database path required.');
+    need(Number.isSafeInteger(busyTimeoutMs)&&busyTimeoutMs>=0,'INVALID_BUSY_TIMEOUT','busyTimeoutMs must be a non-negative safe integer.');
     need(typeof validateRecord==='function'&&typeof validateEvent==='function','VALIDATORS_REQUIRED','Record/Event validators required.');
     this.validateRecord=validateRecord;this.validateEvent=validateEvent;
-    this.db=new DatabaseSync(path,{timeout:busyTimeoutMs,enableForeignKeyConstraints:true});
-    this.db.exec('PRAGMA foreign_keys=ON; PRAGMA recursive_triggers=ON; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout='+Math.max(0,Math.trunc(busyTimeoutMs))+';');
-    this.db.exec(`
+    this.#db=new DatabaseSync(path,{timeout:busyTimeoutMs,enableForeignKeyConstraints:true});
+    this.#db.exec('PRAGMA foreign_keys=ON; PRAGMA recursive_triggers=ON; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout='+Math.max(0,Math.trunc(busyTimeoutMs))+';');
+    this.#db.exec(`
       CREATE TABLE IF NOT EXISTS id_registry(id TEXT PRIMARY KEY,entity_type TEXT NOT NULL CHECK(entity_type IN ('RECORD','EVENT')),registered_at TEXT NOT NULL) STRICT;
       CREATE TABLE IF NOT EXISTS records(record_id TEXT PRIMARY KEY REFERENCES id_registry(id),body_json TEXT NOT NULL,version INTEGER NOT NULL CHECK(version>=1),state_digest TEXT NOT NULL,updated_at TEXT NOT NULL) STRICT;
       CREATE TABLE IF NOT EXISTS events(event_id TEXT PRIMARY KEY REFERENCES id_registry(id),record_id TEXT NOT NULL REFERENCES records(record_id),event_sequence INTEGER NOT NULL CHECK(event_sequence>=1),body_json TEXT NOT NULL,after_digest TEXT NOT NULL,UNIQUE(record_id,event_sequence)) STRICT;
@@ -89,13 +91,14 @@ export class LuciditySqliteStore {
       CREATE TABLE IF NOT EXISTS checkpoints(record_id TEXT NOT NULL REFERENCES records(record_id),event_sequence INTEGER NOT NULL,record_version INTEGER NOT NULL,state_digest TEXT NOT NULL,body_json TEXT NOT NULL,created_at TEXT NOT NULL,PRIMARY KEY(record_id,event_sequence)) STRICT;
       CREATE TRIGGER IF NOT EXISTS events_no_update BEFORE UPDATE ON events BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
       CREATE TRIGGER IF NOT EXISTS events_no_delete BEFORE DELETE ON events BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
+      CREATE TRIGGER IF NOT EXISTS events_no_duplicate_insert BEFORE INSERT ON events WHEN EXISTS(SELECT 1 FROM events WHERE event_id=NEW.event_id OR (record_id=NEW.record_id AND event_sequence=NEW.event_sequence)) BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
     `);
   }
-  close(){this.db.close();}
-  tx(fn){this.db.exec('BEGIN IMMEDIATE');try{const v=fn();this.db.exec('COMMIT');return v;}catch(e){if(this.db.isTransaction)this.db.exec('ROLLBACK');throw e;}}
-  idem(key,digest){const r=this.db.prepare('SELECT payload_digest,result_json FROM idempotency WHERE idempotency_key=?').get(key);if(!r)return null;need(r.payload_digest===digest,'IDEMPOTENCY_KEY_REUSED','Idempotency key reused with different content.');return JSON.parse(r.result_json);}
-  saveIdem(key,digest,result,now){this.db.prepare('INSERT INTO idempotency VALUES(?,?,?,?)').run(key,digest,JSON.stringify(result),now);}
-  register(id,type,now){try{this.db.prepare('INSERT INTO id_registry VALUES(?,?,?)').run(id,type,now);}catch(e){if(String(e.message).includes('UNIQUE'))fail('ID_COLLISION','Identifier already registered: '+id);throw e;}}
+  close(){this.#db.close();}
+  tx(fn){this.#db.exec('BEGIN IMMEDIATE');try{const v=fn();this.#db.exec('COMMIT');return v;}catch(e){if(this.#db.isTransaction)this.#db.exec('ROLLBACK');throw e;}}
+  idem(key,digest){const r=this.#db.prepare('SELECT payload_digest,result_json FROM idempotency WHERE idempotency_key=?').get(key);if(!r)return null;need(r.payload_digest===digest,'IDEMPOTENCY_KEY_REUSED','Idempotency key reused with different content.');return {...JSON.parse(r.result_json),replayed:true};}
+  saveIdem(key,digest,result,now){this.#db.prepare('INSERT INTO idempotency VALUES(?,?,?,?)').run(key,digest,JSON.stringify(result),now);}
+  register(id,type,now){try{this.#db.prepare('INSERT INTO id_registry VALUES(?,?,?)').run(id,type,now);}catch(e){if(String(e.message).includes('UNIQUE'))fail('ID_COLLISION','Identifier already registered: '+id);throw e;}}
   createRecord(record,event,{idempotencyKey}={}) {
     need(typeof idempotencyKey==='string'&&idempotencyKey.length,'IDEMPOTENCY_KEY_REQUIRED','idempotencyKey required.');
     validate(this.validateRecord,record,'Record');validate(this.validateEvent,event,'Event');
@@ -107,8 +110,8 @@ export class LuciditySqliteStore {
       need(event.afterDigest===lucidityStateDigest(record),'AFTER_DIGEST_MISMATCH','Creation digest mismatch.');
       need(eq(applyLucidityChangeSet({},event.changeSet),record),'CHANGESET_RESULT_MISMATCH','Creation changeSet mismatch.');
       this.register(record.recordId,'RECORD',now);this.register(event.eventId,'EVENT',now);
-      this.db.prepare('INSERT INTO records VALUES(?,?,?,?,?)').run(record.recordId,canonicalizeJcs(record),1,event.afterDigest,now);
-      this.db.prepare('INSERT INTO events VALUES(?,?,?,?,?)').run(event.eventId,record.recordId,1,canonicalizeJcs(event),event.afterDigest);
+      this.#db.prepare('INSERT INTO records VALUES(?,?,?,?,?)').run(record.recordId,canonicalizeJcs(record),1,event.afterDigest,now);
+      this.#db.prepare('INSERT INTO events VALUES(?,?,?,?,?)').run(event.eventId,record.recordId,1,canonicalizeJcs(event),event.afterDigest);
       const result={recordId:record.recordId,eventId:event.eventId,version:1,eventSequence:1,stateDigest:event.afterDigest,replayed:false};
       this.saveIdem(idempotencyKey,pd,result,now);return result;
     });
@@ -116,30 +119,30 @@ export class LuciditySqliteStore {
   appendEvent(next,event,{idempotencyKey,expectedVersion,expectedDigest}={}) {
     need(typeof idempotencyKey==='string'&&idempotencyKey.length,'IDEMPOTENCY_KEY_REQUIRED','idempotencyKey required.');
     validate(this.validateRecord,next,'Record');validate(this.validateEvent,event,'Event');
-    const pd=hashPayload(next,event),now=new Date().toISOString();
+    const pd=hashPayload(next,event,{expectedVersion,expectedDigest}),now=new Date().toISOString();
     return this.tx(()=>{
       const prior=this.idem(idempotencyKey,pd);if(prior)return prior;
-      const row=this.db.prepare('SELECT body_json,version,state_digest FROM records WHERE record_id=?').get(event.recordId);
+      const row=this.#db.prepare('SELECT body_json,version,state_digest FROM records WHERE record_id=?').get(event.recordId);
       need(row,'RECORD_NOT_FOUND','Record not found.');
       const current=JSON.parse(row.body_json);
       need(expectedVersion===row.version&&expectedDigest===row.state_digest,'STALE_WRITE','Expected version/digest is stale.',{currentVersion:row.version,currentDigest:row.state_digest});
       need(event.eventType!=='RECORD_CREATED'&&next.recordId===event.recordId,'RECORD_ID_MISMATCH','Record identity cannot change.');
       need(event.beforeVersion===row.version&&event.afterVersion===row.version+1,'VERSION_CHAIN_INVALID','Event version chain invalid.');
-      const seq=this.db.prepare('SELECT COALESCE(MAX(event_sequence),0) AS n FROM events WHERE record_id=?').get(event.recordId).n;
+      const seq=this.#db.prepare('SELECT COALESCE(MAX(event_sequence),0) AS n FROM events WHERE record_id=?').get(event.recordId).n;
       need(event.eventSequence===seq+1,'EVENT_SEQUENCE_INVALID','Event sequence not contiguous.');
       need(event.beforeDigest===row.state_digest,'BEFORE_DIGEST_MISMATCH','beforeDigest mismatch.');
       need(next.audit.version===event.afterVersion,'RECORD_VERSION_MISMATCH','Record audit.version mismatch.');
       need(event.afterDigest===lucidityStateDigest(next),'AFTER_DIGEST_MISMATCH','afterDigest mismatch.');
       need(eq(applyLucidityChangeSet(current,event.changeSet),next),'CHANGESET_RESULT_MISMATCH','changeSet does not produce next Record.');
       this.register(event.eventId,'EVENT',now);
-      this.db.prepare('INSERT INTO events VALUES(?,?,?,?,?)').run(event.eventId,event.recordId,event.eventSequence,canonicalizeJcs(event),event.afterDigest);
-      this.db.prepare('UPDATE records SET body_json=?,version=?,state_digest=?,updated_at=? WHERE record_id=?').run(canonicalizeJcs(next),event.afterVersion,event.afterDigest,now,event.recordId);
+      this.#db.prepare('INSERT INTO events VALUES(?,?,?,?,?)').run(event.eventId,event.recordId,event.eventSequence,canonicalizeJcs(event),event.afterDigest);
+      this.#db.prepare('UPDATE records SET body_json=?,version=?,state_digest=?,updated_at=? WHERE record_id=?').run(canonicalizeJcs(next),event.afterVersion,event.afterDigest,now,event.recordId);
       const result={recordId:event.recordId,eventId:event.eventId,version:event.afterVersion,eventSequence:event.eventSequence,stateDigest:event.afterDigest,replayed:false};
       this.saveIdem(idempotencyKey,pd,result,now);return result;
     });
   }
-  getRecord(id){const r=this.db.prepare('SELECT body_json,version,state_digest FROM records WHERE record_id=?').get(id);return r?{record:JSON.parse(r.body_json),version:r.version,stateDigest:r.state_digest}:null;}
-  listEvents(id){return this.db.prepare('SELECT body_json FROM events WHERE record_id=? ORDER BY event_sequence').all(id).map(r=>JSON.parse(r.body_json));}
+  getRecord(id){const r=this.#db.prepare('SELECT body_json,version,state_digest FROM records WHERE record_id=?').get(id);return r?{record:JSON.parse(r.body_json),version:r.version,stateDigest:r.state_digest}:null;}
+  listEvents(id){return this.#db.prepare('SELECT body_json FROM events WHERE record_id=? ORDER BY event_sequence').all(id).map(r=>JSON.parse(r.body_json));}
   replay(id){
     const events=this.listEvents(id);need(events.length,'RECORD_NOT_FOUND','No events for Record.');
     let state={},digest=null,version=0,sequence=0;
@@ -157,11 +160,11 @@ export class LuciditySqliteStore {
   }
   createCheckpoint(id){
     const r=this.replay(id),now=new Date().toISOString();
-    this.tx(()=>this.db.prepare('INSERT OR REPLACE INTO checkpoints VALUES(?,?,?,?,?,?)').run(id,r.eventSequence,r.version,r.stateDigest,canonicalizeJcs(r.record),now));
+    this.tx(()=>this.#db.prepare('INSERT OR REPLACE INTO checkpoints VALUES(?,?,?,?,?,?)').run(id,r.eventSequence,r.version,r.stateDigest,canonicalizeJcs(r.record),now));
     return {recordId:id,eventSequence:r.eventSequence,version:r.version,stateDigest:r.stateDigest};
   }
   verifyCheckpoints(id){
-    const rows=this.db.prepare('SELECT * FROM checkpoints WHERE record_id=? ORDER BY event_sequence').all(id),events=this.listEvents(id);
+    const rows=this.#db.prepare('SELECT * FROM checkpoints WHERE record_id=? ORDER BY event_sequence').all(id),events=this.listEvents(id);
     return rows.map(row=>{const body=JSON.parse(row.body_json),event=events[row.event_sequence-1];return {eventSequence:row.event_sequence,valid:Boolean(event&&event.eventSequence===row.event_sequence&&event.afterDigest===row.state_digest&&lucidityStateDigest(body)===row.state_digest&&body.audit.version===row.record_version),stateDigest:row.state_digest};});
   }
 }
