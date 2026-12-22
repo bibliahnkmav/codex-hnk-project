@@ -135,6 +135,7 @@ Este guia complementa, não substitui, os documentos de pesquisa já existentes 
 ## Controle geral do projeto
 
 - [Inventário mestre de integridade — Projeto Sêfer Yetzirá / HNK](../SEFER-YETZIRAH-MASTER-INVENTORY-001.md)
+- [Matriz-mestra de fontes, recensões e loci — 22 letras](../SEFER-YETZIRAH-SOURCE-RECENSION-LOCUS-MATRIX-STAGE-XXXV-001.md)
 
 ## Auditorias
 
