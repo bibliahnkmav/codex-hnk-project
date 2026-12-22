@@ -305,7 +305,7 @@ O Store SQLite permanece fonte operacional; não será aberto no browser nem cop
 Proposta: `LUCIDITY_V2_STAGE4B_READ_API_PUBLICATION_AND_CONSUMERS_PROPOSAL_V0.1_DRAFT.md`.
 Registro: `../governance/chat-history/CHAT-2026-12-22-043-LUCIDITY-V2-STAGE4B-PROPOSAL.md`.
 
-**Estado:** proposta documental publicada após AS para preparação. 4B.1 aguarda autorização explícita de implementação; 4B.2 e Etapa 5 não autorizadas. Nenhum código/app/schema/Store foi alterado nesta fase. F-01 permanece aberto.
+**Estado histórico atualizado:** 4B.1 foi concluída pelo PR #107, com CI SUCCESS. A proposta original dividiu 4B em dois incrementos; a 4B.2 possui agora proposta específica em `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_AND_DAY001_UI_PROPOSAL_V0.1_DRAFT.md`, aguardando AS de implementação. Nenhum código/app/schema/Store foi alterado na preparação documental. F-01 permanece aberto.
 
 
 ## 20. Autorização e implementação da Etapa 4B.1 — Read API e publicação controlada (2026-12-22)
@@ -326,7 +326,7 @@ O proprietário respondeu **AS** à autorização específica da Etapa 4B.1. A d
 
 **Estado final:** ETAPA 4B.1 CONCLUÍDA E INTEGRADA NA MAIN pelo PR #107 (merge commit `6ea02cd9a8e1e2b034ffeff6fccd5c51ba846b23`). CI Lucidity V2 na main SUCCESS — run 51080644725. Foram aprovados 21 testes de schema, 24 de núcleo, 15 de Store/recuperação, 10 de publicação/Read API e typecheck dos dois subpaths. O manifesto de exemplo permanece vazio; nenhum Record real foi publicado. Relatório: `../audits/LUCIDITY_V2_STAGE4B1_PUBLICATION_IMPLEMENTATION_REPORT_2026-12-22.md`.
 
-**Limites preservados:** nenhum arquivo de UI ou consumidor foi alterado; nenhum endpoint HTTP, escrita Store, migração V1, dual-write, rollout, alteração de Record/Event V0.3 ou integração externa foi incluído. 4B.2 e Etapa 5 permanecem não autorizadas. F-01 permanece aberto.
+**Limites preservados:** nenhum arquivo de UI ou consumidor foi alterado; nenhum endpoint HTTP, escrita Store, migração V1, dual-write, rollout, alteração de Record/Event V0.3 ou integração externa foi incluído. A Etapa 4B.2 tem proposta específica publicada e aguarda autorização de implementação; Etapa 5 permanece não autorizada. F-01 permanece aberto.
 
 
 ## 21. Proposta da Etapa 4B.2 — consumidor estático e painel Day 001 (2026-12-22)
