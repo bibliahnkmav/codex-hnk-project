@@ -1,8 +1,8 @@
-import { lucidityStateDigest } from '@hnk/lucidity-contract/v2-store';
+import { canonicalizeJcs, lucidityStateDigest } from '@hnk/lucidity-contract/v2-store';
 
 function need(value,message){if(!value)throw new TypeError(message);}
 function escapePointer(value){return String(value).replace(/~/g,'~0').replace(/\//g,'~1');}
-function equal(a,b){return JSON.stringify(a)===JSON.stringify(b);}
+function equal(a,b){return canonicalizeJcs(a)===canonicalizeJcs(b);}
 
 function diff(previous,next,path='',changes=[]){
   if(equal(previous,next))return changes;
