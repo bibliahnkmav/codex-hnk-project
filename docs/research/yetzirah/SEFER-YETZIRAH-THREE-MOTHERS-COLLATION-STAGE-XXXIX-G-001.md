@@ -388,6 +388,38 @@ Não adotar “AMSh está unido/selado em um anel”: essa formulação transfor
 
 A análise favorece “selar com um anel-sinete” e “produzir/gerar em masculino e feminino”. A tradução fica classificada como **proposta lexical-gramatical**, não como tradução crítica aprovada. Próximo passo: examinar a nota/aparato associada ao asterisco em *חותם e cotejar a unidade com Hayman e com o testemunho manuscrito da Genizá.
 
+
+## 2.15. Identificação da marca editorial * antes de חותם
+
+A consulta da edição integral de Bar-Asher, p. impressa 248 [18], resolve a função da marca. Na apresentação de §4א8, o texto aparece como:
+
+“אמש *חותם בטבעת ומחולל בזכר ונקבה.”
+
+A primeira nota correspondente à sequência de asteriscos do texto é a nota 56, impressa na p. 249 [19], que declara: **“השלמה על פי כ״י אוקספורד Poc. 256”** — “suplementação/complementação segundo o manuscrito Oxford Poc. 256”.
+
+A identificação é confirmada pela ordem sequencial: as notas 45–55 acompanham as marcas anteriores na unidade; a marca diante de חותם é a seguinte, remetendo à nota 56. As marcas posteriores na continuação do texto correspondem às notas 57 em diante. Portanto, o asterisco de *חותם indica uma **suplementação editorial apoiada no manuscrito Oxford Poc. 256**, não uma dúvida lexical e não uma palavra que se possa atribuir sem ressalva ao fragmento da Genizá.
+
+### Consequência para a crítica textual
+
+1. **Texto-base editado por Bar-Asher:** inclui חותם, mas assinala explicitamente que a palavra foi suprida com apoio de Oxford Poc. 256.
+2. **Testemunho da Genizá:** não oferece essa palavra no ponto correspondente, segundo a nota editorial; a ausência é tratada pelo editor como lacuna/supressão e não como prova de que a palavra jamais pertenceu à forma textual.
+3. **Testemunho Oxford Poc. 256:** fornece a base para a complementação. É necessário consultar a leitura exata do manuscrito e o comentário de Saadia nele preservado antes de afirmar se o manuscrito transmite o texto do Sêfer diretamente, uma citação ou uma forma mediada pelo comentário.
+4. **Tradução:** qualquer versão que inclua “sela” deve assinalar que o verbo foi restaurado editorialmente a partir de Oxford Poc. 256. Uma tradução diplomática do testemunho da Genizá deve manter a lacuna ou indicar suplemento entre colchetes.
+
+### Formulações de tradução adequadas ao estado atual
+
+- **Tradução do texto editado (com suplemento sinalizado):** “AMSh [sela] com um anel e produz em masculino e feminino.”
+- **Tradução de leitura, explicitando a restauração:** “AMSh — [‘sela’, suplemento segundo Oxford Poc. 256] — com um anel e produz em masculino e feminino.”
+- **Tradução diplomática do testemunho da Genizá:** não inserir “sela” como se estivesse preservado no fragmento; representar a lacuna conforme a extensão material e a convenção de transcrição adotada.
+
+Não se deve continuar apresentando “AMSh sela...” sem qualquer sinalização crítica. A análise lexical de חותם permanece pertinente para o texto restaurado, mas seu estatuto testemunhal precisa acompanhar todas as citações e traduções.
+
+### Limite ainda pendente
+
+A nota 56 identifica a fonte da suplementação, mas não explica por si só a natureza exata da ausência no fragmento nem prova a forma gráfica do manuscrito Oxford. Próximo passo: consultar o fac-símile/descrição de Oxford Poc. 256 e o texto árabe-hebraico do comentário de Saadia, cotejando-o com a edição de Bar-Asher e com Hayman.
+
+Fonte: Bar-Asher, *Tarbiz* 89/2 (2023), pp. 248–249 [18–19], PDF institucional pp. 22–23: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=22
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
