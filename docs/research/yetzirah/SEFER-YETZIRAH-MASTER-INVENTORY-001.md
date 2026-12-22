@@ -187,6 +187,10 @@ Foi criada uma proposta de tradução de estudo com texto hebraico do testemunho
 
 A versão XXXIX-F foi aprovada como preliminar de trabalho, não como tradução crítica final. Iniciada a colação com os testemunhos-base de Hayman: K (Short, Parma 2784.14), A (Long, Vaticano 299) e C (Saadyana/rolo da Genizá de Cambridge). As identificações e a metodologia estão confirmadas; a leitura direta das páginas sinóticas do capítulo III ainda está pendente, pois o preview público consultado não as disponibiliza. A matriz não será preenchida por inferência. Ver `SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md`.
 
+## 6.9 Atualização documental — Fase XXXIX-G
+
+Localizado o artigo integral de Bar-Asher (Tarbiz 89/2, 2023), incluindo o apêndice experimental, e o visualizador oficial DigiVatLib do manuscrito Vat.ebr.299. Corrigida a nomenclatura do rolo de Genizá Cambridge para T-S K 21.56, T-S 32.5 e T-S 12.813. A leitura paleográfica direta das imagens e a colação completa das unidades das Três Mães ainda não foram concluídas. Ver `SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md`.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
