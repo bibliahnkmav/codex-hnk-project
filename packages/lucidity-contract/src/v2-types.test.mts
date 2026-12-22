@@ -3,6 +3,9 @@ type LucidityStoreConstructor = typeof LuciditySqliteStore;
 type LucidityStoreInstance = InstanceType<LucidityStoreConstructor>;
 declare const typedStore: LucidityStoreInstance;
 typedStore.createCheckpoint('record-id');
+typedStore.replayFromCheckpoint('record-id', 1);
+const backupPages: Promise<number> = typedStore.backupTo('./backup.sqlite');
+void backupPages;
 
 import type { LucidityV2Event, LucidityV2Record, LucidityV2Kind } from './index.mjs';
 
