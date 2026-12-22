@@ -17,7 +17,7 @@
 - **Estado da verificação:** tradução portuguesa de trabalho identificada; paginação impressa e testemunho hebraico subjacente pendentes.
 - **Limite da evidência:** as correspondências são reportadas conforme Lipiner; não se afirma colação manuscrita independente.
 
-## ## Camada textual
+## Camada textual
 
 Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especialmente vv. 2–6, Alef integra as três letras Mães. A passagem apresenta o Ar como elemento intermediário entre Fogo e Água. As correspondências registradas nessa tradução para Alef incluem Ar, espaço/Ar, tempo temperado e corpo/peito.
 
