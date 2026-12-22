@@ -218,3 +218,7 @@ Toda decisão material nova deve:
 | [DEC-022 — Revisão Textual Comparativa do Sêfer Yetzirá](DEC-2026-12-22-022-SEFER-YETZIRAH-COMPARATIVE-REVIEW.md) | APROVADA — PESQUISA DOCUMENTAL | Compara as 22 letras sem alterar fichas aprovadas, títulos, capacidades ou gates. |
 | [Revisão Textual Comparativa V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_COMPARATIVE_REVIEW_V0.1.md) | PUBLICADA | Registra fontes, recensões, variantes, Tet, Ayin e pendências de colação. |
 | [CHAT-056 — Revisão Textual Comparativa](chat-history/CHAT-2026-12-22-056-SEFER-YETZIRAH-COMPARATIVE-REVIEW.md) | REGISTRO PUBLICADO | Autorização, achados e limites da revisão. |
+
+| [Preparação da Colação com Hayman V0.1](../research/yetzirah/HNK_HAYMAN_COLLATION_PREPARATION_V0.1.md) | PUBLICADA — COLAÇÃO PENDENTE | Método, testemunhos-base e achado sobre possível comentário incorporado; sem alegar colação manuscrita. |
+| [Registro Hayman das 22 Letras](../research/yetzirah/HNK_HAYMAN_COLLATION_REGISTER_V0.1.json) | PREPARATÓRIO | 22 unidades vinculadas; localizadores e leituras das três recensões ainda NOT_ASSESSED. |
+| [CHAT-057 — Preparação da Colação](chat-history/CHAT-2026-12-22-057-HAYMAN-COLLATION-PREPARATION.md) | REGISTRO PUBLICADO | Limite de acesso, achados e próxima necessidade documental. |
