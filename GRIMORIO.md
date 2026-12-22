@@ -161,6 +161,11 @@ Os estados não são intercambiáveis. A aprovação editorial de um documento n
 
 ## 13. Pesquisa textual e inventários de conhecimento
 
+- [Preparação da Colação Textual com Hayman V0.1](docs/research/yetzirah/HNK_HAYMAN_COLLATION_PREPARATION_V0.1.md) — método, testemunhos-base, achado sobre possível comentário incorporado e limite de acesso.
+- [Registro estruturado das 22 letras](docs/research/yetzirah/HNK_HAYMAN_COLLATION_REGISTER_V0.1.json) — grade preparatória; ainda não é colação.
+
+## 13.0.1 Inventários e pesquisas
+
 - [Revisão Textual Comparativa — Sêfer Yetzirá V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_COMPARATIVE_REVIEW_V0.1.md) — comparação das 3 Mães, 7 Duplas e 12 Simples; variantes, recensões e pendências.
 - [Inventário Editorial das 22 Letras V0.1](docs/product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md).
 - [Crosswalk Editorial 7×7 V0.3](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md).
