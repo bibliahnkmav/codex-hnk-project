@@ -149,7 +149,7 @@ export function exportLucidityPublicProjection({
       for (const field of [...entry.allowedFields].sort(compareText)) {
         const value = valueAtPath(record, field);
         if (value !== null && !['string', 'number'].includes(typeof value)) fail('PUBLIC_FIELD_TYPE_UNSUPPORTED', 'Public field must be scalar: ' + field);
-        assignPath(fields, field, value);
+        fields[field] = value;
       }
       records.push({ recordId: entry.recordId, fields });
     }
@@ -196,7 +196,7 @@ export function createLucidityReadApi({ projection, validateProjection }) {
         if (!allowedFilters.has(key)) fail('READ_FILTER_NOT_ALLOWED', 'Unsupported public filter: ' + key);
       }
       const matches = records.filter(item => Object.entries(filters).every(([key, expected]) => {
-        const actual = key.split('.').reduce((value, part) => value?.[part], item.fields);
+        const actual = item.fields[key];
         return actual === expected;
       }));
       return { items: clone(matches.slice(offset, offset + limit)), total: matches.length, limit, offset };
