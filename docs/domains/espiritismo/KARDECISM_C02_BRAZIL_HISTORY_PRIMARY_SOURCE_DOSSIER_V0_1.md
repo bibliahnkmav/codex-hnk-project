@@ -1,0 +1,151 @@
+# C-02 — Dossiê documental inicial: Bahia, imprensa e institucionalização (1865–1884)
+
+- **Versão:** 0.1 — primeiro dossiê de fontes e achados.
+- **Estado:** DRAFT / SOURCE REVIEW IN PROGRESS.
+- **Data:** 2026-12-22.
+- **Domínio:** ESPIRITISMO-HNK / Kardecismo.
+- **Relação com a matriz:** amplia a investigação documental prevista em `KARDECISM_C02_BRAZIL_HISTORY_EVIDENCE_MATRIX_V0_1.md`.
+- **Natureza:** pesquisa nova; não é recuperação de estudo anterior e não constitui narrativa histórica final.
+
+## 1. Resultado desta etapa
+
+A pesquisa pública localizou registros bibliográficos e exemplares digitalizados que permitem avançar além da cronologia preliminar. Os achados abaixo foram separados por natureza documental. A existência de um registro catalográfico, de um exemplar digitalizado ou de uma notícia retrospectiva não prova, isoladamente, todas as afirmações históricas associadas.
+
+## 2. Bahia: Teles de Menezes e *Filosofia do espiritualista* (1866)
+
+### 2.1 Registro bibliográfico
+
+A Biblioteca Digital de Literatura de Países Lusófonos, projeto ligado ao NUPILL/UFSC, registra:
+
+- Título: *Filosofia do espiritualista*; título alternativo: *Filosofia do espiritualista. O espiritismo*.
+- Autor: Luís Olímpio Teles de Menezes (1825–1893).
+- Ano: 1866.
+- Local/editora: Bahia, sem editor identificado (`[s.n.]`).
+- Meio: impresso; idioma: português.
+- Descrição: “Introdução ao estudo da doutrina espírita, extraído do livro dos espíritos, de Allan Kardec”.
+- A ficha declara como fonte bibliográfica o *Diccionario Bibliographico Brazileiro*, de Augusto Victorino Alves Sacramento Blake (1893).
+
+**Fonte catalográfica:** https://literaturabrasileira.ufsc.br/documentos?id=207876
+
+### 2.2 O que se pode afirmar e o que permanece aberto
+
+O registro é evidência bibliográfica relevante de que a obra foi catalogada como publicação baiana de 1866 e atribuída a Teles de Menezes. A descrição sustenta a relação declarada com *O Livro dos Espíritos*, mas não substitui o exame material e textual do exemplar.
+
+**Pendências documentais:**
+1. Localizar exemplar digitalizado ou físico e identificar instituição custodiante.
+2. Conferir folha de rosto, paginação, formato, tipografia e eventuais elementos editoriais.
+3. Comparar o texto com a edição francesa de *Le Livre des Esprits* pertinente à época, identificando se houve tradução, seleção, adaptação ou combinação de textos.
+4. Conferir se a forma do título no exemplar é “Filosofia do espiritualista” ou se há variação catalográfica.
+
+Não chamar a obra de tradução integral sem cotejo.
+
+## 3. Bahia: o Grupo Familiar e o debate público de 1865
+
+Uma página de história do Espiritismo intitulada “Formação do Grupo Familiar do Espiritismo na Bahia” registra a data de 17 de setembro de 1865 e atribui a organização do grupo a Teles de Menezes. Também relata que, em 28 de setembro, o *Diário da Bahia* publicou artigo assinado por Teles de Menezes, José Álvares do Amaral e Joaquim Carneiro de Campos, em resposta a texto do médico Déchambre reproduzido pelo jornal.
+
+Fonte: https://lavenir.educacao.ws/event/grupo-familiar-do-espiritismo-bahia-brasil/
+
+**Classificação:** narrativa histórica secundária/de divulgação, com referências bibliográficas indicadas, mas sem reprodução do documento jornalístico primário na página consultada.
+
+Uma tese de Marcos Moreira Marques, *A cura do céu: caridade e cura espírita no Rio de Janeiro da Primeira República* (UNIRIO, 2021), resume a presença de círculos franceses no Rio desde a década de 1860 e a organização do Grupo Familiar na Bahia em 1865. O trecho remete, em nota, a registros da Hemeroteca para notícias de jornais de 1853 e a obras historiográficas posteriores para o Grupo Familiar.
+
+Fonte: https://www.unirio.br/cchs/ppgh/producao-academica/teses-de-doutorado-e-egressos-pasta/arquivos/MARCOSMOREIRAMARQUESTESEUNIRIO.pdf
+
+**Cuidado:** a tese é estudo acadêmico sobre período posterior, útil para contextualização e referências, mas não é testemunho contemporâneo de 1865. A data exata, a composição do grupo e sua natureza organizacional ainda precisam de comprovação direta em jornais, atas ou documentos coevos.
+
+## 4. Imprensa: *O Écho d’Além-Túmulo* (1869)
+
+A Biblioteca Nacional Digital, em seu dossiê sobre periódicos religiosos na Hemeroteca Digital Brasileira, identifica *Écho d’Alêm-Tumulo*, edição 01, julho de 1869. O dossiê situa o periódico no contexto de disputas públicas entre imprensa religiosa católica e espírita e descreve o papel da imprensa na defesa e legitimação de posições religiosas.
+
+Fonte: https://bndigital.bn.gov.br/dossies/periodicos-religiosos-na-hemeroteca-digital-brasileira/palco-de-conflitos/
+
+O estudo de Leonardo Ferreira de Jesus (2012), já registrado na matriz de evidências, analisa a imprensa e a difusão do Espiritismo por meio do periódico em 1869–1870 e informa trabalhar com seis números disponíveis.
+
+**O que esta etapa confirma:** há identificação institucional da edição inicial de julho de 1869 e uma contextualização documental da imprensa religiosa como espaço de conflito público.
+
+**O que falta:** abrir e examinar cada número disponível, registrar acervo, identificador, data, paginação, autoria dos textos, anúncios, correspondências e lacunas da coleção. A designação “primeiro periódico espírita brasileiro” deve permanecer qualificada até que se defina o critério e se comparem publicações anteriores ou contemporâneas.
+
+## 5. Rio de Janeiro: *Reformador* e a controvérsia pública em 1883
+
+### 5.1 Registro bibliográfico da Biblioteca Nacional
+
+Um resultado da Hemeroteca/Biblioteca Nacional reproduz descrição catalográfica de *Reformador; órgão evolucionista*, Ano I, número 1, datado de 21 de janeiro de 1883, no Rio de Janeiro, Tipografia do Reformador. O registro atribui a fundação a A. Elias da Silva.
+
+Fonte: https://hemeroteca-pdf.bn.gov.br/402630/per402630_1965_00085.pdf
+
+**Nota crítica:** o PDF localizado é uma publicação catalográfica posterior que reproduz dados do periódico, não o próprio número inaugural de 1883. Deve ser usado como pista catalográfica, não como substituto do exemplar original.
+
+### 5.2 Exemplar contemporâneo de imprensa adversária
+
+A edição de *O Apostolo*, Rio de Janeiro, 18 de maio de 1883, número 55, contém artigo intitulado “O espiritismo”. O texto critica explicitamente o *Reformador*, menciona conteúdo publicado pelo periódico em número anterior e discute a pretensão espírita de fundar ou praticar uma religião. O artigo usa linguagem confessional católica e polêmica.
+
+Fonte primária digitalizada: https://hemeroteca-pdf.bn.gov.br/343951/per343951_1883_00055.pdf
+
+**Valor histórico:** o exemplar comprova que, em maio de 1883, o *Reformador* circulava e era objeto de controvérsia na imprensa católica. É fonte para estudar a recepção e o conflito religioso, não para aceitar como verdade as acusações do polemista nem para reconstruir sozinho a posição espírita.
+
+### 5.3 Exemplar de *Reformador* de janeiro de 1884
+
+A Hemeroteca disponibiliza um exemplar identificado como *Reformador*, janeiro de 1884, número 85. O cabeçalho informa o endereço de correspondência de A. Elias da Silva, Rua da Carioca, 120. O conteúdo inclui um texto intitulado “O Espiritismo”, reproduzido de publicação londrina (*Medium and Daybreak*, 11 de janeiro de 1884), sobre experiências mediúnicas e a progressividade dos ensinos espíritas.
+
+Fonte primária digitalizada: https://hemeroteca-pdf.bn.gov.br/830127/per830127_1884_00038.pdf
+
+**Questão a conferir:** a numeração 85 e a data do exemplar precisam ser confrontadas com a sequência completa do periódico e com os dados do número inaugural. Não inferir periodicidade ou continuidade sem examinar os números intermediários.
+
+## 6. Fundação da FEB: divergências e memória retrospectiva
+
+As fontes consultadas apresentam datas e formulações diferentes para a fundação da Federação Espírita Brasileira:
+
+- Uma história institucional do CETJ informa instalação em 2 de janeiro de 1884.
+- Uma página do CEERJ relata reunião em 27 de dezembro de 1883 e fundação em 1º de janeiro de 1884.
+- Um artigo publicado em *O Imparcial* em 27 de março de 1913 apresenta retrospectiva segundo a qual a primeira reunião para fundar a sociedade ocorreu em 1º de janeiro de 1884, na residência de Augusto Elias da Silva, e enumera participantes e cargos da primeira diretoria.
+
+Fontes:
+- CETJ: https://www.cetj.org.br/historia/
+- CEERJ: https://www.ceerj.org.br/portal/unificacao/unificacao-historia
+- *O Imparcial*, 27 mar. 1913: https://hemeroteca-pdf.bn.gov.br/107670/per107670_1913_00113.pdf
+
+**Distinção necessária:** a notícia de 1913 é fonte primária para a memória pública da instituição naquele ano, mas é retrospectiva em relação a 1884. Não equivale à ata original de fundação. As páginas do CETJ e CEERJ são memórias institucionais posteriores. Nenhuma delas, isoladamente, resolve a divergência entre reunião preparatória, deliberação de fundação, instalação e início efetivo das atividades.
+
+**Próxima verificação prioritária:** localizar ata, estatuto inicial, registro civil ou notícia publicada em janeiro de 1884; cotejar a primeira edição do *Reformador* de janeiro de 1884 e as edições imediatamente seguintes.
+
+## 7. Contexto e cautelas historiográficas
+
+A documentação encontrada mostra que a história inicial não pode ser reduzida a uma linha simples “Bahia → Rio → FEB”. Há diferentes fenômenos que precisam ser descritos separadamente:
+
+- circulação de notícias e brochuras;
+- reuniões privadas e grupos de estudo;
+- associações com estatutos;
+- imprensa favorável e adversária;
+- tradução e edição de obras;
+- tentativas de coordenação institucional.
+
+A tese de Marcos Moreira Marques situa a presença de pequenos círculos franceses no Rio de Janeiro na década de 1860, enquanto a bibliografia sobre Teles de Menezes registra atividade organizada na Bahia em 1865. Isso sugere simultaneidade de focos e diferentes formas de presença, não necessariamente uma única origem institucional. A extensão e a relação entre esses focos precisam ser investigadas com documentação contemporânea.
+
+A imprensa adversária é especialmente importante: permite observar como o Espiritismo era percebido, contestado e classificado no espaço público. Seus juízos religiosos e médicos devem ser analisados como posições históricas situadas, não reproduzidos como descrição neutra.
+
+## 8. Registro de fontes e classificação
+
+| Fonte | Tipo | Uso adequado | Limite |
+|---|---|---|---|
+| Ficha UFSC/NUPILL de *Filosofia do espiritualista* | Registro bibliográfico | Dados de identificação e referência a Blake | Não substitui exemplar |
+| Página L’Avenir sobre Grupo Familiar | Narrativa secundária/de divulgação | Pista de datas, nomes e jornais | Exige cotejo com imprensa de 1865 |
+| Tese UNIRIO (2021) | Historiografia acadêmica | Contexto e trilhas bibliográficas | Recorte principal é Primeira República |
+| Dossiê BNDigital sobre *Écho* | Institucional/curatorial | Identificação de edição e contexto da imprensa | Não substitui exame de todos os números |
+| *O Apostolo*, 18 maio 1883 | Fonte primária contemporânea | Recepção e polêmica católica | Posição adversária e confessional |
+| *Reformador*, jan. 1884, n. 85 | Fonte primária contemporânea | Conteúdo, circulação e discurso editorial | Um exemplar não representa toda a coleção |
+| *O Imparcial*, 27 mar. 1913 | Fonte primária retrospectiva | Memória pública da fundação da FEB | Relato feito 29 anos depois |
+| Páginas CETJ/CEERJ | Memória institucional | Identificar versões e pistas documentais | Não são atas de 1884 |
+
+## 9. Próximas tarefas de pesquisa — conteúdo, não infraestrutura
+
+1. Examinar os seis números de *O Écho d’Além-Túmulo* referidos na bibliografia, com ficha por número e transcrição dos trechos relevantes.
+2. Localizar o exemplar de *Filosofia do espiritualista* de 1866 e realizar cotejo textual com Kardec.
+3. Localizar o *Diário da Bahia* de 28 de setembro de 1865 e os números de 26 e 27 de setembro citados nas narrativas.
+4. Investigar a continuidade entre Grupo Familiar do Espiritismo e Associação Espírita Brasileira, mencionada em bibliografia posterior, sem assumir identidade jurídica ou continuidade institucional antes de verificar estatutos e notícias.
+5. Localizar documentação contemporânea do Grupo Confúcio (1873): estatutos, anúncios, notícias, traduções e periódicos associados.
+6. Localizar a ata ou documentação de fundação da FEB e confrontá-la com as memórias institucionais posteriores.
+7. Ampliar a pesquisa para outros centros urbanos e regiões, evitando transformar a documentação mais acessível da Bahia e da Corte em história nacional completa.
+
+## 10. Limites desta versão
+
+Este dossiê é um avanço documental inicial, não uma história concluída. Não fixa primazia absoluta, não resolve todas as datas de fundação, não presume que os grupos possuíam a mesma natureza organizacional e não toma memórias institucionais como equivalentes a documentos contemporâneos. As conclusões devem ser revistas à medida que os exemplares originais forem examinados.
