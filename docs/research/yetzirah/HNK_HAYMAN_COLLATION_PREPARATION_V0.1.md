@@ -61,6 +61,28 @@ Quando houver acesso autorizado ao exemplar integral:
 | Relação entre Short de Kaplan e testemunhos Short de Hayman | Pendente |
 | Base hebraica/recensão de Lipiner | Pendente |
 
+
+
+## 9. Caminhos legítimos para obter a edição integral
+
+A pesquisa de acesso identificou quatro caminhos, com estados distintos:
+
+1. **Compra do e-book oficial:** a página da Mohr Siebeck lista o PDF como disponível. A página também oferece contato direto da editora para informações de aquisição e condições para bibliotecas: https://www.mohrsiebeck.com/en/book/sefer-yesira-9783161587955/.
+2. **Consulta em biblioteca e empréstimo entre bibliotecas:** o registro bibliográfico da Open Library permite identificar a edição pelo ISBN 9783161483813; a Bibliothèque nationale de France registra exemplares e reprodução sob condições. Não foi confirmado exemplar em biblioteca brasileira nesta busca.
+3. **Busca no catálogo Dedalus/USP:** é um caminho de consulta de acervo, mas a pesquisa realizada não confirmou que a USP possua este título: https://biblioteca.fmvz.usp.br/buscar-no-acervo-da-usp/.
+4. **COMUT/fornecimento bibliográfico:** a UFMG descreve serviço de fornecimento de partes de documentos localizados em bibliotecas brasileiras e estrangeiras. A biblioteca deverá confirmar disponibilidade e limites legais: https://www.bu.ufmg.br/bu_atual/servicos/.
+
+**Não usar cópias de origem duvidosa nem repositórios que ofereçam downloads não autorizados.** Para a colação, bastam as páginas relevantes da edição, fornecidas de modo autorizado; não é necessário reproduzir o livro inteiro no CODEX.
+
+## 10. Precisão adicional sobre os testemunhos-base
+
+A identificação correta dos três testemunhos-base é:
+- **Short Recension — Ms K:** Parma 2784.14, De Rossi 1390, fólios 36b–38b (1.883 palavras).
+- **Long Recension — Ms A:** Vaticano 299(8), fólios 66a–71b (2.737 palavras).
+- **Saadyan Recension — Ms C:** Cambridge Taylor-Schechter K21/56 + Glass 32/5 + Glass 12/813 (2.066 palavras).
+
+A introdução de Hayman também registra uma ressalva necessária: a referência de Dunash sobre o material atribuído a comentaristas possui base textual problemática, conforme discussão de Vajda-Fenton (2002, p. 150–157). Portanto, o achado sobre comentário incorporado deve permanecer como pista histórica a verificar, não como prova isolada de interpolação.
+
 ## 8. Referências
 
 1. HAYMAN, A. Peter. *Sefer Yesira: Edition, Translation and Text-Critical Commentary*. Tübingen: Mohr Siebeck, 2004. DOI 10.1628/978-3-16-158795-5. https://www.mohrsiebeck.com/en/book/sefer-yesira-9783161587955/
