@@ -2,7 +2,7 @@
 
 - **Data:** 2026-12-22
 - **Elemento CODEX:** Lucidity V2 — Etapa 3: Registry e Event Store
-- **Estado:** PRIMEIRO INCREMENTO INTEGRADO; CI V2 APROVADO; HARDENING EM PR #102.
+- **Estado:** PR #101 E PR #102 INTEGRADOS; CI V2 APROVADO; HARDENING FINAL NO PR #103.
 - **Repositório:** \`bibliahnkmav/codex-hnk-project\`
 - **PR:** https://github.com/bibliahnkmav/codex-hnk-project/pull/101
 
@@ -49,4 +49,4 @@ O PR #101 foi integrado pelo merge commit 755cd1be4bb31b56df677014afd6286640c483
 
 Schemas normativos V0.3 e DEC-011 permanecem inalterados. Lucidity V1 e seus testes permanecem separados. Não foram iniciadas Etapas 4 ou 5, Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout. F-01 continua aberto.
 
-## 7. Resultado do CI do PR #101\n\nRun 51048361905: 21 testes de schema aprovados; 24 testes de núcleo aprovados; 7 testes do store aprovados; TypeScript aprovado. A suíte legada V1 permaneceu informativa e registrou 5 aprovações e 2 falhas conhecidas (HNK_APPROVED sem canonDecision), sem bloquear o gate V2. O run terminou SUCCESS.\n\nO PR #102 foi aberto para corrigir a lacuna de declaração TypeScript do subpath e ampliar os testes de concorrência/lock, rollback após inserção de Event e detecção de corrupção.\n\n**Conclusão:** primeiro incremento integrado e validado pelo CI V2; Etapa 3 continua EM ANDAMENTO até revisão/merge do hardening e fechamento dos critérios restantes.
+## 7. Resultado do CI do PR #101\n\nRun 51048361905: 21 testes de schema aprovados; 24 testes de núcleo aprovados; 7 testes do store aprovados; TypeScript aprovado. A suíte legada V1 permaneceu informativa e registrou 5 aprovações e 2 falhas conhecidas (HNK_APPROVED sem canonDecision), sem bloquear o gate V2. O run terminou SUCCESS.\n\nO PR #102 foi integrado (merge commit e085118d). Corrigiu a lacuna de declaração TypeScript do subpath e ampliou os testes de concorrência/lock, rollback após inserção de Event e detecção de corrupção.\n\nO PR #103 contém hardening adicional: encapsulamento privado da conexão, testes com conexões independentes, proteção contra `INSERT OR REPLACE`, JSON Pointer seguro para `__proto__`, idempotência vinculada a versão/digest esperado e validação de busy timeout. O CI run 51049236218 aprovou 21 testes de schema, 24 de núcleo, 12 do store e TypeScript. A suíte V1 informativa permanece 5/7.\n\n**Conclusão:** primeiro incremento integrado e validado pelo CI V2; Etapa 3 continua EM ANDAMENTO até revisão/merge do hardening e fechamento dos critérios restantes.
