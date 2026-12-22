@@ -708,3 +708,65 @@ Fontes:
 - CCDPE, exposição de periódicos raros: https://larbomrepouso.com.br/wp-content/uploads/2020/04/Exposi%C3%A7%C3%A3o-150-Anos-de-Espiritismo-b-Se%C3%A7%C3%A3o-1%C2%AA-Exposi%C3%A7%C3%A3o-de-Peri%C3%B3dicos-Raros.pdf
 - FEB, biografia de Antônio da Silva Netto: https://www.febnet.org.br/portal/wp-content/uploads/2019/07/Ant%C3%B4nio-da-Silva-Neto-ok.pdf
 
+
+
+### 5.11 Segundo fascículo (fevereiro de 1875): leitura direta do exemplar da Hemeroteca
+
+**Estado da fonte:** o PDF do segundo fascículo foi aberto e examinado diretamente na Hemeroteca Digital da Biblioteca Nacional. A capa identifica *Revista Espírita — Publicação mensal de estudos psychologicos*, primeiro ano, n.º 2, fevereiro de 1875. O arquivo tem 36 páginas digitais; a paginação impressa do periódico vai aproximadamente de 41 a 76. O OCR contém erros, portanto citações diplomáticas exigem conferência visual.
+
+**Fonte primária:** https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00002.pdf  
+**Registro do periódico:** https://memoria.bn.gov.br/DOCREADER/DocReader.aspx?bib=810002
+
+#### A. “A Loucura” (pp. 41–55): medicina, estatística e defesa pública
+
+O fascículo abre com “A Loucura”, iniciado na p. 41. O redator declara não pretender realizar estudo aprofundado, reconhecendo sua falta de competência para tarefa tão extensa, mas apresenta leituras e autoridades médicas. Nomeia Pinel, Esquirol, Georget, Leuret e Hipócrates e afirma que fisiologistas, anatomistas e médicos alienistas seriam autoridades mais apropriadas do que filósofos especulativos para o tema (p. 41).
+
+O artigo aproxima a explicação da loucura de uma concepção orgânica: discute cérebro, funções, doenças e classificações médicas. Ao mesmo tempo, insere uma interpretação espírita. O redator relata que, em sessão do grupo, um médico teria observado um médium jovem durante manifestação atribuída ao Espírito de um inquisidor; a transformação física e moral do médium teria sido comparada por um observador à epilepsia. O autor interpreta o episódio como possível ação de um Espírito sobre um encarnado. Trata-se de testemunho narrado pelo periódico, não de observação clínica independente nem de prova verificável da causa espiritual.
+
+A continuação apresenta dados de relatório oficial francês sobre a população dos asilos e as causas presumidas da alienação. O periódico destaca que o aumento de internos começou antes da difusão do Espiritismo na França e que, entre 1856 e 1861, o crescimento teria diminuído, período em que o movimento espírita se desenvolvia. Usa essa comparação para contestar a acusação de que o Espiritismo provocaria loucura. Na conclusão, afirma que o relatório não menciona o Espiritismo entre as causas e promete demonstrar que o Espiritismo poderia curar a loucura originada por certas causas (pp. 53–55).
+
+**Leitura crítica:** o artigo é também uma peça de defesa pública, construída para responder à acusação de que o Espiritismo produziria alienação mental. O argumento estatístico é historicamente importante como estratégia de legitimação, mas a comparação temporal apresentada não basta, por si só, para estabelecer causalidade ou ausência de causalidade. A afirmação de que o Espiritismo curaria certas formas de loucura é alegação do periódico do século XIX, não conclusão médica válida hoje. As categorias “loucura”, “idiotismo”, “cretinismo” e “alienação” pertencem ao vocabulário médico e social daquele período e não devem ser transpostas sem crítica para diagnósticos contemporâneos.
+
+O redator procura conciliar duas autoridades: medicina e estatística oficial, de um lado; interpretação espírita dos fenômenos e da ação espiritual, de outro. Não abandona a linguagem médica para responder aos adversários: apropria-se dela e procura reinterpretá-la em chave espírita.
+
+#### B. “Classificação dos Espíritos” (a partir da p. 55): exposição e intervenção editorial
+
+O texto apresenta como princípio central as diferenças de desenvolvimento intelectual e moral entre os Espíritos, sua organização em ordens e a possibilidade de progresso de uma ordem a outra. Afirma que os Espíritos que progridem permanecem os mesmos seres, aperfeiçoados, comparando esse processo ao crescimento humano da infância à vida social (p. 55).
+
+Há formulações que precisam ser distinguidas da reprodução da escala kardeciana. O redator declara que a origem dos Espíritos é comum, mas que os instantes de partida seriam diversos. Interpreta a criação divina como contínua: Deus teria estabelecido desde toda a eternidade as leis imutáveis da criação e, por isso, “houve, há e haverá criação de Espíritos”. A classificação seria útil, mas não absoluta; o número de classes poderia variar segundo método e ponto de vista, como ocorre nas classificações das ciências naturais (pp. 55–56).
+
+O fascículo introduz então a “Escala Espírita”, apresentada como extraída literalmente da 13.ª edição de *O Livro dos Espíritos*. Ao final, na p. 61, aparece uma **“Observação” editorial**: o redator sustenta que a escala transcrita classificaria apenas Espíritos que passaram ou passam pela corporeidade humana; acrescenta que existiriam Espíritos que nunca teriam passado pelo corpo humano e que, embora criados simples e ignorantes, teriam seguido continuamente a lei do progresso sem se afastar das leis divinas, estando também compreendidos na primeira ordem, a dos Espíritos puros.
+
+Essa observação é uma contribuição interpretativa importante. Não deve ser incorporada silenciosamente ao texto de Kardec nem atribuída aos Espíritos como se fosse parte da escala original. O próprio fascículo separa a escala, que declara transcrever, da observação acrescentada em seguida. Para comparação doutrinária rigorosa, será necessário cotejar a 13.ª edição francesa e as edições portuguesas pertinentes, distinguindo texto-fonte, tradução e comentário do redator.
+
+#### C. “Theoria dos fluidos — Natureza e propriedades dos fluidos” (a partir da p. 63)
+
+O fascículo inicia a seção “Theoria dos fluidos”, subtítulo “Natureza e propriedades dos fluidos”. O começo trata o fluido cósmico universal como matéria elementar primitiva e distingue estados de eterização/imponderabilidade e materialização/ponderabilidade. Relaciona fenômenos materiais às ciências e fenômenos espirituais ou psíquicos ao Espiritismo, sustentando que a vida corporal e a espiritual estão em contato contínuo (pp. 63–64 e seguintes).
+
+O conteúdo se aproxima da terminologia e da exposição kardeciana sobre os fluidos, mas a atribuição textual exata, a extensão da transcrição e a presença de comentários editoriais não foram colacionadas nesta etapa. Não classificá-lo ainda como reprodução integral de capítulo específico de *A Gênese*.
+
+#### D. O que o fascículo acrescenta à história do Grupo Confúcio
+
+A leitura direta identifica três dimensões da atividade editorial:
+
+1. **Intervenção no debate público:** “A Loucura” responde à associação entre Espiritismo e doença mental, mobilizando autoridades médicas e estatísticas francesas.
+2. **Sistematização doutrinária:** “Classificação dos Espíritos” apresenta a escala kardeciana, mas acrescenta observação interpretativa própria e formulação sobre criação contínua de Espíritos.
+3. **Divulgação conceitual:** “Theoria dos fluidos” introduz temas de cosmologia e fenômenos espirituais, articulando linguagem científica oitocentista e explicação espírita.
+
+O fascículo confirma a combinação entre defesa pública, instrução doutrinária e exposição conceitual indicada pelo programa editorial do primeiro número. A continuidade temática entre os números 1 e 2 é sustentada em nível de projeto editorial; não se deve presumir que todos os fascículos tenham a mesma estrutura ou linha sem alterações.
+
+#### E. Limites e próximas conferências
+
+- Conferir visualmente as páginas 41–55 para transcrição diplomática de “A Loucura”, pois o OCR contém erros.
+- Identificar a fonte exata do relatório francês citado e verificar seus números no documento original.
+- Cotejar “Classificação dos Espíritos” com a 13.ª edição francesa de *Le Livre des Esprits*, distinguindo reprodução, tradução e comentário.
+- Identificar a origem textual de “Theoria dos fluidos” e cotejar com *A Gênese*, sem pressupor identidade integral.
+- Examinar o fascículo n.º 3 (março de 1875) com a mesma metodologia.
+- Não usar o artigo como fonte médica contemporânea nem como validação de práticas terapêuticas.
+
+**Referências complementares:**  
+- Artigo acadêmico que identifica “A Loucura” no n.º 2, pp. 41–55: https://revistas.uece.br/index.php/centurias/article/view/17930  
+- Estudo que transcreve a observação editorial da escala, n.º 2, fevereiro de 1875, p. 61: https://livrozilla.com/doc/1088743/j-b-roustaing.pmd  
+- Hemeroteca Digital, exemplar primário: https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00002.pdf
+
+**Estado do periódico após esta etapa:** n.º 1 — conteúdo recuperado por transcrições acadêmicas e reprodução da capa, leitura direta integral pendente; n.º 2 — fac-símile aberto e lido diretamente, com análise de “A Loucura”, “Classificação dos Espíritos” e início da “Theoria dos fluidos”; n.ºs 3–6 — leitura direta ainda a realizar, com referências secundárias disponíveis em graus diferentes.
