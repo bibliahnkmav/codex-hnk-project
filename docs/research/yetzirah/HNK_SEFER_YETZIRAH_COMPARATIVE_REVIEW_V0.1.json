@@ -1,0 +1,127 @@
+{
+  "review_id": "HNK-SEFER-YETZIRAH-COMPARATIVE-REVIEW",
+  "version": "0.1",
+  "status": "PUBLISHED_DOCUMENTARY_REVIEW",
+  "decision_ref": "DEC-2026-12-22-022",
+  "source_files_modified": false,
+  "recensions": {
+    "lipiner_portuguese": {
+      "edition": "Elias Lipiner, Imago 1992",
+      "underlying_recension": "NOT_INDEPENDENTLY_IDENTIFIED",
+      "status": "WORKING_PORTUGUESE_TRANSLATION"
+    },
+    "kaplan_short": {
+      "edition": "Aryeh Kaplan, Revised Edition 1997, Appendix I",
+      "translation_mode": "imperative",
+      "status": "WORKING_RECENSION_FOR_HNK_CORRESPONDENCES"
+    },
+    "kaplan_main_text": {
+      "edition": "Aryeh Kaplan, Revised Edition 1997, Chapters 3-5",
+      "recension": "GRA",
+      "status": "NOT_TO_BE_CONFUSED_WITH_SHORT_APPENDIX"
+    }
+  },
+  "confirmed": {
+    "mothers": [
+      "Alef—Air/Breath, temperate, chest",
+      "Mem—Water, cold, belly",
+      "Shin—Fire, heat, head"
+    ],
+    "doubles": [
+      "Bet—life/death; Saturn; Sunday; right eye",
+      "Gimel—peace/evil; Jupiter; Monday; left eye",
+      "Dalet—wisdom/folly; Mars; Tuesday; right ear",
+      "Kaf—wealth/poverty; Sun; Wednesday; left ear",
+      "Pe—grace/ugliness; Venus; Thursday; right nostril",
+      "Resh—seed/desolation; Mercury; Friday; left nostril",
+      "Tav—dominance/subjugation; Moon; Sabbath; mouth"
+    ],
+    "simples": [
+      "He—sight; Aries; Nissan; right hand",
+      "Vav—hearing; Taurus; Iyar; left hand",
+      "Zayin—smell; Gemini; Sivan; right foot",
+      "Chet—speech; Cancer; Tamuz; left foot",
+      "Tet—taste/gloss vs literal swallowing; Leo; Av; right kidney",
+      "Yod—coition; Virgo; Elul; left kidney",
+      "Lamed—action; Libra; Tishrei; liver",
+      "Nun—motion; Scorpio; Mar-Cheshvan; spleen",
+      "Samekh—anger; Sagittarius; Kislev; gall bladder",
+      "Ayin—laughter; Capricorn; Tevet; Massas in Table48 Short vs hemsess in Appendix I short text",
+      "Tsadi—thought; Aquarius; Shevat; Kivah",
+      "Qof—sleep; Pisces; Adar; Korkeban"
+    ]
+  },
+  "open_questions": [
+    {
+      "id": "Q1",
+      "topic": "Lipiner underlying recension and Hebrew witness",
+      "priority": "P1",
+      "status": "OPEN"
+    },
+    {
+      "id": "Q2",
+      "topic": "Tet: deglutition vs taste",
+      "priority": "P1",
+      "status": "OPEN"
+    },
+    {
+      "id": "Q3",
+      "topic": "Ayin: Massas vs hemsess",
+      "priority": "P1",
+      "status": "OPEN"
+    },
+    {
+      "id": "Q4",
+      "topic": "Kivah and Korkeban anatomical semantics",
+      "priority": "P2",
+      "status": "OPEN"
+    },
+    {
+      "id": "Q5",
+      "topic": "Collation against Hayman 2004 apparatus and manuscript witnesses",
+      "priority": "P1",
+      "status": "OPEN"
+    },
+    {
+      "id": "Q6",
+      "topic": "Bar-Asher 2023 earliest-attested-recension argument",
+      "priority": "P2",
+      "status": "OPEN"
+    }
+  ],
+  "methodological_rules": [
+    "Do not label Short Version original or oldest.",
+    "Do not conflate Kaplan main Gra chapters with Appendix I Short Version.",
+    "Do not merge Table33 rows or Table48 columns.",
+    "Keep textual, translation, commentary, interpretation, and HNK layers separate.",
+    "No source fiches modified; no HNK editorial titles or capacities changed.",
+    "No practice authorization."
+  ],
+  "references": [
+    {
+      "author": "Elias Lipiner",
+      "work": "As Letras do Alfabeto na Criação do Mundo",
+      "year": 1992,
+      "url": "https://seferyetzirah.com.br/download/Livro1.pdf"
+    },
+    {
+      "author": "Aryeh Kaplan",
+      "work": "Sefer Yetzirah: The Book of Creation, Revised Edition",
+      "year": 1997,
+      "url": "https://leonbahrmanministries.org/wp-content/uploads/2018/01/Aryeh-Kaplan-Sefer-Yetzirah2.pdf"
+    },
+    {
+      "author": "A. Peter Hayman",
+      "work": "Sefer Yesira: Edition, Translation and Text-Critical Commentary",
+      "year": 2004,
+      "doi": "10.1628/978-3-16-158795-5"
+    },
+    {
+      "author": "Avishai Bar-Asher",
+      "work": "Sefer Yetzirah in Its Earliest Attested Version",
+      "year": 2023,
+      "journal": "Tarbiz 89/2",
+      "pages": "231-323"
+    }
+  ]
+}
