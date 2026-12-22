@@ -90,6 +90,10 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [Relatório de validação formal Lucidity V2 V0.3](../audits/LUCIDITY_V2_V0.3_SCHEMA_VALIDATION_REPORT_2026-12-22.md) | ETAPA 1 CONCLUÍDA — 21 TESTES V2 APROVADOS | Draft 2020-12, resolução Event→Record e fixtures positivos/negativos; duas falhas legadas V1 registradas separadamente. |
 | [CHAT-034 — Validação formal Lucidity V2](chat-history/CHAT-2026-12-22-034-LUCIDITY-V2-STAGE1-SCHEMA-VALIDATION.md) | REGISTRO PUBLICADO | Registra autorização AS, execução, resultados V2, falhas informativas V1 e gates ainda não autorizados. |
 | [Proposta de autorização Lucidity V2 — Etapa 2](../architecture/LUCIDITY_V2_STAGE2_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md) | DRAFT — AGUARDA DECISÃO | Propõe tipos públicos V2 e núcleo de parsing/validação Record/Event; preserva V1 e exclui event store, integrações e migração. |
+| [CHAT-035 — Proposta de autorização da Etapa 2](chat-history/CHAT-2026-12-22-035-LUCIDITY-V2-STAGE2-AUTHORIZATION-PROPOSAL.md) | REGISTRO PUBLICADO | Registra AS para elaboração da proposta, publicação e limites da decisão. |
+| [Lucidity V2 — tipos públicos e núcleo Record/Event](../../packages/lucidity-contract/src/v2.d.mts) | IMPLEMENTAÇÃO PUBLICADA — CI PENDENTE | Tipos fechados V2 e restrições condicionais alinhadas ao contrato V0.3; não altera V1. |
+| [Lucidity V2 — API de validação/parsing](../../packages/lucidity-contract/src/v2.mjs) | IMPLEMENTAÇÃO PUBLICADA — CI PENDENTE | Factory Ajv explícita, validação Record/Event e parsing sem normalização ou mutação. |
+| [CHAT-036 — Implementação da Etapa 2](chat-history/CHAT-2026-12-22-036-LUCIDITY-V2-STAGE2-IMPLEMENTATION.md) | REGISTRO PUBLICADO | Registra autorização AS, escopo implementado, testes e resultado de CI quando disponível. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
