@@ -4,7 +4,7 @@
 **Versão:** 1.0.0  
 **Autoridade:** CODEX-HNK  
 **Estado:** CONCLUÍDO — PRIMEIRA RODADA EDITORIAL; 22 DE 22 FICHAS APROVADAS  
-**Última atualização:** 2026-12-21
+**Última atualização:** 2026-12-22
 
 ## Finalidade
 
@@ -140,6 +140,7 @@ Este guia complementa, não substitui, os documentos de pesquisa já existentes 
 
 - [Auditoria filológica e recensional — 22 letras](AUDIT-FILOLOGICA-RECENSIONAL-2026-12-21.md)
 - [Auditoria de Hayman e Bar-Asher — F-04](../SEFER-YETZIRAH-HAYMAN-BAR-ASHER-LOCUS-AUDIT-STAGE-XXXII-001.md)
+- [Auditoria da camada interpretativa — F-05](../SEFER-YETZIRAH-INTERPRETIVE-LAYER-AUDIT-STAGE-XXXIII-001.md)
 
 ## Padrão editorial
 
