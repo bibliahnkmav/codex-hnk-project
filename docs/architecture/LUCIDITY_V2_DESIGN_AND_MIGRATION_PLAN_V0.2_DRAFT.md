@@ -378,6 +378,8 @@ A implementação autorizada demonstrou que `apps/web` não pode ser exportado e
 - Next Webpack compilou; TypeScript concluiu após declarações dos módulos JS importados.
 - Export estático de `apps/web` falhou pelos Route Handlers privados dinâmicos; browser E2E não executado.
 
-**Proposta de ajuste:** manter `apps/web` e APIs privadas sem alteração funcional e criar `apps/web-static` como consumidor somente leitura, com Day 001 legado `LEGACY_UNCLASSIFIED` e projeção pública vazia. Proposta: `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_ARCHITECTURE_ADJUSTMENT_V0.1_DRAFT.md`; histórico CHAT-047.
+**Ajuste arquitetural aprovado:** se/quando houver necessidade de interface, manter `apps/web` e APIs privadas sem alteração funcional e criar `apps/web-static` como consumidor somente leitura, com Day 001 legado `LEGACY_UNCLASSIFIED` e projeção pública vazia. Direção aprovada pelo proprietário em 2026-12-22; proposta: `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_ARCHITECTURE_ADJUSTMENT_V0.1_DRAFT.md`.
 
-**Estado:** DEC-016 continua autorizando a implementação da proposta 4B.2 V0.1, mas o ajuste de arquitetura para novo consumidor estático exige AS específico. Até lá, não iniciar `apps/web-static`, não alterar endpoints e não integrar PR #110. Etapa 5 permanece não autorizada; nenhum Record real publicado; F-01 permanece aberto.
+**Prioridade atual — DEC-2026-12-22-017:** CODEX-HNK no GitHub é o produto principal e fonte de verdade. A implementação de `apps/web-static` fica **ADIADA**; o aplicativo é consumidor futuro e não bloqueia conteúdo, pesquisa, arquitetura, contratos ou governança do repositório. PR #110 permanece aberto como rascunho/registro de trabalho parcial e não deve ser integrado apenas para avançar o app.
+
+A próxima entrega deve priorizar uma frente substantiva do núcleo CODEX-HNK no próprio repositório. Etapa 5 permanece não autorizada; nenhum Record real publicado; F-01 permanece aberto até integração e conformidade sistêmica comprovadas.
