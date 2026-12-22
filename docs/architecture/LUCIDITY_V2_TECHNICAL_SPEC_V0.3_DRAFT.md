@@ -1,6 +1,6 @@
 # Lucidity V2 — Especificação técnica candidata V0.3
 
-- **Estado:** CANDIDATA V0.3 — DRAFT NÃO NORMATIVO — SUBMISSÃO AO PROPRIETÁRIO
+- **Estado:** APROVADA NORMATIVAMENTE — LUCIDITY V2 V0.3 — 2026-12-22 (DEC-2026-12-22-011)
 - **Base:** DEC-2026-12-21-009 e aprovação AS da direção conceitual Record/Event.
 - **Escopo:** semântica, dicionário de campos, invariantes, transições, eventos, migração e gates.
 - **Schemas candidatos:** `packages/lucidity-contract/lucidity-record-v2.schema.v0.3-draft.json` e `lucidity-event-v2.schema.v0.3-draft.json`.
@@ -8,7 +8,7 @@
 
 ## 1. Autoridade e status deste documento
 
-Este documento e os schemas associados são candidatos para revisão. A palavra “normativa” descreve a intenção do contrato proposto, não seu status atual. Nada aqui substitui V1, altera runtime ou autoriza migração. A especificação só se torna normativa após aprovação explícita do proprietário e publicação de decisão correspondente.
+Este documento e os schemas Record/Event V0.3 foram aprovados normativamente pelo proprietário em 2026-12-22, conforme DEC-2026-12-22-011. A aprovação fixa o contrato documental e suas invariantes semânticas no escopo descrito. Não substitui V1, não altera runtime, não autoriza implementação, migração de dados ou rollout. O catálogo operacional de regras V1→V2 continua DRAFT NÃO NORMATIVO e não é migrador executável.
 
 ## 2. Objetivos
 
@@ -209,4 +209,4 @@ Essas escolhas não bloqueiam a semântica documental proposta, mas devem ser fe
 
 Nenhuma alteração de runtime, tipos, Bridge, Telemetry, UI, APIs, dados reais, schema V1 ou repositório bíblico. Nenhum teste/build/CI ou validator formal Draft 2020-12 executado nesta etapa. F-01 permanece aberto até implementação e conformidade comprovada.
 
-**Conclusão V0.3:** especificação e schemas candidatos publicados para deliberação. As recomendações consolidadas não são decisões vigentes até aprovação expressa. Não substituem V1 nem autorizam implementação ou migração.
+**Conclusão V0.3:** especificação e schemas Record/Event aprovados normativamente conforme DEC-2026-12-22-011, restritos ao contrato documental. Não substituem V1 nem autorizam implementação, migração ou rollout. O catálogo de mapeamento V1→V2 permanece não normativo. F-01 continua aberto até conformidade comprovada entre contrato, runtime e consumidores.
