@@ -50,13 +50,15 @@ Não foi identificado erro sistêmico que justifique invalidar as 22 fichas. For
 **Documento de evidência:** `SEFER-YETZIRAH-HAYMAN-BAR-ASHER-LOCUS-AUDIT-STAGE-XXXII-001.md`.  
 **Estado:** F-04 parcialmente resolvida; colação manuscrito por manuscrito e aparato completo permanecem pendentes.
 
-### F-05 — Nomes e estrutura das camadas nas fichas das três Mães e primeiras Duplas
+### F-05 — Estrutura das camadas nas oito primeiras fichas
 
 **Severidade:** BAIXA — consistência metodológica  
 **Arquivos:** `01-ALEF.md` a `08-PE.md`  
-**Evidência:** essas fichas usam “Camada textual” e “Camada HNK”, mas não apresentam sempre uma seção independente chamada “Camada interpretativa”, presente nas fichas posteriores.  
-**Análise:** a distinção conceitual aparece parcialmente no texto, porém sua forma não é tão explícita quanto nas fichas posteriores. Isso reduz a rastreabilidade entre o que a fonte afirma e o que a equipe infere.  
-**Proposta:** numa revisão futura, incluir uma seção interpretativa curta, específica e não repetitiva. Não reescrever as personalidades nem ampliar artificialmente o conteúdo apenas para preencher um modelo.
+**Achado inicial:** as fichas distinguiam “Camada textual” e “Camada HNK”, mas não apresentavam sempre uma seção independente de interpretação.  
+**Ação aplicada (2026-12-22):** foi inserida uma seção **Camada interpretativa** em cada uma das oito fichas. Os textos explicam a ponte entre as correspondências da fonte e a leitura simbólica, explicitando o que é inferência e o que não é afirmado diretamente pelo *Sefer Yetzirá*.  
+**Preservação:** títulos, personalidades, capacidades, funções, sínteses e correspondências aprovadas não foram reescritos.  
+**Documento de evidência:** `SEFER-YETZIRAH-INTERPRETIVE-LAYER-AUDIT-STAGE-XXXIII-001.md`.  
+**Estado:** F-05 resolvida no escopo definido. A inclusão metodológica não substitui nova pesquisa filológica nem reabre as aprovações HNK.
 
 ## 3. Verificação das correspondências
 
@@ -124,7 +126,7 @@ As fichas reproduzem corretamente a sequência e a distribuição em geral. A gr
 **Correspondências curtas:** confirmadas em relação à tradução curta de Kaplan.  
 **Correções propostas originalmente:** F-01 a F-05.  
 **Correções aplicadas após aprovação:** F-01 (Ayin: *laughter*) e F-02 (Tsadi: *kiva*).  
-**Pendências:** F-03 (parcial: falta paginação impressa), F-04 e F-05.  
+**Pendências:** F-03 (parcial: falta paginação impressa) e F-04 (parcial: aparato e testemunhos individuais pendentes). F-05 resolvida.  
 **Estado das fichas:** permanecem aprovadas; F-01 e F-02 foram corrigidas sem alterar as personalidades ou a elaboração HNK.
 
-F-01 e F-02 foram resolvidas após aprovação editorial. A etapa seguinte é completar as páginas/loci de Lipiner e o aparato acadêmico (F-03 e F-04), e depois avaliar a explicitação das camadas interpretativas (F-05). Uma auditoria estritamente manuscritológica exigirá cotejo direto de testemunhos hebraicos identificados e não deve ser confundida com esta verificação de correspondência tradutória.
+F-01, F-02 e F-05 foram aplicadas após aprovação editorial. Permanecem F-03 (paginação impressa de Lipiner) e F-04 (colação do aparato e dos testemunhos individuais). Uma auditoria estritamente manuscritológica exigirá cotejo direto de testemunhos hebraicos identificados e não deve ser confundida com esta verificação de correspondência tradutória.
