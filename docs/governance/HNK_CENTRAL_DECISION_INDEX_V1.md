@@ -214,3 +214,7 @@ Toda decisão material nova deve:
 | [Inventário HNK 22 Letras V0.1](../product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md) | PUBLICADO | Fonte, correspondências, camadas textual/interpretativa/HNK, proveniência e pendências das 22 fichas. |
 | [Crosswalk Editorial 7×7 V0.3](../product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md) | PUBLICADO | 63 unidades catalogadas, 13 células mapeadas e 36 UNMAPPED; versões anteriores preservadas. |
 | [CHAT-055 — Inventário 22 Letras](chat-history/CHAT-2026-12-22-055-HNK-22-LETTERS-INVENTORY.md) | REGISTRO PUBLICADO | Autorização, resultado, limites e próxima etapa. |
+
+| [DEC-022 — Revisão Textual Comparativa do Sêfer Yetzirá](DEC-2026-12-22-022-SEFER-YETZIRAH-COMPARATIVE-REVIEW.md) | APROVADA — PESQUISA DOCUMENTAL | Compara as 22 letras sem alterar fichas aprovadas, títulos, capacidades ou gates. |
+| [Revisão Textual Comparativa V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_COMPARATIVE_REVIEW_V0.1.md) | PUBLICADA | Registra fontes, recensões, variantes, Tet, Ayin e pendências de colação. |
+| [CHAT-056 — Revisão Textual Comparativa](chat-history/CHAT-2026-12-22-056-SEFER-YETZIRAH-COMPARATIVE-REVIEW.md) | REGISTRO PUBLICADO | Autorização, achados e limites da revisão. |
