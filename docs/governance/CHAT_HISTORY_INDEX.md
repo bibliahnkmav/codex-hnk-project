@@ -93,3 +93,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-G: colação da passagem das Três Mães na p. 315](chat-history/CHAT-2026-12-22-017-YETZIRAH-P315-APPARATUS-COLLATION.md)
 
 - [2026-12-22 — CHAT-052: Mapa de Cobertura Editorial CODEX-HNK](chat-history/CHAT-2026-12-22-052-CODEX-EDITORIAL-COVERAGE-MAP.md)
+
+- [2026-12-22 — CHAT-053: Crosswalk Editorial 7×7 V0.1](chat-history/CHAT-2026-12-22-053-CODEX-EDITORIAL-CROSSWALK-7X7.md)
