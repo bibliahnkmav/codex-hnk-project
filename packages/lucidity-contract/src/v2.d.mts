@@ -156,16 +156,19 @@ export interface LucidityV2EventBase {
   afterDigest: `sha256:${string}`;
 }
 
+type LucidityV2MutationBase = Omit<LucidityV2EventBase, 'eventType' | 'actor' | 'beforeVersion' | 'beforeDigest' | 'afterVersion'> & {
+  beforeVersion: number;
+  afterVersion: number;
+  beforeDigest: `sha256:${string}`;
+  eventSequence: number;
+};
+type LucidityV2HumanMutationType = 'AUTHORITY_DECIDED' | 'AUTHORITY_REVOKED' | 'REVIEW_REOPENED';
+type LucidityV2OtherMutationType = Exclude<LucidityV2EventType, 'RECORD_CREATED' | LucidityV2HumanMutationType>;
+
 export type LucidityV2Event =
   | (LucidityV2EventBase & { eventType: 'RECORD_CREATED'; beforeVersion: null; afterVersion: 1; beforeDigest: null; eventSequence: 1 })
-  | (LucidityV2EventBase & {
-      eventType: Exclude<LucidityV2EventType, 'RECORD_CREATED'>;
-      beforeVersion: number;
-      afterVersion: number;
-      beforeDigest: `sha256:${string}`;
-      eventSequence: number;
-      actor: { actorId: string; actorType: 'HUMAN' } | { actorId: string; actorType: 'SYSTEM' | 'SERVICE' };
-    });
+  | (LucidityV2MutationBase & { eventType: LucidityV2HumanMutationType; actor: { actorId: string; actorType: 'HUMAN' } })
+  | (LucidityV2MutationBase & { eventType: LucidityV2OtherMutationType; actor: { actorId: string; actorType: 'HUMAN' | 'SYSTEM' | 'SERVICE' } });
 
 export interface LucidityV2SchemaError {
   instancePath: string;
