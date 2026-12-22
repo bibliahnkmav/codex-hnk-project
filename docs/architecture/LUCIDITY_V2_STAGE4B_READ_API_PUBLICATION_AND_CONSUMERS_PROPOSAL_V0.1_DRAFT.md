@@ -19,7 +19,7 @@ A proposta cobre a definição de uma interface de leitura, um formato de public
 3. `apps/web/next.config.ts` define `output: 'export'`, `trailingSlash: true` e `basePath` configurável. Portanto, a aplicação Web atual é exportada como site estático.
 4. `apps/web/package.json` não declara `@hnk/lucidity-contract`, Bridge ou Telemetry como dependências; o app ainda não consome Lucidity V2.
 5. `apps/web/app/day-001/page.tsx` entrega `LucidityPanel` com `LEGACY_UNCLASSIFIED`; `LucidityPanel.tsx` declara explicitamente “Camada de Lucidez · V1” e não lê Record/Event V2.
-6. O workflow Day 001 Web E2E falhou na instalação por usar `pnpm install --frozen-lockfile` sem `pnpm-lock.yaml`; build e Playwright foram ignorados. Esse pipeline precisa ser corrigido e validado como pré-condição própria do app, sem misturar essa falha ao gate do contrato V2.
+6. O workflow Day 001 Web E2E falhou antes do build: o `pnpm-lock.yaml` existente contém somente o importador raiz e não representa os 57 projetos do workspace; `pnpm install --frozen-lockfile` reporta `ERR_PNPM_NO_LOCKFILE`. O workflow também usa `next start` apesar de `output: 'export'`; essa segunda incompatibilidade ainda não foi alcançada no CI.
 
 **Consequência arquitetural:** não é apropriado colocar API HTTP dinâmica ou conexão SQLite diretamente no app Next atual. O modo `output: 'export'` não oferece runtime de servidor para rotas dinâmicas e o browser não deve abrir banco SQLite operacional. A proposta adota leitura estática, versionada e reproduzível.
 
