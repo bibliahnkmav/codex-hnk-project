@@ -16,6 +16,10 @@ A redação e a numeração de versículos devem ser cotejadas com a recensão e
 
 O texto não denomina Alef “A Integradora” nem fornece a lista de capacidades abaixo. Esses elementos são desenvolvimento editorial HNK.
 
+## Camada interpretativa
+
+A leitura das correspondências em conjunto permite interpretar Alef como princípio de mediação: o Ar ocupa a posição intermediária entre Fogo e Água, enquanto temperado e peito aparecem em outros planos da mesma estrutura. Essa relação sugere equilíbrio e articulação entre polos. “Mediação” e “equilíbrio” são sínteses interpretativas; não são epítetos atribuídos à letra pelo texto.
+
 ## Camada HNK
 
 **Personalidade simbólica:** A Integradora.  
