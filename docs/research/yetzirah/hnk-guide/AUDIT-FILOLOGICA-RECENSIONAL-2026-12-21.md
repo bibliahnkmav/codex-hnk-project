@@ -122,7 +122,7 @@ As fichas reproduzem corretamente a sequência e a distribuição em geral. A gr
 **Correspondências curtas:** confirmadas em relação à tradução curta de Kaplan.  
 **Correções propostas originalmente:** F-01 a F-05.  
 **Correções aplicadas após aprovação:** F-01 (Ayin: *laughter*) e F-02 (Tsadi: *kiva*).  
-**Pendências:** F-03 a F-05.  
+**Pendências:** F-03 (parcial: falta paginação impressa), F-04 e F-05.  
 **Estado das fichas:** permanecem aprovadas; F-01 e F-02 foram corrigidas sem alterar as personalidades ou a elaboração HNK.
 
 F-01 e F-02 foram resolvidas após aprovação editorial. A etapa seguinte é completar as páginas/loci de Lipiner e o aparato acadêmico (F-03 e F-04), e depois avaliar a explicitação das camadas interpretativas (F-05). Uma auditoria estritamente manuscritológica exigirá cotejo direto de testemunhos hebraicos identificados e não deve ser confundida com esta verificação de correspondência tradutória.
