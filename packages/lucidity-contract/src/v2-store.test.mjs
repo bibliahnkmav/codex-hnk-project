@@ -235,3 +235,49 @@ test('replay detects event tampering and checkpoint verification reports corrupt
   assert.throws(() => store.replay(current.recordId), { code: 'REPLAY_AFTER_DIGEST_INVALID' });
   assert.equal(store.verifyCheckpoints(current.recordId)[0].valid, false);
 });
+
+
+test('replay can resume from a verified checkpoint and apply only later Events', (t) => {
+  const { store } = setup(t);
+  const first = record(), e1 = createEvent(first);
+  store.createRecord(first, e1, { idempotencyKey: 'checkpoint-create' });
+  store.createCheckpoint(first.recordId);
+  const second = structuredClone(first);
+  second.statement = 'second state';
+  second.audit.version = 2;
+  const e2 = updateEvent(first, second, 2);
+  store.appendEvent(second, e2, { idempotencyKey: 'checkpoint-update', expectedVersion: 1, expectedDigest: e1.afterDigest });
+  const result = store.replayFromCheckpoint(first.recordId, 1);
+  assert.equal(result.checkpointUsed, true);
+  assert.equal(result.checkpointSequence, 1);
+  assert.deepEqual(result.record, second);
+});
+
+test('invalid checkpoint falls back to full replay without trusting the snapshot', (t) => {
+  const { store, path } = setup(t);
+  const admin = new DatabaseSync(path);
+  t.after(() => admin.close());
+  const current = record(), event = createEvent(current);
+  store.createRecord(current, event, { idempotencyKey: 'fallback-create' });
+  store.createCheckpoint(current.recordId);
+  admin.prepare('UPDATE checkpoints SET body_json=? WHERE record_id=?')
+    .run('{"tampered":true}', current.recordId);
+  const result = store.replayFromCheckpoint(current.recordId, 1);
+  assert.equal(result.checkpointUsed, false);
+  assert.equal(result.checkpointFallback, 'CHECKPOINT_INVALID');
+  assert.deepEqual(result.record, current);
+});
+
+test('SQLite backup creates a consistent restorable database copy', async (t) => {
+  const { store, path, v } = setup(t);
+  const current = record(), event = createEvent(current);
+  store.createRecord(current, event, { idempotencyKey: 'backup-create' });
+  const backupPath = join(path, '..', 'lucidity-backup.sqlite');
+  const pages = await store.backupTo(backupPath);
+  assert.ok(pages > 0);
+  const restored = new LuciditySqliteStore({ path: backupPath, validateRecord: v.record, validateEvent: v.event });
+  t.after(() => restored.close());
+  assert.deepEqual(restored.replay(current.recordId).record, current);
+  assert.equal(restored.listEvents(current.recordId).length, 1);
+  await assert.rejects(() => store.backupTo(path), { code: 'BACKUP_DESTINATION_IS_SOURCE' });
+});
