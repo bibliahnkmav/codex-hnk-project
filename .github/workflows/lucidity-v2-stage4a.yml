@@ -48,15 +48,15 @@ jobs:
           ln -sfn "$RUNNER_TEMP/lucidity-tools/node_modules/typescript" node_modules/typescript
           ln -sfn "$RUNNER_TEMP/lucidity-tools/node_modules/.bin/tsc" node_modules/.bin/tsc
       - name: Validate normative V2 schemas and fixtures
-        run: pnpm --filter @hnk/lucidity-contract test:v2-contract
+        run: node --test packages/lucidity-contract/src/v2-schema.test.mjs
       - name: Test V2 Record/Event core and Store
-        run: pnpm --filter @hnk/lucidity-contract test:v2-core && pnpm --filter @hnk/lucidity-contract test:v2-store
+        run: node --test packages/lucidity-contract/src/v2-core.test.mjs && node --test packages/lucidity-contract/src/v2-store.test.mjs
       - name: Test Telemetry V1 and V2 surfaces
-        run: pnpm --filter @hnk/lucidity-telemetry test
+        run: node --test packages/lucidity-telemetry/src/index.test.mjs
       - name: Test Bridge V1 regression and V2 end-to-end integration
-        run: pnpm --filter @hnk/lucidity-bridge test
+        run: node --test packages/lucidity-bridge/src/index.test.mjs packages/lucidity-bridge/test/l2-integration.test.mjs packages/lucidity-bridge/test/l31-telemetry.test.mjs packages/lucidity-bridge/test/v2-integration.test.mjs
       - name: Typecheck public V2 contract types
-        run: pnpm --filter @hnk/lucidity-contract typecheck:v2
+        run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
       - name: Run legacy contract V1 tests (informational)
         continue-on-error: true
-        run: pnpm --filter @hnk/lucidity-contract test
+        run: node --test packages/lucidity-contract/src/index.test.mjs
