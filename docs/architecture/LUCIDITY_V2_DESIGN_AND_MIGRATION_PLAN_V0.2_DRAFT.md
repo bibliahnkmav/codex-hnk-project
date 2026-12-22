@@ -261,3 +261,21 @@ Registro: \`../governance/chat-history/CHAT-2026-12-22-040-LUCIDITY-V2-STAGE3-RE
 **Estado:** ETAPA 3 CONCLUÍDA NO ESCOPO DA DEC-013. O replay por checkpoint confia no checkpoint previamente validado como estado inicial; \`replay(recordId)\` continua disponível para auditoria integral. O banco SQLite é operacional local, não um arquivo Git sincronizado em tempo real.
 
 **Limites:** F-01 permanece aberto até integração sistêmica. Etapa 4 (Bridge, Telemetry, APIs, UI e consumidores) e Etapa 5 (migração/rollout) não estão autorizadas. Próximo gate permitido: preparar proposta específica da Etapa 4, sem iniciar implementação.
+
+
+## 17. Próximo gate — proposta Lucidity V2 Etapa 4A (2026-12-22)
+
+Após o encerramento da Etapa 3, foi publicada a proposta \`LUCIDITY_V2_STAGE4A_BRIDGE_TELEMETRY_INTEGRATION_PROPOSAL_V0.1_DRAFT.md\`, registrada no CHAT-041.
+
+A inspeção documental/código do HEAD identificou:
+- Bridge e Telemetry atuais são V1 e não produzem o contrato Event V2;
+- Bridge V1 usa \`subjectId/state/axes\` e funções V1;
+- Telemetry V1 emite \`HNK-LUCIDITY-EVENT-V1\`;
+- o teste L2 atual importa nomes divergentes dos exports presentes no módulo Bridge;
+- o painel Day 001 permanece somente em \`LEGACY_UNCLASSIFIED\`, sem consumir Record/Event V2.
+
+**Recomendação:** dividir a Etapa 4 em 4A (Bridge + Telemetry V2 e integração real com Claim Dossier/Human Review Gate) e 4B (APIs, consumidores e UI). Isso permite avançar no repositório sem tornar o aplicativo bloqueador.
+
+A proposta 4A exige aprovação prévia do mapeamento semântico, preservação V1, ausência de auto-canon, integração pelo Event Store e testes de replay/idempotência. Não autoriza APIs, UI, consumidores externos, migração V1, escrita dupla, rollout ou alteração dos schemas V0.3.
+
+**Estado:** proposta 4A publicada; aguarda decisão explícita. 4B e Etapa 5 continuam não autorizadas. F-01 permanece aberto.
