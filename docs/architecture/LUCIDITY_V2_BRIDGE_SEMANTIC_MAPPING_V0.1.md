@@ -60,6 +60,7 @@ A operação é separada da revisão e só aceita explicitHumanDecision=true, de
 | outcome REJECT | authorityStatus HNK_REJECTED; authorityDecision.outcome REJECTED |
 | decisionId | authorityDecision.decisionRef |
 | decidedBy TW | authorityDecision.decidedBy TW; Event actor HUMAN |
+| scope | authorityDecision.scope | Cópia literal; campo obrigatório no contrato V0.3. |
 | decidedAt | authorityDecision.decidedAt |
 | canonRef | authorityDecision.canonRef e references.canon |
 
