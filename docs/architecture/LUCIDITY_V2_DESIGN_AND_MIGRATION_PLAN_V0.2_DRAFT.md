@@ -242,7 +242,7 @@ O proprietário respondeu \`AS\` à proposta específica de Registry e Event Sto
 
 **Backend de referência:** SQLite local por \`node:sqlite\`, com Node.js 22.21.x fixado no CI. A API nativa é classificada oficialmente como Stability 1.1 — Active development; essa limitação foi aceita e registrada como risco explícito. Não há serviço de banco externo obrigatório. O banco operacional local não é sincronizado como arquivo Git em tempo real.
 
-**Primeiro incremento em revisão no PR #101:**
+**Primeiro incremento integrado pelo PR #101 (merge commit 755cd1be):**
 - registry transacional de IDs Record/Event por store;
 - escrita atômica de Record+Event;
 - Event Store append-only com triggers de proteção;
@@ -252,4 +252,4 @@ O proprietário respondeu \`AS\` à proposta específica de Registry e Event Sto
 - replay integral e checkpoints verificáveis;
 - testes automatizados e CI V2 ampliado.
 
-**Limites ainda não encerrados:** o PR está em revisão e aguarda CI. A Etapa 3 não está concluída. Precisam ser avaliados os resultados reais de CI, concorrência entre conexões/processos, rollback sob falhas, corrupção do histórico/checkpoints e eventuais ajustes de contrato operacional. Não há integração de consumidores, migração V1, Bridge, Telemetry, APIs ou UI. F-01 permanece aberto.
+**Validação observada no PR #101:** CI V2 SUCCESS no run 51048361905: 21 testes de schema, 24 testes de núcleo, 7 testes do store e TypeScript aprovados. A suíte V1 informativa apresentou 5/7 (duas falhas legadas conhecidas), sem bloquear o gate V2. O PR #101 foi integrado no merge commit 755cd1be.\n\n**Limites ainda não encerrados:** PR #102 amplia testes de rollback após inserção do Event, lock entre conexões SQLite, corrupção de Event/checkpoint e tipos públicos do subpath. A Etapa 3 não está concluída até esse hardening e as garantias adicionais serem verificadas. Não há integração de consumidores, migração V1, Bridge, Telemetry, APIs ou UI. F-01 permanece aberto. Não há integração de consumidores, migração V1, Bridge, Telemetry, APIs ou UI. F-01 permanece aberto.

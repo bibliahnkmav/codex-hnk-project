@@ -85,6 +85,13 @@ test('JCS follows deterministic UTF-16 key order and ECMAScript number serializa
   assert.throws(() => canonicalizeJcs({ bad: Number.POSITIVE_INFINITY }), { code: 'JCS_INVALID_NUMBER' });
 });
 
+test('JSON Pointer ADD treats __proto__ as data, not a prototype mutation', () => {
+  const result = applyLucidityChangeSet({}, [{ path: '/__proto__', operation: 'ADD', after: { polluted: true } }]);
+  assert.equal(Object.hasOwn(result, '__proto__'), true);
+  assert.deepEqual(Object.getPrototypeOf(result), Object.prototype);
+  assert.deepEqual(result.__proto__, { polluted: true });
+});
+
 test('JSON Pointer changeSet applies deterministically and rejects duplicate paths', () => {
   assert.deepEqual(applyLucidityChangeSet({ a: 1 }, [{ path: '/a', operation: 'REPLACE', before: 1, after: 2 }]), { a: 2 });
   assert.throws(() => applyLucidityChangeSet({ a: 1 }, [
@@ -150,4 +157,63 @@ test('event rows are protected against update and delete', (t) => {
   store.createRecord(r, e, { idempotencyKey: 'create' });
   assert.throws(() => store.db.prepare('UPDATE events SET body_json=? WHERE event_id=?').run('{}', e.eventId), /EVENTS_APPEND_ONLY/);
   assert.throws(() => store.db.prepare('DELETE FROM events WHERE event_id=?').run(e.eventId), /EVENTS_APPEND_ONLY/);
+  assert.throws(() => store.db.prepare('INSERT OR REPLACE INTO events(event_id,record_id,event_sequence,body_json,after_digest) VALUES(?,?,?,?,?)')
+    .run(e.eventId, r.recordId, 1, canonicalizeJcs(e), e.afterDigest), /EVENTS_APPEND_ONLY/);
+});
+
+
+test('JCS orders non-ASCII property names by UTF-16 code units', () => {
+  const input = { '\u20ac': 'Euro', '\r': 'CR', '\ufb33': 'Hebrew', '1': 'One', '\ud83d\ude00': 'Emoji', '\u0080': 'Control', '\u00f6': 'Latin' };
+  const canonical = canonicalizeJcs(input);
+  const keys = ['\r', '1', '\u0080', '\u00f6', '\u20ac', '\ud83d\ude00', '\ufb33'];
+  const positions = keys.map((key) => canonical.indexOf(JSON.stringify(key) + ':'));
+  assert.deepEqual([...positions].sort((a, b) => a - b), positions);
+});
+
+test('a failure after Event insertion rolls back both Event and Record update', (t) => {
+  const { store } = setup(t);
+  const current = record(), created = createEvent(current);
+  store.createRecord(current, created, { idempotencyKey: 'create-atomic' });
+  store.db.exec("CREATE TRIGGER force_record_update_failure BEFORE UPDATE ON records BEGIN SELECT RAISE(ABORT,'FORCED_UPDATE_FAILURE'); END;");
+  const next = structuredClone(current);
+  next.statement = 'must not persist';
+  next.audit.version = 2;
+  const event = updateEvent(current, next);
+  assert.throws(() => store.appendEvent(next, event, {
+    idempotencyKey: 'atomic-failure',
+    expectedVersion: 1,
+    expectedDigest: created.afterDigest
+  }), /FORCED_UPDATE_FAILURE/);
+  assert.equal(store.getRecord(current.recordId).version, 1);
+  assert.equal(store.listEvents(current.recordId).length, 1);
+  assert.equal(store.db.prepare('SELECT id FROM id_registry WHERE id=?').get(event.eventId), undefined);
+  assert.equal(store.db.prepare('SELECT idempotency_key FROM idempotency WHERE idempotency_key=?').get('atomic-failure'), undefined);
+});
+
+test('SQLite write lock serializes separate connections and fails closed on lock timeout', (t) => {
+  const { store, path, v } = setup(t, 30);
+  const second = new LuciditySqliteStore({ path, validateRecord: v.record, validateEvent: v.event, busyTimeoutMs: 30 });
+  t.after(() => second.close());
+  const candidate = record(), event = createEvent(candidate);
+  store.db.exec('BEGIN IMMEDIATE');
+  try {
+    assert.throws(() => second.createRecord(candidate, event, { idempotencyKey: 'blocked-write' }), /locked|busy/i);
+  } finally {
+    store.db.exec('ROLLBACK');
+  }
+  assert.equal(store.getRecord(candidate.recordId), null);
+  assert.equal(second.getRecord(candidate.recordId), null);
+});
+
+test('replay detects event tampering and checkpoint verification reports corruption', (t) => {
+  const { store } = setup(t);
+  const current = record(), event = createEvent(current);
+  store.createRecord(current, event, { idempotencyKey: 'create-integrity' });
+  store.createCheckpoint(current.recordId);
+  assert.equal(store.verifyCheckpoints(current.recordId)[0].valid, true);
+  store.db.exec('DROP TRIGGER events_no_update');
+  const corrupted = { ...event, afterDigest: 'sha256:' + '0'.repeat(64) };
+  store.db.prepare('UPDATE events SET body_json=? WHERE event_id=?').run(canonicalizeJcs(corrupted), event.eventId);
+  assert.throws(() => store.replay(current.recordId), { code: 'REPLAY_AFTER_DIGEST_INVALID' });
+  assert.equal(store.verifyCheckpoints(current.recordId)[0].valid, false);
 });

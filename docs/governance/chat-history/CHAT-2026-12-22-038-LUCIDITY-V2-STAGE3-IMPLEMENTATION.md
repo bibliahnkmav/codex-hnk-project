@@ -2,7 +2,7 @@
 
 - **Data:** 2026-12-22
 - **Elemento CODEX:** Lucidity V2 — Etapa 3: Registry e Event Store
-- **Estado:** IMPLEMENTAÇÃO INICIAL PUBLICADA EM PR; CI E REVISÃO PENDENTES.
+- **Estado:** PRIMEIRO INCREMENTO INTEGRADO; CI V2 APROVADO; HARDENING EM PR #102.
 - **Repositório:** \`bibliahnkmav/codex-hnk-project\`
 - **PR:** https://github.com/bibliahnkmav/codex-hnk-project/pull/101
 
@@ -14,9 +14,9 @@ O proprietário respondeu \`AS\` à proposta específica da Etapa 3. A autoriza�
 
 Foi selecionado SQLite local por meio de \`node:sqlite\`, sem serviço externo obrigatório. O CI fixa Node.js 22.21.0. A API nativa SQLite é classificada pela documentação oficial como Stability 1.1 — Active development; o risco foi registrado na DEC-013. O banco operacional local não será tratado como arquivo Git sincronizado em tempo real.
 
-## 3. Implementação inicial publicada
+## 3. Implementação inicial integrada
 
-O PR #101 contém:
+O PR #101 foi integrado pelo merge commit 755cd1be4bb31b56df677014afd6286640c48368. O PR contém:
 - \`src/v2-store.mjs\`: Registry transacional, Event Store, transações Record+Event, idempotência, verificação de versão/digest, replay e checkpoints;
 - \`src/v2-store.test.mjs\`: testes iniciais de JCS, changeSet, criação, idempotência, atualização, conflitos, rollback e append-only;
 - export explícito de pacote \`./v2-store\`, sem alterar os exports V1;
@@ -36,7 +36,7 @@ O PR #101 contém:
 
 ## 5. Limitações e trabalho pendente
 
-- PR aberto e CI ainda precisa concluir; não declarar aprovação de testes antecipadamente.
+- PR #101 integrado; CI V2 SUCCESS no run 51048361905.
 - Ampliar testes de concorrência entre conexões/processos e busy timeout.
 - Exercitar rollback com falhas em diferentes pontos da transação.
 - Adicionar testes de adulteração de eventos e checkpoints, incluindo corrupção e lacunas de sequência.
@@ -49,4 +49,4 @@ O PR #101 contém:
 
 Schemas normativos V0.3 e DEC-011 permanecem inalterados. Lucidity V1 e seus testes permanecem separados. Não foram iniciadas Etapas 4 ou 5, Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout. F-01 continua aberto.
 
-**Conclusão:** autorização formal registrada e primeiro incremento submetido em PR #101. A Etapa 3 continua EM ANDAMENTO; o PR não equivale a merge, CI aprovado ou conclusão.
+## 7. Resultado do CI do PR #101\n\nRun 51048361905: 21 testes de schema aprovados; 24 testes de núcleo aprovados; 7 testes do store aprovados; TypeScript aprovado. A suíte legada V1 permaneceu informativa e registrou 5 aprovações e 2 falhas conhecidas (HNK_APPROVED sem canonDecision), sem bloquear o gate V2. O run terminou SUCCESS.\n\nO PR #102 foi aberto para corrigir a lacuna de declaração TypeScript do subpath e ampliar os testes de concorrência/lock, rollback após inserção de Event e detecção de corrupção.\n\n**Conclusão:** primeiro incremento integrado e validado pelo CI V2; Etapa 3 continua EM ANDAMENTO até revisão/merge do hardening e fechamento dos critérios restantes.
