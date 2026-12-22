@@ -106,6 +106,10 @@ Relatório preliminar publicado: `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLA
 
 O relatório das Três Mães foi ampliado com leitura do texto editado e das notas de Hayman: §23 aparece em todos os manuscritos colacionados com texto quase uniforme; §§24–25 apresentam divergências e reorganizações entre as recensões. Foi corrigida a tradução provisória da balança: não “prato da obrigação”, mas oposição entre כף זכות e כף חובה, com a linguagem da lei mantendo o equilíbrio. Ver relatório XXXIX-A atualizado. A conferência direta das imagens manuscritas e o cotejo de Lipiner permanecem pendentes.
 
+## 4.3. Conferência ampliada XXXIX-A — Lipiner e Hayman §§23–26
+
+Localizada a reprodução portuguesa que declara basear-se em Elias Lipiner (Imago, 1992), com Capítulo III completo. Foram registradas divergências internas entre Cap. II.1 e III.1, a ausência de “ar” em III.2 e a tradução “temperado” em III.4, que precisam de cotejo com a edição impressa e o hebraico. Hayman §§23–26 foram reexaminados: §24 é dividido na Saadyana; §25 tem texto amplamente divergente e núcleo comum isolável; §26 possui distribuição instável na Short e arranjo distinto nas outras recensões. Ver relatório XXXIX-A atualizado. Nenhuma ficha HNK foi alterada.
+
 ## 5. Matriz de trabalho para a colação das 22 letras
 
 | Grupo | Letras | Base HNK vigente | Alvo da colação | Estado |
