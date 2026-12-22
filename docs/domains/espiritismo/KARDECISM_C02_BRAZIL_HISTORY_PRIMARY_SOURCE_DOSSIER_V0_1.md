@@ -841,3 +841,45 @@ O material acadêmico consultado indica que o quarto fascículo prosseguia a con
 - Verificar a paginação impressa e a sequência material entre os fascículos n.º 3 e n.º 4.
 
 **Estado dos fascículos após esta etapa:** n.º 1 — leitura mediada por transcrições acadêmicas; n.º 2 e n.º 3 — leitura direta realizada; n.º 4 — identificação bibliográfica confirmada e conteúdo parcial recuperado por tese acadêmica, leitura direta pendente; n.ºs 5 e 6 — leitura direta pendente.
+
+
+### 5.14 Quinto fascículo (maio de 1875): continuação de “A Loucura” e limites da recuperação
+
+**Identificação bibliográfica:** *Revista Espírita — Publicação mensal de estudos psychologicos*, ano I, n.º 5, maio de 1875. O fascículo integra a série de seis números de 1875 catalogada pelo IAPSOP e pela Hemeroteca Digital da Biblioteca Nacional. A capa e o conteúdo integral do exemplar não puderam ser conferidos diretamente nesta rodada: os endereços do PDF da Hemeroteca e do IAPSOP foram localizados, mas a ferramenta não conseguiu abrir os arquivos. Esta seção registra, portanto, apenas informações mediadas por referências acadêmicas e catalográficas.
+
+**Fontes de controle:**
+- IAPSOP, registro bibliográfico e relação dos seis fascículos: https://iapsop.com/archive/materials/revista_espirita_rio_de_janeiro/
+- Hemeroteca Digital, exemplar n.º 5: https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00005.pdf
+- Artigo acadêmico “Religião em confronto: o embate entre espíritas e católicos na segunda metade do século XIX no Brasil”, que referencia a continuação de “A Loucura” no fascículo de maio: https://revistas.uece.br/index.php/centurias/article/view/17930
+- ROCHA, Alessandro Santos da. *A imprensa espírita e suas estratégias pedagógicas em fins do Império brasileiro (1869–1882).* UEM, 2014: https://ppe.uem.br/teses-e-dissertacoes-1/teses-1/2014/2014-alessandro-santos-da-rocha.pdf
+
+#### A. Continuação de “A Loucura” (pp. 141–151)
+
+A bibliografia do artigo acadêmico da UECE identifica expressamente “A Loucura” na *Revista Espírita*, ano I, n.º 5, pp. 141–151, maio de 1875, e também a parte anterior no n.º 4, pp. 109–115, abril de 1875. Isso confirma a continuidade do estudo em fascículos sucessivos e permite corrigir a sequência material: a análise iniciada no n.º 2 (fevereiro, pp. 41–55) prossegue no n.º 3 (março, pp. 77–84), no n.º 4 (abril, pp. 109–115) e no n.º 5 (maio, pp. 141–151).
+
+A identificação bibliográfica é sólida quanto a título, número, mês e páginas, mas não basta para reconstruir os argumentos específicos das páginas 141–151. Sem leitura do fac-símile, não atribuir ao quinto fascículo teses, conclusões clínicas, relatos mediúnicos ou citações que ainda não foram conferidos. O que se pode afirmar é que a revista manteve por pelo menos quatro fascículos uma série extensa dedicada à loucura, tema que funcionava simultaneamente como discussão médico-psicológica oitocentista e como frente de defesa pública do Espiritismo diante da acusação de produzir alienação mental. Essa interpretação geral decorre da leitura direta dos fascículos anteriores; a contribuição específica do n.º 5 permanece por apurar.
+
+#### B. Correção de localização da controvérsia com o *Jornal do Commercio*
+
+A leitura direta do n.º 3 mostrou que o fac-símile termina na página impressa 108. A tese de Rocha, entretanto, associa a crítica do *Jornal do Commercio* — com as expressões “epidemia das mais perigosas que a febre amarela” e “fábrica de doidos” — à *Revista Espírita*, março de 1875, n.º 3, p. 117. A referência não pode corresponder à paginação do exemplar de março examinado.
+
+O artigo acadêmico da UECE identifica o n.º 4 como abril de 1875, pp. 109–115, e o n.º 5 como maio, pp. 141–151. A sequência reforça a hipótese de que a página 117 pertence ao n.º 4, não ao n.º 3. Contudo, ainda não foi localizada uma reprodução direta da página 117 nem uma errata da tese. A referência deve permanecer assinalada como provável erro de número/mês na citação secundária, aguardando conferência do n.º 4.
+
+Também é necessário separar duas fontes: as expressões ofensivas são atribuídas ao *Jornal do Commercio* por Rocha, enquanto a revista espírita teria publicado a resposta. Sem os exemplares dos dois periódicos, não se deve tratar a transcrição secundária como prova completa da redação, data, autoria e contexto de cada artigo.
+
+#### C. O que o quinto fascículo acrescenta à investigação
+
+- Confirma a continuidade editorial da série “A Loucura” por quatro números consecutivos, de fevereiro a maio de 1875.
+- Permite delimitar com precisão a localização da parte de maio: n.º 5, pp. 141–151.
+- Reforça a necessidade de estudar a série como intervenção pública prolongada, não como artigo isolado.
+- Não permite ainda concluir como o redator encerrou o debate, se alterou sua posição ou se acrescentou novos testemunhos e autoridades.
+
+#### D. Pendências
+
+1. Obter e examinar diretamente o PDF do n.º 5, sobretudo pp. 141–151, verificando título, texto, paginação, autoria editorial e conclusão da série.
+2. Examinar diretamente o n.º 4, pp. 109–129, em especial pp. 117–118 e 129, para resolver a referência do *Jornal do Commercio* e conferir os excertos citados por Rocha.
+3. Localizar os números do *Jornal do Commercio* de 1874–1875 que contêm as expressões reproduzidas pela tese.
+4. Inventariar o restante conteúdo do n.º 5, sem presumir que o fascículo se limite à continuação de “A Loucura”.
+5. Cotejar as transcrições acadêmicas com os exemplares primários antes de elevar qualquer passagem a citação direta.
+
+**Estado dos fascículos:** n.º 1 — leitura mediada; n.º 2 e n.º 3 — leitura direta; n.º 4 — conteúdo parcial mediado, leitura direta pendente; n.º 5 — identificação bibliográfica e localização da continuação de “A Loucura” confirmadas por fonte acadêmica, leitura direta pendente; n.º 6 — leitura direta pendente.
