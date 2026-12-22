@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "HNK-LUCIDITY-RECORD-V2",
+  "recordId": "hnk:lucidity:record:review-fixture-001",
+  "kind": "HYPOTHESIS",
+  "statement": "A claim rejected at its documented review scope.",
+  "epistemic": {
+    "epistemicStatus": "CONTESTED",
+    "belief": "The claim was submitted for review.",
+    "doubt": "The evidence did not support the claim within scope.",
+    "proofScope": "DOCUMENTARY"
+  },
+  "provenance": {
+    "origin": "automated-contract-fixture",
+    "author": "CODEX-HNK",
+    "enteredBy": "test-suite",
+    "recordedAt": "2026-12-22T12:00:00Z"
+  },
+  "references": {
+    "sources": [],
+    "practices": [],
+    "evidence": [],
+    "interpretations": [],
+    "contestations": [],
+    "reviews": [],
+    "canon": []
+  },
+  "reviewStatus": "REJECTED_AT_SCOPE",
+  "review": {
+    "gateRef": "gate:fixture:001",
+    "reviewer": "TW",
+    "reviewedAt": "2026-12-22T12:05:00Z",
+    "outcome": "REJECTED_AT_SCOPE",
+    "explicitHumanSignal": "REJECTED AT SCOPE",
+    "rationale": "The fixture does not establish the claim."
+  },
+  "authorityStatus": "NONE",
+  "lifecycleStatus": "ACTIVE",
+  "audit": {
+    "createdAt": "2026-12-22T12:00:00Z",
+    "version": 1
+  }
+}
