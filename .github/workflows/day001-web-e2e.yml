@@ -12,6 +12,7 @@ on:
   push:
     branches:
       - main
+      - feat/lucidity-v2-stage4b2-followup
     paths:
       - ".github/workflows/day001-web-e2e.yml"
       - "apps/web/**"
