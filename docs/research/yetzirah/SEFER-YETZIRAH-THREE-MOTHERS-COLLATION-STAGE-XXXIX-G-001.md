@@ -167,6 +167,48 @@ A confusão anterior entre “três mães”, “ar, água e fogo” e “§§45
 
 O texto hebraico foi consultado em extração HTML/OCR do artigo. Os incipits e termos destacados acima são reconhecíveis, mas a transcrição diplomática integral, sinais de letras parcialmente preservadas, suprimentos e conjecturas precisam ser conferidos visualmente no PDF. Nenhuma leitura paleográfica dos fragmentos físicos foi realizada nesta etapa.
 
+
+## 2.10. Consulta do PDF institucional integral — passagem explícita das três Mães
+
+**Fonte primária editorial localizada:** PDF integral do fascículo *Tarbiz* 89/2 (2023), hospedado no domínio institucional da Universidade Hebraica de Jerusalém. A extração textual do PDF permite consultar diretamente o apêndice de Bar-Asher, que começa na página impressa 312, e não nas páginas 245–252 anteriormente indicadas. A referência anterior à faixa 245–252 como paginação do apêndice fica revogada.
+
+### Identificação dos testemunhos e método editorial (p. impressa 312)
+
+O apêndice identifica:
+- **K:** Cambridge University Library, T-S K 21.56 + T-S 32.5 + T-S 12.813; rolo da Genizá, escrito em escrita oriental, século X, com danos no início e em pontos do meio.
+- **V:** Lewis-Gibson Genizah Collection, Talmudica I 11; dois fólios não consecutivos de partes intermediárias.
+- **S:** Oxford, Bodleian, Poc. 256.
+- **T:** Oxford, Bodleian, heb. f. 48.
+
+Bar-Asher declara que o texto-base é estabelecido diplomaticamente a partir de K. Palavras danificadas são completadas sobretudo com S; excedentes são marcados com parênteses duplos; lacunas com colchetes; suplementos propostos são indicados à margem; palavras consideradas corrompidas pelo editor recebem asterisco e correção proposta no aparato. A divisão em capítulos/seções e a pontuação também são decisões editoriais.
+
+### Passagem relevante das três Mães (p. impressa 315)
+
+Na sequência editorial após “עשרים ושתים אותיות יסוד”, a edição traz:
+
+“שלש אמות אש רוח מים תולדות שמים אש תולדות אויר רוח תולדות ארץ מים. אש למעלה ומים למטה רוח חקק מכריע בינתים. מה דוממת שין שורקת אלף חקק מכריע בינתים. אמש ... ונקבה. דע וחשב וצור שהאש נושא מים.”
+
+A extração do PDF apresenta corrupção OCR em alguns termos, especialmente na sequência depois de “אמש”; portanto, a transcrição acima é uma transcrição de trabalho com lacuna explícita, não texto diplomático final. Os segmentos legíveis permitem reconhecer:
+- três Mães nomeadas como “fogo, sopro/ar, água” (אש רוח מים), nessa ordem textual;
+- correspondências genealógicas: céu — fogo; ar — sopro; terra — água;
+- fogo acima, água abaixo, e sopro gravado como mediador entre eles;
+- a descrição fonética/simbólica “שין שורקת” (Shin assobia/sibila) e “אלף ... מכריע בינתים” (Alef ... decide/medeia entre eles), embora a leitura exata do verbo associado a Alef deva ser conferida visualmente;
+- uma cláusula com “אמש” (AMSh) seguida de referência a masculino e feminino, cuja redação está corrompida no OCR e não deve ser completada por conjectura.
+
+**Importante:** esta passagem é a evidência efetiva que procurávamos para as três Mães na edição da forma antiga da Genizá. Ela não deve ser confundida com o bloco capitular “Três Mães” das recensões Short/Long, nem com as unidades editoriais §ג1–§ג7 anteriormente atribuídas de modo incorreto à edição do apêndice. A extração integral do PDF apresenta a edição em outra estrutura: a seção [א] contém os lemas iniciais e, mais adiante, a passagem de três Mães aparece na sequência das unidades numeradas 55–62, com aparato de variantes.
+
+### Correção das afirmações anteriores
+
+1. A afirmação de que o apêndice experimental ocupa pp. 245–252 estava errada; o apêndice começa na p. 312 do fascículo (página impressa 83 do artigo).
+2. A descrição de unidades §ג1–§ג7 nas pp. 248–249 como parte do apêndice de Bar-Asher estava errada e é retirada.
+3. A numeração §§45–55 não deve ser apresentada como se fosse a numeração interna dessa passagem no apêndice. O texto extraído situa o material das três Mães em torno das linhas/unidades numeradas 57–62 na edição, após a seção sobre vinte e duas letras; confirmar a numeração exata no fac-símile.
+4. Agora existe evidência textual editorial direta no PDF institucional; ainda falta conferência visual da imagem da p. 315 e inspeção paleográfica dos fragmentos K/V/S/T.
+
+### Fonte institucional
+
+PDF do fascículo *Tarbiz* 89/2 (2023), artigo de Bar-Asher, pp. 231–323:
+https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
