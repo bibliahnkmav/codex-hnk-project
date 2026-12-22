@@ -1,7 +1,7 @@
 # Lucidity V2 — Plano de especificação e migração V0.2 (DRAFT)
 
 - **Data:** 2026-12-21
-- **Estado:** RASCUNHO DE PLANEJAMENTO — NÃO NORMATIVO
+- **Estado:** PLANO DOCUMENTAL — NÃO NORMATIVO; CONTRATO LUCIDITY V2 V0.3 APROVADO NORMATIVAMENTE
 - **Base decisória:** DEC-2026-12-21-009
 - **Base técnica:** auditoria T04, achado F-01
 - **Escopo:** preparar especificação e plano de migração; não implementar.
@@ -167,3 +167,10 @@ A revisão semântica do F-01 foi aprovada para consolidação documental. Foram
 - regras explícitas para revisão rejeitada/reaberta, autoridade revogada, supersessão, IDs namespaced, changeSet determinístico, replay e envelope de migração com digest byte/canônico separados.
 
 **Estado:** revisão crítica cruzada concluída com correções documentais pontuais publicadas. A V0.3 permanece não normativa e não implementada; não houve validação formal Draft 2020-12 nem testes de runtime. Próximo gate: deliberação do proprietário sobre aprovação normativa; autorização de implementação permanece separada.
+
+
+## 10. Atualização decisória — aprovação normativa V0.3 (2026-12-22)
+
+A especificação Lucidity V2 V0.3 e os schemas Record/Event V0.3 foram aprovados normativamente pelo proprietário por meio da DEC-2026-12-22-011, exclusivamente como contrato documental. O catálogo de regras de migração V1→V2 V0.2 permanece DRAFT NÃO NORMATIVO e não executável.
+
+A aprovação não autoriza implementação de runtime, Bridge, Telemetry, tipos, APIs, UI, alteração de V1, migração de dados ou rollout. Essas etapas dependem de autorização separada. F-01 permanece aberto até que a conformidade entre contrato, runtime e consumidores seja implementada e comprovada.
