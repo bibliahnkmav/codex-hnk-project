@@ -89,3 +89,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-G: passagem das três Mães no PDF institucional](chat-history/CHAT-2026-12-22-016-YETZIRAH-INSTITUTIONAL-PDF-MOTHERS-PASSAGE.md)
 
 - [2026-12-22 — CHAT-051: aprovação editorial e publicação do Índice Mestre do Grimório CODEX-HNK](chat-history/CHAT-2026-12-22-051-GRIMOIRE-APPROVAL-AND-MASTER-INDEX.md)
+
+- [2026-12-22 — Fase XXXIX-G: colação da passagem das Três Mães na p. 315](chat-history/CHAT-2026-12-22-017-YETZIRAH-P315-APPARATUS-COLLATION.md)
