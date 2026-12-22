@@ -16,11 +16,11 @@ Esta proposta segue a versão curta de Aryeh Kaplan como referência de trabalho
 | Faculdade | Riso (*laughter*) |
 | Signo | Capricórnio |
 | Mês | Tevet |
-| Parte do corpo | Hemsess |
+| Parte do corpo | Massas |
 
 Em *Sefer Yetzirah* 5:1, as faculdades são apresentadas em pares. Ayin integra o quinto par, Samekh-Ayin. Na tabela da versão curta utilizada por Kaplan, Samekh corresponde à ira (*anger*) e Ayin ao riso (*laughter*).
 
-A correspondência corporal aparece transliterada como “hemsess” na tradução inglesa de Kaplan. Esta ficha preserva a forma da fonte, sem convertê-la em nome anatômico moderno. Comentários e traduções podem apresentar equivalentes distintos; isso exige estudo filológico específico e não deve ser resolvido por conjectura.
+A correspondência corporal é impressa como “Massas” na coluna Short da Tabela 48 de Kaplan (p. 219). Kaplan registra também “Hemsess” em outras versões, no contexto de variantes em lugar de “Dakkin” (comentário, pp. 212–213). O editor relaciona Massas/Hemsess ao omaso de ruminantes e registra interpretações que aproximam Massas do estômago humano. A equivalência anatômica humana não é unívoca; por isso, a forma é preservada transliterada.
 
 ## 2. Camada interpretativa
 
@@ -30,7 +30,7 @@ Ayin aparece no mesmo par de faculdades que Samekh, atribuída à ira. A proximi
 
 A escolha de “A Jubilosa” para a elaboração HNK procura enfatizar a dimensão construtiva do riso e da alegria, sem reduzir todo riso à felicidade: também existe riso nervoso, defensivo, irônico ou depreciativo. A leitura HNK deve discernir essas manifestações, sem atribuir essa classificação ao texto antigo.
 
-As correspondências Capricórnio, Tevet e hemsess pertencem ao quadro da versão curta adotado nesta ficha. Não se devem combinar essas atribuições com tabelas de outras recensões.
+As correspondências Capricórnio, Tevet e Massas pertencem ao quadro da versão curta adotado nesta ficha. Não se devem combinar essas atribuições com tabelas de outras recensões.
 
 ## 3. Camada HNK — A Jubilosa
 
@@ -70,7 +70,7 @@ As duas letras formam um par na sequência das faculdades, mas o texto não auto
 
 ## 5. Controle recensional e terminológico
 
-Esta ficha utiliza a correspondência da versão curta: riso, Capricórnio, Tevet e hemsess. A forma “hemsess” é mantida como transliteração da tradução de referência. Não se propõe equivalência anatômica definitiva.
+Esta ficha utiliza a correspondência da versão curta: riso, Capricórnio, Tevet e Massas. A forma “hemsess” é mantida como transliteração da tradução de referência. Não se propõe equivalência anatômica definitiva.
 
 As versões do *Sefer Yetzirah* apresentam diferenças nas correspondências das letras simples. Não se deve combinar a tabela curta com a versão Gra ou outra recensão para completar lacunas. Em particular, outras recensões podem atribuir faculdades e partes corporais diferentes a Ayin.
 
