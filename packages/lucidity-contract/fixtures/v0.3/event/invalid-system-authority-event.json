@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "HNK-LUCIDITY-EVENT-V2",
+  "eventId": "hnk:lucidity:event:fixture-001",
+  "eventType": "AUTHORITY_DECIDED",
+  "recordId": "hnk:lucidity:record:fixture-001",
+  "actor": {
+    "actorId": "automated",
+    "actorType": "SYSTEM"
+  },
+  "occurredAt": "2026-12-22T12:00:00Z",
+  "reason": "Initial fixture creation.",
+  "beforeVersion": null,
+  "afterVersion": 1,
+  "changeSet": [
+    {
+      "path": "/statement",
+      "operation": "ADD",
+      "after": "A documentary hypothesis retained for examination."
+    }
+  ],
+  "eventSequence": 1,
+  "beforeDigest": null,
+  "afterDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+}
