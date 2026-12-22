@@ -46,16 +46,20 @@ jobs:
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
           npx --yes pnpm@12.22.0 install --no-frozen-lockfile --ignore-scripts
 
-      - name: Validate workspace importer coverage
+      - name: Validate both pnpm lockfile documents
         run: |
           ruby <<'RUBY'
           require 'yaml'
-          lock = YAML.load_file('pnpm-lock.yaml')
-          importers = (lock['importers'] || {}).keys
-          packages = (lock['packages'] || {}).keys
-          snapshots = (lock['snapshots'] || {}).keys
-          puts({importers: importers.length, packages: packages.length, snapshots: snapshots.length, importer_names: importers}.to_yaml)
-          abort 'Lockfile does not cover the expected 57 workspace projects and dependency graph.' if importers.length < 57 || packages.length < 10 || snapshots.length < 10
+          documents = YAML.load_stream(File.read('pnpm-lock.yaml')).compact
+          abort "Expected boot and project lockfile documents; found #{documents.length}." unless documents.length == 2
+          boot, project = documents
+          pin = boot.dig('importers', '.', 'packageManagerDependencies', 'pnpm', 'specifier')
+          importers = (project['importers'] || {}).keys
+          packages = (project['packages'] || {}).keys
+          snapshots = (project['snapshots'] || {}).keys
+          puts({documents: documents.length, pinned_pnpm: pin, importers: importers.length, packages: packages.length, snapshots: snapshots.length, importer_names: importers}.to_yaml)
+          abort 'Boot document does not record pnpm@12.22.0.' unless pin == '12.22.0'
+          abort 'Project document does not cover all 57 workspace projects and dependency graph.' if importers.length < 57 || packages.length < 700 || snapshots.length < 700
           RUBY
 
       - name: Prove frozen installation in a clean runner
