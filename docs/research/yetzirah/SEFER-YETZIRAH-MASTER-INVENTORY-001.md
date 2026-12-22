@@ -124,6 +124,7 @@ Diretório: `docs/research/yetzirah/`
 - `SEFER-YETZIRAH-STAGE-H-READINESS-001.md`
 - `SEFER-YETZIRAH-LIPINER-PROVENANCE-STAGE-XXXI-001.md`
 - `SEFER-YETZIRAH-HAYMAN-BAR-ASHER-LOCUS-AUDIT-STAGE-XXXII-001.md`
+- `SEFER-YETZIRAH-INTERPRETIVE-LAYER-AUDIT-STAGE-XXXIII-001.md`
 
 ## 5. Materiais relacionados fora da pasta principal
 
@@ -146,7 +147,7 @@ A presença de relatórios de acesso, proveniência ou aquisição **não signif
 3. **Bar-Asher (2023):** texto do PDF institucional consultado nas pp. 243–247; unidade das sete Duplas localizada. A atribuição de cada leitura a fragmentos individuais e a inspeção paleográfica independente permanecem pendentes.
 4. **Livro 2:** a origem exata de certas formulações portuguesas permanece parcialmente não identificada, conforme o relatório de proveniência.
 5. **Livro 1/Lipiner:** F-03 parcialmente resolvida: os loci do Capítulo III foram localizados na reprodução digital baseada em Lipiner (Alef v. 6, Mem v. 7, Shin v. 8); a paginação impressa da edição Imago ainda depende de consulta ao exemplar.
-6. **Auditoria filológica:** F-01 (Ayin: *laughter*) e F-02 (Tsadi: *kiva*) foram aplicadas; F-03 está parcialmente documentada, faltando a paginação impressa; F-04 está parcialmente documentada (loci/páginas de Hayman e Bar-Asher identificados; aparato e testemunhos individuais pendentes); F-05 permanece pendente.
+6. **Auditoria filológica:** F-01 (Ayin: *laughter*) e F-02 (Tsadi: *kiva*) foram aplicadas; F-03 está parcialmente documentada, faltando a paginação impressa; F-04 está parcialmente documentada (loci/páginas de Hayman e Bar-Asher identificados; aparato e testemunhos individuais pendentes); F-05 foi resolvida com a inclusão explícita da camada interpretativa nas fichas 01–08.
 7. **Arquivos-fonte externos:** confirmar, em inventário de ativos separado, quais PDFs e imagens estão preservados em armazenamento institucional e quais são apenas referenciados.
 8. **Documentos por conteúdo, não por nome:** fazer busca adicional no repositório por arquivos sem “yetzirah” no caminho que possam integrar o projeto.
 
