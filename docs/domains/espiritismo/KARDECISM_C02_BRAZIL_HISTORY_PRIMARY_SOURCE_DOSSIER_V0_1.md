@@ -770,3 +770,40 @@ O fascículo confirma a combinação entre defesa pública, instrução doutrin�
 - Hemeroteca Digital, exemplar primário: https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00002.pdf
 
 **Estado do periódico após esta etapa:** n.º 1 — conteúdo recuperado por transcrições acadêmicas e reprodução da capa, leitura direta integral pendente; n.º 2 — fac-símile aberto e lido diretamente, com análise de “A Loucura”, “Classificação dos Espíritos” e início da “Theoria dos fluidos”; n.ºs 3–6 — leitura direta ainda a realizar, com referências secundárias disponíveis em graus diferentes.
+
+
+### 5.12 Terceiro fascículo (março de 1875): leitura direta e conferência bibliográfica
+
+**Fonte primária examinada:** *Revista Espírita*, ano I, n.º 3, março de 1875, Hemeroteca Digital da Biblioteca Nacional: https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00003.pdf. O PDF tem 32 páginas digitais e a paginação impressa visível vai aproximadamente de 77 a 108. O OCR contém falhas; transcrições literais exigem conferência visual.
+
+#### Conteúdo efetivamente localizado
+
+1. **Continuação de “A Loucura” (pp. 77–84).** Prossegue a exposição de categorias médicas oitocentistas, com referências a Pinel e Esquirol, e discute idiotia, imbecilidade, demência, monomania, alucinação, sonhos e visões. O redator ironiza a recusa de um médico em assinar a revista por receio de “ficar louco” e inclui a si próprio, em tom jocoso, entre os monomaníacos da propaganda espírita (p. 81). Reproduz relatos de percepções à distância e sonhos premonitórios, interpretando alguns por emancipação temporária da alma. São relatos publicados, não comprovação independente dos acontecimentos.
+
+2. **“O Espiritismo na Itália” (pp. 84–85).** Reproduz relato atribuído à *Revue Spirite* de Paris, de janeiro de 1875, sobre o barão Seymour Kirkup, residente na Toscana. A narrativa descreve suposta escrita mediúnica por uma criança de nove dias, diante de familiares e testemunhas. É material mediado por publicação estrangeira, não observação do Grupo Confúcio.
+
+3. **Dissertação moral atribuída ao “Espírito de Luiz” (pp. 85–88).** Uma narrativa sobre dois irmãos que recebem trigo contrapõe o que esconde sua parte ao que divide com um pobre. O texto critica avareza e apego material e articula caridade, arrependimento e reparação. A autoria deve ser registrada como atribuída pelo periódico.
+
+4. **“Vista espiritual ou psychica ou vista dupla; somnambulismo; sonhos” (pp. 88–91 e sequência).** O texto apresenta o perispírito como ligação entre vida corporal e espiritual e distingue visão espiritual, segunda vista, sonambulismo e sonhos. Reconhece que percepções podem ser incompletas e sujeitas a erros; admite também imagens produzidas pela imaginação e influenciadas por crenças, lembranças, desejos, paixões, medo e preocupações. Recomenda cautela diante de visões extáticas. Essa ressalva mostra que o periódico não aceitava indiscriminadamente todo relato extraordinário, embora sua distinção entre percepção espiritual e imaginação parta de pressupostos doutrinários próprios.
+
+5. **Continuação de “Theoria dos fluidos” (pp. 91–98).** O fascículo remete expressamente ao n.º 2, p. 62. Discute fluido perispiritual, sensação, emancipação parcial, insensibilidade, estados patológicos, aparente morte, curas, magnetismo, aparições, agêneres, transfigurações e movimentos de objetos. Distingue magnetismo humano, espiritual e misto. Essas passagens documentam concepções históricas do periódico; não comprovam mecanismos terapêuticos nem fundamentam recomendações clínicas atuais. A fonte textual exata e o cotejo com Kardec permanecem pendentes.
+
+6. **“Factos notáveis” (pp. 98–103).** Reproduz descrições de apresentações dos Aissaouas argelinos em Paris durante a Exposição de 1867, citando imprensa francesa, incluindo *Le Petit Journal* e *Le Monde illustré*, e menciona o médico brasileiro Dr. Feijó como testemunha. O redator rejeita explicações por milagre ou ação diabólica e reivindica uma causalidade natural ainda desconhecida, que a ciência espírita prometia explicar. A exatidão dos atos narrados exige cotejo com as fontes francesas originais.
+
+7. **“Os médiuns” (pp. 103–108).** Inicia uma exposição seriada sobre mediunidade, com categorias de médiuns involuntários/naturais, sensitivos/impressivos, auditivos, falantes e videntes, remetendo a *O Livro dos Médiuns*. O texto afirma que a mediunidade não seria, em si, estado patológico nem incompatível com saúde; admite risco de abuso e critica experiências que submetessem médiuns frágeis a torturas morais ou físicas. Recomenda evitar medo e superstição, recordando danos associados a crenças em demônios e possessões. Para manifestações incômodas, propõe ascendência moral e moralização dos Espíritos. O número termina com continuação da tipologia e erratas do n.º 2 (p. 108).
+
+#### A controvérsia com o *Jornal do Commercio*: divergência não resolvida
+
+A tese de Alessandro Santos da Rocha, ao tratar dos textos defensivos da *Revista Espírita* contra críticas do *Jornal do Commercio*, cita as expressões “epidemia das mais perigosas que a febre amarela” e “fábrica de doidos”, remetendo a março de 1875, n.º 3, p. 117. Contudo, o fac-símile da Hemeroteca identificado como n.º 3 termina na paginação impressa 108, e não contém página 117. A busca textual no PDF tampouco localizou “Jornal do Commercio”, “epidemia” ou “fábrica de doidos”.
+
+**Conclusão:** a referência secundária “n.º 3, p. 117” não está confirmada pelo exemplar digital examinado. Pode haver erro de paginação, erro no número do fascículo, divergência entre exemplares/encadernações ou referência a outro texto. Não atribuir a resposta ao n.º 3 até localizar a página 117 e conferir a fonte usada por Rocha.
+
+Fonte secundária: ROCHA, Alessandro Santos da. *A imprensa espírita e suas estratégias pedagógicas em fins do Império brasileiro (1869–1882)*, tese UEM, 2014: https://ppe.uem.br/teses-e-dissertacoes-1/teses-1/2014/2014-alessandro-santos-da-rocha.pdf. Trecho indexado: https://pt.scribd.com/document/481481311/ROCHA-ALESSANDRO-SANTOS-DA
+
+#### Síntese histórica
+
+O n.º 3 articula debate médico e saúde mental, circulação internacional de relatos, narrativa moral atribuída a Espírito, cosmologia dos fluidos e educação mediúnica. Mostra a revista como espaço de seleção, reprodução e elaboração de repertório transnacional, não apenas como boletim de atividades do Grupo Confúcio. A capa identifica A. da Silva Netto como redator, mas não identifica autoria individual de cada seção; não atribuir automaticamente todo o conteúdo a ele.
+
+**Pendências:** localizar os artigos originais do *Jornal do Commercio* de 1874–1875; resolver a referência à p. 117; cotejar “Vista espiritual” e “Theoria dos fluidos” com as obras de Kardec; identificar as fontes francesas do relato de Kirkup e dos Aissaouas; avançar para o n.º 4 (abril de 1875).
+
+**Estado dos fascículos:** n.º 1 — leitura mediada por transcrições acadêmicas, leitura direta integral pendente; n.º 2 — leitura direta realizada; n.º 3 — leitura direta realizada, com divergência bibliográfica registrada; n.ºs 4–6 — leitura direta pendente.
