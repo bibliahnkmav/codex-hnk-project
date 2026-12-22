@@ -149,3 +149,96 @@ A nota anterior que sugeria uma trajetória simples de crescimento “Short → 
 - Saadia Gaon, *Sefer Yetzirah* e excertos do comentário, trad. inglesa a partir de Lambert: https://www.themathesontrust.org/papers/judaism/saadia.pdf
 - Zohar Online, texto e tradução do Capítulo III, com notas lexicais e textuais: https://www.zoharonline.org/sefer-yetzirah/english/text/chapter-3/
 
+
+## 13. Fase XXXIX-D — Cotejo ampliado das correspondências e dos atos (§§27–34 / Cap. III, 3:3–8)
+
+**Estado:** comparação de traduções e testemunhos editoriais; ainda não é colação diplomática integral de todas as recensões.
+
+### 13.1. Correspondências cosmológicas e antropológicas
+
+| Domínio | Alef א | Mem מ | Shin ש |
+|---|---|---|---|
+| Elemento governado | רוח — ruach: sopro/espírito | מים — mayim: águas | אש — esh: fogo |
+| Mundo (עולם, olam) | אויר — ar | ארץ — terra | שמים — céus |
+| Ano (שנה, shanah) | רויה — revayah: plenitude/saturação; traduzida contextualmente como temperança/moderação | קור — qor: frio | חום — chom: calor |
+| Ser humano (נפש, nefesh) | גויה — geviyah: tronco/corpo | בטן — beten: ventre/abdômen | ראש — rosh: cabeça |
+| Permutação masculina | אמ"ש — AMSh | מא"ש — MASh | שא"מ — ShAM |
+| Permutação feminina | אש"ם — AShM | מש"א — MShA | שמ"א — ShMA |
+
+A tabela sintetiza a sequência de reinado e selamento transmitida nas versões consultadas. As grafias e a presença das permutações não são uniformes em todos os testemunhos: na tradução comentada de Zohar Online, por exemplo, a combinação masculina/feminina de Shin aparece como nota editorial com referência abreviada a um testemunho, enquanto Kaplan a imprime no corpo da tradução da Short Version. Não normalizar essas diferenças.
+
+### 13.2. O problema de רויה (revayah)
+
+O termo hebraico רויה não deve ser traduzido automaticamente como “estação temperada” nem como “umidade”. A nota lexical da edição de Zohar Online associa-o a saciedade, plenitude ou saturação; no contexto de calor e frio, o tradutor opta por “mildness” (moderação/amenidade), como estado intermediário atribuído ao sopro. A reprodução portuguesa baseada em Lipiner usa “temperado”; Kaplan também usa “temperate”. Uma fonte comparativa de traduções antigas registra “umidade” em Kalisch. Portanto:
+- “temperado” é uma escolha contextual tradicional, não tradução lexical inequívoca;
+- “umidade” representa uma tradição tradutória distinta, mas não deve ser adotada sem justificação;
+- “plenitude/saturação” preserva o campo lexical, mas pode não comunicar a função cosmológica no contexto;
+- proposta de tradução de estudo: “moderação (plenitude equilibradora)”, mantendo nota lexical e sem fixar ainda a redação HNK.
+
+### 13.3. נפש (nefesh) e גויה (geviyah): não confundir as categorias
+
+A tradução de Kaplan verte נפש (nefesh) como “Soul” (alma). A tradução comentada de Zohar Online observa que, neste trecho, a enumeração cabeça–ventre–tronco recomenda “human being” (ser humano), porque o próprio texto descreve regiões corporais. Ela distingue explicitamente נפש (nefesh) de גוף (guf, corpo) e de גויה (geviyah, tronco/corpo). Lipiner usa “Corpo” no título do domínio e “peito” como correspondência de Alef. Essas escolhas devem permanecer documentadas:
+- “Alma” não é tradução neutra de nefesh em todos os contextos;
+- “Ser humano” é contextualmente defensável para a tríade anatômica;
+- “Corpo” é a opção da reprodução portuguesa derivada de Lipiner;
+- “peito” não deve ser automaticamente substituído por “tronco” sem avaliar a leitura anatômica e o testemunho usado.
+
+### 13.4. Peito, tronco e corpo: a correspondência de Alef
+
+O termo גויה (geviyah) é traduzido por Zohar Online como “trunk”, com nota de que pode denotar corpo ou tronco; Kaplan traz “chest”; Lipiner também traz “peito”. O Gra Version em Zohar Online emprega “trunk” na sequência de correspondências. A leitura “peito” é, portanto, atestada em traduções da Short Version, enquanto “tronco” representa outra opção de tradução contextual. Não se trata de simples erro que possa ser corrigido sem indicar a recensão/edição.
+
+### 13.5. Os verbos do processo
+
+Na tradução comentada de Zohar Online, 3:5 usa:
+- חקק — haqaq: gravar/inscrever;
+- חצב — chatsav: talhar/cinzelar;
+- צרף — tseraf: combinar/refinar/associar;
+- חתם — chatam: selar.
+
+A nota editorial distingue חתם (selar) de צור (formar), verbo usado no correspondente trecho da versão Gra. A reprodução de Lipiner usa “formou, talhou, combinou e selou”; Kaplan usa “engrave, carve, permute, seal”. Essa variação verbal tem valor recensional e tradutório: não uniformizar todos os verbos como “criar”.
+
+Em 3:6–8, המליך (himlikh) é traduzido como “fez reinar” ou “entronizou”; קשר לו כתר expressa “ligou/atou uma coroa a ele”; צרפן זה עם זה descreve combinação; חתמ/צר formas o ato final de selar/formar conforme a recensão. A tradução final deverá apresentar o hebraico, a forma verbal e a opção portuguesa adotada.
+
+### 13.6. A ordem da tríade
+
+A ordem dos elementos muda conforme o domínio:
+- Mundo: ar, água, fogo.
+- Ano: fogo, água, sopro.
+- Ser humano: fogo, água, sopro.
+
+Não reordenar tudo para manter Alef-Mem-Shin em primeiro lugar. A sequência das palavras no texto é parte da transmissão e não deve ser substituída por uma tabela didática sem nota.
+
+### 13.7. Divergência de numeração
+
+Na reprodução portuguesa baseada em Lipiner, o capítulo apresenta 8 versículos. Na página de Kaplan, a numeração 3:4 aparece duas vezes: primeiro para Ano e depois para Alma. Zohar Online organiza o capítulo em 3:1–3:8, com o bloco Ano e Ser Humano dentro de 3:4. Para evitar confusão, o CODEX deve citar sempre capítulo/versículo da edição indicada e, quando necessário, acrescentar a numeração de parágrafo de Hayman. Não converter automaticamente “§27–34” em “3:3–8” sem declarar a tabela de correspondência usada.
+
+## 14. Quadro de decisão tradutória — proposta, não aprovada
+
+| Termo | Opções atestadas | Proposta de estudo | Cautela |
+|---|---|---|---|
+| רוח (ruach) | espírito, sopro, vento | sopro (ruach), com nota “espírito” | Não reduzir a fenômeno físico |
+| רויה (revayah) | temperado, mildness/moderação, umidade; campo de plenitude/saturação | moderação (plenitude equilibradora) | Decisão aberta |
+| נפש (nefesh) | alma, ser vivente, ser humano | ser humano neste contexto anatômico | Preservar nefesh no aparato |
+| גויה (geviyah) | peito, tronco, corpo | tronco, com variante “peito” | Não afirmar que as opções são idênticas |
+| חקק / חצב / צרף / חתם | gravar / talhar / combinar / selar | manter quatro verbos distintos | Evitar homogeneização |
+| המליך | fazer reinar, entronizar | entronizar (fazer reinar) | Registrar sentido literal |
+
+## 15. Consequência para o Guia HNK
+
+Nenhuma ficha aprovada de Alef, Mem ou Shin foi alterada. O cotejo identificou decisões de tradução que podem afetar a descrição das correspondências:
+1. a opção “peito” versus “tronco” para Alef;
+2. a opção “temperado” versus “moderação/umidade” para revayah;
+3. a designação do domínio como Corpo, Alma ou Ser Humano;
+4. a tradução dos verbos de formação e selamento.
+
+Esses pontos deverão ser apresentados como propostas editoriais independentes, com justificativa e aprovação explícita antes de qualquer mudança nas fichas.
+
+## 16. Fontes desta etapa
+
+- ZOHAR ONLINE, Elizeu A. Souza, *Sefer Yetzirah — Chapter III*, tradução e notas, especialmente 3:3–8 e notas 60–73: https://www.zoharonline.org/sefer-yetzirah/english/text/chapter-3/
+- Sefaria, *Sefer Yetzirah 3:8*, texto hebraico e tradução: https://www.sefaria.org/Sefer_Yetzirah.3.8?lang2=en&with=all
+- Kaplan, Aryeh, *Sefer Yetzirah*, Short Version, Cap. III: https://psyche.com/psyche/txt/kaplan_sy_short.html
+- Reprodução portuguesa baseada em Lipiner, Livro 1, Capítulo III: https://seferyetzirah.com.br/download/Livro1.pdf
+- Zohar Online, Gra Version, Capítulo III, para comparação de redação e verbos: https://www.zoharonline.org/sefer-yetzirah/english/text/gra-version/chapter-3/
+
+**Conclusão:** a matriz cosmológica das Três Mães está comparada em nível de traduções e edições consultáveis. A escolha HNK para revayah, nefesh e geviyah permanece aberta; a colação manuscrita e a identificação recensional definitiva da tradução baseada em Lipiner permanecem pendentes.
