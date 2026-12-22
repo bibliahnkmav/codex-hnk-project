@@ -248,11 +248,13 @@ exporter version. The CLI refuses to overwrite an existing output file.
 
 ### Read API
 
-Import from `@hnk/lucidity-contract/v2-publication` or the local module. The
-module exposes `createLucidityReadApi`, `verifyLucidityPublicProjection` and
-`exportLucidityPublicProjection`. The Read API validates the projection schema
-and digest before serving lookups, deterministic filtering and bounded pagination.
-It does not import SQLite Store and exposes no write, review or authority methods.
+Import the browser-safe Read API from `@hnk/lucidity-contract/v2-publication`.
+It exposes asynchronous `createLucidityReadApi` and
+`verifyLucidityPublicProjection`, using Web Crypto SHA-256 and no Node or SQLite
+imports. The separate Node-only exporter is available from
+`@hnk/lucidity-contract/v2-publication-exporter` (or the offline CLI). The Read API
+validates the projection schema and digest before serving lookups, deterministic
+filtering and bounded pagination. It exposes no write, review or authority methods.
 
 ### Validation
 
