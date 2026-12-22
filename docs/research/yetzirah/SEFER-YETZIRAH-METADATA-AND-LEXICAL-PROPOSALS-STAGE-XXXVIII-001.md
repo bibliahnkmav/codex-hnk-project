@@ -2,7 +2,7 @@
 
 **ID:** HNK-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001
 **Data:** 2026-12-22
-**Estado:** PROPOSTA EDITORIAL PARA APROVAÇÃO — NÃO APLICADA ÀS 22 FICHAS
+**Estado:** APROVADA E IMPLEMENTADA — FASE XXXVIII
 
 ## 1. Governança
 
@@ -93,4 +93,4 @@ Nenhuma alteração individual será aplicada até decisão específica sobre P1
 - HAYMAN, A. Peter. Sefer Yesira: Edition, Translation and Text-Critical Commentary. Tübingen: Mohr Siebeck, 2004.
 - BAR-ASHER, Avishai. Estudo da forma antiga atestada na Genizá. Tarbiz, v. 89, n. 2, 2023, pp. 231–323.
 
-**Disposição:** proposta publicada para decisão. As 22 fichas continuam aprovadas em seu conteúdo vigente.
+**Disposição:** decisões P1–P4 aprovadas e implementadas. As 22 fichas permanecem aprovadas; as alterações são documentais e lexicais pontuais, sem reescrever o conteúdo autoral HNK.
