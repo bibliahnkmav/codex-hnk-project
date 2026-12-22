@@ -108,7 +108,7 @@ Fez a letra Mem reinar sobre as águas e ligou a ela uma coroa; combinou-as uma 
 
 **Tradução de estudo**
 
-Fez Shin reinar sobre o fogo e ligou a ela uma coroa; combinou-as uma com a outra e formou por meio delas os céus no mundo, o calor no ano e a cabeça no ser vivente, masculino e feminino: o masculino em שמא (ShAM) e o feminino em שאמ (ShAM).
+Fez Shin reinar sobre o fogo e ligou a ela uma coroa; combinou-as uma com a outra e formou por meio delas os céus no mundo, o calor no ano e a cabeça no ser vivente, masculino e feminino: o masculino em שמא (ShMA) e o feminino em שאמ (ShAM).
 
 **Nota:** as formas de combinação são transcritas conforme o testemunho consultado; devem ser conferidas letra por letra na imagem da edição e no aparato de Hayman antes de fixar a transliteração final. Em particular, não confundir a ordem das letras com a vocalização ou com o nome das letras.
 
