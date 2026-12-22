@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { pathToFileURL } from 'node:url';
 import { applyLucidityChangeSet, canonicalizeJcs, lucidityStateDigest } from './v2-store.mjs';
@@ -27,20 +27,6 @@ export class LucidityPublicationError extends Error {
 const fail = (code, message, details) => { throw new LucidityPublicationError(code, message, details); };
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const sha256 = bytes => 'sha256:' + createHash('sha256').update(bytes).digest('hex');
-function snapshotDigestFor(backupPath) {
-  const hash = createHash('sha256');
-  const separator = String.fromCharCode(0);
-  const main = readFileSync(backupPath);
-  hash.update('database' + separator + main.length + separator);
-  hash.update(main);
-  const walPath = backupPath + '-wal';
-  if (existsSync(walPath)) {
-    const wal = readFileSync(walPath);
-    hash.update('wal' + separator + wal.length + separator);
-    hash.update(wal);
-  } else hash.update('wal' + separator + 'absent' + separator);
-  return 'sha256:' + hash.digest('hex');
-}
 const validate = (fn, value, label) => {
   if (typeof fn !== 'function') fail('VALIDATOR_REQUIRED', label + ' validator is required.');
   const result = fn(value);
@@ -117,7 +103,7 @@ function replayRecord(db, row, recordId, validateRecord, validateEvent) {
   if (version !== row.version || digest !== row.state_digest || canonicalizeJcs(state) !== canonicalizeJcs(current)) {
     fail('STORE_REPLAY_MISMATCH', 'Event replay does not reproduce current Record: ' + recordId);
   }
-  return current;
+  return { record: current, events: rows.map(item => JSON.parse(item.body_json)) };
 }
 
 /**
@@ -135,19 +121,21 @@ export function exportLucidityPublicProjection({
   if (revoked.size) {
     // Revocations are preserved in the manifest but never appear in the active projection.
   }
-  const snapshotDigest = snapshotDigestFor(backupPath);
   const db = new DatabaseSync(backupPath, { readOnly: true });
   let projection;
   try {
     const integrity = db.prepare('PRAGMA integrity_check').all();
     if (integrity.length !== 1 || integrity[0].integrity_check !== 'ok') fail('SQLITE_INTEGRITY_FAILED', 'SQLite integrity_check did not return ok.');
     const records = [];
+    const sourceRows = [];
     const findRecord = db.prepare('SELECT body_json, version, state_digest FROM records WHERE record_id = ?');
     for (const entry of [...manifest.entries].sort((a, b) => compareText(a.recordId, b.recordId))) {
       if (revoked.has(entry.recordId)) fail('PUBLICATION_REVOKED', 'Revoked Record cannot be exported: ' + entry.recordId);
       const row = findRecord.get(entry.recordId);
       if (!row) fail('PUBLISHED_RECORD_NOT_FOUND', 'Manifest refers to a Record absent from the backup: ' + entry.recordId);
-      const record = replayRecord(db, row, entry.recordId, validateRecord, validateEvent);
+      const replayed = replayRecord(db, row, entry.recordId, validateRecord, validateEvent);
+      const record = replayed.record;
+      sourceRows.push({ recordId: entry.recordId, record, events: replayed.events });
       const recordDigest = lucidityStateDigest(record);
       if (entry.recordDigest !== recordDigest) fail('RECORD_DIGEST_MISMATCH', 'Manifest Record digest does not match current Record: ' + entry.recordId);
       const fields = {};
@@ -158,6 +146,7 @@ export function exportLucidityPublicProjection({
       }
       records.push({ recordId: entry.recordId, fields });
     }
+    const snapshotDigest = sha256(Buffer.from(canonicalizeJcs(sourceRows), 'utf8'));
     projection = {
       schemaVersion: 'HNK-LUCIDITY-PUBLIC-PROJECTION-V0.1',
       source: { repository: 'bibliahnkmav/codex-hnk-project', commit: sourceCommit.toLowerCase(), snapshotDigest },
