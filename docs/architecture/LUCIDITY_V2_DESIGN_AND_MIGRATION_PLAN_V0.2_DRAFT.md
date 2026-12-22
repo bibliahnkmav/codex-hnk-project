@@ -350,3 +350,16 @@ A proposta define dois blocos sequenciais:
 **Limites:** nenhuma publicação real, nenhuma alteração de manifesto para liberar Records, nenhuma escrita, revisão ou decisão de autoridade na UI; nenhum acesso SQLite/Store no browser; sem endpoint HTTP, migração V1, dual-write, rollout, alteração Record/Event V0.3, Store, Bridge/Telemetry, Etapa 5 ou outros projetos.
 
 **Estado:** proposta documental publicada; aguarda AS específico para implementação da Etapa 4B.2. Etapa 5 não autorizada. F-01 permanece aberto até integração e conformidade dos consumidores serem demonstradas.
+
+
+## 22. Autorização e execução da Etapa 4B.2 (2026-12-22)
+
+O proprietário respondeu **“AUTORIZO TODAS AS RECOMENDAÇÕES”** após a proposta específica da Etapa 4B.2. A aprovação foi aplicada exclusivamente aos blocos 4B.2-A e 4B.2-B sequenciais, conforme a proposta V0.1. DEC-2026-12-22-016 formaliza a autorização; CHAT-046 registra o histórico.
+
+**4B.2-A autorizada:** gerar/revisar/validar/versionar lockfile completo do workspace; comprovar instalação congelada em runner limpo; corrigir workflow Day 001 para build/export estático e servir diretório exportado respeitando `basePath` e `trailingSlash`; validar E2E de base.
+
+**4B.2-B autorizada após gate A:** integrar Read API browser-safe; validar schema oficial Draft 2020-12 e digest; consumir projeção pública válida vazia, manifesto vazio e zero Records reais; integrar Day 001 preservando `LEGACY_UNCLASSIFIED`; estados vazios/válidos/falha segura; testes, typecheck, build/export, E2E, documentação e CI.
+
+**Restrições:** não publicar Records reais; não alterar manifesto para liberá-los; sem escrita/revisão/autoridade pela UI; sem SQLite/Store/Node no browser; sem API HTTP/serviço externo; sem alteração Record/Event V0.3, Store, Bridge/Telemetry; sem migração V1, dual-write, rollout ou desativação V1; sem alterações em outros projetos. Etapa 5 permanece NÃO AUTORIZADA. F-01 permanece aberto até conformidade sistêmica comprovada.
+
+**Estado:** implementação em andamento. A execução começa pelo bloco A; B não começa antes de instalação congelada e E2E estático de base aprovados.
