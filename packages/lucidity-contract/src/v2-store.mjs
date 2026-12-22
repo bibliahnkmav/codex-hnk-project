@@ -25,7 +25,7 @@ export function canonicalizeJcs(value) {
     if (typeof v==='string') { need(unicodeOk(v),'JCS_INVALID_UNICODE','Invalid Unicode at '+p); return JSON.stringify(v); }
     if (typeof v==='boolean') return v?'true':'false';
     if (typeof v==='number') { need(Number.isFinite(v),'JCS_INVALID_NUMBER','Non-finite number at '+p); return JSON.stringify(v); }
-    if (Array.isArray(v)) return '['+v.map((x,i)=>{need(Object.hasOwn(v,i),'JCS_SPARSE_ARRAY','Sparse array at '+p);return walk(x,p+'['+i+']');}).join(',')+']';
+    if (Array.isArray(v)) { const parts=[]; for(let i=0;i<v.length;i++){need(Object.hasOwn(v,i),'JCS_SPARSE_ARRAY','Sparse array at '+p);parts.push(walk(v[i],p+'['+i+']'));} return '['+parts.join(',')+']'; }
     need(obj(v),'JCS_UNSUPPORTED_VALUE','Unsupported JSON value at '+p);
     const proto=Object.getPrototypeOf(v); need(proto===Object.prototype||proto===null,'JCS_UNSUPPORTED_OBJECT','Non-JSON object at '+p);
     return '{'+Object.keys(v).sort().map(k=>{
