@@ -55,3 +55,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 4. Atualizar este índice junto do registro de conversa.
 5. Não apresentar resumos parciais como leitura integral de chats indisponíveis.
 6. Não incluir credenciais, segredos ou dados pessoais sensíveis.
+
+- [2026-12-22 — Aprovação e implementação da Fase XXXVIII do Sêfer Yetzirá](chat-history/CHAT-2026-12-22-001-YETZIRAH-PHASE-38-APPROVAL.md)
