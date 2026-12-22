@@ -157,3 +157,9 @@ A verificação confirma a edição de trabalho, a paginação impressa e as col
 As referências de Kaplan são aqui tratadas como fonte editorial secundária e instrumento de comparação, não como substituto de Hayman, Bar-Asher ou dos manuscritos.
 
 **Efeito sobre as fichas:** nenhuma ficha aprovada foi modificada nesta atualização. A padronização dos campos nas fichas deve ser apresentada como proposta editorial específica, com preservação das aprovações anteriores.
+
+## 9. Retificação lexical — Massas/Hemsess (Fase XXXVII)
+
+A Tabela 48, p. 219, imprime **Massas** na coluna Short para Ayin. O comentário de Kaplan, pp. 212–213, informa que Massas ou Hemsess aparecem em outras versões no lugar de Dakkin, e explica que normalmente designam o omaso de ruminantes. Assim, “hemsess” na ficha Ayin não é a forma impressa na célula Short da Tabela 48; a proposta de padronização é usar “Massas”, com nota sobre a variante Hemsess. Não alterar a ficha sem aprovação específica.
+
+Para Tsadi e Qof, manter Kivah e Korkeban transliterados. Kaplan registra interpretações anatômicas divergentes; não fixar equivalentes humanos modernos como certezas. Ver SEFER-YETZIRAH-LEXICAL-DOSSIER-STAGE-XXXVII-001.md.
