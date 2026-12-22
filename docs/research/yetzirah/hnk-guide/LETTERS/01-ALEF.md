@@ -6,7 +6,18 @@
 **Valor numérico:** 1  
 **Elemento:** Ar
 
-## Camada textual
+## Proveniência e controle textual
+
+- **Fonte textual de trabalho:** Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo*, tradução portuguesa, Imago, 1992; reprodução digital SY-HNK-LIVRO-1.
+- **Edição consultada:** Imago, 1992; a paginação impressa e os dados do testemunho hebraico subjacente ainda não foram confirmados.
+- **Recensão/coluna:** não identificada de modo independente na reprodução consultada; não atribuir uma recensão específica sem cotejo.
+- **Locus:** capítulo III, versículos indicados na referência textual desta ficha.
+- **Forma original/transliteração:** a ficha utiliza a forma portuguesa da tradução de Lipiner; não constitui transliteração nem tradução HNK independente do hebraico.
+- **Variantes relevantes:** numeração e segmentação dependem da edição consultada; não presumir identidade entre recensões.
+- **Estado da verificação:** tradução portuguesa de trabalho identificada; paginação impressa e testemunho hebraico subjacente pendentes.
+- **Limite da evidência:** as correspondências são reportadas conforme Lipiner; não se afirma colação manuscrita independente.
+
+## ## Camada textual
 
 Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especialmente vv. 2–6, Alef integra as três letras Mães. A passagem apresenta o Ar como elemento intermediário entre Fogo e Água. As correspondências registradas nessa tradução para Alef incluem Ar, espaço/Ar, tempo temperado e corpo/peito.
 
