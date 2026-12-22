@@ -363,3 +363,21 @@ O proprietário respondeu **“AUTORIZO TODAS AS RECOMENDAÇÕES”** após a pr
 **Restrições:** não publicar Records reais; não alterar manifesto para liberá-los; sem escrita/revisão/autoridade pela UI; sem SQLite/Store/Node no browser; sem API HTTP/serviço externo; sem alteração Record/Event V0.3, Store, Bridge/Telemetry; sem migração V1, dual-write, rollout ou desativação V1; sem alterações em outros projetos. Etapa 5 permanece NÃO AUTORIZADA. F-01 permanece aberto até conformidade sistêmica comprovada.
 
 **Estado:** implementação em andamento. A execução começa pelo bloco A; B não começa antes de instalação congelada e E2E estático de base aprovados.
+
+
+## 23. Bloqueio de export estático e ajuste arquitetural 4B.2 (2026-12-22)
+
+A implementação autorizada demonstrou que `apps/web` não pode ser exportado estaticamente como previsto em 4B.2 V0.1: há 23 Route Handlers em `apps/web/app/api/`, incluindo endpoints privados Node que recebem Request/query e validam autorização Bearer. O build falhou em `/api/correspondences` e `/api/research/artifacts`. O Day 001 existente também inclui prática interativa com Supabase e gravação.
+
+**Não serão removidos nem congelados esses endpoints.** Não será aplicada configuração `force-static` a handlers que dependem de headers/query, nem será desativado typecheck ou criado backend HTTP novo.
+
+**Evidências 4B.2-A:**
+- Lockfile pnpm 12.22.0 com boot document pinado e project document com 57 importadores; 765 pacotes e snapshots.
+- Instalação congelada validada.
+- Servidor estático: 3/3 testes aprovados.
+- Next Webpack compilou; TypeScript concluiu após declarações dos módulos JS importados.
+- Export estático de `apps/web` falhou pelos Route Handlers privados dinâmicos; browser E2E não executado.
+
+**Proposta de ajuste:** manter `apps/web` e APIs privadas sem alteração funcional e criar `apps/web-static` como consumidor somente leitura, com Day 001 legado `LEGACY_UNCLASSIFIED` e projeção pública vazia. Proposta: `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_ARCHITECTURE_ADJUSTMENT_V0.1_DRAFT.md`; histórico CHAT-047.
+
+**Estado:** DEC-016 continua autorizando a implementação da proposta 4B.2 V0.1, mas o ajuste de arquitetura para novo consumidor estático exige AS específico. Até lá, não iniciar `apps/web-static`, não alterar endpoints e não integrar PR #110. Etapa 5 permanece não autorizada; nenhum Record real publicado; F-01 permanece aberto.
