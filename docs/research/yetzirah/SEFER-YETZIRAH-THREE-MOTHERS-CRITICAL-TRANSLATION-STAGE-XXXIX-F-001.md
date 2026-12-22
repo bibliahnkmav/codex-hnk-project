@@ -99,7 +99,7 @@ Fez Alef reinar sobre o sopro e ligou a ela uma coroa; combinou-as uma com a out
 
 **Tradução de estudo**
 
-Fez a letra Mem reinar sobre as águas e ligou a ela uma coroa; combinou-as uma com a outra e formou por meio delas a terra no mundo, o frio no ano e o ventre no ser vivente, masculino e feminino: o masculino em מאש (MAS h) e o feminino em משא (MShA).
+Fez a letra Mem reinar sobre as águas e ligou a ela uma coroa; combinou-as uma com a outra e formou por meio delas a terra no mundo, o frio no ano e o ventre no ser vivente, masculino e feminino: o masculino em מאש (MASh) e o feminino em משא (MShA).
 
 ### III:9
 **Hebraico**
