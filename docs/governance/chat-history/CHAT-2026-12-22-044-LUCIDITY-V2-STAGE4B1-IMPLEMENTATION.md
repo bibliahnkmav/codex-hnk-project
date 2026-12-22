@@ -57,7 +57,7 @@ Nenhum arquivo de UI/consumidor foi alterado. Não há endpoint HTTP, migração
 
 ## 7. Ajustes após a primeira execução de CI
 
-A primeira execução da suíte identificou que o backup online SQLite pode manter arquivos WAL/SHM auxiliares. O exportador inicialmente os rejeitava, embora a API de backup do Store produza uma cópia consistente. A regra foi corrigida: o exportador permanece read-only e agora calcula o digest do snapshot sobre o arquivo principal e o WAL, quando presente, verificando que ambos permanecem estáveis durante a exportação. O arquivo SHM não é conteúdo persistente do banco e não integra o digest.
+A primeira execução da suíte identificou que o backup online SQLite pode manter arquivos WAL/SHM auxiliares e que a abertura/fechamento read-only pode alterar a presença do sidecar após a leitura. Em vez de usar bytes físicos do arquivo SQLite como digest de origem, o contrato foi refinado: o digest do snapshot é calculado sobre a lista canônica e ordenada dos Records explicitamente selecionados e seus históricos completos de Events. Isso mantém determinismo mesmo quando ocorre checkpoint WAL e evita ler/publicar Records não selecionados.
 
 A revisão arquitetural também separou a API de leitura em módulo browser-safe (v2-publication-read.mjs), sem imports Node/SQLite, usando Web Crypto SHA-256 de forma assíncrona. O exportador Node-only ficou isolado em v2-publication.mjs, exposto pelo subpath v2-publication-exporter. O subpath v2-publication agora aponta somente para a Read API browser-safe.
 
