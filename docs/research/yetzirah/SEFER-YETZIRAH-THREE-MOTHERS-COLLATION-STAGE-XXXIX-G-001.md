@@ -332,6 +332,62 @@ As seções 2.11 e 2.12 registram etapas históricas da investigação e não de
 
 Fonte: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=89
 
+
+## 2.14. Análise gramatical de חותם בטבעת ומחולל בזכר ונקבה
+
+### 1. חותם — campo lexical e forma
+
+A raiz חתם significa “selar”, “fechar por selo” ou “aplicar um selo”. O substantivo חותם designa selo/sinete ou anel-sinete; a forma verbal חותם pode ser particípio qal masculino singular, “selando/aquele que sela”. Sem vocalização manuscrita, a sequência consonantal permite mais de uma análise formal. Contudo, a coordenação com ומחולל favorece provisoriamente a leitura verbal: dois particípios/ações paralelas.
+
+A construção bíblica בְּטַבַּעַת הַמֶּלֶךְ, “com o anel do rei” (Ester 8:8, 10), demonstra que ב + טבעת pode expressar instrumento: “com/por meio de um anel”. Portanto, “selar com um anel-sinete” é lexicalmente mais sólido do que “estar unido dentro de um anel”. Isso não resolve ainda se o anel é imagem literal, técnica ou cosmológica no contexto.
+
+### 2. ומחולל — ação de produzir/gerar
+
+A forma מחולל é compatível com particípio piel masculino singular de חולל, verbo que pode significar causar, produzir, fazer surgir ou gerar. Há paralelos bíblicos relevantes:
+- דברים לב:יח — מחוללך, “aquele que te gerou/formou”;
+- ישעיהו נא:ב — תחוללכם, “aquela que vos gerou”;
+- משלי כה:כג — תחולל גשם, “produz/faz surgir a chuva”.
+
+Assim, “e produz/gera” é uma possibilidade lexical fundamentada. Não se deve escolher “cria” em sentido teológico absoluto sem demonstrar que o contexto exige esse valor.
+
+### 3. בזכר ונקבה — domínio ou modalidade
+
+זכר ונקבה significa literalmente “macho/masculino e fêmea/feminino”. A preposição ב pode marcar esfera, modo ou configuração: “em masculino e feminino”, “na forma masculina e feminina” ou “como masculino e feminino”. A frase não especifica por si só se a referência é exclusivamente biológica, simbólica, cosmológica ou linguística. A leitura deve permanecer descritiva, sem introduzir uma teoria posterior de polaridades.
+
+### 4. Sintaxe provisória
+
+A hipótese sintática mais econômica é tratar אמש como sujeito coletivo (as três letras AMSh) e חותם ומחולל como dois particípios coordenados:
+“AMSh sela com um anel-sinete e produz/gera em masculino e feminino.”
+
+A concordância singular é compatível com um conjunto de letras tratado como unidade, mas a ausência de vocalização e o caráter conciso do texto permitem outras segmentações. Também é possível que a frase seja nominal ou que o agente esteja implícito. A hipótese verbal é preferível por ora, não definitiva.
+
+### 5. Tradução de trabalho recomendada
+
+“AMSh sela com um anel-sinete e faz surgir [as configurações] masculina e feminina.”
+
+Colchetes indicam complemento explicativo não expresso literalmente no hebraico. Para uma tradução mais estrita:
+“AMSh sela com um anel e produz em masculino e feminino.”
+
+Não adotar “AMSh está unido/selado em um anel”: essa formulação transforma uma provável ação ativa em estado passivo e não é a melhor leitura lexical da sequência.
+
+### 6. Limites e distinções
+
+- A imagem do anel-sinete é coerente com o campo semântico de חתם e טבעת, e encontra paralelo material em Ester 8:8, 10.
+- A expressão não deve ser confundida automaticamente com “selado com seis anéis” em outras passagens/recensões ou em comentários medievais. O comentário de Ramban/Azriel sobre seis anéis é testemunho interpretativo posterior e não determina a sintaxe desta frase.
+- A leitura lexical não prova que as letras sejam, por si, agentes independentes; “sujeito coletivo AMSh” é uma análise sintática, não uma afirmação metafísica.
+- “Masculino e feminino” não autoriza reduzir a passagem a reprodução humana nem importar categorias modernas de gênero.
+
+### 7. Fontes lexicais e paralelos
+
+- BDB/HALOT, raiz חתם: selar, aplicar selo; חותם: selo/sinete. Ver também Ester 8:8, 10, com בְּטַבַּעַת הַמֶּלֶךְ. Consulta lexical: https://www.blueletterbible.org/lexicon/h2856/rvr60/wlc/0-1/ e https://www.blueletterbible.org/lexicon/h2368/nasb20/wlc/0-12/
+- Léxico de חוֹלֵל/חולל: produzir, causar, gerar; paralelos em Deuteronômio 32:18, Isaías 51:2 e Provérbios 25:23. Consulta: https://www.milononline.net/מחלל/1028560
+- Bar-Asher, *Tarbiz* 89/2 (2023), p. impressa 248 [18], unidade 4 do capítulo III, texto principal recuperado: “אמש *חותם בטבעת ומחולל בזכר ונקבה”. PDF institucional: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=22
+- Comentário de Ramban/Azriel ao capítulo III, útil como história da recepção da imagem do sinete, não como testemunho textual primário: https://www.zoharonline.org/sefer-yetzirah/english/ramban/chapter-3/
+
+### 8. Estado da decisão
+
+A análise favorece “selar com um anel-sinete” e “produzir/gerar em masculino e feminino”. A tradução fica classificada como **proposta lexical-gramatical**, não como tradução crítica aprovada. Próximo passo: examinar a nota/aparato associada ao asterisco em *חותם e cotejar a unidade com Hayman e com o testemunho manuscrito da Genizá.
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
