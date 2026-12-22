@@ -195,6 +195,10 @@ Localizado o artigo integral de Bar-Asher (Tarbiz 89/2, 2023), incluindo o apên
 
 Consulta direta à versão integral extraída do artigo (páginas impressas 240–244) confirmou que a forma antiga genizática é organizada em blocos lemmáticos: §§17–22 “ar, água e fogo”; §§45–55 “três mães simples”, entre outros agrupamentos. Isso demonstra que a seção “Três Mães” da edição capitular posterior não deve ser alinhada mecanicamente por número de capítulo. A transcrição palavra por palavra dos §§45–55 ainda exige conferência visual das páginas impressas 252–260, pois o OCR hebraico é falho. Ver relatório XXXIX-G atualizado.
 
+## 6.11 Retificação da paginação do apêndice de Bar-Asher
+
+A indicação anterior de páginas impressas 252–260 para o bloco das Três Mães foi retificada: o apêndice experimental começa mais adiante; as páginas 278–284 já exibem a reconstrução e discussão dos primeiros lemas. A faixa exata dos §§45–55 ainda precisa ser delimitada no PDF. Não transcrever com base na paginação anterior. Ver relatório XXXIX-G, seção 2.7.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
