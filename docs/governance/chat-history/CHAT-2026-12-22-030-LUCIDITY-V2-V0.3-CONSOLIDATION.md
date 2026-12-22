@@ -57,3 +57,22 @@ Fazer revisão cruzada de consistência entre especificação, schemas e catálo
 **Elemento CODEX:** T04 — remediação F-01.
 **Progresso:** consolidação documental V0.3 publicada.
 **Falta:** revisão cruzada, aprovação normativa, autorização de implementação, testes e migração controlada.
+
+
+## 5. Refinamentos da revisão cruzada após publicação
+
+A revisão de consistência entre especificação e schemas identificou e corrigiu:
+- referência do schema Event V0.3 para a definição `reference` do Record V0.3, evitando dependência acidental do schema V0.2;
+- metadados sourceRef, sourceCommit e sourceByteDigest corretamente classificados como opcionais quando indisponíveis;
+- alocação explícita de recordId para a família operacional legada, sem reutilizar subjectId;
+- exigência de `authorityDecision.supersededBy` para identificar o registro sucessor;
+- sequência e digest do estado anterior obrigatórios para eventos posteriores à criação.
+
+Commits adicionais:
+- Event schema referência V0.3: `ced43453dbd37dd2bd7cf99231d487c34ab0f725`
+- Mapping envelope: `95eb00e4ed3dcc181df1a4aab3992653ef9f783c`
+- Record successor reference: `23f77078de0028f45a6215cfd59b2dce3c82d565`
+- Especificação successor reference: `1d63ad7210e6f6e9410a4e387900b7b225b5d232`
+- Event previous-state digest: `bc9c17bd34999758a284312faa49b496b29b66e7`
+
+A revisão cruzada foi estática. Os três artefatos JSON foram recuperados e parseados com sucesso. Isso não equivale a validação formal Draft 2020-12 nem a testes de runtime. A V0.3 continua candidata e F-01 permanece aberto.
