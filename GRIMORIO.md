@@ -159,7 +159,13 @@ O laboratório documenta hipóteses, experimentos, projetos e artefatos. Uma hip
 
 Os estados não são intercambiáveis. A aprovação editorial de um documento não equivale a canonização, liberação de runtime ou autorização de prática.
 
-## 13. Inventários de conhecimento e classificação 7×7
+## 13. Pesquisa textual e inventários de conhecimento
+
+- [Revisão Textual Comparativa — Sêfer Yetzirá V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_COMPARATIVE_REVIEW_V0.1.md) — comparação das 3 Mães, 7 Duplas e 12 Simples; variantes, recensões e pendências.
+- [Inventário Editorial das 22 Letras V0.1](docs/product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md).
+- [Crosswalk Editorial 7×7 V0.3](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md).
+
+## 13.1 Inventários anteriores
 
 - [Guia HNK das 22 Letras — Inventário Editorial V0.1](docs/product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md) — 3 Mães, 7 Duplas e 12 Simples; fontes, correspondências, camadas textual/interpretativa/HNK e pendências.
 - [Crosswalk Editorial 7×7 V0.3](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md) — 63 unidades catalogadas, 13 células mapeadas; V0.2 preservada.
