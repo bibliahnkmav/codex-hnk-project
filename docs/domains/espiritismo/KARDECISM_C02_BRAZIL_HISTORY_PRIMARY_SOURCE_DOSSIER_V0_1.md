@@ -516,3 +516,122 @@ O texto de Wantuil atribui ao Decreto n.º 2.711, de 19/12/1860, a exigência de
 - WANTUIL, Zêus. “Luís Olímpio Teles de Menezes — Pré-história do Espiritismo no Brasil”: https://www.febnet.org.br/wp-content/uploads/2012/06/Teles-de-Menezes.pdf
 
 **Estado da diligência:** infraestrutura de pesquisa e canal institucional confirmados; processo administrativo original ainda não localizado; séries e códigos arquivísticos específicos ainda não identificados. A próxima etapa é pesquisar os instrumentos ATOM/inventários por variantes nominais e, se necessário, solicitar ao APEB apenas a identificação da série/código de referência do expediente de 1871–1872.
+
+
+## 5. Rio de Janeiro: Grupo Confúcio, Sociedade Deus, Cristo e Caridade e redes institucionais (1873–1884)
+
+**Estado desta seção:** pesquisa historiográfica inicial com referências a documentos primários e periódicos digitalizados; ainda não constitui edição documental nem narrativa final. A documentação normativa original do Grupo Confúcio e da Sociedade Deus, Cristo e Caridade precisa ser localizada e examinada diretamente.
+
+### 5.1 Contexto anterior à organização formal
+
+A presença de ideias espíritas na Corte antecede o Grupo Confúcio. A história institucional publicada pela atual Federação Espírita do Estado do Rio de Janeiro (FERJ, anteriormente CEERJ) registra notícias e circulação de textos em português desde a década de 1860, incluindo referência a artigo do *Jornal do Commercio* de 23 de setembro de 1863, citado pela *Revue Spirite* de julho de 1864. O estudo acadêmico de Marcos Moreira Marques também distingue a circulação inicial de ideias e práticas da formação de entidades organizadas: para o autor, é sobretudo na década de 1870 que se pode falar de movimento, entendido como articulação de ideias, práticas, propaganda e formação de grupos.
+
+**Leitura crítica:** não confundir presença de leitores, sessões privadas, práticas de cura ou circulação de livros com a existência de uma associação formal. O Grupo Confúcio representa uma etapa de institucionalização, não o começo absoluto de toda presença espírita na cidade.
+
+Fontes:
+- FERJ/CEERJ, “Formação e trajetória do movimento espírita no Estado do Rio de Janeiro”: https://www.ceerj.org.br/portal/artigo/69-areas/607-movimentoespiritarj
+- MARQUES, Marcos Moreira. “A ciência espírita: da França a sua chegada ao Rio de Janeiro imperial”, *Interações*, v. 17, n. 2, 2022, pp. 276–296: https://periodicos.pucminas.br/interacoes/article/download/27529/20151
+
+### 5.2 Grupo Confúcio (1873)
+
+A data de 2 de agosto de 1873 é reiterada por fontes institucionais e historiográficas como marco de constituição da Sociedade de Estudos Espíritas — Grupo Confúcio. A compilação histórica disponibilizada pela FEB afirma que se tratava de sociedade regular, com estatutos impressos, voltada a dirigir o Espiritismo e orientar sua propaganda. O estudo de Alexander Jabert, tese de doutorado em História das Ciências e da Saúde (Casa de Oswaldo Cruz/Fiocruz, 2008), cita a finalidade estatutária do grupo: estudo dos fenômenos relativos às manifestações espíritas e de suas aplicações às ciências morais, históricas e psicológicas. Como Jabert remete a Wantuil para esse excerto, trata-se de citação documental mediada, não de leitura direta do estatuto nesta investigação.
+
+A FERJ/CEERJ também afirma que o regulamento determinava adesão aos princípios de *O Livro dos Espíritos* e *O Livro dos Médiuns*. A formulação exata e o alcance dessa regra devem ser conferidos no regulamento original antes de serem tratados como transcrição literal.
+
+O artigo acadêmico de Marcos Moreira Marques descreve o grupo como ambiente de encontro de médicos, homeopatas, advogados e políticos, relacionando suas atividades de cura ao uso da homeopatia e à assistência espiritual. O autor destaca o lema “Fora da Caridade não há Salvação”. A página institucional da FERJ reproduz uma variante mais extensa: “Sem caridade não há salvação; sem caridade não há verdadeiro espírita.” A divergência recomenda não fixar uma forma única do lema sem examinar o estatuto, cabeçalhos de publicações ou documentos contemporâneos.
+
+**Ponto interpretativo:** não definir o Grupo Confúcio simplesmente como “científico” em oposição a uma sociedade posterior “religiosa”. Essa classificação aparece na historiografia e na memória institucional, mas a própria finalidade estatutária citada inclui aplicações às ciências morais, históricas e psicológicas, e o lema enfatiza caridade. O grupo deve ser estudado em sua combinação histórica de investigação dos fenômenos, filosofia moral, práticas de cura e propaganda.
+
+Fontes:
+- JABERT, Alexander. *De médicos e médiuns: medicina, espiritismo e loucura no Brasil da primeira metade do século XX*. Tese (Doutorado em História das Ciências e da Saúde), Casa de Oswaldo Cruz/Fiocruz, 2008, especialmente o trecho sobre a fundação e o objetivo estatutário do Grupo Confúcio: https://ri.ufs.br/bitstream/riufs/729/1/MedicosMediunsEspiritismo.pdf
+- FERJ/CEERJ, “Formação e trajetória...”: https://www.ceerj.org.br/portal/artigo/69-areas/607-movimentoespiritarj
+- FEB, verbete histórico “Grupo Confúcio”, que cita Duílio Lena Bérni e a obra memorialística *Brasil, coração do mundo, pátria do Evangelho*: https://www.sistemas.febnet.org.br/site/versaoimpressaoVoc.php?CodAaz=932
+- MARQUES, 2022, pp. 289–290: https://periodicos.pucminas.br/interacoes/article/download/27529/20151
+
+**Pendência primária:** localizar o estatuto/regulamento impresso de 1873, identificar seus artigos completos, subscritores, cargos, endereço, regras de admissão, objetivos e duração. Também localizar a notícia contemporânea de fundação referida pela literatura posterior.
+
+### 5.3 Traduções e circulação editorial
+
+A bibliografia associa o Grupo Confúcio à tradução para o português das quatro primeiras obras da Codificação por Joaquim Carlos Travassos, médico homeopata que utilizou o pseudônimo Fortúnio. O artigo de Marques atribui ao grupo a promoção dessas traduções; a história institucional da FERJ/CEERJ também associa as primeiras traduções ao núcleo. A tese de Jabert registra as publicações pela Garnier: *O Livro dos Espíritos*, *O Livro dos Médiuns* e *O Céu e o Inferno* em 1875, e *O Evangelho segundo o Espiritismo* em 1876.
+
+A afirmação de que o grupo “traduziu” as obras deve ser entendida como organização ou promoção editorial, não como autoria coletiva das traduções. A atribuição pessoal a Travassos/Fortúnio precisa ser confirmada em folhas de rosto, prefácios e anúncios de cada edição. Não estender essa atribuição automaticamente à quinta obra da Codificação, *A Gênese*.
+
+**Significado histórico:** a circulação de livros em português ampliou as condições de leitura direta e debate doutrinário na Corte. É necessário, contudo, estudar as edições concretas — tiragens, datas, editor, tradutor declarado, paratextos, reedições e distribuição — em vez de deduzir o alcance social apenas da existência das traduções.
+
+### 5.4 *Revista Espírita* do Grupo Confúcio (1875)
+
+O catálogo digital do IAPSOP identifica uma publicação intitulada *Revista Espírita: publicação mensal de estudos psychologicos, feita sob os auspícios de alguns espíritas*, redigida por A. da Silva Netto, com o primeiro número datado de janeiro de 1875, no Rio de Janeiro. O catálogo descreve seis números e caracteriza o periódico como órgão da Sociedade de Estudos Espíritas — Grupo Confúcio. A exposição documental do Centro de Cultura, Documentação e Pesquisa do Espiritismo (CCDPE) reproduz a capa do primeiro número, com a indicação “Primeiro anno — N. 1 — Janeiro de 1875”, e atribui a redação a A. da Silva Netto.
+
+O catálogo do IAPSOP informa que o periódico se inspirava na *Revue Spirite* de Allan Kardec, reproduzia textos dessa matriz e tratava também de magnetismo, sonambulismo, mitologia e lendas populares. Essas observações são descrições catalográficas secundárias; devem ser testadas pela leitura de cada número. A fonte consultada indica seis fascículos, de janeiro a junho de 1875, mas o inventário de cada exemplar, sua paginação e eventuais lacunas precisam de conferência.
+
+Fontes:
+- IAPSOP, registro e coleção digital da *Revista Espírita* (Rio de Janeiro): https://iapsop.com/archive/materials/revista_espirita_rio_de_janeiro/index.html
+- CCDPE, exposição “150 Anos de Espiritismo”, seção de periódicos raros, reprodução da capa do primeiro número: https://larbomrepouso.com.br/wp-content/uploads/2020/04/Exposi%C3%A7%C3%A3o-150-Anos-de-Espiritismo-b-Se%C3%A7%C3%A3o-1%C2%AA-Exposi%C3%A7%C3%A3o-de-Peri%C3%B3dicos-Raros.pdf
+- MARQUES, 2022, p. 289: https://periodicos.pucminas.br/interacoes/article/download/27529/20151
+
+**Pendência prioritária:** abrir e inventariar os seis números, registrando sumário, autoria, textos traduzidos/reproduzidos, posição sobre Kardec e Roustaing, magnetismo, sonambulismo, práticas de cura, correspondência e anúncios. O periódico é uma fonte primária central para a autocompreensão do grupo, mas ainda não foi submetido aqui a leitura integral.
+
+### 5.5 Sociedade de Estudos Espíritas Deus, Cristo e Caridade (1876)
+
+A data de 23 de março de 1876 aparece na história institucional da FERJ/CEERJ e na página do Centro Espírita Terezinha de Jesus (CETJ). O artigo de Marcos Moreira Marques descreve a Sociedade como formada por dissidentes do Grupo Confúcio e associa sua orientação a participantes que entendiam o Espiritismo como religião. Entre os nomes ligados ao núcleo aparecem Francisco Leite de Bittencourt Sampaio e Antônio Luís Sayão; a fonte institucional atribui a direção inicial a Bittencourt Sampaio.
+
+Essa descrição não autoriza reduzir o grupo a uma única obra ou a uma identidade doutrinária homogênea. A literatura consultada registra o estudo de *O Evangelho segundo o Espiritismo* e de *Os Quatro Evangelhos*, de Jean-Baptiste Roustaing, por participantes como Bittencourt Sampaio, Sayão e Cândido de Mendonça. Isso documenta a presença de Roustaing no ambiente de parte dos integrantes, não prova que todos os membros adotassem integralmente a obra ou que ela fosse a única referência da instituição.
+
+**Questão a investigar:** qual foi a relação institucional entre a Sociedade de Estudos Espíritas Deus, Cristo e Caridade, fundada em 1876, e a Sociedade Acadêmica Deus, Cristo e Caridade, organizada em 1879? A continuidade do nome não deve apagar mudanças de direção, estatuto, finalidade e composição.
+
+Fontes:
+- FERJ/CEERJ, “Formação e trajetória...”: https://www.ceerj.org.br/portal/artigo/69-areas/607-movimentoespiritarj
+- CETJ, “História do Espiritismo”: https://www.cetj.org.br/historia/
+- MARQUES, 2022, pp. 289–290: https://periodicos.pucminas.br/interacoes/article/download/27529/20151
+- ABREU, Martha; PEREIRA, Matheus Serva (orgs.). *Caminhos da liberdade: histórias da abolição e do pós-abolição no Brasil*. Niterói: UFF, 2011, capítulo de Daniel Simões do Valle, pp. 237–241: https://www.historia.uff.br/stricto/files/public_ppgh/hol_2011_CaminhosLiberdade.pdf
+
+### 5.6 Transformação em Sociedade Acadêmica e redes de instituições (1877–1883)
+
+A pesquisa de Marques situa a mudança de denominação para Sociedade Acadêmica Deus, Cristo e Caridade em 1879, sob a direção do professor Afonso Angeli Torteroli, acompanhada de reforma dos estatutos e criação da Academia Espírita de Ciências. O artigo cita o art. 2º dos estatutos publicados em 1881, que previa sustentar uma Academia de Ciências na capital e gabinetes/círculos filiais para observação e estudo de todas as ciências, especialmente as relacionadas à Ciência Espírita. O pesquisador descreve ainda teses exigidas dos membros, cursos, círculos de estudo e conferências mensais na sede da Rua da Alfândega.
+
+Esse trecho oferece uma referência concreta para uma fonte primária: *Capítulo I...* (1881), p. 18, com os estatutos da Sociedade Acadêmica. O documento deve ser localizado e cotejado diretamente antes de se reconstruir toda a organização. A transcrição do artigo é evidência historiográfica de conteúdo estatutário, não substitui a edição original.
+
+A mesma pesquisa registra que a Sociedade respondeu a ataques na imprensa em novembro de 1880; enfrentou resistência do Conselho de Estado ao pedido de registro; foi alvo de ordem de fechamento policial em agosto de 1881; mobilizou-se junto às autoridades e realizou um congresso em setembro de 1881. Segundo o artigo, o congresso buscou organizar o movimento e foi seguido pela criação do Centro da União Espírita do Brasil em outubro de 1881. Esses episódios mostram que a formação de redes não foi apenas expansão espontânea: envolveu disputas de reconhecimento jurídico, controvérsias públicas, tentativas de representação nacional e relações com o poder imperial.
+
+A cronologia institucional divulgada pela FERJ/CEERJ lista ramificações e dissidências: Congregação Espírita Anjo Ismael (1877), Grupo Espírita Caridade (1878), Sociedade Acadêmica Deus, Cristo e Caridade (1879), Grupo Espírita Fraternidade e Grupo dos Humildes (1880), além de outros agrupamentos. A sequência é útil como roteiro de investigação, mas datas, nomes oficiais, vínculos e relações de cisão devem ser confirmados caso a caso por estatutos, atas, anúncios, notícias e periódicos contemporâneos. A própria variedade de organizações recomenda evitar uma narrativa linear em que uma entidade simplesmente substitui a anterior.
+
+Fontes:
+- MARQUES, 2022, pp. 289–291: https://periodicos.pucminas.br/interacoes/article/download/27529/20151
+- FERJ/CEERJ, “Formação e trajetória...”: https://www.ceerj.org.br/portal/artigo/69-areas/607-movimentoespiritarj
+
+### 5.7 Imprensa, abolicionismo e limites da autodefinição institucional
+
+O capítulo de Daniel Simões do Valle, publicado em coletânea acadêmica da UFF, oferece um exemplo importante para a análise crítica da imprensa da Sociedade Acadêmica. Em fevereiro de 1882, a *Revista da Sociedade Acadêmica Deus, Cristo e Caridade* publicou “A Escravidão”, atribuído pelo periódico a José Maria da Silva Paranhos (Visconde do Rio Branco), apresentado como comunicação psicográfica. O artigo historiográfico mostra que a revista não endossou sem reservas a mensagem: sua redação considerou precipitadas algumas posições e afirmou que não fazia apologia da abolição, defendendo a emancipação em ritmo gradual. Em julho de 1882, no artigo “Emancipação”, a revista articulou a escravidão a causas morais e sociais, criticou a concentração fundiária e problematizou a substituição do trabalho escravizado por trabalho livre sem transformação das condições sociais.
+
+Esse material impede duas simplificações: não se deve presumir que a identidade espírita implicasse uma posição abolicionista uniforme; tampouco se deve tratar a imprensa da Sociedade como voz homogênea de todo o movimento. O capítulo de Valle mostra divergências internas, ambiguidades e tensões entre condenação moral da escravidão, gradualismo, receio de ruptura social e propostas de reforma.
+
+O estudo também identifica colaboradores ligados à Sociedade, entre eles Antônio da Silva Neto e Francisco Leite de Bittencourt Sampaio, descritos como abolicionistas e republicanos históricos. A participação individual desses membros deve ser distinguida da posição editorial do periódico e da totalidade dos associados.
+
+Fonte:
+- VALLE, Daniel Simões do. “A abolição da escravidão sob outro prisma: os projetos de reforma na imprensa espírita da Corte, 1881–1888”. In: ABREU, Martha; PEREIRA, Matheus Serva (orgs.). *Caminhos da liberdade*. Niterói: UFF, 2011, pp. 237–256: https://www.historia.uff.br/stricto/files/public_ppgh/hol_2011_CaminhosLiberdade.pdf
+
+### 5.8 Síntese provisória e questões em aberto
+
+A documentação e a historiografia consultadas permitem sustentar, em caráter provisório, a seguinte sequência:
+
+1. **Antes de 1873:** circulação de ideias, livros e sessões privadas na Corte, sem confundir essa presença com associação formal.
+2. **2/8/1873:** constituição do Grupo Confúcio, cuja finalidade estatutária é conhecida nesta etapa por citação acadêmica mediada; estatuto original ainda não examinado.
+3. **1875:** publicação da *Revista Espírita* do Grupo Confúcio, com seis números catalogados, redigidos por A. da Silva Netto; fac-símiles disponíveis para leitura integral.
+4. **23/3/1876:** data atribuída à fundação da Sociedade de Estudos Espíritas Deus, Cristo e Caridade, ligada a dissidentes do Confúcio e a Bittencourt Sampaio.
+5. **1877–1880:** multiplicação de grupos e dissidências; a cronologia precisa ser validada por documentos de cada entidade.
+6. **1879:** transformação da Sociedade em Sociedade Acadêmica Deus, Cristo e Caridade, com direção de Angeli Torteroli e novo programa de estudos científicos, conforme transcrição historiográfica de estatuto de 1881.
+7. **1880–1883:** disputas públicas, busca de reconhecimento, mobilização diante de autoridades, congresso, exposição e tentativa de coordenação por meio do Centro da União Espírita do Brasil.
+8. **1883–1884:** *Reformador* e FEB surgem num cenário já plural, com instituições, periódicos e redes anteriores; não representam o ponto inicial da história espírita brasileira.
+
+**Conclusão interpretativa:** o Rio de Janeiro não foi um centro que simplesmente recebeu uma doutrina pronta e depois a unificou. A experiência fluminense envolveu traduções, práticas de cura, circulação de impressos, experimentação intelectual, divergências sobre a natureza do Espiritismo, disputas jurídicas e iniciativas de coordenação. A rede institucional se formou por cooperação e dissidência simultâneas. Essa leitura deve ser confrontada com a continuidade da pesquisa baiana e com experiências de outras províncias, sem pressupor que a história nacional possa ser reduzida à sucessão Salvador–Rio–FEB.
+
+**Pendências prioritárias para a próxima rodada:**
+- Examinar diretamente os seis números da *Revista Espírita* do Grupo Confúcio (1875), começando pelo n.º 1 e registrando conteúdo e autoria.
+- Localizar o estatuto/regulamento do Grupo Confúcio de 1873 e os estatutos originais da Sociedade Deus, Cristo e Caridade.
+- Localizar *Capítulo I...* (1881), p. 18, e cotejar o art. 2º citado por Marques.
+- Conferir datas e relações de cisão das instituições de 1877–1881 em fontes primárias.
+- Examinar a documentação do congresso de 1881 e do Centro da União Espírita do Brasil.
+- Cotejar as edições Garnier das quatro obras atribuídas a Travassos/Fortúnio.
+- Distinguir documentos contemporâneos, transcrições acadêmicas, memória institucional e literatura memorialística espírita.
+
+**Nota de método:** as categorias “científicos” e “místicos” aparecem na historiografia e na memória do movimento, mas não devem ser transformadas em blocos fixos, homogêneos ou mutuamente exclusivos. São rótulos analíticos que precisam ser contextualizados em cada conflito, instituição e período.
