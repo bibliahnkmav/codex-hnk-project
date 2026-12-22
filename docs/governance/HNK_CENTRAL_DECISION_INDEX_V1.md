@@ -81,6 +81,8 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [Matriz de regras V1→V2 V0.2](../architecture/LUCIDITY_V1_TO_V2_MAPPING_RULES_V0.2_DRAFT.json) | CATÁLOGO DRAFT — NÃO EXECUTÁVEL | Declara envelope, digests, IDs e quarentena; não é migrador. |
 | [Plano Lucidity V2 V0.2](../architecture/LUCIDITY_V2_DESIGN_AND_MIGRATION_PLAN_V0.2_DRAFT.md) | PLANO DOCUMENTAL — NÃO NORMATIVO | Atualiza sequência de aprovação, implementação, testes e migração. |
 | [CHAT-030 — Consolidação Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-030-LUCIDITY-V2-V0.3-CONSOLIDATION.md) | REGISTRO PUBLICADO | Registra AS, artefatos, limites e próximos gates da consolidação documental. |
+| [Revisão crítica cruzada Lucidity V2 V0.3](../audits/LUCIDITY_V2_V0.3_CROSS_REVIEW_2026-12-22.md) | CONCLUÍDA COM CORREÇÕES DOCUMENTAIS | Resolve inconsistências entre especificação e schemas; V0.3 continua candidata não normativa e aguarda deliberação. |
+| [CHAT-031 — Revisão crítica Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-031-LUCIDITY-V2-V0.3-CROSS-REVIEW.md) | REGISTRO PUBLICADO | Registra AS, achados, correções, limites de validação e próximo gate de aprovação normativa. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
