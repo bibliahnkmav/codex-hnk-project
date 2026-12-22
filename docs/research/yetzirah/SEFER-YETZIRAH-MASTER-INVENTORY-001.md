@@ -223,6 +223,10 @@ O fac-símile da página impressa 315 [85], PDF p. 89, foi consultado diretament
 
 A releitura ampliada do texto integral indexado do PDF institucional revelou que a transcrição anterior continha erros além de בוכר/זכר. O texto principal recuperado lê “שלוש אמות אמ״ש ... רוח חק מכריע בינתים. מהן דוגמת שלש שורקת אלף חוץ מכריע בינתים. אמש *חותם בטבעת ומחולל בזכר ונקבה...”. Assim, “אותם” deve ser retirado em favor de “*חותם”; “מה דוממת שין ... אלף חקק” deve ser substituído pela nova leitura provisória “מהן דוגמת שלש ... אלף חוץ”; e “חק” aparece na primeira ocorrência. As seções 2.11–2.12 permanecem como histórico, mas suas transcrições estão superadas. Tradução deve ser refeita, não apenas ajustada. Ver relatório XXXIX-G, seção 2.13.
 
+## 6.18 Análise gramatical de חותם בטבעת ומחולל
+
+A análise lexical favorece חותם como particípio qal de חתם (“selar”) e בטבעת como instrumento (“com/por meio de um anel-sinete”), em paralelo à construção bíblica בְּטַבַּעַת הַמֶּלֶךְ (Ester 8:8, 10). ומחולל pode ser particípio piel de חולל, “produzir/fazer surgir/gerar”, com paralelos em Deuteronômio 32:18, Isaías 51:2 e Provérbios 25:23. בזכר ונקבה indica configuração masculina e feminina, sem definir por si só se o referente é biológico, simbólico ou cosmológico. Tradução provisória recomendada: “AMSh sela com um anel-sinete e faz surgir [as configurações] masculina e feminina.” A sintaxe com AMSh como sujeito coletivo é hipótese preferencial, não certeza. Ver relatório XXXIX-G, seção 2.14.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
