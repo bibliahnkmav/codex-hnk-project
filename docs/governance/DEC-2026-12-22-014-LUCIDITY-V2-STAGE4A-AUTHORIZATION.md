@@ -19,7 +19,7 @@ Adota-se docs/architecture/LUCIDITY_V2_BRIDGE_SEMANTIC_MAPPING_V0.1.md como regr
 - kind=UNRESOLVED, epistemicStatus=NOT_ASSESSED e proofScope=NONE são escolhas conservadoras; não inferem classificação nem prova.
 - Texto e referências de origem são preservados; campos sem representação direta permanecem recuperáveis no dossier-fonte por ID/versão/digest.
 - Review é classificação humana; REVIEWED não significa autoridade canônica.
-- Decisão de autoridade exige explicitHumanDecision=true, decidedBy=TW, decisionId, decidedAt e canonRef válidos.
+- Decisão de autoridade exige explicitHumanDecision=true, decidedBy=TW, decisionId, decidedAt, scope e canonRef válidos.
 - Nenhum default preenche lacunas de proveniência, epistemologia, ator, data ou decisão.
 
 ## 3. Escopo autorizado
