@@ -310,3 +310,27 @@ Fontes:
 4. Conferir a alegação abolicionista em fontes impressas e documentais, sem tratá-la como comprovada apenas por repetição bibliográfica.
 5. Examinar a relação editorial com Roustaing e com os periódicos estrangeiros, distinguindo recepção, reprodução e adesão doutrinária.
 6. Confrontar a coleção IAPSOP com os registros e microfilmes da Biblioteca Nacional e da FFCH/UFBA.
+
+
+### 4.2 Exame do n.º 2 — setembro de 1869: organização, financiamento e autodefinição editorial
+
+O segundo número foi examinado diretamente na cópia digital do IAPSOP. A leitura acrescenta documentação primária importante sobre as condições concretas de produção do periódico e sobre a organização espírita baiana.
+
+**Discurso do Grêmio dos Estudos Espíritas, 8 de março de 1869.** O número publica um discurso apresentado como lido em reunião do Grêmio dos Estudos Espíritas na Bahia, em 8 de março de 1869. O orador descreve a ideia espírita como difundida havia três anos e meio, mas ainda “sem corpo”, e atribui à imprensa a função de levar a doutrina ao público. O texto constitui evidência de que, na memória institucional apresentada pelo próprio periódico, havia um Grêmio de Estudos Espíritas reunido na Bahia antes da publicação do primeiro número do *Écho*. A afirmação sobre a difusão por três anos e meio é autodescrição retrospectiva de 1869; não comprova por si só a data precisa de fundação do grupo nem a continuidade formal desde 1865.
+
+**Financiamento inicial.** O discurso informa que Teles de Menezes havia procurado garantir papel suficiente para manter a publicação por mais de um ano, adquirido diretamente da Europa, com custo superior a 400$000 réis. Como não podia suportar sozinho a despesa, solicitou contribuições aos membros do Grêmio. O texto registra arrecadação de 318$000 réis, lista nominalmente sete contribuintes e declara que eles ficariam isentos da contribuição anual de suas assinaturas por cinco anos. Os nomes e valores devem ser transcritos com cautela, pois a leitura OCR de alguns algarismos e sinais monetários é imperfeita; o fac-símile deve ser usado para a conferência paleográfica final.
+
+**Distinção entre financiamento e assinatura.** O documento mostra um mecanismo concreto de apoio coletivo: contribuições extraordinárias para custear papel e viabilizar a publicação, compensadas por isenção de assinatura. Não é evidência de doação para alforria. Portanto, não se deve confundir esse registro financeiro com a alegação bibliográfica de que parte de cada assinatura seria destinada à libertação de crianças escravizadas.
+
+**Circulação transnacional.** O discurso menciona carta recebida de Casimir Lieutaud, de Oloron-Sainte-Marie, anunciando uma publicação em português impressa na França e destinada à propagação do Espiritismo no Brasil. O texto sustenta que a Bahia deveria ter também um órgão próprio, ligado às necessidades locais. Essa passagem indica que a iniciativa editorial baiana se desenvolvia em diálogo com projetos de circulação internacional, mas também procurava afirmar autonomia editorial regional.
+
+**Morte de Allan Kardec e reorganização parisiense.** O restante do número inclui biografia de Kardec, trechos sobre a organização da Sociedade Parisiense de Estudos Espíritas e a composição do conselho para 1869–1870, além de discursos pronunciados em seu sepultamento. O periódico reproduz material da *Revue Spirite* e de correspondência recebida da França. O número é, assim, fonte para observar como a redação baiana traduziu, selecionou e incorporou notícias sobre a sucessão institucional parisiense após a morte de Kardec. Os dados sobre herança, patrimônio e decisões da sociedade são informações transmitidas pelo periódico a partir de correspondência e reprodução editorial; não devem ser tratados como verificação independente dos atos jurídicos franceses.
+
+**Consequência historiográfica.** O n.º 2 oferece evidência mais direta da infraestrutura social e econômica da imprensa espírita baiana do que a simples ficha catalográfica do periódico: havia um grupo que deliberava, arrecadava recursos, concedia isenções de assinatura e articulava a publicação como instrumento de propaganda doutrinária. Isso não autoriza ainda a classificar o Grêmio como pessoa jurídica, associação formal registrada ou entidade idêntica ao Grupo Familiar de 1865. A relação entre esses nomes e organizações permanece questão de pesquisa.
+
+Fonte primária examinada:
+- *O Écho d’Alêm-Túmulo*, ano I, n.º 2, setembro de 1869, especialmente pp. 58–61 da paginação impressa (PDF IAPSOP): https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n2_sep_1869.pdf
+
+Referência de consulta digital com transcrição pesquisável: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n2_sep_1869.pdf#page=5
+
+**Estado da leitura do conjunto:** número 2 agora examinado em profundidade parcial, com foco no discurso do Grêmio, financiamento e conteúdo sobre Kardec. A leitura integral do número e a conferência de nomes/valores diretamente nas imagens permanecem pendentes. Os números 4 e 5 continuam localizados no catálogo IAPSOP, mas a interface de consulta não disponibilizou seu conteúdo textual nesta rodada; não se registra leitura que não ocorreu.
