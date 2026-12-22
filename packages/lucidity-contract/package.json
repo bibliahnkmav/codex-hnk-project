@@ -7,6 +7,7 @@
     ".": "./src/index.mjs"
   },
   "scripts": {
-    "test": "node --test ./src/index.test.mjs ./src/v2-schema.test.mjs"
+    "test": "node --test ./src/index.test.mjs",
+    "test:v2-contract": "node --test ./src/v2-schema.test.mjs"
   }
 }
