@@ -53,6 +53,26 @@ Fonte: https://www.unirio.br/cchs/ppgh/producao-academica/teses-de-doutorado-e-e
 
 **Cuidado:** a tese é estudo acadêmico sobre período posterior, útil para contextualização e referências, mas não é testemunho contemporâneo de 1865. A data exata, a composição do grupo e sua natureza organizacional ainda precisam de comprovação direta em jornais, atas ou documentos coevos.
 
+
+### 2.3 Conferência do título, da edição francesa declarada e da natureza editorial
+
+O estudo de Magali Oliveira Fernandes, *Vozes do céu — os primeiros momentos do impresso kardecista no Brasil* (Edições Mandacaru, 2003), transcreve na p. 36 uma folha de rosto atribuída ao impresso baiano de 1866. A transcrição apresenta o título extenso:
+
+*Philosophia spiritualista. O spiritismo. Introdução ao estudo da doutrina spiritica, extrahida d'o livro d'os spiritos, publicado por mr. Allan Kardec, e traduzida d'o francez sobre a décima terceira edicção por Luiz-Olympio-Telles-de-Menezes. Membro d'o Instituto-Historico d'a Bahia. Typ. de Camillo de Lellis Masson & C., rua de Santa Barbara, 1866.*
+
+A mesma obra secundária informa lançamento em Salvador em fevereiro de 1866 (p. 36) e transcreve, na p. 37, o texto preliminar intitulado “Lede”, atribuído a Teles de Menezes. Isso amplia substancialmente o registro catalográfico do NUPILL/UFSC, mas continua sendo uma transcrição historiográfica: o exemplar físico/digital original ainda precisa ser localizado para confirmar grafia, composição tipográfica, paginação e integridade.
+
+**Achado documental decisivo para orientar o cotejo:** a *Revue Spirite* de novembro de 1865, ao transcrever a resposta dos baianos ao episódio Déchambre, afirma que, depois da carta, “segue, como resposta e refutação, um extrato muito extenso da introdução de *O Livro dos Espíritos*”. Isso demonstra que a introdução de Kardec já era usada publicamente na controvérsia baiana de 1865. Não prova, sem cotejo, que o folheto de 1866 reproduza exatamente o mesmo trecho, nem que seja tradução integral da introdução ou da obra de Kardec.
+
+Fontes:
+- Magali Oliveira Fernandes, *Vozes do céu* (2003), fichamento/transcrição consultados em reprodução digital: https://pt.scribd.com/document/401698255/FERNANDES-Magali-Oliveira-Vozes-Do-Ceu-Os-Primeiros-Momentos-Do-Impresso-Kardecista-No-Brasil
+- NUPILL/UFSC, registro de *Filosofia do espiritualista*: https://literaturabrasileira.ufsc.br/documentos?id=207876
+- *Revue Spirite*, novembro de 1865, “O Espiritismo no Brasil”: https://www.bibleoftheway.com/ocaminho/TKP/Re65/Nov/Re65NovA03.html
+
+**Conclusão provisória:** a descrição bibliográfica mais precisa, enquanto o exemplar não for examinado, é a de um impresso baiano de 1866 atribuído a Teles de Menezes, apresentado na transcrição de Fernandes como uma introdução ao estudo da doutrina espírita, extraída de *O Livro dos Espíritos* e traduzida do francês sobre a 13ª edição. Não o classificar como tradução integral de *O Livro dos Espíritos*. Também não reduzir a publicação a simples panfleto sem conhecer sua extensão e materialidade.
+
+**Cotejo textual necessário:** localizar a 13ª edição francesa de *Le Livre des Esprits* (1865) em fac-símile; identificar o texto exato da “Introdução ao estudo da doutrina espírita”; comparar a sequência de seções, parágrafos, omissões, acréscimos, terminologia e escolhas tradutórias com o texto de Teles de Menezes, quando o exemplar estiver disponível. A indicação “sobre a décima terceira edição” deve ser tratada como declaração editorial transcrita, não como prova independente de que o tradutor efetivamente usou aquele exemplar específico.
+
 ### 3.1 Conferência historiográfica do episódio do *Diário da Bahia*
 
 A conferência cruzada das fontes permitiu separar dois acontecimentos que haviam sido parcialmente confundidos na formulação preliminar: (a) a publicação seriada do artigo crítico de Amédée Déchambre; (b) a resposta dos espíritas baianos.
