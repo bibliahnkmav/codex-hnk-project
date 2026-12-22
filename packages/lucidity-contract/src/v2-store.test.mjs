@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
+import { DatabaseSync } from 'node:sqlite';
 import { LuciditySqliteStore, applyLucidityChangeSet, canonicalizeJcs, generateLucidityId, lucidityStateDigest } from './v2-store.mjs';
 
 const readSchema = (name) => JSON.parse(readFileSync(new URL('../' + name, import.meta.url), 'utf8'));
@@ -137,7 +138,9 @@ test('appendEvent checks versions, digest chain and changeSet; replay reproduces
 });
 
 test('stale writes and duplicate identifiers are rejected without changing state', (t) => {
-  const { store } = setup(t);
+  const { store, path } = setup(t);
+  const admin = new DatabaseSync(path);
+  t.after(() => admin.close());
   const r = record(), e = createEvent(r);
   store.createRecord(r, e, { idempotencyKey: 'create' });
   const next = structuredClone(r); next.statement = 'stale'; next.audit.version = 2;
@@ -147,17 +150,19 @@ test('stale writes and duplicate identifiers are rejected without changing state
   const newRecord = record();
   const duplicate = { ...createEvent(newRecord), eventId: e.eventId };
   assert.throws(() => store.createRecord(newRecord, duplicate, { idempotencyKey: 'duplicate' }), { code: 'ID_COLLISION' });
-  assert.equal(store.db.prepare('SELECT id FROM id_registry WHERE id=?').get(newRecord.recordId), undefined, 'failed create rolls back the earlier Record ID reservation');
+  assert.equal(admin.prepare('SELECT id FROM id_registry WHERE id=?').get(newRecord.recordId), undefined, 'failed create rolls back the earlier Record ID reservation');
   assert.equal(store.getRecord(r.recordId).version, 1);
 });
 
 test('event rows are protected against update and delete', (t) => {
-  const { store } = setup(t);
+  const { store, path } = setup(t);
+  const admin = new DatabaseSync(path);
+  t.after(() => admin.close());
   const r = record(), e = createEvent(r);
   store.createRecord(r, e, { idempotencyKey: 'create' });
-  assert.throws(() => store.db.prepare('UPDATE events SET body_json=? WHERE event_id=?').run('{}', e.eventId), /EVENTS_APPEND_ONLY/);
-  assert.throws(() => store.db.prepare('DELETE FROM events WHERE event_id=?').run(e.eventId), /EVENTS_APPEND_ONLY/);
-  assert.throws(() => store.db.prepare('INSERT OR REPLACE INTO events(event_id,record_id,event_sequence,body_json,after_digest) VALUES(?,?,?,?,?)')
+  assert.throws(() => admin.prepare('UPDATE events SET body_json=? WHERE event_id=?').run('{}', e.eventId), /EVENTS_APPEND_ONLY/);
+  assert.throws(() => admin.prepare('DELETE FROM events WHERE event_id=?').run(e.eventId), /EVENTS_APPEND_ONLY/);
+  assert.throws(() => admin.prepare('INSERT OR REPLACE INTO events(event_id,record_id,event_sequence,body_json,after_digest) VALUES(?,?,?,?,?)')
     .run(e.eventId, r.recordId, 1, canonicalizeJcs(e), e.afterDigest), /EVENTS_APPEND_ONLY/);
 });
 
@@ -171,10 +176,12 @@ test('JCS orders non-ASCII property names by UTF-16 code units', () => {
 });
 
 test('a failure after Event insertion rolls back both Event and Record update', (t) => {
-  const { store } = setup(t);
+  const { store, path } = setup(t);
+  const admin = new DatabaseSync(path);
+  t.after(() => admin.close());
   const current = record(), created = createEvent(current);
   store.createRecord(current, created, { idempotencyKey: 'create-atomic' });
-  store.db.exec("CREATE TRIGGER force_record_update_failure BEFORE UPDATE ON records BEGIN SELECT RAISE(ABORT,'FORCED_UPDATE_FAILURE'); END;");
+  admin.exec("CREATE TRIGGER force_record_update_failure BEFORE UPDATE ON records BEGIN SELECT RAISE(ABORT,'FORCED_UPDATE_FAILURE'); END;");
   const next = structuredClone(current);
   next.statement = 'must not persist';
   next.audit.version = 2;
@@ -186,34 +193,38 @@ test('a failure after Event insertion rolls back both Event and Record update', 
   }), /FORCED_UPDATE_FAILURE/);
   assert.equal(store.getRecord(current.recordId).version, 1);
   assert.equal(store.listEvents(current.recordId).length, 1);
-  assert.equal(store.db.prepare('SELECT id FROM id_registry WHERE id=?').get(event.eventId), undefined);
-  assert.equal(store.db.prepare('SELECT idempotency_key FROM idempotency WHERE idempotency_key=?').get('atomic-failure'), undefined);
+  assert.equal(admin.prepare('SELECT id FROM id_registry WHERE id=?').get(event.eventId), undefined);
+  assert.equal(admin.prepare('SELECT idempotency_key FROM idempotency WHERE idempotency_key=?').get('atomic-failure'), undefined);
 });
 
 test('SQLite write lock serializes separate connections and fails closed on lock timeout', (t) => {
   const { store, path, v } = setup(t, 30);
+  const lockDb = new DatabaseSync(path, { timeout: 30 });
+  t.after(() => lockDb.close());
   const second = new LuciditySqliteStore({ path, validateRecord: v.record, validateEvent: v.event, busyTimeoutMs: 30 });
   t.after(() => second.close());
   const candidate = record(), event = createEvent(candidate);
-  store.db.exec('BEGIN IMMEDIATE');
+  lockDb.exec('BEGIN IMMEDIATE');
   try {
     assert.throws(() => second.createRecord(candidate, event, { idempotencyKey: 'blocked-write' }), /locked|busy/i);
   } finally {
-    store.db.exec('ROLLBACK');
+    lockDb.exec('ROLLBACK');
   }
   assert.equal(store.getRecord(candidate.recordId), null);
   assert.equal(second.getRecord(candidate.recordId), null);
 });
 
 test('replay detects event tampering and checkpoint verification reports corruption', (t) => {
-  const { store } = setup(t);
+  const { store, path } = setup(t);
+  const admin = new DatabaseSync(path);
+  t.after(() => admin.close());
   const current = record(), event = createEvent(current);
   store.createRecord(current, event, { idempotencyKey: 'create-integrity' });
   store.createCheckpoint(current.recordId);
   assert.equal(store.verifyCheckpoints(current.recordId)[0].valid, true);
-  store.db.exec('DROP TRIGGER events_no_update');
+  admin.exec('DROP TRIGGER events_no_update');
   const corrupted = { ...event, afterDigest: 'sha256:' + '0'.repeat(64) };
-  store.db.prepare('UPDATE events SET body_json=? WHERE event_id=?').run(canonicalizeJcs(corrupted), event.eventId);
+  admin.prepare('UPDATE events SET body_json=? WHERE event_id=?').run(canonicalizeJcs(corrupted), event.eventId);
   assert.throws(() => store.replay(current.recordId), { code: 'REPLAY_AFTER_DIGEST_INVALID' });
   assert.equal(store.verifyCheckpoints(current.recordId)[0].valid, false);
 });
