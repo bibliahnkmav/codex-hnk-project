@@ -139,6 +139,34 @@ Na discussão das pp. 268–274, Bar-Asher explica que a forma genizática distr
 
 **Conclusão operacional:** sabemos agora onde está o apêndice inteiro e como Bar-Asher delimita o bloco das três Mães na estrutura. O trabalho que falta é localizar, dentro das pp. 245–252, o trecho exato do aparato que contém os lemas 45–55 e transcrevê-lo a partir da imagem/PDF, preservando cada sinal editorial.
 
+
+## 2.9. Leitura direta do texto hebraico da edição — pp. 242–249
+
+A versão integral do artigo aberta na Academia.edu expõe o texto hebraico extraído das páginas impressas 242–249. Isso permite corrigir a descrição anterior: a edição experimental não ocupa simplesmente as páginas 245–252 como se fosse um bloco autônomo das Três Mães. A p. 242 já contém a tabela de correspondência entre a divisão proposta por Bar-Asher e a divisão atribuída a Saadia; as pp. 243–244 discutem a estrutura e a ordem das unidades; as pp. 248–249 exibem texto hebraico da edição para as unidades do capítulo/letra ג (Gimel) e suas subseções.
+
+### Evidência legível nas pp. 248–249
+
+Na p. 248, a edição apresenta as subseções §ג1–§ג4. Entre os incipits e conteúdos extraídos com leitura suficientemente reconhecível estão:
+- §ג1: abertura da unidade sobre as dez sefirot;
+- §ג2: fórmula “ומידתן עשר שאין להן סוף” (“e sua medida é dez, que não têm fim”), com observações editoriais e variantes;
+- §ג3: unidade que trata de “אוויר ומים ואש” (ar, água e fogo), explicitamente associada à exposição das três mães/elementos na organização da edição;
+- §ג4: desenvolvimento adicional do bloco, com referências a “מעלה/מטה” (acima/abaixo), “מים” (água) e “רקיע”/termos cosmológicos, mas a extração OCR não permite fixar toda a leitura sem imagem.
+
+Na p. 249, aparecem §ג5–§ג7:
+- §ג5: “שבע כפולות” (sete duplas), com enumeração das letras בגדכפרת e desenvolvimento sobre suas oposições;
+- §ג6: “שתים עשרה פשוטות” (doze simples), com enumeração das letras הוזחטילנסעצק;
+- §ג7: conclusão/fecho da sequência, com fórmula de “mundo, ano e pessoa” e referências a acima/abaixo.
+
+**Precisão de escopo:** estas páginas não são a transcrição do bloco final §§45–55 mencionado na reconstrução estrutural resumida anteriormente. Elas exibem a organização editorial de Bar-Asher em unidades do capítulo ג, incluindo a unidade sobre ar, água e fogo e as listas das sete duplas e doze simples. A identificação do trecho que contém a discussão específica das três letras א־מ־ש e de sua função deve ser feita pelo incipit e pela sequência do texto, não pelo rótulo genérico “Três Mães”.
+
+### Consequência crítica
+
+A confusão anterior entre “três mães”, “ar, água e fogo” e “§§45–55” precisa ser resolvida com base na tabela de correspondência e na edição hebraica efetiva. Não se deve continuar usando §§45–55 como numeração universal do texto, pois essa numeração pertence à organização da forma genizática descrita no estudo e não corresponde automaticamente aos §§ג1–ג7 da edição experimental nem aos capítulos da Long/Short.
+
+### Limite de leitura
+
+O texto hebraico foi consultado em extração HTML/OCR do artigo. Os incipits e termos destacados acima são reconhecíveis, mas a transcrição diplomática integral, sinais de letras parcialmente preservadas, suprimentos e conjecturas precisam ser conferidos visualmente no PDF. Nenhuma leitura paleográfica dos fragmentos físicos foi realizada nesta etapa.
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
