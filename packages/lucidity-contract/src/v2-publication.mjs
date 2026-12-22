@@ -40,12 +40,6 @@ function valueAtPath(root, path) {
     return value[key];
   }, root);
 }
-function assignPath(target, path, value) {
-  const parts = path.split('.');
-  let cursor = target;
-  for (const part of parts.slice(0, -1)) cursor = cursor[part] ??= {};
-  cursor[parts.at(-1)] = value;
-}
 function compareText(a, b) { return a < b ? -1 : a > b ? 1 : 0; }
 
 function validateManifestSemantics(manifest) {
@@ -95,6 +89,7 @@ function replayRecord(db, row, recordId, validateRecord, validateEvent) {
     validate(validateEvent, event, 'Event');
     sequence += 1;
     if (event.recordId !== recordId || event.eventSequence !== sequence ||
+        (sequence === 1 ? event.eventType !== 'RECORD_CREATED' : event.eventType === 'RECORD_CREATED') ||
         event.beforeVersion !== (version === 0 ? null : version) ||
         event.afterVersion !== version + 1 || event.beforeDigest !== digest) {
       fail('STORE_HISTORY_CHAIN_INVALID', 'Event sequence, version or digest chain is invalid: ' + recordId);
