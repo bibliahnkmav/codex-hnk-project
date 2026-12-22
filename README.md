@@ -104,3 +104,8 @@ O snapshot executivo consolidado está em:
 ## Regra operacional atual
 
 **CODEX-core-first.** Prioridade: concluir e estabilizar conteúdo, contratos, regras, dados, proveniência, validação e governança no repositório. Depois, aplicativos e sistemas poderão consumir interfaces versionadas. Nenhum consumidor poderá redefinir o cânone ou a lógica central.
+
+
+### Inventários editoriais do grimório
+- [Inventário das 22 Letras HNK V0.1](docs/product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md)
+- [Crosswalk Editorial 7×7 V0.3](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md)
