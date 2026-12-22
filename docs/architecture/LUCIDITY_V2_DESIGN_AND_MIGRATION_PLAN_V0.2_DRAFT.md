@@ -234,3 +234,22 @@ A proposta submete para decisão específica a implementação de:
 A seleção de backend deverá garantir atomicidade real e priorizar execução local, portabilidade e inspeção GitHub-first, sem serviço externo obrigatório. Commits isolados de arquivos GitHub não serão tratados como transações de domínio.
 
 **Estado:** proposta publicada; aguarda decisão explícita do proprietário. Etapas 4 e 5 continuam não autorizadas. A proposta não altera DEC-011, schemas V0.3 ou V1, e não autoriza Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout. F-01 permanece aberto.
+
+
+## 16. Etapa 3 — autorização, backend e primeiro incremento (2026-12-22)
+
+O proprietário respondeu \`AS\` à proposta específica de Registry e Event Store. A autorização e a escolha do backend foram registradas na DEC-2026-12-22-013.
+
+**Backend de referência:** SQLite local por \`node:sqlite\`, com Node.js 22.21.x fixado no CI. A API nativa é classificada oficialmente como Stability 1.1 — Active development; essa limitação foi aceita e registrada como risco explícito. Não há serviço de banco externo obrigatório. O banco operacional local não é sincronizado como arquivo Git em tempo real.
+
+**Primeiro incremento em revisão no PR #101:**
+- registry transacional de IDs Record/Event por store;
+- escrita atômica de Record+Event;
+- Event Store append-only com triggers de proteção;
+- controle de versão, sequência, before/after digest e changeSet;
+- idempotência e conflito para chave reutilizada com payload diferente;
+- canonicalização JCS/RFC 8785 e SHA-256 do estado Record;
+- replay integral e checkpoints verificáveis;
+- testes automatizados e CI V2 ampliado.
+
+**Limites ainda não encerrados:** o PR está em revisão e aguarda CI. A Etapa 3 não está concluída. Precisam ser avaliados os resultados reais de CI, concorrência entre conexões/processos, rollback sob falhas, corrupção do histórico/checkpoints e eventuais ajustes de contrato operacional. Não há integração de consumidores, migração V1, Bridge, Telemetry, APIs ou UI. F-01 permanece aberto.
