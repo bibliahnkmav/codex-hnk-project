@@ -62,3 +62,5 @@ export function transitionExplicitCanonDecision(previousRecord, decision, teleme
   const event = createLucidityTransition({ ...meta, subjectId: next.subjectId, from: previousRecord, to: next, reason: telemetry.reason ?? 'Explicit human canon decision changed Lucidity state.', canonRefs: next.canonRefs });
   return Object.freeze({ record: next, event });
 }
+
+export * from './v2.mjs';

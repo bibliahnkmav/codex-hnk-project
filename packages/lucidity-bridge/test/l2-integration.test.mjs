@@ -5,7 +5,7 @@ import { createEvidenceReviewGate, applyHumanEvidenceReview } from "@hnk/evidenc
 import { addSynthesisRegistry, createEvidenceSynthesis, evidenceSynthesisReport } from "@hnk/evidence-synthesis";
 import { sha256Canonical } from "@hnk/experiment-attestation";
 import { replicationRegistryProjection, validateReplicationRegistry } from "@hnk/replication-registry";
-import { lucidityFromClaimDossier, lucidityFromHumanReview, approveLucidityCanon } from "../src/index.mjs";
+import { bridgeClaimDossierToLucidity, bridgeHumanReviewToLucidity, attachExplicitCanonDecision } from "../src/index.mjs";
 
 function metricSignature() {
   const base = { metric_id: "M-LUCIDITY", metric_type: "SCALE", label: "Lucidity score", unit: "points", evidence_source: "SELF_REPORT", timepoint: "POST", evaluation_criterion: "Descriptive direction only." };
@@ -32,7 +32,7 @@ test("real Claim Dossier -> Human Review -> Lucidity stays non-canonical until s
   const group = evidenceSynthesisReport(source).groups[0];
   const dossier = createClaimDossier({ claim_id: "CLAIM-L2-001", statement: "The linked records show a descriptively higher score under the experimental condition.", scope: "DESCRIPTIVE", authored_by: "HUMAN-REVIEWER", created_at: "2026-09-22T14:00:00Z", synthesis: source, evidence_links: [{ link_id: "LINK-L2-001", metric_signature_digest: group.metric_signature_digest, relation: "CONSISTENT_WITH", rationale: "Two eligible registries converge descriptively in the HIGHER direction." }], gaps: ["Small number of registries."], conflicts: [], notes: ["No causal or metaphysical claim is made."] });
 
-  const evidenceState = lucidityFromClaimDossier(dossier);
+  const evidenceState = bridgeClaimDossierToLucidity(dossier);
   assert.equal(evidenceState.state, "EVIDENCE_ATTACHED");
   assert.ok(evidenceState.evidenceRefs.length > 0);
   assert.equal(evidenceState.canonRefs.length, 0);
@@ -42,13 +42,13 @@ test("real Claim Dossier -> Human Review -> Lucidity stays non-canonical until s
   assert.equal(pending.automatic_canon_promotion, false);
 
   const reviewedGate = applyHumanEvidenceReview(pending, dossier, { outcome: "ACCEPT_AS_DESCRIPTIVE_SUMMARY", reviewer: "TW", reviewed_at: "2026-09-22T14:10:00Z", explicit_human_signal: "APPROVED_FOR_DESCRIPTIVE_REVIEW", rationale: "The wording remains inside the descriptive evidence scope.", unresolved_questions: ["Replication breadth remains limited."] });
-  const reviewed = lucidityFromHumanReview(evidenceState, reviewedGate);
+  const reviewed = bridgeHumanReviewToLucidity(dossier, reviewedGate);
   assert.equal(reviewed.state, "REVIEWED");
   assert.equal(reviewed.canonRefs.length, 0);
 
-  assert.throws(() => approveLucidityCanon(reviewed, { decisionId: "CANON-L2-001", canonRef: "canon:claim-l2-001", humanDecision: false }), /explicit human canon decision/);
+  assert.throws(() => attachExplicitCanonDecision(reviewed, { decisionId: "CANON-L2-001", canonRef: "canon:claim-l2-001", explicitHumanDecision: false }), /explicitHumanDecision=true/);
 
-  const canonical = approveLucidityCanon(reviewed, { decisionId: "CANON-L2-001", canonRef: "canon:claim-l2-001", humanDecision: true });
+  const canonical = attachExplicitCanonDecision(reviewed, { decisionId: "CANON-L2-001", canonRef: "canon:claim-l2-001", explicitHumanDecision: true, decidedBy: "TW", decidedAt: "2026-09-22T14:15:00Z" });
   assert.equal(canonical.state, "CANON_APPROVED");
   assert.deepEqual(canonical.canonRefs, ["canon:claim-l2-001"]);
   assert.ok(canonical.reviewRefs.length > 0);

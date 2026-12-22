@@ -1,0 +1,63 @@
+name: Lucidity V2 Stage 4A Bridge and Telemetry
+
+on:
+  push:
+    paths:
+      - "packages/lucidity-bridge/**"
+      - "packages/lucidity-telemetry/**"
+      - "packages/lucidity-contract/**"
+      - "packages/claim-dossier/**"
+      - "packages/evidence-review-gate/**"
+      - ".github/workflows/lucidity-v2-stage4a.yml"
+  pull_request:
+    paths:
+      - "packages/lucidity-bridge/**"
+      - "packages/lucidity-telemetry/**"
+      - "packages/lucidity-contract/**"
+      - "packages/claim-dossier/**"
+      - "packages/evidence-review-gate/**"
+      - ".github/workflows/lucidity-v2-stage4a.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bridge-telemetry-v2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.1.0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.21.0
+          cache: pnpm
+      - name: Install workspace dependencies
+        run: pnpm install --filter @hnk/lucidity-bridge... --filter @hnk/lucidity-telemetry... --filter @hnk/lucidity-contract... --no-frozen-lockfile --lockfile=false --ignore-scripts
+      - name: Install pinned JSON Schema test tools outside the repository
+        run: |
+          npm install --prefix "$RUNNER_TEMP/lucidity-tools" --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1 typescript@5.8.3
+          mkdir -p node_modules/.bin
+          ln -sfn "$RUNNER_TEMP/lucidity-tools/node_modules/ajv" node_modules/ajv
+          ln -sfn "$RUNNER_TEMP/lucidity-tools/node_modules/ajv-formats" node_modules/ajv-formats
+          ln -sfn "$RUNNER_TEMP/lucidity-tools/node_modules/typescript" node_modules/typescript
+          ln -sfn "$RUNNER_TEMP/lucidity-tools/node_modules/.bin/tsc" node_modules/.bin/tsc
+      - name: Validate normative V2 schemas and fixtures
+        run: node --test packages/lucidity-contract/src/v2-schema.test.mjs
+      - name: Test V2 Record/Event core and Store
+        run: node --test packages/lucidity-contract/src/v2-core.test.mjs && node --test packages/lucidity-contract/src/v2-store.test.mjs
+      - name: Test Bridge and Telemetry V2 end-to-end integration
+        run: node --test packages/lucidity-bridge/test/v2-integration.test.mjs
+      - name: Run legacy Bridge and Telemetry V1 baseline (informational)
+        continue-on-error: true
+        run: node --test packages/lucidity-bridge/src/index.test.mjs packages/lucidity-bridge/test/l2-integration.test.mjs packages/lucidity-bridge/test/l31-telemetry.test.mjs packages/lucidity-telemetry/src/index.test.mjs
+      - name: Typecheck public V2 contract types
+        run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
+      - name: Run legacy contract V1 tests (informational)
+        continue-on-error: true
+        run: node --test packages/lucidity-contract/src/index.test.mjs

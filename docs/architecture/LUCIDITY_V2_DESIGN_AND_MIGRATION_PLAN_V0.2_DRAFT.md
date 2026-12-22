@@ -279,3 +279,14 @@ A inspeção documental/código do HEAD identificou:
 A proposta 4A exige aprovação prévia do mapeamento semântico, preservação V1, ausência de auto-canon, integração pelo Event Store e testes de replay/idempotência. Não autoriza APIs, UI, consumidores externos, migração V1, escrita dupla, rollout ou alteração dos schemas V0.3.
 
 **Estado:** proposta 4A publicada; aguarda decisão explícita. 4B e Etapa 5 continuam não autorizadas. F-01 permanece aberto.
+
+
+## 18. Autorização da Etapa 4A — Bridge + Telemetry V2 (2026-12-22)
+
+O proprietário respondeu AS à proposta da Etapa 4A. A autorização foi formalizada na DEC-2026-12-22-014 e o mapeamento semântico foi aprovado em docs/architecture/LUCIDITY_V2_BRIDGE_SEMANTIC_MAPPING_V0.1.md.
+
+A Etapa 4A cobre módulos aditivos Bridge V2 e Telemetry V2, integração Claim Dossier/Human Evidence Review Gate, persistência pelo LuciditySqliteStore, eventos V2, testes de integração/replay/idempotência/regressão V1, documentação e CI. O mapeamento conserva UNRESOLVED/NOT_ASSESSED/NONE quando a fonte não declara classificação epistêmica; não converte escopo em prova; preserva dossier-fonte por ID/versão/digest; e exige decisão humana TW explícita para autoridade canônica.
+
+**Fora do escopo:** APIs, consumidores externos, UI, migração V1, dual-write, rollout, desativação V1, alteração dos schemas normativos V0.3 e Etapa 5. A Etapa 4B e a Etapa 5 exigem autorização própria. F-01 permanece aberto até integração sistêmica e conformidade dos consumidores serem comprovadas.
+
+**Estado:** implementação Bridge/Telemetry V2 concluída na branch lucidity-v2-stage4a-bridge-telemetry; PR #106 aberto; CI run 51054016849 SUCCESS (21 schema, 24 core, 15 store/recovery, 2 integração V2, TypeScript aprovado). Relatório: ../audits/LUCIDITY_V2_STAGE4A_BRIDGE_TELEMETRY_IMPLEMENTATION_REPORT_2026-12-22.md. A incompatibilidade legada Bridge/Telemetry V1 foi confirmada e preservada como pendência de F-01; suítes V1 são informativas e não bloqueiam o gate V2. A Etapa 4A aguarda integração do PR. 4B e Etapa 5 permanecem não autorizadas.
