@@ -306,3 +306,24 @@ Proposta: `LUCIDITY_V2_STAGE4B_READ_API_PUBLICATION_AND_CONSUMERS_PROPOSAL_V0.1_
 Registro: `../governance/chat-history/CHAT-2026-12-22-043-LUCIDITY-V2-STAGE4B-PROPOSAL.md`.
 
 **Estado:** proposta documental publicada após AS para preparação. 4B.1 aguarda autorização explícita de implementação; 4B.2 e Etapa 5 não autorizadas. Nenhum código/app/schema/Store foi alterado nesta fase. F-01 permanece aberto.
+
+
+## 20. Autorização e implementação da Etapa 4B.1 — Read API e publicação controlada (2026-12-22)
+
+O proprietário respondeu **AS** à autorização específica da Etapa 4B.1. A decisão foi formalizada em `docs/governance/DEC-2026-12-22-015-LUCIDITY-V2-STAGE4B1-AUTHORIZATION.md`.
+
+**Escopo autorizado:** Read API de domínio sem escrita; schema de projeção pública independente de Record/Event V0.3; schema e manifesto de publicação por ID exato e allowlist de campos; exportador offline determinístico e fail-closed; fixtures/testes; documentação e CI isolado.
+
+**Invariantes de publicação:**
+- SQLite permanece fonte operacional; o exportador abre backup/cópia consistente em modo read-only.
+- O manifesto vazio não publica nada. Cada Record exige digest esperado, campos exatos e decisão humana completa (referência, responsável, data, escopo e justificativa).
+- Autoridade canônica e revisão não concedem permissão de divulgação.
+- Revogação é explícita, preserva referência decisória e impede exportação; a entrada ativa deve ser removida.
+- O exportador valida integridade SQLite, schema Record/Event, histórico integral de Events, digest do Record, origem/commit e schema/digest da projeção.
+- A Read API serve apenas projeção validada, com filtros permitidos e paginação determinística; não importa o Store e não expõe escrita.
+
+**Artefatos em implementação:** `lucidity-public-projection-v0.1.schema.json`, `lucidity-publication-manifest-v0.1.schema.json`, manifesto-exemplo vazio, `src/v2-publication.mjs`, declarações TypeScript, testes, README e workflow de validação dedicado dentro do workflow V2.
+
+**Estado nesta atualização:** autorização formal registrada e implementação submetida à branch `feat/lucidity-v2-stage4b1-publication`; validação CI e revisão final ainda pendentes. Não afirmar conclusão até execução do workflow e conferência dos resultados.
+
+**Limites preservados:** nenhum arquivo de UI ou consumidor foi alterado; nenhum endpoint HTTP, escrita Store, migração V1, dual-write, rollout, alteração de Record/Event V0.3 ou integração externa foi incluído. 4B.2 e Etapa 5 permanecem não autorizadas. F-01 permanece aberto.
