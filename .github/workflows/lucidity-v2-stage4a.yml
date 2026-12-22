@@ -38,7 +38,7 @@ jobs:
           node-version: 22.21.0
           cache: pnpm
       - name: Install workspace dependencies
-        run: pnpm install --no-frozen-lockfile --lockfile=false --config.onlyBuiltDependencies=esbuild
+        run: pnpm install --filter @hnk/lucidity-bridge... --filter @hnk/lucidity-telemetry... --filter @hnk/lucidity-contract... --no-frozen-lockfile --lockfile=false --ignore-scripts
       - name: Install pinned JSON Schema test tools outside the repository
         run: |
           npm install --prefix "$RUNNER_TEMP/lucidity-tools" --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1 typescript@5.8.3
