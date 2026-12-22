@@ -157,6 +157,10 @@ A tabela sinótica foi ampliada com comparação direta das colunas Short, Long 
 
 O cotejo das Três Mães foi ampliado para os domínios Mundo, Ano e Ser Humano, as permutações e os verbos de gravação, talhe, combinação, selamento e entronização. As opções “temperado/moderação”, “Alma/Ser Humano” e “peito/tronco” continuam em análise; nenhuma ficha aprovada foi modificada. [Consultar tabela e notas](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md#fase-xxxix-d-cotejo-ampliado-das-correspondencias-e-dos-atos-27-34--cap-iii-3-3-8).
 
+### Fase XXXIX-E — consolidação crítica das Três Mães
+
+Foram corrigidas generalizações sobre as permutações de Shin na Part I, os sentidos de רויה (revayah), נפש (nefesh) e גויה (geviyah), e a diferença entre os verbos de selar e formar nas apresentações Part I e Gra. As opções são propostas de estudo, não mudanças nas fichas aprovadas. [Consultar a consolidação](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md#17-consolidação-crítica--decisões-terminológicas-e-correções).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
