@@ -194,3 +194,71 @@ consistent database copy while the source connection is open. Restore validation
 should open the backup as a new store and verify Records by replay before using
 it as the active local database. Do not copy an open SQLite file and its WAL/SHM
 files manually, and do not commit operational database files to Git.
+
+
+## Lucidity V2 — controlled public projection and read API (Stage 4B.1)
+
+The public projection is a separate, read-only artifact. It is not a Record,
+Event, canon decision, source of truth, or write interface. The SQLite Store
+remains operational; public export reads a completed SQLite online backup in
+read-only mode and never opens the operational Store for writing.
+
+Two independent schemas are provided:
+
+- `lucidity-publication-manifest-v0.1.schema.json`: human publication decisions,
+  exact Record IDs, expected Record digests, field allowlists and explicit revocations.
+- `lucidity-public-projection-v0.1.schema.json`: the derived, versioned public
+  projection and its source/manifest/output integrity metadata.
+
+The example manifest is intentionally empty. No Record is published by default.
+For each publication, an authorized human must add the exact `recordId`, current
+`sha256:` Record digest, selected public fields, decision reference, approver,
+date, scope and rationale. The allowlist is deliberately narrow; fields such as
+provenance, references, subject identifiers, authority rationale and private
+notes are not part of the public field vocabulary. A field's presence in the
+Record never grants publication permission. The human decision must also verify
+privacy, consent, source rights and the disclosure scope.
+
+Revocation is recorded in the manifest's `revocations` array and the active
+entry must be removed. Git history preserves prior manifest decisions; a
+revoked Record is never exported. A canonical approval or review status does
+not grant publication permission.
+
+### Offline export
+
+Install the pinned validation tools used by CI, then run from the repository root:
+
+```sh
+npm install --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1 typescript@5.8.3
+node packages/lucidity-contract/src/v2-publication.mjs \\
+  --backup ./data/lucidity-v2-backup.sqlite \\
+  --manifest ./packages/lucidity-contract/publication-manifest.v0.1.example.json \\
+  --source-commit <40-64-character-git-commit> \\
+  --output ./public/lucidity-projection.json
+```
+
+The backup must be a completed online backup or closed consistent copy, without
+WAL/SHM sidecars. The exporter opens it with SQLite `readOnly: true`, checks
+SQLite integrity, validates each allowlisted Record and its complete Event replay,
+checks the manifest's expected Record digest, and emits only selected fields.
+It rejects missing Records, duplicate IDs/fields, unknown fields, revocation
+conflicts, invalid source commit, schema failures and replay/digest mismatches.
+The output is stable for identical backup bytes, manifest, source commit and
+exporter version. The CLI refuses to overwrite an existing output file.
+
+### Read API
+
+Import from `@hnk/lucidity-contract/v2-publication` or the local module. The
+module exposes `createLucidityReadApi`, `verifyLucidityPublicProjection` and
+`exportLucidityPublicProjection`. The Read API validates the projection schema
+and digest before serving lookups, deterministic filtering and bounded pagination.
+It does not import SQLite Store and exposes no write, review or authority methods.
+
+### Validation
+
+Run `node --test packages/lucidity-contract/src/v2-publication.test.mjs`.
+The dedicated CI gate covers explicit allowlists, empty publication, decision
+requirements, duplicate/unknown fields, revocation, digest mismatch, missing
+Records, invalid source provenance, Event replay tampering, read-only behavior,
+projection integrity and API filtering/pagination. This stage does not alter
+Record/Event V0.3, SQLite Store, V1, UI, HTTP endpoints or consumers.
