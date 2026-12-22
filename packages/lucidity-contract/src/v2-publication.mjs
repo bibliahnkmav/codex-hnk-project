@@ -164,45 +164,6 @@ export function exportLucidityPublicProjection({
   return projection;
 }
 
-export function verifyLucidityPublicProjection(projection, validateProjection) {
-  validate(validateProjection, projection, 'Public projection');
-  if (!isObject(projection.integrity) || projection.integrity.algorithm !== 'SHA-256') fail('PROJECTION_INTEGRITY_MISSING', 'Projection integrity metadata is missing.');
-  const { integrity, ...payload } = projection;
-  const actual = sha256(Buffer.from(canonicalizeJcs(payload), 'utf8'));
-  if (actual !== integrity.digest) fail('PROJECTION_DIGEST_MISMATCH', 'Projection digest does not match its content.');
-  return { valid: true, recordCount: projection.records.length, digest: actual };
-}
-
-export function createLucidityReadApi({ projection, validateProjection }) {
-  const parsed = typeof projection === 'string' ? JSON.parse(projection) : clone(projection);
-  verifyLucidityPublicProjection(parsed, validateProjection);
-  const records = [...parsed.records].sort((a, b) => compareText(a.recordId, b.recordId));
-  const allowedFilters = new Set(['kind', 'epistemic.epistemicStatus', 'reviewStatus', 'authorityStatus', 'lifecycleStatus']);
-  return Object.freeze({
-    getPublishedRecord(recordId) {
-      const found = records.find(item => item.recordId === recordId);
-      return found ? clone(found) : null;
-    },
-    listPublishedRecords({ filters = {}, limit = 50, offset = 0 } = {}) {
-      if (!Number.isSafeInteger(limit) || limit < 1 || limit > 100 || !Number.isSafeInteger(offset) || offset < 0) {
-        fail('READ_PAGINATION_INVALID', 'Read API limit must be 1–100 and offset a non-negative integer.');
-      }
-      for (const key of Object.keys(filters)) {
-        if (!allowedFilters.has(key)) fail('READ_FILTER_NOT_ALLOWED', 'Unsupported public filter: ' + key);
-      }
-      const matches = records.filter(item => Object.entries(filters).every(([key, expected]) => {
-        const actual = item.fields[key];
-        return actual === expected;
-      }));
-      return { items: clone(matches.slice(offset, offset + limit)), total: matches.length, limit, offset };
-    },
-    getPublicationMetadata() {
-      return clone({ source: parsed.source, manifest: parsed.manifest, integrity: parsed.integrity, recordCount: records.length });
-    },
-    verify() { return verifyLucidityPublicProjection(parsed, validateProjection); }
-  });
-}
-
 async function runCli() {
   const args = new Map();
   for (let i = 2; i < process.argv.length; i += 2) {
