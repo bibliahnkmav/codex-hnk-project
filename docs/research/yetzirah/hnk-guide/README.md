@@ -169,6 +169,10 @@ Proposta não aprovada de texto hebraico e tradução portuguesa de estudo para 
 
 Iniciada a preparação do cotejo direto dos testemunhos K (Short), A (Long) e C (Genizá/Saadyana) de Hayman, em diálogo com a proposta de Bar-Asher (2023). A tradução XXXIX-F está aprovada apenas como preliminar de trabalho. A matriz de variantes permanece aberta até acesso e conferência das leituras. [Consultar relatório de colação](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Atualização documental — Fase XXXIX-G
+
+Foi localizado o artigo integral de Bar-Asher (2023), com apêndice experimental da forma antiga atestada na Genizá, e o registro digital oficial do Vat.ebr.299. O rolo Cambridge é identificado pelas cotas T-S K 21.56, T-S 32.5 e T-S 12.813. O acesso documental avançou, mas a colação paleográfica das unidades das Três Mães permanece pendente. [Consultar o relatório atualizado](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
