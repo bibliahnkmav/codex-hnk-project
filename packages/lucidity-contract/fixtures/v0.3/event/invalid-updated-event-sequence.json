@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "HNK-LUCIDITY-EVENT-V2",
+  "eventId": "hnk:lucidity:event:fixture-002",
+  "eventType": "RECORD_UPDATED",
+  "recordId": "hnk:lucidity:record:fixture-001",
+  "actor": {
+    "actorId": "test-suite",
+    "actorType": "SYSTEM"
+  },
+  "occurredAt": "2026-12-22T12:10:00Z",
+  "reason": "A subsequent statement update.",
+  "beforeVersion": 1,
+  "afterVersion": 2,
+  "changeSet": [
+    {
+      "path": "/statement",
+      "operation": "REPLACE",
+      "before": "Old statement.",
+      "after": "Updated statement."
+    }
+  ],
+  "eventSequence": 1,
+  "beforeDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "afterDigest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+}
