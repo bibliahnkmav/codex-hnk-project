@@ -127,7 +127,7 @@ Diretório: `docs/research/yetzirah/`
 - `SEFER-YETZIRAH-INTERPRETIVE-LAYER-AUDIT-STAGE-XXXIII-001.md`
 - `SEFER-YETZIRAH-CROSS-LETTER-CONSISTENCY-AUDIT-STAGE-XXXIV-001.md`
 
-- **Proposta de metadados e ajustes lexicais — Fase XXXVIII:** publicada para decisão P1–P4; nenhuma das 22 fichas individuais foi alterada. Ver SEFER-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001.md.
+- **Fase XXXVIII — implementação aprovada:** bloco uniforme de proveniência aplicado às 22 fichas. As três Mães referenciam Lipiner; as sete Duplas identificam Kaplan, Tabela 33, linha B (Short Version, Raavad); as doze Simples identificam Kaplan, Tabela 48, coluna Short, nota 1. Ajustes lexicais aplicados: Ayin — Massas (com nota sobre Hemsess); Tsadi — Kivah; Qof — Korkeban mantido com nota de cautela anatômica. Personalidades e conteúdo HNK aprovados foram preservados. Ver SEFER-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001.md.
 
 ## 5. Materiais relacionados fora da pasta principal
 
