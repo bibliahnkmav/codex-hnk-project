@@ -23,6 +23,10 @@ O inventário das sete Duplas inclui Bet. As atribuições acima são próprias 
 
 “A Vivificadora” e as capacidades abaixo são desenvolvimento simbólico HNK; não são uma lista literal do Sêfer Yetzirá.
 
+## Camada interpretativa
+
+A oposição Vida/Morte organiza Bet por uma polaridade fundamental. Na tabela curta adotada, Saturno, Domingo e olho direito são correspondências adicionais da mesma letra; a fonte as apresenta como parte de um sistema, sem explicar por si só uma psicologia de Bet. Interpretativamente, a polaridade permite estudar preservação e vulnerabilidade da vida, mas essa aplicação não deve ser confundida com o enunciado textual nem com a personalidade HNK.
+
 ## Camada HNK
 
 **Personalidade simbólica:** A Vivificadora.  
