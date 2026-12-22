@@ -635,3 +635,76 @@ A documentação e a historiografia consultadas permitem sustentar, em caráter 
 - Distinguir documentos contemporâneos, transcrições acadêmicas, memória institucional e literatura memorialística espírita.
 
 **Nota de método:** as categorias “científicos” e “místicos” aparecem na historiografia e na memória do movimento, mas não devem ser transformadas em blocos fixos, homogêneos ou mutuamente exclusivos. São rótulos analíticos que precisam ser contextualizados em cada conflito, instituição e período.
+
+
+### 5.9 Primeiro fascículo (janeiro de 1875): leitura crítica mediada e pontos verificáveis
+
+**Limite de acesso:** nesta rodada, a página da Hemeroteca Digital da Biblioteca Nacional identificou o ano de 1875 e os fascículos catalogados, e o IAPSOP forneceu links individuais para os seis PDFs. Entretanto, o visualizador da BN não expôs o conteúdo textual ao navegador utilizado e o PDF do n.º 1 do IAPSOP não abriu nesta sessão. Portanto, o que segue é uma análise do primeiro número **por transcrições e referências de pesquisa acadêmica**, sobretudo a tese de Alessandro Santos da Rocha (UEM, 2014), que declara ter utilizado os periódicos como fontes primárias e remete repetidamente ao n.º 1, com páginas específicas. Não registrar como leitura direta integral do fac-símile.
+
+#### Capa e programa editorial
+
+A transcrição da capa publicada no anexo E da tese de Rocha apresenta:
+- Título: *Revista Espírita*.
+- Subtítulo: “Publicação mensal de estudos psychologicos”.
+- Indicação: “Feita sob os auspícios de alguns espíritas”.
+- Redação: A. da Silva Netto.
+- Identificação: “Primeiro anno — N. 1 — Janeiro de 1875”.
+- Impressor: Typographia de Domingos Luiz dos Santos, Rua Nova do Ouvidor, 18, Rio de Janeiro.
+- Epígrafe atribuída a Kardec: “Todo effeito tem uma causa. Todo effeito intelligente tem uma causa intelligente. A potencia da causa intelligente está na razão da grandeza do effeito.”
+
+A capa anuncia como matérias: fatos das manifestações dos Espíritos; notícias relativas ao Espiritismo; transcrições da doutrina; ensinos sobre mundo visível e invisível, ciências, moral, imortalidade da alma, natureza e futuro do ser humano; história do Espiritismo na Antiguidade; relações com magnetismo e sonambulismo; explicação de lendas, crenças populares e mitologias.
+
+**Interpretação:** o programa editorial combina investigação de fenômenos, sistematização doutrinária, moral, história comparada das crenças e temas então associados às ciências psíquicas. Não cabe reduzi-lo a uma revista exclusivamente mediúnica nem exclusivamente científica.
+
+#### Editorial e missão pedagógica
+
+Rocha transcreve e referencia o editorial do n.º 1, p. 4, no qual a revista define sua missão como uma “escola prática e teórica dos estudos espíritas”. Na p. 7, o redator explica que a escassez de livros espíritas em português tornava necessária uma publicação mensal. O texto admite que, nos primeiros tempos, a revista precisaria sair um pouco da linguagem técnica estrita para interessar também leitores ainda não familiarizados com a ciência espírita.
+
+Na mesma página, o redator esclarece que a revista não seria preenchida apenas por relatos de fatos, mesmo comentados: incluiria artigos que expusessem princípios extraídos das obras de Allan Kardec. A tarefa declarada seria auxiliar a difusão do Espiritismo na região da América. A passagem permite identificar um programa de formação de leitores, não apenas de propaganda institucional.
+
+#### Tradução e circulação das obras de Kardec
+
+Na p. 38, conforme transcrição de Rocha, o periódico noticia a edição em português de *O Livro dos Espíritos* pela Livraria Garnier, ressaltando o sucesso europeu da obra e o número de edições alcançado. O anúncio mostra que a revista se articulava à expansão editorial em língua portuguesa e via a disponibilidade de livros como condição para a instrução doutrinária.
+
+**Cuidado bibliográfico:** a notícia da edição Garnier não prova que o Grupo Confúcio tenha realizado a tradução. A autoria e a responsabilidade editorial devem ser estabelecidas a partir da folha de rosto e dos paratextos da edição.
+
+#### Educação terminológica e organização dos conteúdos
+
+Rocha identifica, ao longo dos fascículos, seções denominadas “Vocabulário Espírita” e “Instruções dos Espíritos”, destinadas a esclarecer termos e transmitir princípios. A tese observa que vários artigos doutrinários começavam em um número e continuavam no seguinte. Isso sugere uma pedagogia seriada, que pressupunha acompanhamento regular e construção progressiva de repertório conceitual.
+
+O estudo também identifica o público principal como os associados do Grupo Confúcio, incluindo tanto participantes mais iniciados quanto leitores em formação. Essa caracterização é interpretação historiográfica de Rocha, não dado estatístico de circulação ou assinatura.
+
+#### Controvérsia pública e defesa do Espiritismo
+
+A tese registra que a revista respondeu a críticas publicadas pelo *Jornal do Commercio*, que teria descrito a expansão do Espiritismo como “epidemia” perigosa e seus adeptos como uma “fábrica de doidos”. A resposta mais explicitamente referida por Rocha aparece no n.º 3, março de 1875, p. 117; portanto, não deve ser atribuída ao primeiro fascículo. A referência demonstra que o periódico atuava no espaço público de controvérsia e que a imprensa espírita respondia a enquadramentos médicos e morais hostis.
+
+#### Síntese interpretativa do n.º 1
+
+O primeiro fascículo, tal como recuperável por transcrição acadêmica, apresenta quatro eixos articulados:
+1. **Epistemológico:** a existência dos Espíritos e os fenômenos inteligentes são tratados como objetos passíveis de observação e explicação.
+2. **Doutrinário:** a revista declara extrair princípios das obras de Kardec, não se limitando à narrativa de ocorrências.
+3. **Pedagógico:** pretende ensinar linguagem, conceitos e princípios a leitores em diferentes níveis de familiaridade.
+4. **Editorial e público:** a publicação busca suprir a escassez de livros em português e ampliar a circulação do Espiritismo na América.
+
+A expressão “ciência espírita” deve ser apresentada como autodescrição e projeto epistemológico dos redatores, não como validação automática pelos critérios das ciências contemporâneas. Do mesmo modo, a presença de moral e de referências cristãs não basta para classificar o periódico como órgão de uma religião institucional em sentido posterior.
+
+#### Fontes desta leitura
+
+- ROCHA, Alessandro Santos da. *A imprensa espírita e suas estratégias pedagógicas em fins do Império brasileiro (1869–1882).* Tese (Doutorado em Educação), Universidade Estadual de Maringá, 2014. Especialmente pp. 119–125 e Anexo E; referências internas ao periódico: n.º 1, pp. 4, 7 e 38; n.º 3, p. 117. Repositório institucional: https://ppe.uem.br/teses-e-dissertacoes-1/teses-1/2014/2014-alessandro-santos-da-rocha.pdf
+- Biblioteca Nacional, Hemeroteca Digital, *Revista Espírita (RJ), 1875*, bib. 810002: https://memoria.bn.gov.br/DOCREADER/DocReader.aspx?bib=810002
+- IAPSOP, registro bibliográfico e fac-símiles dos seis fascículos: https://iapsop.com/archive/materials/revista_espirita_rio_de_janeiro/
+
+**Estado da leitura:** conteúdo do n.º 1 recuperado com páginas e referências precisas por meio de tese acadêmica; capa descrita por reprodução; leitura direta integral do original permanece pendente. Não avançar para transcrever como se fosse fac-símile conferido.
+
+### 5.10 Divergência de data: 1º ou 10 de janeiro de 1875
+
+A capa do n.º 1 reproduzida no anexo E da tese de Rocha e no catálogo/exposição do CCDPE indica “Janeiro de 1875”, sem dia. A memória institucional FEB consultada afirma que a revista surgiu em 1º de janeiro de 1875. Já Rocha, em trecho de sua tese (p. 119), afirma que o primeiro número foi lançado em 10 de janeiro de 1875. O registro bibliográfico de Sacramento Blake (1883), p. 317, limita-se a informar que o primeiro fascículo saiu em janeiro.
+
+**Conclusão:** o mês e o ano estão firmemente sustentados; o dia exato apresenta divergência entre fontes posteriores. Até localizar notícia contemporânea datada, expediente, anúncio de distribuição ou correspondência que confirme a data, registrar “janeiro de 1875” como forma segura e anotar 1º/10 de janeiro como datas divergentes na bibliografia. Não escolher uma delas por repetição institucional.
+
+Fontes:
+- ROCHA, 2014, p. 119 e Anexo E: https://ppe.uem.br/teses-e-dissertacoes-1/teses-1/2014/2014-alessandro-santos-da-rocha.pdf
+- BLAKE, Augusto Victorino Alves Sacramento. *Diccionario Bibliographico Brazileiro*, v. 1, 1883, p. 317: https://pt.wikisource.org/wiki/P%C3%A1gina:Diccionario_Bibliographico_Brazileiro_v1.pdf/342
+- CCDPE, exposição de periódicos raros: https://larbomrepouso.com.br/wp-content/uploads/2020/04/Exposi%C3%A7%C3%A3o-150-Anos-de-Espiritismo-b-Se%C3%A7%C3%A3o-1%C2%AA-Exposi%C3%A7%C3%A3o-de-Peri%C3%B3dicos-Raros.pdf
+- FEB, biografia de Antônio da Silva Netto: https://www.febnet.org.br/portal/wp-content/uploads/2019/07/Ant%C3%B4nio-da-Silva-Neto-ok.pdf
+
