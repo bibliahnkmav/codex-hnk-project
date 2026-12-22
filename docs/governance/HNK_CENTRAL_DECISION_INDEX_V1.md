@@ -141,6 +141,11 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 |---|---|---|
 | [T04 — Auditoria do núcleo canônico e contratos](../audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md) | AUDITORIA DOCUMENTAL CONCLUÍDA; F-01 EM REMEDIAÇÃO DOCUMENTAL | V0.3 candidata publicada; F-01 continua aberto até aprovação normativa, implementação e conformidade comprovada em contrato, runtime e consumidores. |
 | [CHAT-007 — Registro T04](chat-history/CHAT-2026-12-21-007-T04-CORE-CONTRACTS-AUDIT.md) | EM EXECUÇÃO | AS de início, resultados, achados e bloqueios da T04. |
+| [DEC-015 — Autorização da Etapa 4B.1 Lucidity V2](DEC-2026-12-22-015-LUCIDITY-V2-STAGE4B1-AUTHORIZATION.md) | APROVADA — IMPLEMENTAÇÃO AUTORIZADA | Read API sem escrita, projeção pública, manifesto ID/campo, exportador offline fail-closed, testes, documentação e CI; exclui UI, consumidores, HTTP, migração e rollout. |
+| [Schema de projeção pública Lucidity V2 V0.1](../../packages/lucidity-contract/lucidity-public-projection-v0.1.schema.json) | CONTRATO ADITIVO V0.1 | Define somente o artefato público derivado; não é Record/Event nem fonte de autoridade ou escrita. |
+| [Schema do manifesto de publicação V0.1](../../packages/lucidity-contract/lucidity-publication-manifest-v0.1.schema.json) | CONTRATO ADITIVO V0.1 | Exige ID, digest, allowlist de campos e decisão humana; revogações são explícitas. |
+| [Read API e exportador Lucidity V2](../../packages/lucidity-contract/src/v2-publication.mjs) | IMPLEMENTAÇÃO EM VALIDAÇÃO | API somente leitura e exportação SQLite read-only com allowlist, replay integral e verificação de digests. |
+| [CHAT-044 — Autorização e implementação da Etapa 4B.1](chat-history/CHAT-2026-12-22-044-LUCIDITY-V2-STAGE4B1-IMPLEMENTATION.md) | REGISTRO PUBLICADO | Registra AS, DEC-015, artefatos, testes e limites; CI e revisão final pendentes. |
 
 ## 4. Glossário operacional de estados
 
