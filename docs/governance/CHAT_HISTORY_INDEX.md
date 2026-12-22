@@ -109,3 +109,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-G: identificação do suplemento *חותם](chat-history/CHAT-2026-12-22-021-YETZIRAH-CHOTEM-OXFORD-SUPPLEMENT.md)
 
 - [2026-12-22 — CHAT-056: Revisão Textual Comparativa do Sêfer Yetzirá V0.1](chat-history/CHAT-2026-12-22-056-SEFER-YETZIRAH-COMPARATIVE-REVIEW.md)
+
+- [2026-12-22 — Fase XXXIX-G: cotejo de Oxford Pococke 256](chat-history/CHAT-2026-12-22-022-YETZIRAH-OXFORD-POCOCKE256-COLLATION.md)
