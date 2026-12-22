@@ -222,3 +222,5 @@ Toda decisão material nova deve:
 | [Preparação da Colação com Hayman V0.1](../research/yetzirah/HNK_HAYMAN_COLLATION_PREPARATION_V0.1.md) | PUBLICADA — COLAÇÃO PENDENTE | Método, testemunhos-base e achado sobre possível comentário incorporado; sem alegar colação manuscrita. |
 | [Registro Hayman das 22 Letras](../research/yetzirah/HNK_HAYMAN_COLLATION_REGISTER_V0.1.json) | PREPARATÓRIO | 22 unidades vinculadas; localizadores e leituras das três recensões ainda NOT_ASSESSED. |
 | [CHAT-057 — Preparação da Colação](chat-history/CHAT-2026-12-22-057-HAYMAN-COLLATION-PREPARATION.md) | REGISTRO PUBLICADO | Limite de acesso, achados e próxima necessidade documental. |
+
+| [CHAT-058 — Acesso legal a Hayman e testemunhos](chat-history/CHAT-2026-12-22-058-HAYMAN-ACCESS-RESEARCH.md) | REGISTRO PUBLICADO | Rotas legais de acesso, mapeamento Short/Long/Saadyan e ressalva sobre a referência de Dunash. |
