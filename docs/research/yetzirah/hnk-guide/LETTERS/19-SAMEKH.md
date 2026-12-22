@@ -7,6 +7,15 @@
 **Transliteração:** Samekh  
 **Valor numérico:** 60
 
+## Proveniência e controle textual
+
+- **Fonte comparativa:** Aryeh Kaplan, *Sefer Yetzirah: The Book of Creation*, Revised Edition, Weiser Books, 1997, ISBN 978-0-87728-855-8.
+- **Recensão/coluna:** Tabela 48, coluna “Short”; nota 1 atribui a lista das faculdades a Raavad, seguindo a ordem de 5:1. A lista não é explicitamente enumerada no corpo da Short Version.
+- **Locus comparativo:** Tabela 48, p. 219; sequência de faculdades conforme nota 1 e 5:1.
+- **Forma original/transliteração:** conforme tradução/tabela inglesa de Kaplan; forma hebraica por testemunho ainda não cotejada.
+- **Estado da verificação:** edição e tabela conferidas; testemunhos manuscritos e aparato crítico pendentes.
+- **Limite da evidência:** não confundir a coluna Short com o capítulo 5 da tradução principal de Kaplan, que apresenta a versão Gra.
+
 ## 1. Camada textual — versão curta
 
 Esta proposta segue a versão curta de Aryeh Kaplan como referência de trabalho.
