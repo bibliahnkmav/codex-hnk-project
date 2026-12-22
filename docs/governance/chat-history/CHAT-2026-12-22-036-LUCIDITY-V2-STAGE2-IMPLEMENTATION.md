@@ -27,8 +27,8 @@ O núcleo recebe explicitamente Ajv configurado para Draft 2020-12 e os schemas 
 
 ## 3. Evidência de CI
 
-- [Workflow Lucidity V2 — run 30](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51046702206)
-- Commit testado: `17bfa01cd6d3d54a6ce4628c2af9b67bf914c113`
+- [Workflow Lucidity V2 — run 31](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51046826563)
+- Commit testado: `30983f62df1496b8e40d4dcd5a34401de817eb94`
 - Resultado: SUCCESS.
 - Schema/fixtures V2: 21 aprovados, 0 falhas.
 - Núcleo V2: 24 aprovados, 0 falhas.
