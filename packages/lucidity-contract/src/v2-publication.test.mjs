@@ -8,9 +8,8 @@ import addFormats from 'ajv-formats';
 import { DatabaseSync } from 'node:sqlite';
 import { createLucidityV2Validators } from './v2.mjs';
 import { LuciditySqliteStore, generateLucidityId, lucidityStateDigest } from './v2-store.mjs';
-import {
-  createLucidityReadApi, exportLucidityPublicProjection, verifyLucidityPublicProjection
-} from './v2-publication.mjs';
+import { exportLucidityPublicProjection } from './v2-publication.mjs';
+import { createLucidityReadApi, verifyLucidityPublicProjection } from './v2-publication-read.mjs';
 
 const readJson = name => JSON.parse(readFileSync(new URL('../' + name, import.meta.url), 'utf8'));
 const recordSchema = readJson('lucidity-record-v2.schema.v0.3-draft.json');
@@ -130,7 +129,7 @@ test('export publishes only exact manifest IDs and fields, validates replay and 
   assert.equal(first.records[0].fields.statement, 'A public documentary statement');
   assert.equal(Object.hasOwn(first.records[0].fields, 'provenance'), false);
   assert.equal(Object.hasOwn(first.records[0].fields, 'references'), false);
-  assert.equal(verifyLucidityPublicProjection(first, fixture.v.projection).valid, true);
+  assert.equal((await verifyLucidityPublicProjection(first, fixture.v.projection)).valid, true);
   assert.deepEqual(readFileSync(fixture.backupPath), before);
 });
 
@@ -139,7 +138,7 @@ test('empty manifest exports no records and does not infer publication from auth
   const empty = { ...fixture.manifest, entries: [] };
   const output = exportFixture(fixture, empty);
   assert.deepEqual(output.records, []);
-  const api = createLucidityReadApi({ projection: output, validateProjection: fixture.v.projection });
+  const api = await createLucidityReadApi({ projection: output, validateProjection: fixture.v.projection });
   assert.equal(api.getPublishedRecord(fixture.record.recordId), null);
   assert.equal(api.listPublishedRecords().total, 0);
 });
@@ -206,7 +205,7 @@ test('export rejects a Record whose Event history no longer reproduces the store
 test('read API is read-only, sorted, filterable, paginated and returns defensive copies', async t => {
   const fixture = await backupFixture(t);
   const output = exportFixture(fixture);
-  const api = createLucidityReadApi({ projection: output, validateProjection: fixture.v.projection });
+  const api = await createLucidityReadApi({ projection: output, validateProjection: fixture.v.projection });
   assert.equal(api.getPublishedRecord(fixture.record.recordId).recordId, fixture.record.recordId);
   assert.equal(api.listPublishedRecords({ filters: { kind: 'DATA' } }).total, 1);
   assert.equal(api.listPublishedRecords({ filters: { authorityStatus: 'HNK_APPROVED' } }).total, 0);
@@ -217,7 +216,7 @@ test('read API is read-only, sorted, filterable, paginated and returns defensive
   returned.fields.statement = 'mutated by caller';
   assert.equal(api.getPublishedRecord(fixture.record.recordId).fields.statement, 'A public documentary statement');
   assert.equal(Object.keys(api).includes('writeRecord'), false);
-  assert.equal(api.verify().valid, true);
+  assert.equal((await api.verify()).valid, true);
   assert.equal(api.getPublicationMetadata().recordCount, 1);
 });
 
@@ -226,10 +225,10 @@ test('projection schema and digest reject tampering', async t => {
   const output = exportFixture(fixture);
   const tampered = structuredClone(output);
   tampered.records[0].fields.statement = 'tampered';
-  assert.throws(() => verifyLucidityPublicProjection(tampered, fixture.v.projection), { code: 'PROJECTION_DIGEST_MISMATCH' });
+  await assert.rejects(() => verifyLucidityPublicProjection(tampered, fixture.v.projection), { code: 'PROJECTION_DIGEST_MISMATCH' });
   const invalid = structuredClone(output);
   invalid.records[0].fields['provenance.author'] = 'private';
-  assert.throws(() => verifyLucidityPublicProjection(invalid, fixture.v.projection), { code: 'SCHEMA_VALIDATION_FAILED' });
+  await assert.rejects(() => verifyLucidityPublicProjection(invalid, fixture.v.projection), { code: 'SCHEMA_VALIDATION_FAILED' });
 });
 
 test('publication schema is a separate contract and does not mutate Record/Event schemas', () => {
