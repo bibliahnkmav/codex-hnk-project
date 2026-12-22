@@ -166,4 +166,4 @@ A revisão semântica do F-01 foi aprovada para consolidação documental. Foram
 - catálogo de regras de migração V1→V2 V0.2;
 - regras explícitas para revisão rejeitada/reaberta, autoridade revogada, supersessão, IDs namespaced, changeSet determinístico, replay e envelope de migração com digest byte/canônico separados.
 
-**Estado:** consolidação documental publicada para revisão. Não normativa, não implementada, sem validação formal Draft 2020-12 e sem testes de runtime. Próximo gate: revisão cruzada e deliberação do proprietário; autorização de implementação permanece separada.
+**Estado:** revisão crítica cruzada concluída com correções documentais pontuais publicadas. A V0.3 permanece não normativa e não implementada; não houve validação formal Draft 2020-12 nem testes de runtime. Próximo gate: deliberação do proprietário sobre aprovação normativa; autorização de implementação permanece separada.
