@@ -48,7 +48,7 @@ jobs:
           pnpm config list
           pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
-          pnpm -r install --no-frozen-lockfile --ignore-scripts
+          pnpm install --no-frozen-lockfile --no-prefer-frozen-lockfile --ignore-scripts
 
       - name: Diagnose generated lockfile locations
         run: |
