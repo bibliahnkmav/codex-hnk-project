@@ -108,7 +108,7 @@ A suíte informativa V1 apresentou 5 aprovações e 2 falhas conhecidas:
 Essas falhas pertencem ao baseline legado V1, já documentado. Permaneceram fora do escopo da Etapa 4B.1 e não bloquearam o gate V2.
 
 ### Workflow Day 001 Web E2E
-O workflow [Day 001 Web E2E](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51080421415) falhou na etapa de instalação de dependências. O problema conhecido é o uso de `pnpm install --frozen-lockfile` sem `pnpm-lock.yaml`; build e E2E não foram executados. Nenhum arquivo de UI ou consumidor foi alterado nesta etapa. A correção pertence ao gate próprio da Etapa 4B.2.
+O workflow [Day 001 Web E2E](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51080421415) falhou na etapa de instalação de dependências. O problema conhecido é que o `pnpm-lock.yaml` existente contém somente o importador raiz e não contém os importadores dos 57 projetos do workspace; `pnpm install --frozen-lockfile` reporta `ERR_PNPM_NO_LOCKFILE`. Build e E2E não foram executados. A correção é gerar, revisar e versionar um lockfile completo. Nenhum arquivo de UI ou consumidor foi alterado nesta etapa. A correção pertence ao gate próprio da Etapa 4B.2.
 
 ## 5. Limites e riscos remanescentes
 
