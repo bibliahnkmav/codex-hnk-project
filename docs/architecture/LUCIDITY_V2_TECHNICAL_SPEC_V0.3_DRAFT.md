@@ -38,9 +38,9 @@ Este documento e os schemas associados são candidatos para revisão. A palavra 
 | provenance.migration | opcional | Envelope resumido de origem de migração; o payload original completo e digest permanecem no repositório de migração. |
 | references | obrigatório | Coleções distintas de sources, practices, evidence, interpretations, contestations, reviews e canon. |
 | reviewStatus | obrigatório | NOT_SUBMITTED, PENDING, REVIEWED, NEEDS_MORE_EVIDENCE, REJECTED_AT_SCOPE. |
-| review | condicional | Obrigatório quando reviewStatus=REVIEWED; exige gate, revisor, data, outcome, sinal humano explícito e justificativa. |
-| authorityStatus | obrigatório | NONE, CANDIDATE, HNK_APPROVED, HNK_REJECTED, SUPERSEDED. Não deriva de reviewStatus. |
-| authorityDecision | condicional | Exigida para HNK_APPROVED/HNK_REJECTED/SUPERSEDED; decisão explícita, TW, data, outcome e escopo. |
+| review | condicional | Obrigatório quando reviewStatus=REVIEWED ou REJECTED_AT_SCOPE; exige gate, revisor, data, outcome, sinal humano explícito e justificativa. |
+| authorityStatus | obrigatório | NONE, CANDIDATE, HNK_APPROVED, HNK_REJECTED, SUPERSEDED, REVOKED. Não deriva de reviewStatus. |
+| authorityDecision | condicional | Exigida para HNK_APPROVED/HNK_REJECTED/SUPERSEDED/REVOKED; decisão explícita de TW, data, outcome e escopo. |
 | lifecycleStatus | obrigatório | ACTIVE, ARCHIVED, WITHDRAWN; não representa verdade ou aprovação. |
 | audit | obrigatório | createdAt, version; updatedAt e supersedes quando aplicáveis. |
 
@@ -60,7 +60,7 @@ Uma referência possui `refType` e `refId` obrigatórios, com `version` e `diges
 4. REVIEWED não implica HNK_APPROVED.
 5. Uma referência CANON não é uma decisão de autoridade.
 6. HNK_APPROVED requer authorityDecision.outcome=APPROVED e decidedBy=TW.
-7. HNK_REJECTED e SUPERSEDED requerem decisão correspondente; SUPERSEDED também requer audit.supersedes.
+7. HNK_REJECTED, SUPERSEDED e REVOKED requerem decisão explícita de TW com outcome correspondente; SUPERSEDED também requer audit.supersedes e sucessor; REVOKED requer referência à decisão revogada.
 8. A decisão canônica não reescreve belief, doubt, proofScope ou epistemicStatus.
 9. A ausência de eixo não equivale a valor ABSENT.
 10. Registros históricos incompletos não são preenchidos com defaults semânticos; permanecem em envelope/quarentena.
@@ -71,7 +71,7 @@ Uma referência possui `refType` e `refId` obrigatórios, com `version` e `diges
 |---|---|
 | schemaVersion | Constante HNK-LUCIDITY-EVENT-V2. |
 | eventId | Identificador único e imutável do evento. |
-| eventType | RECORD_CREATED, RECORD_UPDATED, EPISTEMIC_STATUS_CHANGED, REVIEW_RECORDED, AUTHORITY_DECIDED, LIFECYCLE_CHANGED, RECORD_SUPERSEDED ou MIGRATION_RECORDED. |
+| eventType | RECORD_CREATED, RECORD_UPDATED, EPISTEMIC_STATUS_CHANGED, REVIEW_RECORDED, REVIEW_REOPENED, AUTHORITY_DECIDED, AUTHORITY_REVOKED, LIFECYCLE_CHANGED, RECORD_SUPERSEDED ou MIGRATION_RECORDED. |
 | recordId | Registro afetado. |
 | subject | Contexto opcional de roteamento, não fonte de identidade do registro. |
 | actor | actorId e actorType HUMAN/SYSTEM/SERVICE; ator de sistema não pode se passar por humano. |
@@ -182,7 +182,7 @@ A V0.3 consolida as recomendações da revisão técnica, sem convertê-las em c
 1. **Enums:** manter os vocabulários V0.2. OBSERVED/REPORTED descrevem modalidade do registro; SUPPORTED é relativo ao proofScope; NOT_ASSESSED difere de UNRESOLVED; REJECTED_AT_SCOPE é decisão de revisão, não autoridade.
 2. **Sujeito:** subject é opcional. Se declarado, subjectId e subjectType são obrigatórios em conjunto. Não inferir sujeito de recordId nem criar sentinela. A regra “sujeito conhecido não pode ser omitido” é de domínio e deve ser testada.
 3. **Eixos:** BELIEVE/DOUBT/PROVE usam PRESENT/ABSENT/UNASSESSED e basis obrigatório. Chave ausente significa não atribuído, não ABSENT. Não são score ou probabilidade.
-4. **Autoridade:** HNK_APPROVED, HNK_REJECTED e SUPERSEDED exigem decisão explícita TW com outcome correspondente. HNK_APPROVED exige canonRef. SUPERSEDED exige authorityDecision.supersededBy com referência ao registro sucessor, além da trilha de supersessão em audit. Adiciona-se REVOKED como estado distinto, com decisão explícita e supersedesDecisionRef apontando à decisão revogada. Revogação não é supersessão.
+4. **Autoridade:** HNK_APPROVED, HNK_REJECTED, SUPERSEDED e REVOKED exigem decisão explícita de TW com outcome correspondente. HNK_APPROVED exige canonRef. SUPERSEDED exige authorityDecision.supersededBy com referência ao registro sucessor, além da trilha de supersessão em audit. REVOKED é estado distinto e exige supersedesDecisionRef apontando à decisão revogada. Revogação não é supersessão.
 5. **Revisão:** REVIEWED e REJECTED_AT_SCOPE exigem objeto review completo. REJECTED_AT_SCOPE exige outcome homônimo. Reabertura gera REVIEW_REOPENED, nova revisão e vínculo à revisão anterior; o histórico não é apagado.
 6. **IDs:** Record/Event usam identificadores imutáveis namespaced por domínio/projeto/ambiente. Unicidade é garantida por registry transacional; formato não é validado globalmente pelo schema.
 7. **Eventos e replay:** eventos append-only; changeSet usa JSON Pointer RFC 6901. ADD exige after e proíbe before; REMOVE exige before e proíbe after; REPLACE exige ambos. Ausência de propriedade é diferente de valor null. Ordem das operações segue ordem do array e caminhos duplicados são proibidos pelo runtime. Eventos carregam sequência por Record, digest SHA-256 do estado anterior/posterior e versão do Record. Criação usa sequência 1 e beforeDigest null. Replay exige sequência contínua, digest encadeado e idempotência por eventId.
