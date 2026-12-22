@@ -324,6 +324,6 @@ O proprietário respondeu **AS** à autorização específica da Etapa 4B.1. A d
 
 **Artefatos em implementação:** `lucidity-public-projection-v0.1.schema.json`, `lucidity-publication-manifest-v0.1.schema.json`, manifesto-exemplo vazio, `src/v2-publication.mjs`, declarações TypeScript, testes, README e workflow de validação dedicado dentro do workflow V2.
 
-**Estado nesta atualização:** autorização formal registrada e implementação submetida à branch `feat/lucidity-v2-stage4b1-publication`; validação CI e revisão final ainda pendentes. Não afirmar conclusão até execução do workflow e conferência dos resultados.
+**Estado final:** ETAPA 4B.1 CONCLUÍDA E INTEGRADA NA MAIN pelo PR #107 (merge commit `6ea02cd9a8e1e2b034ffeff6fccd5c51ba846b23`). CI Lucidity V2 na main SUCCESS — run 51080644725. Foram aprovados 21 testes de schema, 24 de núcleo, 15 de Store/recuperação, 10 de publicação/Read API e typecheck dos dois subpaths. O manifesto de exemplo permanece vazio; nenhum Record real foi publicado. Relatório: `../audits/LUCIDITY_V2_STAGE4B1_PUBLICATION_IMPLEMENTATION_REPORT_2026-12-22.md`.
 
 **Limites preservados:** nenhum arquivo de UI ou consumidor foi alterado; nenhum endpoint HTTP, escrita Store, migração V1, dual-write, rollout, alteração de Record/Event V0.3 ou integração externa foi incluído. 4B.2 e Etapa 5 permanecem não autorizadas. F-01 permanece aberto.
