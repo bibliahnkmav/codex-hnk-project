@@ -10,14 +10,63 @@
     "publisher": "Mohr Siebeck",
     "isbn": "978-3-16-148381-3",
     "doi": "10.1628/978-3-16-158795-5",
-    "method": "Three recensions in synoptic columns; base witnesses Ms A (Vatican 299), Ms K (Parma 2784.14), Ms C (Cambridge Taylor-Schechter fragments); selected major variants in apparatus."
+    "method": "Three recensions in synoptic columns; base witnesses Ms A (Vatican 299), Ms K (Parma 2784.14), Ms C (Cambridge Taylor-Schechter fragments); selected major variants in apparatus.",
+    "primary_witnesses": [
+      {
+        "recension": "SHORT",
+        "siglum": "Ms K",
+        "shelfmark": "Parma 2784.14, De Rossi 1390, fols. 36b–38b",
+        "word_count": 1883,
+        "source": "Hayman introduction, publisher preview, lines 175-179 and 247-249"
+      },
+      {
+        "recension": "LONG",
+        "siglum": "Ms A",
+        "shelfmark": "Vatican Library (Cat. Assemani) 299(8), fols. 66a–71b",
+        "word_count": 2737,
+        "source": "Hayman introduction, publisher preview, lines 172-175 and 208-215"
+      },
+      {
+        "recension": "SAADYAN",
+        "siglum": "Ms C",
+        "shelfmark": "Cambridge University Library, Taylor-Schechter K21/56 + Glass 32/5 + Glass 12/813",
+        "word_count": 2066,
+        "source": "Hayman introduction, publisher preview, lines 175-180 and 217-223"
+      }
+    ]
   },
   "access": {
     "publisher_preview_available": true,
     "preview_covers_introduction": true,
     "edition_and_commentary_begins_page": 59,
     "full_synoptic_text_and_apparatus_available_in_preview": false,
-    "collation_status": "BLOCKED_PENDING_FULL_EDITION_OR_AUTHORIZED_COPY"
+    "collation_status": "PENDING_ACCESS_TO_FULL_CRITICAL_EDITION_OR_LAWFUL_EXCERPTS",
+    "legal_options": [
+      {
+        "option": "Publisher direct eBook PDF",
+        "status": "AVAILABLE_FOR_PURCHASE",
+        "url": "https://www.mohrsiebeck.com/en/book/sefer-yesira-9783161587955/",
+        "note": "Official publisher currently lists eBook PDF as available; page indicates contact details for library pricing and ordering."
+      },
+      {
+        "option": "Physical copy via library catalog / interlibrary loan",
+        "status": "CATALOG_PATH_IDENTIFIED_HOLDING_NOT_CONFIRMED_IN_BRAZIL",
+        "url": "https://openlibrary.org/books/OL21100927M/Sefer_Ye%E1%B9%A3ira",
+        "note": "Open Library bibliographic record provides ISBN and library lookup path; BnF records holdings and reproduction under conditions. No Brazilian holding confirmed."
+      },
+      {
+        "option": "Brazilian university catalog search",
+        "status": "SEARCH_PATH_NOT_TITLE_HOLDING",
+        "url": "https://biblioteca.fmvz.usp.br/buscar-no-acervo-da-usp/",
+        "note": "USP Dedalus catalog is a valid route to check holdings; this research did not confirm this title in USP."
+      },
+      {
+        "option": "COMUT / bibliographic supply",
+        "status": "SERVICE_ROUTE_IDENTIFIED",
+        "url": "https://www.bu.ufmg.br/bu_atual/servicos/",
+        "note": "UFMG describes bibliographic supply of parts of documents located in Brazilian and foreign libraries. Ask for lawful supply of the relevant pages/sections; availability and copyright limits must be confirmed by the service."
+      }
+    ]
   },
   "methodological_findings": [
     {
@@ -35,6 +84,14 @@
     {
       "finding": "The edition distinguishes Short, Long and Saadyan recensions; Kaplan's table-based Short Version is not automatically identical to every manuscript in the Short family.",
       "evidence": "Contents and introduction; preview lines 180–223."
+    },
+    {
+      "finding": "The three principal base witnesses map to recensions: Ms K Parma = Short; Ms A Vatican = Long; Ms C Cambridge Genizah Scroll = Saadyan.",
+      "evidence": "Hayman introduction and contents; publisher preview lines 95-100, 172-180, 208-223, 247-249."
+    },
+    {
+      "finding": "The historical report about Dunash attributing letter/element/body correspondences to commentators must be cited with a caveat: Hayman himself flags the textual basis of the Dunash reference as problematic via Vajda-Fenton 2002:150–157.",
+      "evidence": "Hayman publisher preview lines 198-202 and 164-170."
     }
   ],
   "units": [
@@ -374,7 +431,9 @@
     "Do not treat Kaplan's Short Version table as equivalent to Hayman's base manuscript without direct mapping.",
     "Do not classify a correspondence as late merely because Dunash attributes some material to commentators; assess each locus and manuscript attestation.",
     "Do not claim collation from publisher preview: accessible preview contains the introduction, not the synoptic edition beginning at p.59.",
-    "No HNK source fiche, title, personality, capability, or approval status changed."
+    "No HNK source fiche, title, personality, capability, or approval status changed.",
+    "Base witness mapping: Short=Ms K Parma; Long=Ms A Vatican; Saadyan=Ms C Cambridge Genizah Scroll.",
+    "Dunash's attribution to commentary is a historical lead, not decisive proof: Hayman notes that the textual basis of the reference is problematic (Vajda-Fenton 2002:150–157)."
   ],
   "sources": [
     {
