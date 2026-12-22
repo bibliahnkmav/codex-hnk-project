@@ -23,6 +23,10 @@ Kaf integra o inventário das sete Duplas. As atribuições acima pertencem à t
 
 “A Próspera” e as capacidades abaixo são elaboração HNK, não uma personalidade ou definição literal do Sêfer Yetzirá.
 
+## Camada interpretativa
+
+A oposição Riqueza/Pobreza permite examinar Kaf pelo tema da disponibilidade ou carência de recursos. Sol, Quarta-feira e ouvido esquerdo são correspondências do sistema recensional adotado; não autorizam, sem argumento adicional, uma doutrina econômica ou moral. Administração, sustentabilidade e compartilhamento são aplicações desenvolvidas na camada HNK, não significados explicitamente atribuídos à letra pelo texto.
+
 ## Camada HNK
 
 **Personalidade simbólica:** A Próspera.  
