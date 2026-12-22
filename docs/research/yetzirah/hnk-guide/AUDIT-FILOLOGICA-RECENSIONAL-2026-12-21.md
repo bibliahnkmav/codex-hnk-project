@@ -42,13 +42,13 @@ Não foi identificado erro sistêmico que justifique invalidar as 22 fichas. For
 **Ação aplicada:** as três fichas agora identificam o Livro 1, o capítulo e o versículo específico, e distinguem página do visualizador/paginação interna da paginação impressa.  
 **Pendência:** confirmar as páginas impressas do Capítulo III em exemplar físico ou digitalização bibliograficamente verificável de Lipiner. Ver `SEFER-YETZIRAH-LIPINER-PROVENANCE-STAGE-XXXI-001.md`.
 
-### F-04 — Referências acadêmicas genéricas nas fichas
+### F-04 — Hayman e Bar-Asher: páginas, locus e limites de evidência
 
-**Severidade:** MÉDIA — qualidade do aparato  
-**Arquivos:** principalmente fichas 04–22  
-**Evidência:** Hayman (2004) e Bar-Asher (2023) aparecem em referências de trabalho, mas as fichas não indicam páginas, manuscritos, recensões ou argumentos específicos que sustentem cada afirmação.  
-**Análise:** citar uma edição crítica ou um artigo especializado sem indicar o que foi consultado não prova que a afirmação da ficha tenha sido cotejada com essa fonte. As referências podem ser bibliograficamente corretas, mas sua função probatória fica indeterminada.  
-**Proposta:** manter essas obras na bibliografia geral do guia e, nas fichas, acrescentar página/locus apenas quando houver consulta efetiva. Caso não tenham sido consultadas para uma afirmação específica, não as apresentar como fundamento direto daquela afirmação.
+**Severidade:** MÉDIA — aparato e proveniência textual  
+**Resultado parcial (2026-12-22):** foi consultado diretamente o Apêndice III de Hayman, §38, p. 51, e o PDF institucional do artigo de Bar-Asher, especialmente pp. 243–247. Hayman apresenta as sete Duplas, seis extremidades e o santuário central em sua reconstrução do texto mais antigo recuperável; a cláusula final equivalente a “e ele sustenta todos eles” está entre colchetes e, portanto, tem status editorial explicitamente mais cauteloso. Bar-Asher apresenta unidade correspondente na versão antiga atestada pela Genizá, com divisão e organização próprias.  
+**Limite:** o aparato completo de Hayman para §38 e a atribuição de cada leitura a fragmentos individuais de Bar-Asher ainda não foram colacionados. A reconstrução de Hayman não é um manuscrito, e a edição de Bar-Asher não deve ser harmonizada com a numeração de outras recensões.  
+**Documento de evidência:** `SEFER-YETZIRAH-HAYMAN-BAR-ASHER-LOCUS-AUDIT-STAGE-XXXII-001.md`.  
+**Estado:** F-04 parcialmente resolvida; colação manuscrito por manuscrito e aparato completo permanecem pendentes.
 
 ### F-05 — Nomes e estrutura das camadas nas fichas das três Mães e primeiras Duplas
 
