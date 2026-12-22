@@ -167,6 +167,10 @@ Foi localizada a reprodução digital portuguesa baseada em Lipiner (Livro 1, Ca
 
 Criada `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`, com comparação de §§23–26 e das correspondências de Alef, Mem e Shin entre Hayman (reconstrução), Kaplan (Short) e reprodução portuguesa baseada em Lipiner. Long/Saadyan e identificação da recensão de Lipiner continuam pendentes. Nenhuma ficha HNK foi alterada.
 
+## 6.4 Cotejo Longa e Saadyana — Três Mães §§23–26
+
+A tabela sinótica foi ampliada com consulta das colunas Short, Long e Saadyana na edição de Hayman. Foram registradas diferenças de conteúdo e distribuição em §§24–26 e corrigida qualquer leitura genealógica linear das recensões. A consulta é à edição digital pesquisável, não nova inspeção paleográfica dos manuscritos. Ver `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
