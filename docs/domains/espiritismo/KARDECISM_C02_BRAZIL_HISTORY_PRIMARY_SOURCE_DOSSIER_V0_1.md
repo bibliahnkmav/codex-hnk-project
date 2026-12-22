@@ -469,3 +469,50 @@ Essa sequência permite falar em continuidade histórica e de participantes entr
 - TELES DE MENEZES, Luís Olímpio. *Relatório da Associação Espírita Brasileira, apresentado em sua sessão magna, celebrada em 17 de setembro de 1874.* Bahia, 1874. Fonte contemporânea identificada na bibliografia; exame direto integral pendente.
 
 **Pendências documentais específicas:** localizar e transcrever o requerimento de 24/08/1871 e seus estatutos; obter o despacho de indeferimento e todos os pareceres; comparar estatutos do Grupo Familiar e da Associação; examinar integralmente o discurso de 12/12/1873 e o relatório de 17/09/1874; verificar documentalmente o Grupo Santa Teresa de Jesus; conferir independentemente os grupos provinciais mencionados por Teles em 1874.
+
+
+### 4.8 Diligência arquivística: processo de 1871–1872 e documentos da Associação (consulta de 22/12/2026)
+
+Foi verificada a infraestrutura pública atual de pesquisa do Arquivo Público do Estado da Bahia (APEB), unidade da Fundação Pedro Calmon. A Fundação informa que documentos digitalizados podem ser pesquisados pela plataforma ATOM; o APEB também mantém inventários sumários e base SICRO. A instituição declara custodiar documentação dos poderes Executivo, Legislativo e Judiciário, além de fundos privados, com datas-limite do século XVI ao XXI.
+
+**Resultado desta diligência:** não foi localizado, nas buscas públicas realizadas nesta rodada, um registro descritivo individual já identificado como o requerimento da Sociedade Espírita Brasileira de 24 de agosto de 1871, os estatutos anexos, os pareceres ou o despacho de indeferimento. Isso significa **não localizado nas ferramentas consultadas**, e não inexistência documental ou ausência no acervo físico.
+
+#### Rota de pesquisa arquivística confirmada
+
+1. Ferramenta oficial da Fundação Pedro Calmon: https://www.ba.gov.br/fpc/ferramenta-de-pesquisa
+2. Plataforma ATOM — Acesso à Memória: https://www.atom.fpc.ba.gov.br/
+3. Guia de Fundos e Coleções do APEB (PDF): https://www.ba.gov.br/fpc/sites/site-fpc/files/2025-10/Guia%20de%20Fundos%20APEB.pdf
+4. Notícia institucional sobre o acesso, inventários e consulta presencial: https://www.ba.gov.br/fpc/2024/06/07/dia-internacional-dos-arquivos-bahia-tem-a-2maior-instituicao-arquivistica-do-brasil-conheca-o-apeb
+
+O APEB informa que a consulta presencial à Sala de Consulta exige agendamento. Contato publicado: atendimento.apeb@fpc.ba.gov.br; telefone (71) 3116-2140. O pré-atendimento presencial é indicado como meio para orientação sobre inventários sumários e localização de documentos. A instituição informa que o atendimento remoto realiza levantamento preliminar do acervo, não pesquisa aprofundada nos fundos em nome do consulente.
+
+#### Termos de busca recomendados no ATOM e nos instrumentos físicos
+
+Pesquisar separadamente, incluindo variantes ortográficas e nomes de autoridades:
+- “Sociedade Espírita Brasileira”; “Sociedade Espirita Brasileira”;
+- “Associação Espírita Brasileira”; “Associação Espirita Brasileira”;
+- “Luís Olímpio Teles de Menezes”; “Luiz Olympio”; “Teles de Menezes”;
+- “Francisco José da Rocha”; “Vice-Presidente da Província”;
+- “D. Manuel Joaquim da Silveira”; “Arcebispo da Bahia”;
+- datas de 24/08/1871 até dezembro de 1872;
+- “incorporação”, “estatutos”, “sociedade”, “associação”, “Ordinário”, “parecer”, “despacho”.
+
+#### Séries administrativas a priorizar
+
+A localização deve começar pelas séries da administração provincial ligadas à Presidência/Vice-Presidência da Província, Secretaria do Governo e expediente de associações e sociedades. Se o guia não permitir identificar a série exata, solicitar ao APEB orientação sobre o fundo e a série que recebiam requerimentos de autorização de sociedades civis/religiosas no período. Não atribuir código arquivístico antes de confirmação pelo instrumento de pesquisa.
+
+#### Documentos impressos de 1873–1874
+
+O estudo biográfico de Zêus Wantuil cita o *Discurso lido na Associação Espírita Brasileira na sessão de 12 de dezembro de 1873* e o *Relatório da Associação Espírita Brasileira, apresentado em sua sessão magna, celebrada em 17 de setembro de 1874*, ambos impressos na Bahia. O próprio estudo remete ao relatório de 1874, p. 3, como fonte para a data de fundação do Grupo Familiar em 17/09/1865. Isso é uma referência bibliográfica concreta para busca de exemplar impresso em bibliotecas e coleções históricas, mas o texto de Wantuil permanece fonte secundária e memorialística; não substitui o exame material dos impressos.
+
+#### Nota de crítica das fontes sobre o enquadramento jurídico
+
+O texto de Wantuil atribui ao Decreto n.º 2.711, de 19/12/1860, a exigência de aprovação prévia do Ordinário para sociedades religiosas, e explica que associações espíritas procuraram enquadrar-se como literárias, beneficentes ou científicas. Essa interpretação deve ser cotejada com o texto integral do decreto, a legislação imperial pertinente, os estatutos apresentados em 1871 e os pareceres do processo. Até esse cotejo, não tratar a explicação jurídica de Wantuil como transcrição literal nem como conclusão jurídica independente.
+
+**Fontes institucionais de acesso e descrição arquivística**
+- Fundação Pedro Calmon, “Ferramenta de Pesquisa”: https://www.ba.gov.br/fpc/ferramenta-de-pesquisa
+- Fundação Pedro Calmon, “Dia Internacional dos Arquivos: Bahia tem a 2ª maior instituição arquivística do Brasil; Conheça o APEB” (07/06/2024): https://www.ba.gov.br/fpc/2024/06/07/dia-internacional-dos-arquivos-bahia-tem-a-2maior-instituicao-arquivistica-do-brasil-conheca-o-apeb
+- APEB, *Guia de Fundos e Coleções*: https://www.ba.gov.br/fpc/sites/site-fpc/files/2025-10/Guia%20de%20Fundos%20APEB.pdf
+- WANTUIL, Zêus. “Luís Olímpio Teles de Menezes — Pré-história do Espiritismo no Brasil”: https://www.febnet.org.br/wp-content/uploads/2012/06/Teles-de-Menezes.pdf
+
+**Estado da diligência:** infraestrutura de pesquisa e canal institucional confirmados; processo administrativo original ainda não localizado; séries e códigos arquivísticos específicos ainda não identificados. A próxima etapa é pesquisar os instrumentos ATOM/inventários por variantes nominais e, se necessário, solicitar ao APEB apenas a identificação da série/código de referência do expediente de 1871–1872.
