@@ -22,8 +22,6 @@ jobs:
     timeout-minutes: 45
     env:
       PNPM_CONFIG_SHARED_WORKSPACE_LOCKFILE: "true"
-      COREPACK_ENABLE_PROJECT_SPEC: "0"
-      PNPM_CONFIG_PM_ON_FAIL: "ignore"
     steps:
       - name: Check out authorized feature branch
         uses: actions/checkout@v4
@@ -56,15 +54,6 @@ jobs:
             (cd "${project_dir}" && pnpm install --lockfile-only --no-frozen-lockfile --ignore-scripts)
           done
 
-      - name: Diagnose generated lockfile locations
-        run: |
-          echo 'Workspace lockfile setting:'
-          pnpm config get sharedWorkspaceLockfile
-          echo 'Lockfiles generated:'
-          find . -name pnpm-lock.yaml -not -path './node_modules/*' -print
-          echo 'Root lockfile:'
-          sed -n '1,100p' pnpm-lock.yaml
-
       - name: Validate workspace importer coverage
         run: |
           ruby <<'RUBY'
@@ -78,10 +67,7 @@ jobs:
           RUBY
 
       - name: Prove frozen installation in a clean runner
-        run: pnpm install --frozen-lockfile --ignore-scripts --shared-workspace-lockfile
-
-      - name: Show generated lockfile header
-        run: sed -n '1,120p' pnpm-lock.yaml
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Commit generated lockfile to the feature branch
         run: |
