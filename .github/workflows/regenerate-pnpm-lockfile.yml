@@ -38,8 +38,10 @@ jobs:
           node --version
           pnpm --version
 
-      - name: Generate complete workspace lockfile
-        run: pnpm install --lockfile-only --no-frozen-lockfile --ignore-scripts
+      - name: Regenerate complete workspace lockfile from manifests
+        run: |
+          rm pnpm-lock.yaml
+          pnpm install --lockfile-only --no-frozen-lockfile --ignore-scripts
 
       - name: Validate workspace importer coverage
         run: |
