@@ -61,3 +61,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Início da Fase XXXIX: colação filológica das 22 letras](chat-history/CHAT-2026-12-22-002-YETZIRAH-PHASE-39-COLLATION.md)
 
 - [2026-12-22 — Fase XXXIX-A: colação preliminar das Três Mães](chat-history/CHAT-2026-12-22-003-YETZIRAH-THREE-MOTHERS-COLLATION.md)
+
+- [2026-12-22 — Aprofundamento da colação das Três Mães em Hayman](chat-history/CHAT-2026-12-22-004-YETZIRAH-THREE-MOTHERS-HAYMAN-DETAIL.md)
