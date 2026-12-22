@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://hnk.local/schemas/lucidity-record-v2.schema.v0.3-draft.json",
-  "title": "HNK Lucidity Record V2 V0.3 (candidate)",
-  "description": "V0.3 candidate; not normative until owner approval. Explicit review, authority and migration semantics; no epistemic or authority inference.",
+  "title": "HNK Lucidity Record V2 V0.3 (normatively approved)",
+  "description": "Normatively approved documentary contract under DEC-2026-12-22-011. Approval does not authorize runtime implementation, migration or rollout.",
   "type": "object",
   "additionalProperties": false,
   "required": [
