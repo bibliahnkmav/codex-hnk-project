@@ -93,3 +93,67 @@ As fichas atribuem as faculdades a partir de *Sefer Yetzirah* 5:1 e as correspon
 Esta matriz é instrumento de pesquisa e controle, não revisão de conteúdo aprovado. Nenhuma personalidade HNK, capacidade, função ou síntese foi modificada. As 22 fichas permanecem aprovadas editorialmente. Dados ausentes estão marcados como pendentes e não foram preenchidos por conjectura.
 
 **Conclusão:** a matriz está publicada como primeira consolidação do estado documental. A próxima etapa é fixar as edições concretas e conferir os loci, começando pela tabela de Kaplan utilizada para as sete Duplas e as doze Simples.
+
+
+## 8. Atualização de verificação direta — Aryeh Kaplan (2026-12-22)
+
+A edição foi identificada diretamente no front matter da cópia digital consultada e corroborada pelo registro bibliográfico:
+
+- **Título:** *Sefer Yetzirah: The Book of Creation*.
+- **Edição:** Revised Edition.
+- **Editora:** Weiser Books.
+- **Local editorial indicado no front matter:** Boston, MA / York Beach, ME.
+- **Ano da edição revista:** 1997.
+- **ISBN:** 978-0-87728-855-8 (ISBN-10: 0-87728-855-0).
+- **Capítulo 5:** começa na página impressa 195.
+- **Tabela 33:** páginas impressas 178–179; linha B identificada pelo próprio Kaplan como **Short Version, Raavad**.
+- **Tabela 48:** página impressa 219; compara explicitamente as colunas Gra, Short, Long, Saadia e Ramak.
+
+### 8.1 Sete Duplas — identificação recensional confirmada
+
+A designação “Short Version, Raavad” não se limita a Resh e Tav: a linha B da Tabela 33 apresenta, em conjunto, as sete letras Bet, Gimel, Dalet, Kaf, Pe, Resh e Tav. Portanto, a identificação da fonte de trabalho para as sete correspondências é:
+
+**Kaplan, Tabela 33, linha B — Short Version, Raavad, pp. 178–179.**
+
+Isso confirma a coluna editorial usada no livro. Não equivale a uma colação independente dos manuscritos que sustentam a designação.
+
+### 8.2 Doze Simples — referência correta para as correspondências
+
+A Tabela 48, p. 219, é a referência comparativa direta para as faculdades e partes do corpo das doze Simples. A nota 1 de Kaplan esclarece que:
+- as faculdades não são listadas explicitamente no texto da Short Version;
+- a lista é fornecida por Raavad;
+- a ordem corresponde à sequência encontrada em 5:1;
+- Donash tem ordem semelhante, mas intercambia alguns pares de faculdades.
+
+Assim, a referência da matriz para as faculdades e órgãos da coluna Short deve ser **Tabela 48, p. 219**, com a nota 1, e não apenas “5:1–5:2”. O capítulo 5 da tradução principal de Kaplan, iniciado na p. 195, é a versão Gra apresentada no corpo principal; não se deve confundir sua redação com a Short Version.
+
+### 8.3 Conferência da coluna Short — faculdades e corpo
+
+| Letra | Faculdade na coluna Short | Parte do corpo na coluna Short |
+|---|---|---|
+| He | Sight (visão) | Right hand (mão direita) |
+| Vav | Hearing (audição) | Left hand (mão esquerda) |
+| Zayin | Smell (olfato) | Right foot (pé direito) |
+| Chet | Speech (fala) | Left foot (pé esquerdo) |
+| Tet | Taste (paladar) | Right kidney (rim direito) |
+| Yod | Coition (união sexual) | Left kidney (rim esquerdo) |
+| Lamed | Action (ação) | Liver (fígado) |
+| Nun | Motion (movimento) | Spleen (baço) |
+| Samekh | Anger (ira) | Gall (vesícula biliar, conforme a tradução de Kaplan) |
+| Ayin | Laughter (riso) | Massas (termo transliterado por Kaplan) |
+| Tsadi | Thought (pensamento) | Kivah |
+| Qof | Sleep (sono) | Korkeban |
+
+**Nota lexical importante:** na Tabela 48, Kaplan imprime *Massas* para Ayin na coluna Short. A ficha/matriz anterior registrava “hemsess”. Essa diferença deve ser tratada como divergência de transliteração ou possível erro de cópia e investigada na forma hebraica e nas fontes lexicais; não substituir silenciosamente em ficha aprovada. Kaplan discute *Massas*, *Kivah* e *Korkeban* nas pp. 212–213, incluindo a diferença entre os termos e suas interpretações anatômicas.
+
+### 8.4 Limites desta verificação
+
+A verificação confirma a edição de trabalho, a paginação impressa e as colunas editoriais das Tabelas 33 e 48. Não confirma:
+- a leitura de cada manuscrito hebraico;
+- a atribuição crítica de cada variante a um testemunho específico;
+- a paginação impressa de Lipiner;
+- uma equivalência anatômica definitiva para todos os termos corporais.
+
+As referências de Kaplan são aqui tratadas como fonte editorial secundária e instrumento de comparação, não como substituto de Hayman, Bar-Asher ou dos manuscritos.
+
+**Efeito sobre as fichas:** nenhuma ficha aprovada foi modificada nesta atualização. A padronização dos campos nas fichas deve ser apresentada como proposta editorial específica, com preservação das aprovações anteriores.
