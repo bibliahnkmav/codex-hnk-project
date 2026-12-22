@@ -16,9 +16,19 @@
     "Never interpret missing axis keys as ABSENT; missing means not assigned.",
     "Preserve source bytes when available; distinguish byte digest from RFC 8785 canonical JSON digest.",
     "Do not infer review reopening, authority revocation or supersession from snapshots.",
-    "The mapping catalogue is not executable migration code."
+    "The mapping catalogue is not executable migration code.",
+    "For OPERATIONAL_LEGACY_V1, allocate recordId through the migration registry; never reuse subjectId as recordId."
   ],
   "rules": [
+    {
+      "id": "O-RECORD-001",
+      "sourceFamily": "OPERATIONAL_LEGACY_V1",
+      "sourcePath": "migration registry allocation",
+      "targetPath": "recordId",
+      "action": "ALLOCATE_NAMESPACED_ID_WITHOUT_DERIVING_FROM_SUBJECT",
+      "onFailure": "QUARANTINE",
+      "lossOrAmbiguity": "Legacy operational subjectId is not record identity. A new recordId must be allocated by the migration registry and linked to the immutable source envelope."
+    },
     {
       "id": "D-ID-001",
       "sourceFamily": "DOCUMENTAL_V1",
