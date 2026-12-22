@@ -2,7 +2,7 @@
 
 - Data: 2026-12-22
 - Elemento CODEX: Lucidity V2 — Bridge + Telemetry V2
-- Estado: IMPLEMENTAÇÃO V2 CONCLUÍDA NO ESCOPO; PR #106 ABERTO; CI SUCCESS
+- Estado: IMPLEMENTAÇÃO V2 CONCLUÍDA E INTEGRADA — PR #106 MERGED; CI SUCCESS
 - Repositório: bibliahnkmav/codex-hnk-project
 
 ## 1. Decisão
@@ -23,7 +23,7 @@ V1 preservada; schemas V0.3 intactos; sem API, UI, consumidores, migração, dua
 
 ## 4. Execução e resultados
 
-Implementação concluída na branch lucidity-v2-stage4a-bridge-telemetry e submetida no PR #106:
+Implementação concluída na branch lucidity-v2-stage4a-bridge-telemetry e integrada na main pelo PR #106 (merge commit 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f):
 https://github.com/bibliahnkmav/codex-hnk-project/pull/106
 
 CI run 51054016849: SUCCESS.
@@ -45,7 +45,7 @@ Relatório: docs/audits/LUCIDITY_V2_STAGE4A_BRIDGE_TELEMETRY_IMPLEMENTATION_REPO
 
 ## 6. Estado e próximos gates
 
-- Etapa 4A: implementação V2 concluída; PR #106 aguarda integração.
+- Etapa 4A: implementação V2 concluída e integrada na main; PR #106 MERGED.
 - F-01: aberto até coexistência sistêmica V1/V2 e consumidores legados serem resolvidos.
 - Etapa 4B: não autorizada (APIs, consumidores e UI).
 - Etapa 5: não autorizada (migração e rollout).
