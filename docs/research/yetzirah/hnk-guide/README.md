@@ -139,6 +139,7 @@ Este guia complementa, não substitui, os documentos de pesquisa já existentes 
 ## Auditorias
 
 - [Auditoria filológica e recensional — 22 letras](AUDIT-FILOLOGICA-RECENSIONAL-2026-12-21.md)
+- [Auditoria de Hayman e Bar-Asher — F-04](../SEFER-YETZIRAH-HAYMAN-BAR-ASHER-LOCUS-AUDIT-STAGE-XXXII-001.md)
 
 ## Padrão editorial
 
