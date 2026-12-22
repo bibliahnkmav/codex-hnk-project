@@ -294,7 +294,7 @@ A Etapa 4A cobre módulos aditivos Bridge V2 e Telemetry V2, integração Claim 
 
 ## 19. Proposta da Etapa 4B — Read API, publicação controlada e consumidores (2026-12-22)
 
-Após a integração da Etapa 4A pelo PR #106, foi revalidada a arquitetura do consumidor Web. `apps/web/next.config.ts` declara `output: 'export'`; o app não depende ainda de Lucidity V2 e o painel Day 001 continua explicitamente em `LEGACY_UNCLASSIFIED`. O Store V2 usa SQLite local e Node >=22.21.0 <23. O workflow Day 001 E2E falhou antes do build porque usa `pnpm install --frozen-lockfile` sem `pnpm-lock.yaml`.
+Após a integração da Etapa 4A pelo PR #106, foi revalidada a arquitetura do consumidor Web. `apps/web/next.config.ts` declara `output: 'export'`; o app não depende ainda de Lucidity V2 e o painel Day 001 continua explicitamente em `LEGACY_UNCLASSIFIED`. O Store V2 usa SQLite local e Node >=22.21.0 <23. O workflow Day 001 E2E falhou antes do build porque o `pnpm-lock.yaml` existente contém somente o importador raiz, sem importadores dos 57 projetos do workspace; `pnpm install --frozen-lockfile` reporta `ERR_PNPM_NO_LOCKFILE`. Também foi identificado que o workflow usa `next start` embora o app configure `output: 'export'`.
 
 **Recomendação arquitetural:** dividir 4B em dois gates:
 - **4B.1 — Read API + publicação controlada:** contrato de leitura sem escrita, schema de projeção pública, manifesto explícito por ID/campo, exportador offline determinístico e fail-closed, fixtures, testes, documentação e CI.
@@ -327,3 +327,26 @@ O proprietário respondeu **AS** à autorização específica da Etapa 4B.1. A d
 **Estado final:** ETAPA 4B.1 CONCLUÍDA E INTEGRADA NA MAIN pelo PR #107 (merge commit `6ea02cd9a8e1e2b034ffeff6fccd5c51ba846b23`). CI Lucidity V2 na main SUCCESS — run 51080644725. Foram aprovados 21 testes de schema, 24 de núcleo, 15 de Store/recuperação, 10 de publicação/Read API e typecheck dos dois subpaths. O manifesto de exemplo permanece vazio; nenhum Record real foi publicado. Relatório: `../audits/LUCIDITY_V2_STAGE4B1_PUBLICATION_IMPLEMENTATION_REPORT_2026-12-22.md`.
 
 **Limites preservados:** nenhum arquivo de UI ou consumidor foi alterado; nenhum endpoint HTTP, escrita Store, migração V1, dual-write, rollout, alteração de Record/Event V0.3 ou integração externa foi incluído. 4B.2 e Etapa 5 permanecem não autorizadas. F-01 permanece aberto.
+
+
+## 21. Proposta da Etapa 4B.2 — consumidor estático e painel Day 001 (2026-12-22)
+
+Após a conclusão da Etapa 4B.1 pelo PR #107, o proprietário respondeu AS para preparar a proposta documental da Etapa 4B.2. A autorização desta conversa cobre somente a elaboração e o registro da proposta; não autoriza implementação de UI, dependências, workflows, lockfile ou consumidores.
+
+**Evidências revalidadas no HEAD:**
+- `apps/web/next.config.ts` mantém `output: 'export'`, `trailingSlash: true` e `basePath` configurável.
+- `apps/web/package.json` ainda não declara `@hnk/lucidity-contract`; o pacote também não consta em `transpilePackages`.
+- `apps/web/app/day-001/page.tsx` chama o painel com `LEGACY_UNCLASSIFIED`; `LucidityPanel.tsx` identifica explicitamente o legado V1.
+- A Read API browser-safe está disponível pelo subpath `@hnk/lucidity-contract/v2-publication`; requer validador de schema fornecido pelo consumidor.
+- O `pnpm-lock.yaml` existe, mas contém apenas o importador raiz `.` e não representa os 57 projetos do workspace. O log do run 51080644834 registra `ERR_PNPM_NO_LOCKFILE` na instalação congelada. O workflow de regeneração atual produz artefato diagnóstico e não valida/integra automaticamente o lockfile completo.
+- O workflow Day 001 usa `next start`, embora a aplicação seja export estático. A falha atual ocorre antes do build, portanto a incompatibilidade do servidor ainda não foi exercitada no CI.
+
+**Proposta publicada:** `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_AND_DAY001_UI_PROPOSAL_V0.1_DRAFT.md`; histórico: `../governance/chat-history/CHAT-2026-12-22-045-LUCIDITY-V2-STAGE4B2-PROPOSAL.md`.
+
+A proposta define dois blocos sequenciais:
+1. 4B.2-A: gerar/revisar/validar e versionar lockfile completo, provar instalação congelada dos 57 projetos e corrigir o E2E para servir os arquivos exportados estaticamente, preservando `output: 'export'`, `basePath` e `trailingSlash`.
+2. 4B.2-B: conectar somente a Read API browser-safe, validar schema V0.1 oficial e digest no build, consumir projeção inicial vazia (zero Records reais), atualizar o painel Day 001 preservando `LEGACY_UNCLASSIFIED`, cobrir estados válidos/vazios/inválidos e executar typecheck/testes/build/export/E2E.
+
+**Limites:** nenhuma publicação real, nenhuma alteração de manifesto para liberar Records, nenhuma escrita, revisão ou decisão de autoridade na UI; nenhum acesso SQLite/Store no browser; sem endpoint HTTP, migração V1, dual-write, rollout, alteração Record/Event V0.3, Store, Bridge/Telemetry, Etapa 5 ou outros projetos.
+
+**Estado:** proposta documental publicada; aguarda AS específico para implementação da Etapa 4B.2. Etapa 5 não autorizada. F-01 permanece aberto até integração e conformidade dos consumidores serem demonstradas.
