@@ -149,6 +149,10 @@ Localizada a reprodução portuguesa baseada em Lipiner (Capítulo III) e compar
 
 [Consultar a tabela sinótica de Alef, Mem e Shin](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md). O documento separa a reconstrução de Hayman, a Short Version de Kaplan e a reprodução portuguesa baseada em Lipiner; as recensões Longa e Saadyana ainda exigem cotejo integral. Nenhuma ficha aprovada foi modificada.
 
+### Cotejo Longa e Saadyana — §§23–26
+
+A tabela sinótica foi ampliada com comparação direta das colunas Short, Long e Saadyana na edição de Hayman. Diferenças de §§24–26 e a distribuição dos parágrafos foram registradas; a genealogia das recensões não é tratada como sequência linear simples. [Consultar tabela atualizada](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md). A inspeção dos manuscritos originais permanece pendente.
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
