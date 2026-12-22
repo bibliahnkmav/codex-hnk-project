@@ -115,12 +115,9 @@ export function exportLucidityPublicProjection({
   backupPath, manifest, sourceCommit, validateManifest, validateRecord, validateEvent, validateProjection
 }) {
   if (typeof backupPath !== 'string' || !backupPath) fail('BACKUP_PATH_REQUIRED', 'A consistent SQLite backup path is required.');
-  if (!/^[a-fA-F0-9]{40,64}$/.test(sourceCommit ?? '')) fail('SOURCE_COMMIT_REQUIRED', 'A verifiable 40–64 character source commit is required.');
+  if (typeof sourceCommit !== 'string' || !/^[a-fA-F0-9]{40,64}$/.test(sourceCommit)) fail('SOURCE_COMMIT_REQUIRED', 'A verifiable 40–64 character source commit is required.');
   validate(validateManifest, manifest, 'Publication manifest');
-  const { active, revoked } = validateManifestSemantics(manifest);
-  if (revoked.size) {
-    // Revocations are preserved in the manifest but never appear in the active projection.
-  }
+  const { revoked } = validateManifestSemantics(manifest);
   const db = new DatabaseSync(backupPath, { readOnly: true });
   let projection;
   try {
@@ -158,7 +155,6 @@ export function exportLucidityPublicProjection({
   } finally {
     db.close();
   }
-  if (snapshotDigestFor(backupPath) !== snapshotDigest) fail('BACKUP_CHANGED_DURING_EXPORT', 'SQLite backup database/WAL bytes changed during export.');
   return projection;
 }
 
