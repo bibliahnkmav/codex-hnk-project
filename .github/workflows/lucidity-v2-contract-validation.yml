@@ -32,6 +32,8 @@ jobs:
         run: node --test packages/lucidity-contract/src/v2-core.test.mjs
       - name: Run Lucidity V2 transactional registry and event store tests
         run: node --test packages/lucidity-contract/src/v2-store.test.mjs
+      - name: Run Lucidity V2 publication exporter and read API tests
+        run: node --test packages/lucidity-contract/src/v2-publication.test.mjs
       - name: Typecheck Lucidity V2 public declarations
         run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
       - name: Run legacy Lucidity V1 tests (informational, separate from V2 gate)
