@@ -42,17 +42,13 @@ jobs:
           pnpm --version
 
       - name: Regenerate complete workspace lockfile from manifests
+        env:
+          PNPM_CONFIG_PM_ON_FAIL: "ignore"
         run: |
           rm pnpm-lock.yaml
-          pnpm config get sharedWorkspaceLockfile
-          pnpm config list
           pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
-          for manifest in apps/*/package.json packages/*/package.json; do
-            project_dir="${manifest%/package.json}"
-            echo "Resolving workspace importer: ${project_dir}"
-            (cd "${project_dir}" && pnpm install --lockfile-only --no-frozen-lockfile --ignore-scripts)
-          done
+          pnpm install --no-frozen-lockfile --ignore-scripts
 
       - name: Validate workspace importer coverage
         run: |
