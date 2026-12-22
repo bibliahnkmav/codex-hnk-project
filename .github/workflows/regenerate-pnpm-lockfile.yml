@@ -44,7 +44,7 @@ jobs:
           pnpm config get shared-workspace-lockfile
           pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
-          pnpm install --no-frozen-lockfile --ignore-scripts --shared-workspace-lockfile
+          pnpm install --no-frozen-lockfile --ignore-scripts
 
       - name: Validate workspace importer coverage
         run: |
