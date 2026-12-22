@@ -77,3 +77,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-F: texto e tradução de estudo das Três Mães](chat-history/CHAT-2026-12-22-010-YETZIRAH-THREE-MOTHERS-TRANSLATION.md)
 
 - [2026-12-22 — Fase XXXIX-G: colação crítica das Três Mães](chat-history/CHAT-2026-12-22-011-YETZIRAH-THREE-MOTHERS-COLLATION.md)
+
+- [2026-12-22 — Fase XXXIX-G: novas fontes da Genizá e do Vaticano](chat-history/CHAT-2026-12-22-012-YETZIRAH-GENIZAH-VATICAN-SOURCES.md)
