@@ -372,6 +372,10 @@
         "supersedesDecisionRef": {
           "type": "string",
           "minLength": 1
+        },
+        "supersededBy": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },
@@ -561,7 +565,10 @@
               "outcome": {
                 "const": "SUPERSEDED"
               }
-            }
+            },
+            "required": [
+              "supersededBy"
+            ]
           },
           "audit": {
             "required": [
