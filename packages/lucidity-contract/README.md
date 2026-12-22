@@ -237,8 +237,9 @@ node packages/lucidity-contract/src/v2-publication.mjs \\
   --output ./public/lucidity-projection.json
 ```
 
-The backup must be a completed online backup or closed consistent copy, without
-WAL/SHM sidecars. The exporter opens it with SQLite `readOnly: true`, checks
+The backup must be a completed online backup or closed consistent copy. A
+SQLite WAL sidecar is included in the snapshot digest when present; the exporter
+opens the database with SQLite `readOnly: true`, checks
 SQLite integrity, validates each allowlisted Record and its complete Event replay,
 checks the manifest's expected Record digest, and emits only selected fields.
 It rejects missing Records, duplicate IDs/fields, unknown fields, revocation
