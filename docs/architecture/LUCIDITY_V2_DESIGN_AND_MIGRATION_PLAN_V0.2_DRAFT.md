@@ -174,3 +174,8 @@ A revisão semântica do F-01 foi aprovada para consolidação documental. Foram
 A especificação Lucidity V2 V0.3 e os schemas Record/Event V0.3 foram aprovados normativamente pelo proprietário por meio da DEC-2026-12-22-011, exclusivamente como contrato documental. O catálogo de regras de migração V1→V2 V0.2 permanece DRAFT NÃO NORMATIVO e não executável.
 
 A aprovação não autoriza implementação de runtime, Bridge, Telemetry, tipos, APIs, UI, alteração de V1, migração de dados ou rollout. Essas etapas dependem de autorização separada. F-01 permanece aberto até que a conformidade entre contrato, runtime e consumidores seja implementada e comprovada.
+
+
+## 11. Proposta de implementação incremental — 2026-12-22
+
+Foi publicada a proposta `LUCIDITY_V2_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md`. Recomenda-se solicitar autorização inicial somente para a Etapa 1: validação formal Draft 2020-12 dos schemas Record/Event V0.3, fixtures positivas/negativas e testes automatizados isolados em `packages/lucidity-contract`. As Etapas 2–5 permanecem planejadas e não autorizadas. A proposta não permite alteração normativa, modificação de V1, runtime, integração de consumidores, migração ou rollout. A decisão do proprietário sobre a Etapa 1 permanece pendente.
