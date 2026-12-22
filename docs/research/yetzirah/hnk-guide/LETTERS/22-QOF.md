@@ -20,7 +20,7 @@ Esta proposta segue a versão curta de Aryeh Kaplan como referência de trabalho
 
 Em *Sefer Yetzirah* 5:1, as doze faculdades são enumeradas na sequência que termina com sono (*sleep*). Qof corresponde à décima segunda e última faculdade.
 
-Em 5:2, na tabela da versão curta, Qof é associada a Peixes, ao mês de Adar e à parte do corpo transliterada por Kaplan como *korkeban*. A forma “korkeban” é preservada como aparece na fonte de referência. Não será convertida em nome anatômico moderno sem investigação filológica específica.
+Em 5:2, na tabela da versão curta, Qof é associada a Peixes, ao mês de Adar e à parte do corpo transliterada por Kaplan como *korkeban*. A forma “korkeban” é preservada como aparece na fonte de referência. Kaplan registra *Korkeban* na coluna Short da Tabela 48, p. 219. O termo é frequentemente associado à moela de aves, mas comentaristas divergem ao relacioná-lo a órgãos digestivos humanos. A ficha preserva a transliteração sem fixar equivalência anatômica moderna.
 
 ## 2. Camada interpretativa
 
@@ -82,7 +82,7 @@ A lista registra as atribuições da versão curta de referência. Não é uma c
 
 ## 5. Controle recensional e terminológico
 
-Esta ficha utiliza a correspondência da versão curta: sono, Peixes, Adar e *korkeban*. A forma transliterada *korkeban* é mantida sem equivalência anatômica definitiva.
+Esta ficha utiliza a correspondência da versão curta: sono, Peixes, Adar e *korkeban*. A forma transliterada *korkeban* é mantida sem equivalência anatômica definitiva. Kaplan registra *Korkeban* na coluna Short da Tabela 48, p. 219. O termo é frequentemente associado à moela de aves, mas comentaristas divergem ao relacioná-lo a órgãos digestivos humanos. A ficha preserva a transliteração sem fixar equivalência anatômica moderna.
 
 As versões do *Sefer Yetzirah* apresentam diferenças nas correspondências das letras simples. A versão Gra distribui faculdades e partes corporais de modo distinto. Não se deve combinar sua tabela com a versão curta para completar lacunas.
 
