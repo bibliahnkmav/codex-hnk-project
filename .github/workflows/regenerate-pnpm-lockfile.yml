@@ -48,7 +48,11 @@ jobs:
           pnpm config list
           pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
-          pnpm install --no-frozen-lockfile --no-prefer-frozen-lockfile --ignore-scripts
+          for manifest in apps/*/package.json packages/*/package.json; do
+            project_dir="${manifest%/package.json}"
+            echo "Resolving workspace importer: ${project_dir}"
+            (cd "${project_dir}" && pnpm install --lockfile-only --no-frozen-lockfile --ignore-scripts)
+          done
 
       - name: Diagnose generated lockfile locations
         run: |
