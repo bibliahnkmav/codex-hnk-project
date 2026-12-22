@@ -137,8 +137,10 @@ test('stale writes and duplicate identifiers are rejected without changing state
   const update = updateEvent(r, next);
   assert.throws(() => store.appendEvent(next, update, { idempotencyKey: 'stale', expectedVersion: 0, expectedDigest: 'wrong' }), { code: 'STALE_WRITE' });
   assert.equal(store.getRecord(r.recordId).version, 1);
-  const duplicate = { ...createEvent(r), eventId: r.recordId };
-  assert.throws(() => store.createRecord({ ...r, recordId: generateLucidityId('test', 'record') }, duplicate, { idempotencyKey: 'duplicate' }));
+  const newRecord = record();
+  const duplicate = { ...createEvent(newRecord), eventId: e.eventId };
+  assert.throws(() => store.createRecord(newRecord, duplicate, { idempotencyKey: 'duplicate' }), { code: 'ID_COLLISION' });
+  assert.equal(store.db.prepare('SELECT id FROM id_registry WHERE id=?').get(newRecord.recordId), undefined, 'failed create rolls back the earlier Record ID reservation');
   assert.equal(store.getRecord(r.recordId).version, 1);
 });
 
