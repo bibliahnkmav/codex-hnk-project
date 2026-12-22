@@ -38,7 +38,7 @@ function requireWriteContext({store,validators,eventId,occurredAt,reason,idempot
 function sourceRefs(dossier){
   return [
     ref('CLAIM_DOSSIER',dossier.claim_id,{version:dossier.dossier_version,digest:dossier.dossier_digest}),
-    ref('SOURCE',dossier.synthesis_binding.synthesis_key,{version:'1.0.0',digest:dossier.synthesis_binding.synthesis_digest})
+    ref('SOURCE',dossier.synthesis_binding.synthesis_key,{digest:dossier.synthesis_binding.synthesis_digest})
   ];
 }
 function makeRecord(dossier,gate,recordId){
