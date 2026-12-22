@@ -188,3 +188,12 @@ A Etapa 1 foi executada após autorização explícita do proprietário. Ajv 8.1
 A suíte legada V1 foi executada separadamente e apresentou 5 aprovações e 2 falhas relacionadas à exigência de `canonDecision` para HNK_APPROVED e à expectativa de mensagem de erro. Nenhum código ou teste V1 foi alterado; a pendência está descrita no relatório específico.
 
 **Estado:** Etapa 1 concluída para validação formal e fixtures V2. Os schemas normativos permanecem intactos. F-01 continua aberto quanto a runtime e consumidores. Etapa 2 (tipos/núcleo), Etapas 3–5, migração e rollout permanecem não autorizados.
+
+
+## 13. Proposta da Etapa 2 — tipos públicos e núcleo Record/Event (2026-12-22)
+
+Após a conclusão da Etapa 1, foi preparada a proposta `LUCIDITY_V2_STAGE2_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md`. Ela submete à decisão do proprietário a implementação aditiva de tipos públicos V2 e funções centrais de parsing/validação Record/Event alinhadas aos schemas normativos V0.3, com testes, verificação de tipos, exports explícitos e CI isolado.
+
+A proposta preserva a superfície V1, não altera os schemas V0.3 e não inclui registry transacional, event store, invariantes globais operacionais, Bridge, Telemetry, APIs, UI, consumidores, migração ou rollout. As duas falhas informativas da suíte V1 registradas na Etapa 1 permanecem fora do escopo.
+
+**Estado:** proposta documental publicada; Etapa 2 aguarda autorização explícita. Etapas 3–5 permanecem não autorizadas. F-01 continua aberto.
