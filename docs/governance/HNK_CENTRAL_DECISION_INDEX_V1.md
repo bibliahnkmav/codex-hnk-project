@@ -75,14 +75,16 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-021 — Especificação técnica candidata V2](chat-history/CHAT-2026-12-21-021-LUCIDITY-V2-TECHNICAL-SPEC.md) | REGISTRO PUBLICADO | Registra AS, artefatos publicados, limites de validação e próximo gate decisório. |
 | [Revisão técnica das questões semânticas Lucidity V2](../audits/LUCIDITY_V2_SEMANTIC_DECISIONS_REVIEW_2026-12-21.md) | REVISÃO CONCLUÍDA — DECISÕES PENDENTES | Revalida F-01 sistêmico, recomenda fechamento das questões semânticas e registra lacunas dos schemas; não aprova especificação nem implementação. |
 | [CHAT-029 — Revisão semântica F-01/T04](chat-history/CHAT-2026-12-21-029-T04-LUCIDITY-F01-SEMANTIC-REVIEW.md) | REGISTRO PUBLICADO | Registra AS para avanço da revisão, evidências, publicação, limites e próximo gate de deliberação. |
-| [Especificação técnica candidata Lucidity V2 V0.3](../architecture/LUCIDITY_V2_TECHNICAL_SPEC_V0.3_DRAFT.md) | CANDIDATA — NÃO NORMATIVA | Consolida semântica de revisão, autoridade, eventos, replay, IDs e migração; aguarda revisão cruzada e aprovação normativa. |
-| [Schema candidato Lucidity Record V2 V0.3](../../packages/lucidity-contract/lucidity-record-v2.schema.v0.3-draft.json) | CANDIDATO — NÃO NORMATIVO | Versão documental do contrato Record; não substitui schema V1 nem habilita runtime. |
-| [Schema candidato Lucidity Event V2 V0.3](../../packages/lucidity-contract/lucidity-event-v2.schema.v0.3-draft.json) | CANDIDATO — NÃO NORMATIVO | Evento append-only com sequência e digests; regras globais dependem de runtime/registry. |
+| [Especificação técnica Lucidity V2 V0.3](../architecture/LUCIDITY_V2_TECHNICAL_SPEC_V0.3_DRAFT.md) | APROVADA NORMATIVAMENTE — DEC-011 | Contrato documental Record/Event V2 e invariantes semânticas aprovados; implementação e migração não autorizadas. |
+| [Schema Lucidity Record V2 V0.3](../../packages/lucidity-contract/lucidity-record-v2.schema.v0.3-draft.json) | APROVADO NORMATIVAMENTE — DEC-011 | Contrato estrutural Record; não substitui schema V1 nem habilita runtime. |
+| [Schema Lucidity Event V2 V0.3](../../packages/lucidity-contract/lucidity-event-v2.schema.v0.3-draft.json) | APROVADO NORMATIVAMENTE — DEC-011 | Contrato estrutural de evento append-only; regras globais dependem de runtime/registry autorizado. |
 | [Matriz de regras V1→V2 V0.2](../architecture/LUCIDITY_V1_TO_V2_MAPPING_RULES_V0.2_DRAFT.json) | CATÁLOGO DRAFT — NÃO EXECUTÁVEL | Declara envelope, digests, IDs e quarentena; não é migrador. |
 | [Plano Lucidity V2 V0.2](../architecture/LUCIDITY_V2_DESIGN_AND_MIGRATION_PLAN_V0.2_DRAFT.md) | PLANO DOCUMENTAL — NÃO NORMATIVO | Atualiza sequência de aprovação, implementação, testes e migração. |
 | [CHAT-030 — Consolidação Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-030-LUCIDITY-V2-V0.3-CONSOLIDATION.md) | REGISTRO PUBLICADO | Registra AS, artefatos, limites e próximos gates da consolidação documental. |
 | [Revisão crítica cruzada Lucidity V2 V0.3](../audits/LUCIDITY_V2_V0.3_CROSS_REVIEW_2026-12-22.md) | CONCLUÍDA COM CORREÇÕES DOCUMENTAIS | Resolve inconsistências entre especificação e schemas; V0.3 continua candidata não normativa e aguarda deliberação. |
 | [CHAT-031 — Revisão crítica Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-031-LUCIDITY-V2-V0.3-CROSS-REVIEW.md) | REGISTRO PUBLICADO | Registra AS, achados, correções, limites de validação e próximo gate de aprovação normativa. |
+| [DEC-011 — Aprovação normativa Lucidity V2 V0.3](DEC-2026-12-22-011-LUCIDITY-V2-V0.3-NORMATIVE-APPROVAL.md) | APROVADA | Aprova o contrato documental Record/Event V0.3; não autoriza implementação, migração ou rollout. |
+| [CHAT-032 — Aprovação normativa Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-032-LUCIDITY-V2-V0.3-NORMATIVE-APPROVAL.md) | REGISTRO PUBLICADO | Registra AS, decisão normativa, escopo aprovado, limites e próximos gates separados. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
