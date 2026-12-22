@@ -34,10 +34,10 @@ jobs:
         with:
           node-version: 22
 
-      - name: Enable pnpm 12.1.0
+      - name: Enable pnpm 12.22.0
         run: |
           corepack enable
-          corepack prepare pnpm@12.1.0 --activate
+          corepack prepare pnpm@12.22.0 --activate
           node --version
           pnpm --version
 
@@ -48,16 +48,11 @@ jobs:
           pnpm config list
           pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
-          pnpm -r install --no-frozen-lockfile --ignore-scripts
-
-      - name: Diagnose generated lockfile locations
-        run: |
-          echo 'Workspace lockfile setting:'
-          pnpm config get sharedWorkspaceLockfile
-          echo 'Lockfiles generated:'
-          find . -name pnpm-lock.yaml -not -path './node_modules/*' -print
-          echo 'Root lockfile:'
-          sed -n '1,100p' pnpm-lock.yaml
+          for manifest in apps/*/package.json packages/*/package.json; do
+            project_dir="${manifest%/package.json}"
+            echo "Resolving workspace importer: ${project_dir}"
+            (cd "${project_dir}" && pnpm install --lockfile-only --no-frozen-lockfile --ignore-scripts)
+          done
 
       - name: Validate workspace importer coverage
         run: |
@@ -72,10 +67,7 @@ jobs:
           RUBY
 
       - name: Prove frozen installation in a clean runner
-        run: pnpm install --frozen-lockfile --ignore-scripts --shared-workspace-lockfile
-
-      - name: Show generated lockfile header
-        run: sed -n '1,120p' pnpm-lock.yaml
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Commit generated lockfile to the feature branch
         run: |
