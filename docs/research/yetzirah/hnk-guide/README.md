@@ -185,6 +185,10 @@ A referência anterior às páginas 252–260 para os §§45–55 foi corrigida.
 
 A faixa correta do apêndice experimental completo é pp. 245–252. Ela não pode ser atribuída integralmente aos §§45–55; a localização exata do agrupamento das Três Mães dentro do apêndice ainda está em conferência. [Relatório XXXIX-G, seção 2.8](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Leitura direta da edição hebraica — §§ג1–ג7
+
+A extração integral do artigo de Bar-Asher permite ler as unidades §ג1–§ג7 (pp. 248–249): dez Sefirot, ar/água/fogo, sete duplas e doze simples. Essa numeração da edição não equivale aos §§45–55 da estrutura genizática. A leitura ainda depende de conferência visual para transcrição diplomática. [Relatório XXXIX-G, seção 2.9](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
