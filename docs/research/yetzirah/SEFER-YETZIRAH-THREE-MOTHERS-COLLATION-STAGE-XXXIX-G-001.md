@@ -121,6 +121,24 @@ Assim, a referência anterior a “páginas 252–260” deve ser considerada re
 
 A versão online permite ler com clareza suficiente, apesar de corrupção OCR em vários caracteres hebraicos, o aparato metodológico e trechos da reconstrução dos primeiros lemas. Ela confirma que Bar-Asher apresenta texto reconstruído com sinais editoriais, lacunas, suplementos e aparato; portanto, qualquer citação deve preservar a diferença entre texto do manuscrito, suplemento editorial e conjectura.
 
+
+## 2.8. Delimitação correta do apêndice experimental e alcance da leitura
+
+A consulta do artigo integral diretamente na versão HTML/PDF da Academia.edu permitiu corrigir a incerteza de paginação. Bar-Asher remete explicitamente à edição experimental em apêndice nas páginas impressas **245–252** (ver discussão e notas em torno da p. 268, especialmente nota 140, que identifica a análise das unidades genizáticas distribuídas nessas páginas). Portanto, 245–252 é a faixa do apêndice experimental como um todo — não uma faixa que possa ser atribuída exclusivamente aos §§45–55.
+
+O apêndice apresenta a reconstrução da forma genizática em blocos e lemas, com sinais de lacuna, letras parcialmente preservadas, suplementos e comparação com testemunhos posteriores. A extração textual permite ler segmentos dos primeiros blocos e a discussão crítica, mas a leitura das páginas relevantes para o agrupamento final das três Mães ainda precisa ser isolada com precisão no PDF, página a página. Não se deve afirmar que os §§45–55 foram transcritos apenas porque a faixa geral do apêndice foi identificada.
+
+A paginação anterior “252–260” fica formalmente substituída por esta delimitação:
+- **Apêndice experimental completo:** pp. 245–252.
+- **Seção exata correspondente aos §§45–55:** ainda não individualizada com segurança dentro do apêndice.
+- **Leitura paleográfica dos fragmentos:** não realizada nesta etapa.
+
+### Evidência específica lida na versão integral
+
+Na discussão das pp. 268–274, Bar-Asher explica que a forma genizática distribui os blocos em ordem própria e que a recensão Long/Short reorganiza unidades temáticas. O autor identifica o bloco “três mães simples” como §§45–55 na estrutura genizática (cf. p. 265, quadro de agrupamento), distinguindo-o dos blocos “ar, água e fogo” (§§17–22) e “doze simples” (§§23–36). A exposição das pp. 270–274 transcreve e discute sobretudo os primeiros agrupamentos e suas correspondências; não confundir esses exemplos com a transcrição dos §§45–55.
+
+**Conclusão operacional:** sabemos agora onde está o apêndice inteiro e como Bar-Asher delimita o bloco das três Mães na estrutura. O trabalho que falta é localizar, dentro das pp. 245–252, o trecho exato do aparato que contém os lemas 45–55 e transcrevê-lo a partir da imagem/PDF, preservando cada sinal editorial.
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
