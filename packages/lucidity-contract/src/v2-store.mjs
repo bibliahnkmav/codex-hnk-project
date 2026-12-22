@@ -81,7 +81,7 @@ export class LuciditySqliteStore {
     this.validateRecord=validateRecord;this.validateEvent=validateEvent;
     this.db=new DatabaseSync(path,{timeout:busyTimeoutMs,enableForeignKeyConstraints:true});
     this.db.exec('PRAGMA foreign_keys=ON; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout='+Math.max(0,Math.trunc(busyTimeoutMs))+';');
-    this.db.exec(\`
+    this.db.exec(`
       CREATE TABLE IF NOT EXISTS id_registry(id TEXT PRIMARY KEY,entity_type TEXT NOT NULL CHECK(entity_type IN ('RECORD','EVENT')),registered_at TEXT NOT NULL) STRICT;
       CREATE TABLE IF NOT EXISTS records(record_id TEXT PRIMARY KEY REFERENCES id_registry(id),body_json TEXT NOT NULL,version INTEGER NOT NULL CHECK(version>=1),state_digest TEXT NOT NULL,updated_at TEXT NOT NULL) STRICT;
       CREATE TABLE IF NOT EXISTS events(event_id TEXT PRIMARY KEY REFERENCES id_registry(id),record_id TEXT NOT NULL REFERENCES records(record_id),event_sequence INTEGER NOT NULL CHECK(event_sequence>=1),body_json TEXT NOT NULL,after_digest TEXT NOT NULL,UNIQUE(record_id,event_sequence)) STRICT;
@@ -89,7 +89,7 @@ export class LuciditySqliteStore {
       CREATE TABLE IF NOT EXISTS checkpoints(record_id TEXT NOT NULL REFERENCES records(record_id),event_sequence INTEGER NOT NULL,record_version INTEGER NOT NULL,state_digest TEXT NOT NULL,body_json TEXT NOT NULL,created_at TEXT NOT NULL,PRIMARY KEY(record_id,event_sequence)) STRICT;
       CREATE TRIGGER IF NOT EXISTS events_no_update BEFORE UPDATE ON events BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
       CREATE TRIGGER IF NOT EXISTS events_no_delete BEFORE DELETE ON events BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
-    \`);
+    `);
   }
   close(){this.db.close();}
   tx(fn){this.db.exec('BEGIN IMMEDIATE');try{const v=fn();this.db.exec('COMMIT');return v;}catch(e){if(this.db.isTransaction)this.db.exec('ROLLBACK');throw e;}}
