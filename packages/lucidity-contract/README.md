@@ -244,8 +244,11 @@ SQLite integrity, validates each allowlisted Record and its complete Event repla
 checks the manifest's expected Record digest, and emits only selected fields.
 It rejects missing Records, duplicate IDs/fields, unknown fields, revocation
 conflicts, invalid source commit, schema failures and replay/digest mismatches.
-The output is stable for identical backup bytes, manifest, source commit and
-exporter version. The CLI refuses to overwrite an existing output file.
+The projection source snapshot digest is computed from the canonical, sorted set
+of explicitly selected Records and their complete Event histories (not from raw
+SQLite file bytes); this keeps it deterministic across SQLite WAL checkpointing.
+The output is stable for identical selected source data, manifest, source commit
+and exporter version. The CLI refuses to overwrite an existing output file.
 
 ### Read API
 
