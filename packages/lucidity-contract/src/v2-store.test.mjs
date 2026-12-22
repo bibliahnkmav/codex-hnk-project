@@ -155,8 +155,10 @@ test('event rows are protected against update and delete', (t) => {
 
 test('JCS orders non-ASCII property names by UTF-16 code units', () => {
   const input = { '\u20ac': 'Euro', '\r': 'CR', '\ufb33': 'Hebrew', '1': 'One', '\ud83d\ude00': 'Emoji', '\u0080': 'Control', '\u00f6': 'Latin' };
-  const keys = Object.keys(JSON.parse(canonicalizeJcs(input)));
-  assert.deepEqual(keys, ['\r', '1', '\u0080', '\u00f6', '\u20ac', '\ud83d\ude00', '\ufb33']);
+  const canonical = canonicalizeJcs(input);
+  const keys = ['\r', '1', '\u0080', '\u00f6', '\u20ac', '\ud83d\ude00', '\ufb33'];
+  const positions = keys.map((key) => canonical.indexOf(JSON.stringify(key) + ':'));
+  assert.deepEqual([...positions].sort((a, b) => a - b), positions);
 });
 
 test('a failure after Event insertion rolls back both Event and Record update', (t) => {
