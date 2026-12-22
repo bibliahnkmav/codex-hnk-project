@@ -149,7 +149,7 @@ approved V0.3 schemas):
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import { readFileSync } from 'node:fs';
-import { LuciditySqliteStore } from '@hnk/lucidity-contract/src/v2-store.mjs';
+import { LuciditySqliteStore } from '@hnk/lucidity-contract/v2-store';
 
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 addFormats(ajv);
