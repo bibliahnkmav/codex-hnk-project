@@ -179,3 +179,12 @@ A aprovação não autoriza implementação de runtime, Bridge, Telemetry, tipos
 ## 11. Proposta de implementação incremental — 2026-12-22
 
 Foi publicada a proposta `LUCIDITY_V2_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md`. Recomenda-se solicitar autorização inicial somente para a Etapa 1: validação formal Draft 2020-12 dos schemas Record/Event V0.3, fixtures positivas/negativas e testes automatizados isolados em `packages/lucidity-contract`. As Etapas 2–5 permanecem planejadas e não autorizadas. A proposta não permite alteração normativa, modificação de V1, runtime, integração de consumidores, migração ou rollout. A decisão do proprietário sobre a Etapa 1 permanece pendente.
+
+
+## 12. Resultado da Etapa 1 — validação formal V0.3 (2026-12-22)
+
+A Etapa 1 foi executada após autorização explícita do proprietário. Ajv 8.17.1 com ajv-formats 3.0.1 validou Record/Event V0.3 contra Draft 2020-12; a referência externa Event→Record foi resolvida. A suíte V2 concluiu com 21 testes aprovados e 0 falhas, incluindo 10 fixtures Record e 8 fixtures Event. Workflow: https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51044031216.
+
+A suíte legada V1 foi executada separadamente e apresentou 5 aprovações e 2 falhas relacionadas à exigência de `canonDecision` para HNK_APPROVED e à expectativa de mensagem de erro. Nenhum código ou teste V1 foi alterado; a pendência está descrita no relatório específico.
+
+**Estado:** Etapa 1 concluída para validação formal e fixtures V2. Os schemas normativos permanecem intactos. F-01 continua aberto quanto a runtime e consumidores. Etapa 2 (tipos/núcleo), Etapas 3–5, migração e rollout permanecem não autorizados.
