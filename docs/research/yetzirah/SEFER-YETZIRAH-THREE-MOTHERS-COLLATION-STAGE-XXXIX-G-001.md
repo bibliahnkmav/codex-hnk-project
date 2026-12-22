@@ -86,7 +86,7 @@ Não usar “Glass 32/5” ou “Glass 12/813” como se fossem as únicas cotas
 |---|---|---|---|
 | K | Short | Parma 2784.14 | Identificação bibliográfica confirmada; leitura de III ainda não cotejada diretamente |
 | A | Long | Vaticano 299, fols. 66a–71b | Identificação bibliográfica confirmada; leitura de III ainda não cotejada diretamente |
-| C | Saadyana | Cambridge Genizah Scroll: T-S K21/56 + Glass 32/5 + Glass 12/813 | Identificação bibliográfica confirmada; leitura de III ainda não cotejada diretamente |
+| C | Saadyana | Cambridge Genizah roll: T-S K 21.56 + T-S 32.5 + T-S 12.813 | Identificação bibliográfica confirmada; leitura de III ainda não cotejada diretamente |
 
 Não usar a transcrição Hagalil como substituto de K, A ou C. Hagalil é um testemunho editorial eletrônico independente, útil para leitura preliminar, mas sua identificação recensional exata ainda não foi estabelecida.
 
