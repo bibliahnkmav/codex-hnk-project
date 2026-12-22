@@ -199,6 +199,10 @@ Consulta direta à versão integral extraída do artigo (páginas impressas 240�
 
 A indicação anterior de páginas impressas 252–260 para o bloco das Três Mães foi retificada: o apêndice experimental começa mais adiante; as páginas 278–284 já exibem a reconstrução e discussão dos primeiros lemas. A faixa exata dos §§45–55 ainda precisa ser delimitada no PDF. Não transcrever com base na paginação anterior. Ver relatório XXXIX-G, seção 2.7.
 
+## 6.12 Delimitação correta do apêndice experimental — pp. 245–252
+
+A consulta direta ao artigo integral de Bar-Asher confirmou que o apêndice experimental completo ocupa as páginas impressas 245–252. Essa faixa não corresponde exclusivamente ao agrupamento §§45–55; a localização exata desse trecho dentro do apêndice ainda precisa ser isolada. A estrutura genizática identifica §§45–55 como “três mães simples”, mas não se afirma que essas unidades já tenham sido transcritas. Ver relatório XXXIX-G, seção 2.8.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
