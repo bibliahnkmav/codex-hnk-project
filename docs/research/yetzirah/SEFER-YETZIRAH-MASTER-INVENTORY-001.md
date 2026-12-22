@@ -129,6 +129,10 @@ Diretório: `docs/research/yetzirah/`
 
 - **Fase XXXVIII — implementação aprovada:** bloco uniforme de proveniência aplicado às 22 fichas. As três Mães referenciam Lipiner; as sete Duplas identificam Kaplan, Tabela 33, linha B (Short Version, Raavad); as doze Simples identificam Kaplan, Tabela 48, coluna Short, nota 1. Ajustes lexicais aplicados: Ayin — Massas (com nota sobre Hemsess); Tsadi — Kivah; Qof — Korkeban mantido com nota de cautela anatômica. Personalidades e conteúdo HNK aprovados foram preservados. Ver SEFER-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001.md.
 
+## 4.6 Colação filológica das 22 letras — Fase XXXIX
+
+- `SEFER-YETZIRAH-22-LETTER-COLLATION-STAGE-XXXIX-001.md` — base documental e primeiros achados hebraicos de Bar-Asher (2023); colação letra a letra ainda pendente. A fase mantém as 22 fichas aprovadas sem alterações e distingue recensões, testemunhos, traduções e elaboração HNK.
+
 ## 5. Materiais relacionados fora da pasta principal
 
 - `docs/editorial-drafts/SEFER-YETZIRAH-LIVRO2-ERRATUM-PACKAGE-STAGE-XXX-001.md` — material editorial relacionado ao Livro 2; não é uma ficha aprovada do guia.
