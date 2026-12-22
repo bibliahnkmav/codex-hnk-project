@@ -62,7 +62,7 @@ export function applyLucidityChangeSet(source,changes) {
     const arr=Array.isArray(parent);
     if(c.operation==='ADD'){
       if(arr){const i=key==='-'?parent.length:Number(key);need(Number.isInteger(i)&&i>=0&&i<=parent.length&&(key==='-'||String(i)===key),'CHANGE_ARRAY_INDEX','Invalid array index.');parent.splice(i,0,clone(c.after));}
-      else {need(!Object.hasOwn(parent,key),'CHANGE_ADD_EXISTS','ADD target exists.');parent[key]=clone(c.after);}
+      else {need(!Object.hasOwn(parent,key),'CHANGE_ADD_EXISTS','ADD target exists.');Object.defineProperty(parent,key,{value:clone(c.after),enumerable:true,writable:true,configurable:true});}
     } else if(c.operation==='REPLACE'||c.operation==='REMOVE'){
       const old=get(root,keys); need(eq(old,c.before),'CHANGE_BEFORE_MISMATCH','Change before value mismatch.');
       if(arr){need(/^(0|[1-9]\d*)$/.test(key)&&Number(key)<parent.length,'CHANGE_ARRAY_INDEX','Invalid array index.');if(c.operation==='REMOVE')parent.splice(Number(key),1);else parent[Number(key)]=clone(c.after);}
@@ -80,7 +80,7 @@ export class LuciditySqliteStore {
     need(typeof validateRecord==='function'&&typeof validateEvent==='function','VALIDATORS_REQUIRED','Record/Event validators required.');
     this.validateRecord=validateRecord;this.validateEvent=validateEvent;
     this.db=new DatabaseSync(path,{timeout:busyTimeoutMs,enableForeignKeyConstraints:true});
-    this.db.exec('PRAGMA foreign_keys=ON; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout='+Math.max(0,Math.trunc(busyTimeoutMs))+';');
+    this.db.exec('PRAGMA foreign_keys=ON; PRAGMA recursive_triggers=ON; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout='+Math.max(0,Math.trunc(busyTimeoutMs))+';');
     this.db.exec(`
       CREATE TABLE IF NOT EXISTS id_registry(id TEXT PRIMARY KEY,entity_type TEXT NOT NULL CHECK(entity_type IN ('RECORD','EVENT')),registered_at TEXT NOT NULL) STRICT;
       CREATE TABLE IF NOT EXISTS records(record_id TEXT PRIMARY KEY REFERENCES id_registry(id),body_json TEXT NOT NULL,version INTEGER NOT NULL CHECK(version>=1),state_digest TEXT NOT NULL,updated_at TEXT NOT NULL) STRICT;
