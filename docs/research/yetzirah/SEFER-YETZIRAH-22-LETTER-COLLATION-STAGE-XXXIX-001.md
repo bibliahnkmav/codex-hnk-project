@@ -110,6 +110,10 @@ O relatório das Três Mães foi ampliado com leitura do texto editado e das not
 
 Localizada a reprodução portuguesa que declara basear-se em Elias Lipiner (Imago, 1992), com Capítulo III completo. Foram registradas divergências internas entre Cap. II.1 e III.1, a ausência de “ar” em III.2 e a tradução “temperado” em III.4, que precisam de cotejo com a edição impressa e o hebraico. Hayman §§23–26 foram reexaminados: §24 é dividido na Saadyana; §25 tem texto amplamente divergente e núcleo comum isolável; §26 possui distribuição instável na Short e arranjo distinto nas outras recensões. Ver relatório XXXIX-A atualizado. Nenhuma ficha HNK foi alterada.
 
+## 4.4. Tabela sinótica das Três Mães — Fase XXXIX-B
+
+Publicada a tabela `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`. Ela distingue a reconstrução do texto mais antigo recuperável de Hayman, a Short Version de Kaplan, a reprodução portuguesa baseada em Lipiner e a tese estrutural de Bar-Asher. A tabela de correspondências registra Alef = ar/sopro, temperado, peito; Mem = água, terra, frio, ventre; Shin = fogo, céu, calor, cabeça, com permutações. §§23–26 são comparados, mas as colunas Long e Saadyan ainda não foram transcritas integralmente; não se atribui recensão definitiva à tradução de Lipiner. Nenhuma ficha HNK alterada.
+
 ## 5. Matriz de trabalho para a colação das 22 letras
 
 | Grupo | Letras | Base HNK vigente | Alvo da colação | Estado |
