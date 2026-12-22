@@ -85,6 +85,13 @@ test('JCS follows deterministic UTF-16 key order and ECMAScript number serializa
   assert.throws(() => canonicalizeJcs({ bad: Number.POSITIVE_INFINITY }), { code: 'JCS_INVALID_NUMBER' });
 });
 
+test('JSON Pointer ADD treats __proto__ as data, not a prototype mutation', () => {
+  const result = applyLucidityChangeSet({}, [{ path: '/__proto__', operation: 'ADD', after: { polluted: true } }]);
+  assert.equal(Object.hasOwn(result, '__proto__'), true);
+  assert.deepEqual(Object.getPrototypeOf(result), Object.prototype);
+  assert.deepEqual(result.__proto__, { polluted: true });
+});
+
 test('JSON Pointer changeSet applies deterministically and rejects duplicate paths', () => {
   assert.deepEqual(applyLucidityChangeSet({ a: 1 }, [{ path: '/a', operation: 'REPLACE', before: 1, after: 2 }]), { a: 2 });
   assert.throws(() => applyLucidityChangeSet({ a: 1 }, [
@@ -150,6 +157,8 @@ test('event rows are protected against update and delete', (t) => {
   store.createRecord(r, e, { idempotencyKey: 'create' });
   assert.throws(() => store.db.prepare('UPDATE events SET body_json=? WHERE event_id=?').run('{}', e.eventId), /EVENTS_APPEND_ONLY/);
   assert.throws(() => store.db.prepare('DELETE FROM events WHERE event_id=?').run(e.eventId), /EVENTS_APPEND_ONLY/);
+  assert.throws(() => store.db.prepare('INSERT OR REPLACE INTO events(event_id,record_id,event_sequence,body_json,after_digest) VALUES(?,?,?,?,?)')
+    .run(e.eventId, r.recordId, 1, canonicalizeJcs(e), e.afterDigest), /EVENTS_APPEND_ONLY/);
 });
 
 
