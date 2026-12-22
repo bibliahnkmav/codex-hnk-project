@@ -112,7 +112,11 @@ Referência: [Relatório do piloto documental M5](../research/m5/HNK_MATRIX_V0.2
 | Laboratório | Há artefatos e pesquisas relevantes | Consolidar entradas editoriais e estados por experimento |
 | Navegação | Índice Mestre publicado | Acrescentar links granulares conforme os mapas por domínio amadureçam |
 
-## 5. Inventário granular Atziluth e Crosswalk V0.2
+## 5. Inventários de conhecimento e Crosswalk V0.3
+
+O [Inventário Atziluth V0.1](ATZILUTH_34_UNIT_EDITORIAL_INVENTORY_V0.1.md) cataloga 34 unidades. O [Inventário Editorial das 22 Letras HNK V0.1](HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md) cataloga 3 Mães, 7 Duplas e 12 Simples. O [Crosswalk Editorial 7×7 V0.3](CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md) reúne 63 unidades, preservando versões anteriores.
+
+## 5.1 Inventário granular Atziluth e Crosswalk V0.2
 
 O [Inventário Editorial Granular Atziluth V0.1](ATZILUTH_34_UNIT_EDITORIAL_INVENTORY_V0.1.md) cataloga individualmente os 34 arquivos (33 Chokmah e 1 Binah), com proveniência, resumo, classificação e limites. O [Crosswalk Editorial 7×7 V0.2](CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.2.md) preserva a V0.1 e amplia o mapeamento para 41 unidades e 13 células com associação documentada. O Dia 074 permanece com ausência de front matter/status machine-readable registrada explicitamente.
 
