@@ -197,6 +197,10 @@ O apêndice de Bar-Asher começa na página impressa 312. Na p. 315, a edição 
 
 A página impressa 315 [85] do apêndice de Bar-Asher foi conferida no PDF institucional. O texto contém “שלש אמות אש רוח מים...” e duas ocorrências de “חקק מכריע בינתים”. O aparato registra variantes importantes nos itens §57 e §§59–62, inclusive a adição “אש רוח ומים” por S após “אמש”. A leitura OCR “בוכר” e a cláusula “אותם בטבעת ומחולל...” permanecem sem normalização até inspeção da imagem. [Relatório XXXIX-G, seção 2.11](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Correção visual do OCR — זכר ונקבה (p. 315)
+
+A imagem da p. 315 [85] de Bar-Asher confirma a leitura “אמש אותם בטבעת ומחולל זכר ונקבה”. O OCR anterior “בוכר” foi corrigido para זכר (“masculino”). O sentido de “בטבעת ומחולל” ainda exige análise lexical e sintática; não fixar tradução definitiva. [Relatório XXXIX-G, seção 2.12](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
