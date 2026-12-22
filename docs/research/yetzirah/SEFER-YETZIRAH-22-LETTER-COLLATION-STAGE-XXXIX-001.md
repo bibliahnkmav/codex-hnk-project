@@ -114,6 +114,10 @@ Localizada a reprodução portuguesa que declara basear-se em Elias Lipiner (Ima
 
 Publicada a tabela `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`. Ela distingue a reconstrução do texto mais antigo recuperável de Hayman, a Short Version de Kaplan, a reprodução portuguesa baseada em Lipiner e a tese estrutural de Bar-Asher. A tabela de correspondências registra Alef = ar/sopro, temperado, peito; Mem = água, terra, frio, ventre; Shin = fogo, céu, calor, cabeça, com permutações. §§23–26 são comparados, mas as colunas Long e Saadyan ainda não foram transcritas integralmente; não se atribui recensão definitiva à tradução de Lipiner. Nenhuma ficha HNK alterada.
 
+## 4.5. Cotejo Longa/Saadyana das Três Mães — §§23–26
+
+A edição sinótica pesquisável de Hayman foi consultada diretamente para §§23–26. §24: Short e Long apresentam fogo, água e ar com diferenças de formulação; Saadyana divide em 24a/24b e redistribui o material. §25: Longa explicita as descendências céu/fogo, ar/Espírito e terra/água, enquanto Short e Saadyana apresentam forma mais breve sobre fogo acima, água abaixo e ar mediador. §26: posição fixa na Longa, sequência 25–26 em 3:2 na Saadyana e posição instável na Short. A hipótese linear Short → Long → Saadyana foi retirada: Hayman rejeita uma genealogia simples. Ver tabela sinótica atualizada. Manuscritos originais e transcrição diplomática permanecem pendentes.
+
 ## 5. Matriz de trabalho para a colação das 22 letras
 
 | Grupo | Letras | Base HNK vigente | Alvo da colação | Estado |
