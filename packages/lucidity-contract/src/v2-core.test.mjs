@@ -83,3 +83,12 @@ test('validation rejects a schema with an unexpected identifier', () => {
     /exact approved Lucidity Record V2 V0.3 schema/
   );
 });
+
+test('factory refuses a pre-registered Record identifier instead of trusting an unknown schema', () => {
+  const preloadedAjv = new Ajv2020({ allErrors: true, strict: false, validateSchema: true });
+  preloadedAjv.addSchema(recordSchema);
+  assert.throws(
+    () => createLucidityV2Validators({ ajv: preloadedAjv, recordSchema, eventSchema }),
+    /Use a fresh Ajv instance/
+  );
+});
