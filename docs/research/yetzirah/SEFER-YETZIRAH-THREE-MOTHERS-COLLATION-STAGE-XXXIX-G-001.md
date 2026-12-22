@@ -209,6 +209,52 @@ A extração do PDF apresenta corrupção OCR em alguns termos, especialmente na
 PDF do fascículo *Tarbiz* 89/2 (2023), artigo de Bar-Asher, pp. 231–323:
 https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf
 
+
+## 2.11. Conferência do fac-símile/PDF e aparato — p. impressa 315 [85]
+
+A página impressa 315 foi aberta no PDF institucional do fascículo *Tarbiz* 89/2 (2023), página PDF 89. O texto extraído pelo mecanismo de busca permite agora conferir a passagem e, sobretudo, o aparato de variantes na mesma página. Esta é uma leitura da edição impressa digitalizada; não equivale ainda à colação independente das imagens dos fragmentos K, V, S e T.
+
+### Texto da edição — transcrição de trabalho
+
+A passagem é precedida pelo lema:
+“עשרים ושתים אותיות יסוד שלוש אמות שבע כפולות ושתים עשרה פשוטות:”
+
+E segue:
+“שלש אמות אש רוח מים תולדות שמים אש תולדות אויר רוח תולדות ארץ מים. אש למעלה ומים למטה רוח חקק מכריע בינתים. מה דוממת שין שורקת אלף חקק מכריע בינתים. אמש *אותם בטבעת ומחולל בוכר ונקבה. דע וחשב וצור שהאש נושא מים:”
+
+**Nota de transcrição:** preserva-se aqui a leitura OCR tal como recuperada do PDF, inclusive a forma problemática “בוכר”. Não se corrige silenciosamente para “זכר” nem se completa a expressão “אותם בטבעת ומחולל” sem conferir o fac-símile em alta resolução e o aparato. O asterisco em “אותם” é marca editorial presente na extração e deve ser conferido visualmente.
+
+### Tradução provisória do trecho legível
+
+“Três Mães: fogo, sopro e água. Do fogo [são] as origens dos céus; do sopro, as origens do ar; da água, as origens da terra. O fogo está acima e a água abaixo; o sopro foi gravado como mediador entre eles. [Quanto ao que é] silencioso, Shin sibila; Alef [foi] gravada como mediadora entre eles. AMSh [...] masculino e feminino. Sabe, considera e forma: o fogo sustenta a água.”
+
+Esta tradução é estritamente provisória. “תולדות” pode significar origens, descendências ou produtos/gerações; “רוח” pode ser sopro, vento ou ar conforme o contexto. “מה דוממת” e a cláusula de AMSh permanecem semanticamente incertas sem a leitura visual e a análise do aparato. A frase final aparece no OCR como “שהאש נושא מים”; não acrescentar preposição ou objeto diferente sem verificar a imagem.
+
+### Aparato de variantes recuperado na p. 315
+
+O aparato registra, para os lemas relevantes:
+- **§57**: “עשרים ושתים” tem variantes em K e T; “שלוש/שלש” varia entre os testemunhos; “אמות” e a enumeração das sete e doze letras também apresentam variantes.
+- **§59**: “שלש” tem variante em G/T; para “אמש”, o aparato informa que S acrescenta “[אש רוח ומים]”; em T faltam “ותולדות שמים”, “ורוח” e “ותולדות”.
+- **§60**: em T falta “חקק”; “בינתים” e “מים” têm variantes registradas em S/T; “דוממת” é atestado em T.
+- **§61**: “חקק” é atestado em T; “בינתים” apresenta variantes em S/T.
+- **§62**: há variantes para “תום/תום” (leitura OCR a confirmar), “בטבעת/בשבעת” e “ומחולל”; o aparato registra ainda a sequência “ונקבה” e a forma final “נושא את” em variante, frente à leitura principal extraída “נושא מים”.
+
+As siglas K, V, S, T e G devem ser interpretadas exclusivamente conforme a chave de testemunhos e convenções do apêndice. Não expandir cada sigla sem conferir a legenda da edição. A extração corrida do aparato perdeu parte da pontuação e da disposição em colunas; os detalhes acima são um resumo de trabalho, não uma edição crítica independente.
+
+### Correções críticas às seções anteriores
+
+1. A passagem das Três Mães está localizada na p. impressa 315 [85], no interior da edição experimental do apêndice, após o lema “עשרים ושתים אותיות יסוד...”.
+2. A sequência editorial da passagem é identificada no aparato pelos números 57 e 59–62; não se deve chamar esse trecho de §§45–55 como se essa fosse a numeração local da edição.
+3. A edição principal lê “אש רוח מים” (fogo, sopro, água), enquanto o aparato informa que S acrescenta “אש רוח ומים” depois de “אמש”. Essa variante é relevante e deve permanecer visível.
+4. A passagem contém duas ocorrências de “מכריע בינתים” (mediador entre eles), uma ligada ao sopro e outra a Alef. A tradução e a interpretação devem preservar essa repetição.
+5. A leitura de “בוכר” e da cláusula “אותם בטבעת ומחולל...” permanece aberta; não normalizar para “זכר ונקבה” sem conferência da imagem.
+
+### Fonte e alcance
+
+PDF institucional: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=89
+
+A extração textual da p. 315 e do aparato foi consultada diretamente no PDF institucional. Falta ainda examinar o fac-símile em resolução suficiente e colacionar as imagens físicas/digitais dos testemunhos. A página impressa e o aparato são evidência editorial direta; não constituem, por si, prova de cada traço paleográfico dos manuscritos.
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
