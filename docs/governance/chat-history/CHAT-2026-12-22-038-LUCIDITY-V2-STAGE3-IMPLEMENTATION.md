@@ -34,19 +34,52 @@ O PR #101 foi integrado pelo merge commit 755cd1be4bb31b56df677014afd6286640c483
 - Replay percorre o log completo e compara estado reconstruído com o estado corrente.
 - Checkpoint é adicional e verificável; o log não é removido.
 
-## 5. Limitações e trabalho pendente
+## 5. Resultado do PR #101
 
-- PR #101 integrado; CI V2 SUCCESS no run 51048361905.
-- Ampliar testes de concorrência entre conexões/processos e busy timeout.
-- Exercitar rollback com falhas em diferentes pontos da transação.
-- Adicionar testes de adulteração de eventos e checkpoints, incluindo corrupção e lacunas de sequência.
-- Verificar integralmente JCS contra vetores RFC 8785 adicionais.
-- Avaliar se os checkpoints atendem à estratégia de recuperação proposta.
-- Revisar robustez dos caminhos JSON Pointer e semântica de eventos por tipo.
-- Publicar relatório final somente após resultados observados.
+O PR #101 foi integrado pelo merge commit \`755cd1be4bb31b56df677014afd6286640c48368\`.
 
-## 6. Salvaguardas
+Run 51048361905:
+- schemas/fixtures: 21 aprovados;
+- núcleo Record/Event: 24 aprovados;
+- store: 7 aprovados;
+- TypeScript: aprovado;
+- V1 informativo: 5 aprovados, 2 falhas legadas conhecidas (HNK_APPROVED sem canonDecision), sem bloquear o gate V2.
 
-Schemas normativos V0.3 e DEC-011 permanecem inalterados. Lucidity V1 e seus testes permanecem separados. Não foram iniciadas Etapas 4 ou 5, Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout. F-01 continua aberto.
+## 6. Resultado do PR #102
 
-## 7. Resultado do CI do PR #101\n\nRun 51048361905: 21 testes de schema aprovados; 24 testes de núcleo aprovados; 7 testes do store aprovados; TypeScript aprovado. A suíte legada V1 permaneceu informativa e registrou 5 aprovações e 2 falhas conhecidas (HNK_APPROVED sem canonDecision), sem bloquear o gate V2. O run terminou SUCCESS.\n\nO PR #102 foi integrado (merge commit e085118d). Corrigiu a lacuna de declaração TypeScript do subpath e ampliou os testes de concorrência/lock, rollback após inserção de Event e detecção de corrupção.\n\nO PR #103 contém hardening adicional: encapsulamento privado da conexão, testes com conexões independentes, proteção contra `INSERT OR REPLACE`, JSON Pointer seguro para `__proto__`, idempotência vinculada a versão/digest esperado e validação de busy timeout. O CI run 51049236218 aprovou 21 testes de schema, 24 de núcleo, 12 do store e TypeScript. A suíte V1 informativa permanece 5/7.\n\n**Conclusão:** primeiro incremento integrado e validado pelo CI V2; Etapa 3 continua EM ANDAMENTO até revisão/merge do hardening e fechamento dos critérios restantes.
+O PR #102 foi integrado pelo merge commit \`e085118d9579b6bc634464eeee811310e8389f58\`.
+
+Incluiu a declaração TypeScript do subpath e ampliou testes para rollback, lock entre conexões SQLite, corrupção de Event/checkpoint, Unicode JCS e JSON Pointer. O run 51048828732 concluiu SUCCESS:
+- schemas/fixtures: 21 aprovados;
+- núcleo: 24 aprovados;
+- store: 12 aprovados;
+- TypeScript: aprovado;
+- V1 informativo: 5/7, duas falhas legadas conhecidas.
+
+## 7. Hardening adicional no PR #103
+
+O PR #103 contém:
+- conexão SQLite encapsulada como campo privado;
+- testes usando conexões independentes, sem acesso público à conexão interna;
+- trigger BEFORE INSERT para impedir INSERT OR REPLACE de regravar Events, inclusive em conexões com recursive_triggers desabilitado;
+- proteção de JSON Pointer contra mutação de protótipo via \`__proto__\`;
+- idempotência vinculada a expectedVersion e expectedDigest;
+- retorno \`replayed=true\` em repetição idempotente;
+- validação do busyTimeoutMs.
+
+O run 51049236218 concluiu SUCCESS:
+- schemas/fixtures: 21 aprovados;
+- núcleo: 24 aprovados;
+- store: 12 aprovados;
+- TypeScript: aprovado;
+- V1 informativo: 5/7, duas falhas legadas conhecidas.
+
+O PR #103 aguarda integração. Os commits mais recentes ainda não fazem parte do branch principal até merge.
+
+## 8. Salvaguardas e pendências
+
+Schemas normativos V0.3 e DEC-011 permanecem inalterados. Lucidity V1 e seus testes permanecem separados. Não foram iniciadas Etapas 4 ou 5, Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout.
+
+Ainda falta concluir a via de recuperação otimizada por checkpoint e documentar procedimentos de backup/restauração testados. O replay integral já existe; checkpoints são criados e verificados, mas ainda não são usados como ponto de partida de replay. A Etapa 3 não está concluída e F-01 permanece aberto.
+
+**Conclusão:** PR #101 e PR #102 integrados; CI V2 aprovado. PR #103 contém hardening adicional validado em CI e aguarda merge. A Etapa 3 continua EM ANDAMENTO.
