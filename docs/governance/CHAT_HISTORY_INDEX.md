@@ -105,3 +105,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-G: análise gramatical de חותם בטבעת ומחולל בזכר ונקבה](chat-history/CHAT-2026-12-22-020-YETZIRAH-AMSH-GRAMMATICAL-ANALYSIS.md)
 
 - [2026-12-22 — CHAT-055: Inventário Editorial das 22 Letras HNK V0.1](chat-history/CHAT-2026-12-22-055-HNK-22-LETTERS-INVENTORY.md)
+
+- [2026-12-22 — Fase XXXIX-G: identificação do suplemento *חותם](chat-history/CHAT-2026-12-22-021-YETZIRAH-CHOTEM-OXFORD-SUPPLEMENT.md)
