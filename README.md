@@ -109,3 +109,5 @@ O snapshot executivo consolidado está em:
 ### Inventários editoriais do grimório
 - [Inventário das 22 Letras HNK V0.1](docs/product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md)
 - [Crosswalk Editorial 7×7 V0.3](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md)
+
+- [Revisão Textual Comparativa do Sêfer Yetzirá V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_COMPARATIVE_REVIEW_V0.1.md)
