@@ -2,9 +2,7 @@
 
 **ID:** HNK-YETZIRAH-THREE-MOTHERS-CRITICAL-TRANSLATION-STAGE-XXXIX-F-001  
 **Data:** 2026-12-22  
-**Estado:** PROPOSTA DE TRABALHO — NÃO APROVADA  
-**Projeto:** CODEX-HNK  
-**Escopo:** Capítulo III, unidades sobre אמש — Alef, Mem e Shin  
+**Estado:** APROVADA COMO VERSÃO PRELIMINAR DE TRABALHO — NÃO É TRADUÇÃO CRÍTICA DEFINITIVAnidades sobre אמש — Alef, Mem e Shin  
 **Princípio:** não harmonizar recensões; distinguir texto, tradução e comentário.
 
 ## 1. Identificação do texto hebraico transcrito
