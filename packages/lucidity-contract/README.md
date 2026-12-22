@@ -54,14 +54,14 @@ Install the pinned validator versions from the repository root:
 
 ```sh
 npm install --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1
-node --test packages/lucidity-contract/src/index.test.mjs packages/lucidity-contract/src/v2-schema.test.mjs
+pnpm --filter @hnk/lucidity-contract test:v2-contract
 ```
 
 The V2 test suite validates both schema documents against the Draft 2020-12 meta-schema,
 registers the Record schema by its declared `$id` for Event reference resolution,
 and checks positive and negative JSON fixtures under `fixtures/v0.3/`.
-The existing V1 runtime tests remain in the same test command as regression coverage;
-this does not implement or claim V2 runtime support.
+The legacy V1 runtime tests remain a separate suite and are reported independently;
+V2 schema validation does not implement or claim V2 runtime support.
 
 GitHub Actions runs the same command with pinned validator versions. A passing test
 run is evidence for schema structure and the covered fixtures only; it does not prove
