@@ -157,6 +157,8 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-046 — Autorização e execução da Etapa 4B.2](chat-history/CHAT-2026-12-22-046-LUCIDITY-V2-STAGE4B2-AUTHORIZATION-AND-IMPLEMENTATION.md) | REGISTRO PUBLICADO — IMPLEMENTAÇÃO EM ANDAMENTO | Registra autorização explícita, DEC-016, escopo, restrições e gates. |
 | [CHAT-047 — Bloqueio de export estático e ajuste arquitetural](chat-history/CHAT-2026-12-22-047-LUCIDITY-V2-STAGE4B2-STATIC-EXPORT-BLOCKER.md) | REGISTRO PUBLICADO — AJUSTE AGUARDA AS | Registra 57 importadores, 765 pacotes/snapshots, servidor 3/3, bloqueio dos Route Handlers e limites. |
 | [DEC-017 — CODEX-HNK no repositório; app como consumidor futuro](DEC-2026-12-22-017-CODEX-REPO-PRIMARY-APP-FUTURE-CONSUMER.md) | APROVADA | Repositório GitHub é produto principal e fonte de verdade; implementação de apps/web-static postergada. |
+| [DEC-017 — CODEX-HNK como grimório teórico e prático; app futuro](DEC-2026-12-22-017-CODEX-REPO-PRIMARY-APP-FUTURE-CONSUMER.md) | APROVADA | Define o produto como grimório teórico-prático construído no GitHub; apps são consumidores futuros. |
+| [CHAT-049 — CODEX-HNK como grimório teórico e prático](chat-history/CHAT-2026-12-22-049-CODEX-AS-THEORETICAL-PRACTICAL-GRIMOIRE.md) | REGISTRO PUBLICADO | Delimita este fluxo como construção do produto, padrões, arquitetura editorial, métodos, práticas e integração; pesquisa de domínio permanece nos chats próprios. |
 | [CHAT-048 — Prioridade do CODEX-HNK como produto principal](chat-history/CHAT-2026-12-22-048-CODEX-REPO-PRIORITY.md) | REGISTRO PUBLICADO | Registra esclarecimento do proprietário: app é futuro consumidor; núcleo do Codex deve avançar diretamente no repositório. |
 
 ## 4. Glossário operacional de estados
