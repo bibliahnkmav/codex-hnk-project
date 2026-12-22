@@ -207,6 +207,10 @@ A consulta direta ao artigo integral de Bar-Asher confirmou que o apêndice expe
 
 A extração integral do artigo de Bar-Asher permite consultar a tabela estrutural da p. 242, a discussão das pp. 243–244 e as unidades hebraicas §ג1–§ג7 nas pp. 248–249. Nessas unidades aparecem: dez Sefirot (§ג1–§ג2), ar/água/fogo (§ג3–§ג4), sete duplas (§ג5) e doze simples (§ג6), seguidas de fecho (§ג7). Isso não deve ser confundido com os §§45–55 da numeração estrutural genizática. A leitura continua baseada em extração OCR/HTML, não em transcrição diplomática nem inspeção paleográfica. Ver relatório XXXIX-G, seção 2.9.
 
+## 6.14 Consulta do PDF institucional integral — passagem das três Mães
+
+O PDF institucional do fascículo *Tarbiz* 89/2 (2023) confirma que o apêndice experimental de Bar-Asher começa na página impressa 312, não em 245–252. Na p. 315, a edição traz a passagem “שלש אמות אש רוח מים...” e associa céu/fogo, ar/sopro e terra/água, com fogo acima, água abaixo e sopro mediando. O texto OCR está corrompido na cláusula subsequente sobre Shin, Alef e masculino/feminino; não completar por conjectura. Bar-Asher declara texto-base diplomático K (T-S K 21.56 + T-S 32.5 + T-S 12.813) e explicita seu sistema de lacunas, suplementos e variantes. Ver relatório XXXIX-G, seção 2.10.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
