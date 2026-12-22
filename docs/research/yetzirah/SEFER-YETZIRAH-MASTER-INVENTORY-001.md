@@ -191,6 +191,10 @@ A versão XXXIX-F foi aprovada como preliminar de trabalho, não como tradução
 
 Localizado o artigo integral de Bar-Asher (Tarbiz 89/2, 2023), incluindo o apêndice experimental, e o visualizador oficial DigiVatLib do manuscrito Vat.ebr.299. Corrigida a nomenclatura do rolo de Genizá Cambridge para T-S K 21.56, T-S 32.5 e T-S 12.813. A leitura paleográfica direta das imagens e a colação completa das unidades das Três Mães ainda não foram concluídas. Ver `SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md`.
 
+## 6.10 Conferência do apêndice de Bar-Asher — estrutura lemmática
+
+Consulta direta à versão integral extraída do artigo (páginas impressas 240–244) confirmou que a forma antiga genizática é organizada em blocos lemmáticos: §§17–22 “ar, água e fogo”; §§45–55 “três mães simples”, entre outros agrupamentos. Isso demonstra que a seção “Três Mães” da edição capitular posterior não deve ser alinhada mecanicamente por número de capítulo. A transcrição palavra por palavra dos §§45–55 ainda exige conferência visual das páginas impressas 252–260, pois o OCR hebraico é falho. Ver relatório XXXIX-G atualizado.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
