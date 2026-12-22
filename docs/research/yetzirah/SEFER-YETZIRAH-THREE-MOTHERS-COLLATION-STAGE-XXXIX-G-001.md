@@ -80,6 +80,38 @@ Não usar “Glass 32/5” ou “Glass 12/813” como se fossem as únicas cotas
 | Rolo Cambridge | Cotas identificadas no artigo de Bar-Asher | Não foi feita colação das imagens fragmentárias nesta atualização | C permanece pendente |
 
 
+
+## 2.6. Conferência do apêndice experimental — evidência textual efetivamente lida
+
+Em 22/12/2026 foi consultada a versão integral em texto extraído do artigo de Bar-Asher na Academia.edu, especialmente as páginas impressas 240–244 do artigo (linhas do visualizador correspondentes aproximadamente a 40–42 e 94–95). O texto extraído contém falhas de OCR em hebraico; por isso, os dados abaixo são registrados como leitura do aparato/argumento do artigo, não como transcrição diplomática dos fragmentos.
+
+### Estrutura da forma antiga da Genizá
+
+Bar-Asher afirma que a forma antiga atestada na Genizá e a forma de Saadia apresentam organização em unidades lemmáticas e não na mesma sequência de capítulos das recensões Long e Short. O artigo apresenta uma proposta de correspondência entre os lemas da forma genizática e a divisão capitular posterior.
+
+A estrutura indicada para a forma genizática é:
+- abertura e conclusão próprias (§§1–2 e §§56–64);
+- primeiro agrupamento: §§3–16, “dez sefirot belimah”;
+- segundo agrupamento: §§17–22, “ar, água e fogo”;
+- terceiro agrupamento: §§23–36, “doze simples”;
+- quarto agrupamento: §§37–44, “sete duplas”;
+- quinto agrupamento: §§45–55, “três mães simples”.
+
+**Consequência para o nosso escopo:** a seção intitulada “Três Mães” no arranjo capitular conhecido não deve ser presumida como bloco contínuo e autônomo no rolo antigo. Na forma genizática proposta por Bar-Asher, os materiais das Três Mães aparecem organizados dentro da seção final de lemas (§§45–55), enquanto elementos cosmológicos “ar, água e fogo” estão em outro agrupamento (§§17–22). Portanto, comparar apenas “Capítulo III” com “Capítulo III” produz falsa equivalência estrutural.
+
+### Relação com as recensões Long e Short
+
+Bar-Asher argumenta que a forma antiga genizática, atestada também na tradição Saadyana, apresenta blocos lemmáticos posteriormente reorganizados na Long e na Short. A divisão capitular das recensões posteriores agrupou materiais por assunto e os deslocou em relação à sequência lemmática antiga.
+
+O artigo exemplifica a reconstrução por meio de correspondências entre unidades genizáticas e capítulos das recensões posteriores. Para as unidades finais, o agrupamento das três Mães corresponde ao material posteriormente reunido na seção/capítulo das Três Mães, mas o alinhamento deve ser feito por conteúdo e incipit, não pelo número do capítulo.
+
+### Limite da conferência
+
+A conferência realizada permite afirmar a estrutura geral e a localização relativa do agrupamento das Três Mães na edição experimental. Não permite ainda transcrever com segurança cada palavra hebraica dos §§45–55, porque o texto OCR não preserva adequadamente todos os caracteres, sinais de lacuna e suprimentos editoriais. Para isso, é necessária inspeção visual das páginas impressas 252–260 do artigo e, idealmente, das imagens dos fragmentos correspondentes.
+
+A leitura direta do artigo não equivale à leitura paleográfica do manuscrito. A edição experimental de Bar-Asher é um testemunho editorial crítico, que deve ser citada como tal.
+
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
