@@ -213,6 +213,10 @@ A hipótese gramatical preferencial lê חותם como particípio de חתם (“
 
 Na edição de Bar-Asher, o asterisco em “אמש *חותם בטבעת ומחולל בזכר ונקבה” remete à nota 56 (p. 249 [19]), que identifica חותם como suplementação baseada no manuscrito Oxford Poc. 256. A palavra não está preservada no ponto correspondente do fragmento da Genizá. Traduções devem sinalizar o suplemento; a transcrição diplomática da Genizá deve preservar a lacuna. A forma exata em Oxford e sua relação com o comentário de Saadia ainda precisam ser cotejadas. [Relatório XXXIX-G, seção 2.15](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Oxford Pococke 256 — testemunho Z
+
+Oxford, Bodleian Library MS Pococke 256 é o único códice completo sobrevivente do comentário de Saadia ao *Kitāb al-Mabādi*; o texto hebraico do tratado está incorporado ao comentário judaico-árabe. O códice foi copiado em Bagdá no século XIII (Hayman: 1262; Bar-Asher: 1263), embora o comentário seja do século X (931). Hayman o identifica como testemunho Z. O rolo da Genizá (C) e Z são testemunhos independentes. A palavra *חותם em Bar-Asher é suplemento apoiado por Z, para preencher lacuna de C. A leitura publicada está confirmada, mas a inspeção paleográfica direta do fólio Oxford ainda não foi feita. [Relatório XXXIX-G, seção 2.16](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
