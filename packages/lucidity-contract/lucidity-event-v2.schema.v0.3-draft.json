@@ -256,6 +256,9 @@
           },
           "beforeDigest": {
             "type": "null"
+          },
+          "eventSequence": {
+            "const": 1
           }
         }
       }
