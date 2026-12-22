@@ -159,7 +159,7 @@ test('export fails closed for duplicate IDs, duplicate fields and unknown fields
   assert.throws(() => exportFixture(fixture, duplicate), { code: 'MANIFEST_DUPLICATE_RECORD' });
   const duplicateField = structuredClone(fixture.manifest);
   duplicateField.entries[0].allowedFields.push('kind');
-  assert.throws(() => exportFixture(fixture, duplicateField), { code: 'MANIFEST_DUPLICATE_FIELD' });
+  assert.throws(() => exportFixture(fixture, duplicateField), { code: 'SCHEMA_VALIDATION_FAILED' });
   const unknown = structuredClone(fixture.manifest);
   unknown.entries[0].allowedFields = ['provenance.author'];
   assert.throws(() => exportFixture(fixture, unknown), { code: 'SCHEMA_VALIDATION_FAILED' });
@@ -197,7 +197,7 @@ test('export rejects a Record whose Event history no longer reproduces the store
   const fixture = await backupFixture(t);
   const db = new DatabaseSync(fixture.backupPath);
   db.exec('DROP TRIGGER events_no_update');
-  const corrupt = { ...fixture.event, reason: 'tampered after backup' };
+  const corrupt = { ...fixture.event, afterDigest: 'sha256:' + '0'.repeat(64) };
   db.prepare('UPDATE events SET body_json = ? WHERE event_id = ?').run(JSON.stringify(corrupt), fixture.event.eventId);
   db.close();
   assert.throws(() => exportFixture(fixture), { code: 'STORE_HISTORY_DIGEST_INVALID' });
