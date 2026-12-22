@@ -127,6 +127,8 @@ Diretório: `docs/research/yetzirah/`
 - `SEFER-YETZIRAH-INTERPRETIVE-LAYER-AUDIT-STAGE-XXXIII-001.md`
 - `SEFER-YETZIRAH-CROSS-LETTER-CONSISTENCY-AUDIT-STAGE-XXXIV-001.md`
 
+- **Proposta de metadados e ajustes lexicais — Fase XXXVIII:** publicada para decisão P1–P4; nenhuma das 22 fichas individuais foi alterada. Ver SEFER-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001.md.
+
 ## 5. Materiais relacionados fora da pasta principal
 
 - `docs/editorial-drafts/SEFER-YETZIRAH-LIVRO2-ERRATUM-PACKAGE-STAGE-XXX-001.md` — material editorial relacionado ao Livro 2; não é uma ficha aprovada do guia.
