@@ -209,3 +209,8 @@ Toda decisão material nova deve:
 - apontar documentos afetados;
 - preservar histórico e proveniência;
 - ser adicionada a este índice sem substituir o documento de origem.
+
+| [DEC-021 — Inventário Editorial das 22 Letras HNK](DEC-2026-12-22-021-HNK-22-LETTERS-INVENTORY.md) | APROVADA — EXECUÇÃO DOCUMENTAL | Inventário das 3 Mães, 7 Duplas e 12 Simples, sem alterar as fichas-fonte. |
+| [Inventário HNK 22 Letras V0.1](../product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md) | PUBLICADO | Fonte, correspondências, camadas textual/interpretativa/HNK, proveniência e pendências das 22 fichas. |
+| [Crosswalk Editorial 7×7 V0.3](../product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md) | PUBLICADO | 63 unidades catalogadas, 13 células mapeadas e 36 UNMAPPED; versões anteriores preservadas. |
+| [CHAT-055 — Inventário 22 Letras](chat-history/CHAT-2026-12-22-055-HNK-22-LETTERS-INVENTORY.md) | REGISTRO PUBLICADO | Autorização, resultado, limites e próxima etapa. |
