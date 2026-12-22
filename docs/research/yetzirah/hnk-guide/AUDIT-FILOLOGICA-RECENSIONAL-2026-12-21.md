@@ -2,7 +2,7 @@
 
 **Data:** 2026-12-21  
 **Escopo:** 22 fichas, índice e padrão editorial do Guia HNK  
-**Estado:** RELATÓRIO CONCLUÍDO — PROPOSTAS NÃO APLICADAS  
+**Estado:** RELATÓRIO ATUALIZADO — F-01 E F-02 APLICADAS; F-03 A F-05 PENDENTES  
 **Base de cotejo:** versão curta de Aryeh Kaplan, com controle comparativo de recensões e referências acadêmicas indicadas abaixo.  
 **Regra:** nenhuma ficha aprovada foi alterada nesta auditoria.
 
@@ -120,8 +120,9 @@ As fichas reproduzem corretamente a sequência e a distribuição em geral. A gr
 
 **Resultado:** não há fundamento, nesta auditoria, para cancelar as 22 aprovações.  
 **Correspondências curtas:** confirmadas em relação à tradução curta de Kaplan.  
-**Correções propostas:** F-01 a F-05.  
-**Alterações aplicadas:** nenhuma.  
-**Estado das fichas:** permanecem aprovadas e inalteradas.
+**Correções propostas originalmente:** F-01 a F-05.  
+**Correções aplicadas após aprovação:** F-01 (Ayin: *laughter*) e F-02 (Tsadi: *kiva*).  
+**Pendências:** F-03 a F-05.  
+**Estado das fichas:** permanecem aprovadas; F-01 e F-02 foram corrigidas sem alterar as personalidades ou a elaboração HNK.
 
-A etapa seguinte recomendada é resolver F-01 e F-02 (correções lexicais pontuais), depois completar as páginas/loci de Lipiner e o aparato acadêmico. Uma auditoria estritamente manuscritológica exigirá cotejo direto de testemunhos hebraicos identificados e não deve ser confundida com esta verificação de correspondência tradutória.
+F-01 e F-02 foram resolvidas após aprovação editorial. A etapa seguinte é completar as páginas/loci de Lipiner e o aparato acadêmico (F-03 e F-04), e depois avaliar a explicitação das camadas interpretativas (F-05). Uma auditoria estritamente manuscritológica exigirá cotejo direto de testemunhos hebraicos identificados e não deve ser confundida com esta verificação de correspondência tradutória.
