@@ -17,7 +17,7 @@
 - **Estado da verificação:** tradução portuguesa de trabalho identificada; paginação impressa e testemunho hebraico subjacente pendentes.
 - **Limite da evidência:** as correspondências são reportadas conforme Lipiner; não se afirma colação manuscrita independente.
 
-## ## Camada textual
+## Camada textual
 
 Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especialmente vv. 3, 4 e 7, Mem é associada à Água. A passagem do v. 7 apresenta Mem entronizada na Água e, por ela, selados Terra no espaço, Frio no tempo e Ventre no corpo.
 
