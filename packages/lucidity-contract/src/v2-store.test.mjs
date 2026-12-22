@@ -118,7 +118,9 @@ test('idempotent retries return original result and reject key reuse with change
   const r = record(), e = createEvent(r);
   const first = store.createRecord(r, e, { idempotencyKey: 'same-key' });
   const retry = store.createRecord(r, e, { idempotencyKey: 'same-key' });
-  assert.deepEqual(retry, first);
+  assert.equal(first.replayed, false);
+  assert.equal(retry.replayed, true);
+  assert.equal(retry.eventId, first.eventId);
   const changed = { ...r, statement: 'different' };
   assert.throws(() => store.createRecord(changed, e, { idempotencyKey: 'same-key' }), { code: 'IDEMPOTENCY_KEY_REUSED' });
 });
@@ -133,6 +135,11 @@ test('appendEvent checks versions, digest chain and changeSet; replay reproduces
   const e2 = updateEvent(r, next);
   const result = store.appendEvent(next, e2, { idempotencyKey: 'update', expectedVersion: 1, expectedDigest: e1.afterDigest });
   assert.equal(result.eventSequence, 2);
+  assert.equal(result.replayed, false);
+  const retry = store.appendEvent(next, e2, { idempotencyKey: 'update', expectedVersion: 1, expectedDigest: e1.afterDigest });
+  assert.equal(retry.replayed, true);
+  assert.equal(retry.eventId, result.eventId);
+  assert.throws(() => store.appendEvent(next, e2, { idempotencyKey: 'update', expectedVersion: 0, expectedDigest: 'other' }), { code: 'IDEMPOTENCY_KEY_REUSED' });
   assert.deepEqual(store.replay(r.recordId).record, next);
   assert.equal(store.listEvents(r.recordId).length, 2);
 });
