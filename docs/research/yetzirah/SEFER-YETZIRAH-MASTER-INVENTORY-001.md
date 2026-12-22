@@ -211,6 +211,10 @@ A extração integral do artigo de Bar-Asher permite consultar a tabela estrutur
 
 O PDF institucional do fascículo *Tarbiz* 89/2 (2023) confirma que o apêndice experimental de Bar-Asher começa na página impressa 312, não em 245–252. Na p. 315, a edição traz a passagem “שלש אמות אש רוח מים...” e associa céu/fogo, ar/sopro e terra/água, com fogo acima, água abaixo e sopro mediando. O texto OCR está corrompido na cláusula subsequente sobre Shin, Alef e masculino/feminino; não completar por conjectura. Bar-Asher declara texto-base diplomático K (T-S K 21.56 + T-S 32.5 + T-S 12.813) e explicita seu sistema de lacunas, suplementos e variantes. Ver relatório XXXIX-G, seção 2.10.
 
+## 6.15 Conferência da passagem das Três Mães e aparato — p. 315
+
+A página impressa 315 [85] do apêndice de Bar-Asher foi consultada diretamente no PDF institucional. O texto apresenta “שלש אמות אש רוח מים...” e duas ocorrências de “חקק מכריע בינתים”. O aparato localiza variantes nos itens §57 e §§59–62: S acrescenta “אש רוח ומים” após “אמש”; T omite partes da sequência genealógica e “חקק” em §60; há variantes em “בטבעת/בשבעת”, “ומחולל” e na cláusula final. A extração OCR lê “בוכר”, que não será normalizado como “זכר” sem exame da imagem. Trata-se de leitura da edição impressa e de seu aparato, ainda não de colação paleográfica independente dos fragmentos. Ver relatório XXXIX-G, seção 2.11.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
