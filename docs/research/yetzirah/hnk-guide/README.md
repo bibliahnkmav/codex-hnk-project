@@ -141,6 +141,10 @@ Relatório preliminar publicado: [Colação das Três Mães](../SEFER-YETZIRAH-T
 
 O relatório das Três Mães foi ampliado com a leitura do §23 e das notas críticas, além do cotejo estrutural preliminar de §§24–25. A tradução provisória da balança foi corrigida para distinguir mérito/absolvição de culpa. A colação manuscrita direta e a validação de Lipiner continuam pendentes.
 
+### Conferência ampliada — Lipiner e Hayman §§23–26
+
+Localizada a reprodução portuguesa baseada em Lipiner (Capítulo III) e comparada com Hayman §§23–26. Divergências de tradução e de organização recensional foram registradas; a edição impressa de Lipiner e os manuscritos originais ainda precisam ser cotejados. [Ver relatório atualizado](../SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
