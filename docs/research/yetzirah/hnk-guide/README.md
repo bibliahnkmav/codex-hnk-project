@@ -177,6 +177,10 @@ Foi localizado o artigo integral de Bar-Asher (2023), com apêndice experimental
 
 A leitura do artigo integral confirmou que a forma genizática organiza os materiais em lemas: §§17–22 (“ar, água e fogo”) e §§45–55 (“três mães simples”), entre outros. A comparação com os capítulos posteriores deve ser temática e por incipit, não por numeração. A leitura palavra por palavra dos §§45–55 ainda depende de inspeção visual do apêndice, pois o OCR não é confiável para transcrição hebraica. [Relatório de colação XXXIX-G](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Retificação da paginação do apêndice de Bar-Asher
+
+A referência anterior às páginas 252–260 para os §§45–55 foi corrigida. A inspeção do artigo mostra que o apêndice começa mais adiante (p. 278 em diante); a faixa exata das Três Mães ainda não foi confirmada. [Relatório XXXIX-G, seção 2.7](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
