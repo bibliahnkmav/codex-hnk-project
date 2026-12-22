@@ -235,6 +235,10 @@ Na edição de Bar-Asher, §4א8, lê-se “אמש *חותם בטבעת ומחו
 
 Oxford, Bodleian Library MS Pococke 256 (cat. Neubauer 1533) é o único códice completo sobrevivente do comentário de Saadia ao *Kitāb al-Mabādi*. O texto hebraico do tratado está incorporado ao comentário judaico-árabe. Hayman classifica-o como testemunho Z da recensão saadianita; descreve cópia oriental semicursiva feita em Bagdá em 1262/1263. O comentário foi composto em 931, mas o códice preservado é do século XIII. O rolo da Genizá (C) e o texto incorporado no comentário (Z) são testemunhos independentes, não sendo C derivado de Z (Bar-Asher, *Aleph* 23:1–2, 2023, apêndice, pp. 43–46). Em Bar-Asher, *חותם é suplemento explicitamente baseado em Oxford Poc. 256 (nota 56). Assim, C apresenta lacuna e Z fornece a leitura para preenchê-la. A colação publicada está confirmada; a inspeção paleográfica direta do fólio Oxford específico ainda está pendente. Ver relatório XXXIX-G, seção 2.16.
 
+## 6.21 Correção de fólio: Pococke 256 ≠ Harley 5510
+
+A paginação 107a–110a, por vezes associada erroneamente a Oxford Pococke 256, pertence a British Library Harley 5510 (testemunho E), não a Oxford (testemunho Z). Hayman lista Z como Oxford Pococke 256 e E como Harley 5510, fols. 107a–110a; a conversão de paginação antiga 212a–216a para 107a–110a também se refere a E. O fólio de חותם em Oxford Z permanece não localizado. Não atribuir número de fólio sem conferência do códice. Ver relatório XXXIX-G, seção 2.17.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
