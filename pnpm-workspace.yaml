@@ -1,5 +1,8 @@
 sharedWorkspaceLockfile: true
 
+allowBuilds:
+  esbuild@0.28.2: true
+
 packages:
   - "apps/*"
   - "packages/*"
