@@ -363,6 +363,48 @@
           }
         }
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "eventType": {
+            "enum": [
+              "RECORD_UPDATED",
+              "EPISTEMIC_STATUS_CHANGED",
+              "REVIEW_RECORDED",
+              "AUTHORITY_DECIDED",
+              "LIFECYCLE_CHANGED",
+              "RECORD_SUPERSEDED",
+              "MIGRATION_RECORDED",
+              "AUTHORITY_REVOKED",
+              "REVIEW_REOPENED"
+            ]
+          }
+        },
+        "required": [
+          "eventType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "beforeVersion": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "beforeDigest": {
+            "type": "string",
+            "pattern": "^sha256:[a-fA-F0-9]{64}$"
+          },
+          "afterVersion": {
+            "type": "integer",
+            "minimum": 2
+          },
+          "eventSequence": {
+            "type": "integer",
+            "minimum": 2
+          }
+        }
+      }
     }
   ]
 }
