@@ -27,7 +27,7 @@ A aprovação anterior do ajuste arquitetural de consumidor estático é reconhe
 
 **A implementação de `apps/web-static` fica postergada e não é prioridade de execução neste momento.** Não será tratada como requisito para o CODEX-HNK avançar, nem como bloqueio para conteúdo, contratos, pesquisa ou governança.
 
-O trabalho parcial já feito em 4B.2-A (lockfile, servidor estático e testes) permanece registrado, mas não justifica continuar investindo em interface enquanto o núcleo do repositório tiver trabalho prioritário.
+O trabalho parcial já feito em 4B.2-A (lockfile, servidor estático e testes) permanece registrado. PR #110 foi integrado em 2026-12-22 (merge commit `3bfd641f0f3e30733b4420f1f14ed7665c6b298d`); isso integrou apenas infraestrutura parcial de 4B.2-A, não criou `apps/web-static` nem concluiu o E2E. O CI pós-merge confirmou instalação e testes do servidor estático, mas o build falhou novamente nos Route Handlers privados `/api/research/artifacts` e `/api/correspondences`; Playwright foi ignorado. A implementação de interface continua postergada por esta decisão.
 
 ## 3. Prioridade operacional
 
