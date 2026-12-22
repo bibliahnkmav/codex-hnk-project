@@ -102,6 +102,10 @@ A semelhança na classificação 3/7/12 não prova que as listas, a ordem, as co
 
 Relatório preliminar publicado: `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md`. A sequência אמש é comum às fontes consultadas, mas as formulações da Genizá antiga (Bar-Asher) e da tradução da Short Version (Kaplan) não foram harmonizadas. Os testemunhos-base de Hayman foram identificados, mas o aparato do locus específico e a fonte impressa de Lipiner ainda não foram diretamente cotejados. Nenhuma ficha HNK foi alterada.
 
+## 4.2. Aprofundamento XXXIX-A — §§23–25 em Hayman
+
+O relatório das Três Mães foi ampliado com leitura do texto editado e das notas de Hayman: §23 aparece em todos os manuscritos colacionados com texto quase uniforme; §§24–25 apresentam divergências e reorganizações entre as recensões. Foi corrigida a tradução provisória da balança: não “prato da obrigação”, mas oposição entre כף זכות e כף חובה, com a linguagem da lei mantendo o equilíbrio. Ver relatório XXXIX-A atualizado. A conferência direta das imagens manuscritas e o cotejo de Lipiner permanecem pendentes.
+
 ## 5. Matriz de trabalho para a colação das 22 letras
 
 | Grupo | Letras | Base HNK vigente | Alvo da colação | Estado |
