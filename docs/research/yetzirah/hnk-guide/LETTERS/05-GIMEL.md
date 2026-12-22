@@ -23,6 +23,10 @@ Gimel integra o inventário das sete Duplas. As atribuições acima pertencem à
 
 “A Provedora” e suas capacidades são elaboração HNK, não uma definição literal da letra no texto antigo.
 
+## Camada interpretativa
+
+A oposição Paz/Mal apresenta Gimel por uma relação entre ordem harmoniosa e sua ruptura. Júpiter, Segunda-feira e olho esquerdo pertencem ao quadro de correspondências da versão curta adotada. A leitura de paz como condição de convivência e conciliação é uma interpretação possível; o texto não descreve diretamente Gimel como provedora de recursos nem formula as capacidades HNK abaixo.
+
 ## Camada HNK
 
 **Personalidade simbólica:** A Provedora.  
