@@ -113,9 +113,19 @@ Nenhuma. As 22 fichas foram aprovadas editorialmente.
 
 ### Nota terminológica — partes do corpo nas doze Simples
 
-As transliterações *hemsess*, *kivah* e *korkeban*, preservadas na tabela de correspondências da versão curta conforme Kaplan, apresentam dificuldade de identificação anatômica. Não devem ser convertidas automaticamente em nomes de órgãos humanos modernos. A tradução e a identificação desses termos variam entre autores; qualquer equivalência deverá ser documentada como proposta filológica, não como certeza textual. Até que haja cotejo específico com a edição e o aparato utilizados, o guia preserva as formas transliteradas e mantém a questão aberta.
+A Tabela 48 de Kaplan (Revised Edition, 1997, p. 219), coluna Short, imprime *Massas* para Ayin, *Kivah* para Tsadi e *Korkeban* para Qof. O comentário de Kaplan (pp. 212–214) registra variantes e interpretações anatômicas divergentes; por isso, o guia preserva as transliterações e não impõe equivalentes anatômicos humanos modernos. Ayin também tem a forma *Hemsess* discutida por Kaplan em outras versões, não na célula Short da Tabela 48.
 
 - [Proposta de metadados e ajustes lexicais — Fase XXXVIII](../SEFER-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001.md)
+
+## Proveniência documental — Fase XXXVIII
+
+As 22 fichas receberam bloco uniforme de proveniência, com distinção entre a fonte Lipiner para as três Mães, a Tabela 33, linha B (Short Version, Raavad) para as sete Duplas e a Tabela 48, coluna Short, para as doze Simples. Os blocos identificam edição, locus, estado de verificação e limites da evidência. A inclusão de metadados não altera as três camadas nem as personalidades HNK aprovadas.
+
+**Ajustes lexicais aprovados:** Ayin — *Massas* (com nota sobre *Hemsess*); Tsadi — *Kivah*; Qof — *Korkeban* mantido, com nota de cautela anatômica.
+
+- [Proposta aprovada e implementação — Fase XXXVIII](../SEFER-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001.md)
+- [Dossiê lexical — Fase XXXVII](../SEFER-YETZIRAH-LEXICAL-DOSSIER-STAGE-XXXVII-001.md)
+- [Verificação Kaplan — Fase XXXVI](../SEFER-YETZIRAH-KAPLAN-EDITION-TABLE-VERIFICATION-STAGE-XXXVI-001.md)
 
 ## Fontes de trabalho e documentos relacionados
 
