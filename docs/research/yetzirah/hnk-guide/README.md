@@ -133,6 +133,10 @@ A colação filológica das 22 letras foi iniciada. Os primeiros achados no arti
 
 - [Colação filológica das 22 letras — Fase XXXIX](../SEFER-YETZIRAH-22-LETTER-COLLATION-STAGE-XXXIX-001.md)
 
+### Subetapa XXXIX-A — Três Mães
+
+Relatório preliminar publicado: [Colação das Três Mães](../SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md). A comparação inicial preserva separadas a forma antiga da Genizá em Bar-Asher e a tradução da Short Version em Kaplan. Cotejo do aparato de Hayman por locus e consulta direta a Lipiner permanecem pendentes. Nenhuma ficha aprovada foi modificada.
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
