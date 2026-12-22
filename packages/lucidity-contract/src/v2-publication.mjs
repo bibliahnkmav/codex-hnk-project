@@ -27,6 +27,20 @@ export class LucidityPublicationError extends Error {
 const fail = (code, message, details) => { throw new LucidityPublicationError(code, message, details); };
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const sha256 = bytes => 'sha256:' + createHash('sha256').update(bytes).digest('hex');
+function snapshotDigestFor(backupPath) {
+  const hash = createHash('sha256');
+  const separator = String.fromCharCode(0);
+  const main = readFileSync(backupPath);
+  hash.update('database' + separator + main.length + separator);
+  hash.update(main);
+  const walPath = backupPath + '-wal';
+  if (existsSync(walPath)) {
+    const wal = readFileSync(walPath);
+    hash.update('wal' + separator + wal.length + separator);
+    hash.update(wal);
+  } else hash.update('wal' + separator + 'absent' + separator);
+  return 'sha256:' + hash.digest('hex');
+}
 const validate = (fn, value, label) => {
   if (typeof fn !== 'function') fail('VALIDATOR_REQUIRED', label + ' validator is required.');
   const result = fn(value);
@@ -121,11 +135,7 @@ export function exportLucidityPublicProjection({
   if (revoked.size) {
     // Revocations are preserved in the manifest but never appear in the active projection.
   }
-  if (existsSync(backupPath + '-wal') || existsSync(backupPath + '-shm')) {
-    fail('BACKUP_NOT_CLOSED', 'SQLite backup has WAL/SHM sidecars; provide a completed, self-contained backup.');
-  }
-  const bytesBefore = readFileSync(backupPath);
-  const snapshotDigest = sha256(bytesBefore);
+  const snapshotDigest = snapshotDigestFor(backupPath);
   const db = new DatabaseSync(backupPath, { readOnly: true });
   let projection;
   try {
@@ -159,8 +169,7 @@ export function exportLucidityPublicProjection({
   } finally {
     db.close();
   }
-  const bytesAfter = readFileSync(backupPath);
-  if (sha256(bytesAfter) !== snapshotDigest) fail('BACKUP_CHANGED_DURING_EXPORT', 'SQLite backup bytes changed during export.');
+  if (snapshotDigestFor(backupPath) !== snapshotDigest) fail('BACKUP_CHANGED_DURING_EXPORT', 'SQLite backup database/WAL bytes changed during export.');
   return projection;
 }
 
