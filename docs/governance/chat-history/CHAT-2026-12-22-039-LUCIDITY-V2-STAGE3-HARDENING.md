@@ -2,7 +2,7 @@
 
 - **Data:** 2026-12-22
 - **Elemento CODEX:** Lucidity V2 — Etapa 3: Registry e Event Store
-- **Estado:** HARDENING ADICIONAL EM PR #103; CI V2 SUCCESS.
+- **Estado:** PR #103 INTEGRADO; HARDENING V2 APROVADO NO CI.
 - **Repositório:** \`bibliahnkmav/codex-hnk-project\`
 - **PR:** https://github.com/bibliahnkmav/codex-hnk-project/pull/103
 
@@ -40,15 +40,22 @@ A suíte V1 informativa registrou 5/7, com duas falhas legadas conhecidas relaci
 
 - PR #101 integrado: merge commit \`755cd1be4bb31b56df677014afd6286640c48368\`.
 - PR #102 integrado: merge commit \`e085118d9579b6bc634464eeee811310e8389f58\`.
-- PR #103: aberto; contém os commits adicionais de hardening e aguarda integração.
+- PR #103 integrado: hardening adicional.
+- PR #105 integrado: checkpoint replay e backup consistente; merge commit \`1a0eae6dafbb7c68acafa54a671eb03aac6e8f78\`.
+- PR #104 fechado sem merge por base não alinhada; conteúdo reaplicado no PR #105.
 
-## 5. Limites ainda pendentes
+## 5. Evidência final e pendências
 
-- O replay integral verifica continuidade e reconstrói o Record.
-- Checkpoints podem ser criados e verificados, mas ainda não são usados como ponto inicial de replay/recuperação otimizada.
-- Backup e restauração de banco ainda precisam de procedimento e teste reproduzível.
-- Sem Bridge, Telemetry, APIs, UI, consumidores ou migração V1.
-- F-01 permanece aberto.
-- A Etapa 3 não está concluída até integrar o PR #103 e fechar os critérios operacionais restantes.
+O CI final run 51050109244 concluiu SUCCESS:
+- 21/21 testes schema;
+- 24/24 testes núcleo;
+- 15/15 testes Registry/Event Store/recovery;
+- TypeScript aprovado.
 
-**Conclusão:** o hardening adicional passou pelo CI V2; o PR #103 aguarda merge. Este registro não declara a Etapa 3 concluída.
+A suíte V1 informativa ficou em 5/7, com duas falhas legadas conhecidas ligadas à fixture HNK_APPROVED sem canonDecision; não bloqueia V2.
+
+Replay integral continua disponível. Checkpoint replay é otimização que confia no checkpoint previamente validado e não reaudita eventos anteriores a cada execução. Backup usa API online SQLite e foi validado por abertura/replay da cópia.
+
+F-01 permanece aberto até integração sistêmica. Não houve Bridge, Telemetry, APIs, UI, consumidores ou migração V1. Etapas 4 e 5 não foram autorizadas.
+
+**Conclusão:** PR #103 integrado e hardening concluído. A Etapa 3 foi encerrada no escopo da DEC-013 após integração do PR #105. O relatório final está em \`docs/audits/LUCIDITY_V2_STAGE3_REGISTRY_EVENT_STORE_IMPLEMENTATION_REPORT_2026-12-22.md\`.
