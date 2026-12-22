@@ -215,3 +215,22 @@ A implementação foi iniciada de forma aditiva em `packages/lucidity-contract`:
 **Limites:** schemas V0.3 não foram alterados; V1 não foi reescrita; nenhuma persistência, registry, event store, Bridge, Telemetry, API, UI, consumidor, migração ou rollout foi incluído. A validação de instâncias depende do Ajv e dos schemas fornecidos pelo consumidor. O helper não normaliza nem muta valores.
 
 **Estado:** Etapa 2 concluída no escopo autorizado. Workflow CI SUCCESS (run 31): 21 testes schema V2 e 24 testes de núcleo aprovados, TypeScript aprovado; suíte V1 informativa 5/7 com duas falhas legadas conhecidas. Relatório: `../audits/LUCIDITY_V2_STAGE2_CORE_IMPLEMENTATION_REPORT_2026-12-22.md`. DEC-012 e CHAT-036 registram autorização e execução. F-01 continua aberto quanto a runtime integrado e consumidores.
+
+
+## 15. Proposta de autorização da Etapa 3 — Registry e Event Store (2026-12-22)
+
+Após a conclusão da Etapa 2, foi publicada a proposta `LUCIDITY_V2_STAGE3_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md`, registrada no CHAT-037.
+
+A proposta submete para decisão específica a implementação de:
+- registry com unicidade de `recordId` e `eventId` no escopo do store;
+- Event Store append-only;
+- transação atômica entre estado Record e Event;
+- controle de sequência, versão, changeSet e digests;
+- concorrência otimista e idempotência;
+- replay determinístico e verificação de integridade;
+- snapshots/checkpoints verificáveis, sem exclusão de eventos;
+- interface de persistência e escolha justificada de backend.
+
+A seleção de backend deverá garantir atomicidade real e priorizar execução local, portabilidade e inspeção GitHub-first, sem serviço externo obrigatório. Commits isolados de arquivos GitHub não serão tratados como transações de domínio.
+
+**Estado:** proposta publicada; aguarda decisão explícita do proprietário. Etapas 4 e 5 continuam não autorizadas. A proposta não altera DEC-011, schemas V0.3 ou V1, e não autoriza Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout. F-01 permanece aberto.
