@@ -230,3 +230,83 @@ A imprensa adversária é especialmente importante: permite observar como o Espi
 ## 10. Limites desta versão
 
 Este dossiê é um avanço documental inicial, não uma história concluída. Não fixa primazia absoluta, não resolve todas as datas de fundação, não presume que os grupos possuíam a mesma natureza organizacional e não toma memórias institucionais como equivalentes a documentos contemporâneos. As conclusões devem ser revistas à medida que os exemplares originais forem examinados.
+
+
+### 4.1 Exame dos seis números digitalizados (1869–1870): primeira ficha de leitura
+
+Foram localizados seis números do primeiro ano do periódico em duas superfícies digitais: a Hemeroteca Digital da Biblioteca Nacional, que cataloga seis edições de 1869, e o arquivo IAPSOP, que disponibiliza PDFs identificados como números 1 a 6, de julho de 1869 a maio de 1870. O catálogo do IAPSOP descreve o título como publicado em Salvador, em português, sob direção de Luís Olímpio Teles de Menezes, com frequência bimestral. Essa descrição catalográfica é útil, mas os próprios exemplares devem prevalecer para a análise do conteúdo e da materialidade.
+
+**Exemplares e identificadores digitais localizados:**
+- N.º 1 — julho de 1869: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n1_jul_1869.pdf
+- N.º 2 — setembro de 1869: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n2_sep_1869.pdf
+- N.º 3 — novembro de 1869: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n3_nov_1869.pdf
+- N.º 4 — janeiro de 1870: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n4_jan_1870.pdf
+- N.º 5 — março de 1870: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n5_mar_1870.pdf
+- N.º 6 — maio de 1870: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n6_may_1870.pdf
+
+A Hemeroteca da Biblioteca Nacional apresenta seis edições na pasta do título para 1869. A página consultada é um DocReader com navegação por edição; não foi possível extrair por essa interface, nesta sessão, todas as imagens e metadados internos. O IAPSOP disponibiliza os seis PDFs em sequência. A coincidência da série de seis números e da cronologia julho/1869–maio/1870 é consistente com a coleção do primeiro ano, mas a identidade material entre os arquivos IAPSOP e os exemplares da Hemeroteca ainda deve ser conferida por cotejo de capas, paginação e marcas de acervo.
+
+Fontes de catálogo e acervo:
+- Hemeroteca Digital, título *O Écho D'Alêm-Tumulo*: https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=706728&pagfis=1
+- IAPSOP, ficha do periódico e links dos seis números: https://iapsop.com/archive/materials/echo_dalem-tumulo/
+- Lista de microfilmes do Centro de Digitalização da FFCH/UFBA, que registra “O Echo D'Além Tumulo, Monitor do Spiritismo no Brazil”, Bahia, 1869 a 1870, sob referência R-0061: https://ffch.ufba.br/sites/ffch.ufba.br/files/lista_de_microfilmes_-_cedig.pdf
+
+#### Conteúdo diretamente examinado nesta etapa
+
+**N.º 1 — julho de 1869.** O PDF tem 60 páginas. O índice do volume encadernado apresenta conteúdos dos números 1 a 6 e indica paginação contínua, alcançando aproximadamente 304 páginas. No primeiro número, a introdução expõe a autocompreensão editorial do Espiritismo como fenômeno de manifestações espirituais, doutrina filosófica e agente de transformação moral. O texto argumenta que o estudo exige observação prolongada e consulta aos trabalhos já publicados, não bastando a observação isolada. A sequência de títulos do primeiro número inclui “Aurora da Regeneração”, “Certeza da manifestação dos bons Espíritos”, classificação das manifestações e comunicações, respostas dos Espíritos a questões, comunicações escritas espontaneamente, “O que ensina o Espiritismo” e “Aforismos Espíritas”. O exemplar contém ainda uma introdução histórica que situa as manifestações modernas nos Estados Unidos e sua circulação na Europa, seguida de uma narrativa em primeira pessoa que associa a primeira comunicação recebida pelo narrador à data de 17 de setembro de 1865. Essa narrativa é testemunho publicado em 1869 sobre a memória do próprio narrador; não deve ser convertida automaticamente em comprovação externa da data ou do evento.
+
+**N.º 3 — novembro de 1869.** O texto integral consultável começa com “O Spiritismo não é obra do demônio”, que mobiliza passagens das conferências de Notre-Dame atribuídas a Lacordaire para argumentar que uma doutrina que conduz à oração, humildade e caridade não poderia ser obra demoníaca. O número traz também “O Spiritismo no Brazil (continuação e fim)”, texto que apresenta a identidade espírita brasileira como particularmente compatível com o catolicismo e afirma que o Espiritismo no Brasil se manifesta “essencialmente catholico”. O artigo menciona explicitamente o opúsculo de Teles de Menezes, *Introducção ao Studio d'a Doutrina Spiritica*, como texto extraído de *O Livro dos Espíritos* e traduzido do francês, e destaca duas comunicações atribuídas a “Anjo de Deus” e “S. Agostinho”. O número também inclui a continuação de “Necessidade da manifestação dos Espíritos”, manifestações escritas espontaneamente e uma “Revista retrospectiva” que resume temas doutrinários (Deus, manifestação, progressão dos Espíritos, mundos, faculdades e homem), além de correspondência, variedades e aforismos. O exemplar identifica ao menos um texto assinado “Casmiro Lieutaud”, datado “Oloron — 1869”; a grafia do nome deve ser conferida no fac-símile e cotejada com outras fontes antes de normalização autoral.
+
+**N.º 6 — maio de 1870.** O PDF tem 52 páginas. Abre com “O Spiritismo não é obra do demônio”, incluindo “O Abbade Lacordaire e as mesas gyrantes”, baseado em carta atribuída a Lacordaire, e “O Cardeal Wiseman”, apresentado a partir de notícia da imprensa e de comunicações mediúnicas reproduzidas. Mais adiante, a seção “Bibliographia” examina *Os Quatro Evangelhos*, de J.-B. Roustaing, com recomendação de leitura acompanhada de ressalva: o periódico afirma que alguns ensinos dependem de verificação geral dos Espíritos e de sanção futura. Esse registro é relevante para observar que o periódico podia acolher e divulgar obra de Roustaing sem apagar a distinção entre princípios considerados fundamentais e conteúdos ainda sujeitos a confirmação. O número encerra o primeiro ano com agradecimento aos assinantes e aos periódicos estrangeiros que trocaram exemplares com a redação. São nomeados *Revue Spirite* (Paris), *Le Spiritisme à Lyon* (Lyon), *Human Nature* (Londres), *The Universe* (Nova York), *El Criterio Espiritista* (Madri), *Revista Espiritista* (Barcelona), *El Espiritismo* (Sevilha), *La Voce di Dio* (Catânia) e *La Salute* (Bolonha). A última página contém declaração de transferência do escritório da redação para a Ladeira da Fonte das Pedras, n.º 25.
+
+#### Estrutura editorial e circulação: resultados provisórios
+
+A leitura do índice geral e dos números 1, 3 e 6 permite identificar uma estrutura editorial que não se limita a notícias de grupos locais. O periódico combina:
+- textos doutrinários e explicações conceituais;
+- relatos e transcrições de comunicações mediúnicas;
+- respostas a controvérsias religiosas, especialmente à acusação de demonismo;
+- resenhas e bibliografia de obras espíritas;
+- retrospectivas e sínteses de temas doutrinários;
+- correspondência e variedades;
+- aforismos;
+- intercâmbio de periódicos com centros editoriais estrangeiros.
+
+A presença de títulos e correspondentes internacionais no número 6 comprova que a redação afirmava manter intercâmbio editorial com periódicos espíritas de várias cidades europeias e norte-americanas. Isso não basta, isoladamente, para provar a extensão real da circulação postal, o número de assinantes ou a regularidade de cada remessa; para isso serão necessários livros de registro, correspondência recebida, anúncios e testemunhos externos.
+
+A nota catalográfica do IAPSOP informa 56 páginas por número e valores anuais de assinatura de 9$000 na Bahia, 11$000 em outras partes do Brasil e 12$000 no exterior. Esses valores devem ser confrontados com as condições de assinatura impressas em cada exemplar, pois a ficha catalográfica pode resumir dados de outro estado da coleção ou conter normalizações. A paginação contínua observada no índice do volume encadernado sugere que os números foram reunidos em um volume anual, mas a sequência física e a paginação devem ser conferidas exemplar por exemplar.
+
+#### Autoria: cautela de atribuição
+
+Os números examinados apresentam alguns textos com assinatura ou atribuição explícita, como “Casmiro Lieutaud” no n.º 3. Outros textos aparecem sem assinatura individual, sob a voz editorial ou como transcrições de obras, cartas e comunicações atribuídas a terceiros. Não se deve atribuir automaticamente todo o conteúdo a Teles de Menezes por ser diretor/editor do periódico. A ficha de cada texto deverá distinguir: autoria declarada; assinatura; pseudônimo; tradução; reprodução; comunicação mediúnica atribuída; voz editorial; autoria não identificada.
+
+#### Abolicionismo e alegação de destinação de assinaturas
+
+A ficha do IAPSOP afirma que Teles de Menezes destinaria 1$000 de cada assinatura à alforria de crianças escravizadas nascidas no Brasil, entre quatro e sete anos. A dissertação de Leonardo Ferreira de Jesus (UFBA, 2014), em nota referente a discurso de Teles de Menezes de dezembro de 1873, registra declaração retrospectiva do próprio Teles sobre a publicação do *Écho* e a destinação de parte das assinaturas à liberdade de pessoas escravizadas. A tese de Jailton Lima Brito sobre abolição na Bahia também reproduz, por intermédio de referência a Magali Oliveira Fernandes, formulação sobre a destinação anual de valores para libertação de crianças escravizadas.
+
+**Limite:** nesta etapa, a alegação não foi confirmada diretamente por cláusula de assinatura ou prestação de contas impressa nos números examinados. O n.º 6, nas páginas finais consultadas, agradece aos assinantes e registra intercâmbio de periódicos, mas a busca textual no PDF não encontrou a palavra “escravos”. A afirmação deve permanecer como declaração atribuída a Teles em discurso posterior e como informação reproduzida por bibliografia, até localizar a cláusula original de assinatura, recibos, registros de alforria ou outra comprovação contemporânea.
+
+Fontes:
+- Leonardo Ferreira de Jesus, dissertação UFBA (2014), p. 107 e nota 324: https://repositorio.ufba.br/bitstream/ri/18783/1/Disserta%C3%A7%C3%A3o_Leonardo%20F%20de%20Jesus.pdf
+- Jailton Lima Brito, *A abolição na Bahia: uma história política (1870–1888)*: https://ppgh.ufba.br/sites/ppgh.ufba.br/files/1996._brito_jailton_lima._a_abolicao_na_bahia._uma_historia_politica_-_1870-1888.pdf
+- IAPSOP, ficha do periódico: https://iapsop.com/archive/materials/echo_dalem-tumulo/
+
+#### Estado do exame e lacunas
+
+| Número | Data | PDF localizado | Leitura textual nesta etapa | Observação |
+|---|---|---:|---|---|
+| 1 | julho de 1869 | Sim | Parcial, incluindo índice geral e introdução | PDF com 60 páginas; índice reúne os seis números |
+| 2 | setembro de 1869 | Sim | Não concluída | Link localizado; extração integral ainda pendente |
+| 3 | novembro de 1869 | Sim | Parcial/ampla | PDF consultável; textos e assinaturas em exame |
+| 4 | janeiro de 1870 | Sim | Não concluída | Link localizado; extração integral ainda pendente |
+| 5 | março de 1870 | Sim | Não concluída | Link localizado; extração integral ainda pendente |
+| 6 | maio de 1870 | Sim | Parcial/ampla | PDF com 52 páginas; encerramento do primeiro ano e intercâmbio internacional |
+
+**Conclusão provisória:** os seis números da série julho de 1869–maio de 1870 estão localizados em repositório digital e são descritos por catálogo especializado como coleção do primeiro ano do periódico. A leitura de amostras dos números 1, 3 e 6 já demonstra variedade editorial, articulação doutrinária e controvérsia religiosa, além de intercâmbio declarado com periódicos estrangeiros. Ainda não há exame integral dos seis números, nem cotejo material entre os PDFs do IAPSOP e os exemplares da Hemeroteca/UFBA. Portanto, não se declara concluída a análise do conjunto.
+
+**Próxima diligência substantiva:**
+1. Transcrever e fichar integralmente os números 2, 4 e 5, e completar a leitura dos números 1, 3 e 6.
+2. Conferir as páginas iniciais de cada número para condições de assinatura, endereço editorial, tipografia, periodicidade e avisos.
+3. Construir inventário de textos com título, páginas, autoria declarada, gênero, origem (original/tradução/reprodução), tema e observações.
+4. Conferir a alegação abolicionista em fontes impressas e documentais, sem tratá-la como comprovada apenas por repetição bibliográfica.
+5. Examinar a relação editorial com Roustaing e com os periódicos estrangeiros, distinguindo recepção, reprodução e adesão doutrinária.
+6. Confrontar a coleção IAPSOP com os registros e microfilmes da Biblioteca Nacional e da FFCH/UFBA.
