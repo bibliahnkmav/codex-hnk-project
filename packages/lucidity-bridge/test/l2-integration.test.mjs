@@ -46,7 +46,7 @@ test("real Claim Dossier -> Human Review -> Lucidity stays non-canonical until s
   assert.equal(reviewed.state, "REVIEWED");
   assert.equal(reviewed.canonRefs.length, 0);
 
-  assert.throws(() => attachExplicitCanonDecision(reviewed, { decisionId: "CANON-L2-001", canonRef: "canon:claim-l2-001", explicitHumanDecision: false }), /explicit human canon decision/);
+  assert.throws(() => attachExplicitCanonDecision(reviewed, { decisionId: "CANON-L2-001", canonRef: "canon:claim-l2-001", explicitHumanDecision: false }), /explicitHumanDecision=true/);
 
   const canonical = attachExplicitCanonDecision(reviewed, { decisionId: "CANON-L2-001", canonRef: "canon:claim-l2-001", explicitHumanDecision: true, decidedBy: "TW", decidedAt: "2026-09-22T14:15:00Z" });
   assert.equal(canonical.state, "CANON_APPROVED");
