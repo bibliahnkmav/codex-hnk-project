@@ -20,6 +20,8 @@ jobs:
     name: Generate, validate and commit workspace lockfile
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      PNPM_CONFIG_SHARED_WORKSPACE_LOCKFILE: "true"
     steps:
       - name: Check out authorized feature branch
         uses: actions/checkout@v4
@@ -42,7 +44,8 @@ jobs:
       - name: Regenerate complete workspace lockfile from manifests
         run: |
           rm pnpm-lock.yaml
-          pnpm config get shared-workspace-lockfile
+          pnpm config get sharedWorkspaceLockfile
+          pnpm config list
           pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
           pnpm install --no-frozen-lockfile --ignore-scripts
