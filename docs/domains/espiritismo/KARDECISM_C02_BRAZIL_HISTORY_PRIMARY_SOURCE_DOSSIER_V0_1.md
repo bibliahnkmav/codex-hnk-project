@@ -334,3 +334,50 @@ Fonte primária examinada:
 Referência de consulta digital com transcrição pesquisável: https://iapsop.com/archive/materials/echo_dalem-tumulo/echo_dalem-tumulo_v1_n2_sep_1869.pdf#page=5
 
 **Estado da leitura do conjunto:** número 2 agora examinado em profundidade parcial, com foco no discurso do Grêmio, financiamento e conteúdo sobre Kardec. A leitura integral do número e a conferência de nomes/valores diretamente nas imagens permanecem pendentes. Os números 4 e 5 continuam localizados no catálogo IAPSOP, mas a interface de consulta não disponibilizou seu conteúdo textual nesta rodada; não se registra leitura que não ocorreu.
+
+
+### 4.3 N.º 4 — janeiro de 1870: ciência, revelação e progresso moral
+
+A interface da Hemeroteca confirma a existência de uma edição 00004 dentro da coleção digital do título, mas a abertura direta do PDF hospedado pelo IAPSOP não foi concluída nesta rodada. Assim, o conteúdo abaixo é registrado como **testemunho historiográfico com referência explícita ao exemplar**, não como leitura direta do fac-símile nesta etapa.
+
+O artigo acadêmico “O Cientificismo na Revista da Sociedade Acadêmica Deus, Cristo e Caridade (1881–1882) e os princípios formativos da imprensa espírita brasileira”, publicado na revista *MÉTIS: história & cultura*, v. 18, n. 36 (2019), cita o n.º 4, janeiro de 1870, pp. 153–154. A transcrição atribuída a Teles de Menezes afirma que as ciências que permitem conhecer os mistérios da natureza constituem revelações contínuas, mencionando astronomia, geologia, química e fisiologia, e nomeia Copérnico, Galileu, Newton, Laplace e Lavoisier como “reveladores”. O estudo também cita o mesmo número, p. 182, para a afirmação de que tudo o que o espírito aprende auxilia seu desenvolvimento.
+
+**Leitura histórica possível:** o periódico aproxima conhecimento científico, revelação e progresso espiritual. “Revelação” é empregado em sentido ampliado, para incluir descobertas sobre a natureza, não apenas comunicação religiosa. O progresso é apresentado como desenvolvimento do espírito em múltiplos sentidos, articulando aquisição de conhecimento e aperfeiçoamento moral.
+
+**Limite:** como o fac-símile do n.º 4 não foi diretamente cotejado nesta rodada, a transcrição e a paginação permanecem mediadas pelo artigo acadêmico. Não se atribuem ao número outros textos, autores ou seções sem acesso direto.
+
+Fonte historiográfica:
+- *MÉTIS: história & cultura*, v. 18, n. 36, 2019, artigo “O Cientificismo na Revista da Sociedade Acadêmica Deus, Cristo e Caridade (1881–1882) e os princípios formativos da imprensa espírita brasileira”: https://www.academia.edu/73346170/O_Cientificismo_Na_Revista_Da_Sociedade_Acad%C3%AAmica_Deus_Cristo_e_Caridade_1881_1882_e_Os_Princ%C3%ADpios_Formativos_Da_Imprensa_Esp%C3%ADrita_Brasileira
+- Registro da coleção na Hemeroteca Digital: https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=706728&pagfis=1
+
+### 4.4 N.º 5 — março de 1870: recepção de Roustaing e circulação de mensagens
+
+A edição 00005 consta na navegação da coleção da Hemeroteca e integra a série de seis números do primeiro ano. O exame direto do PDF do IAPSOP não foi concluído nesta rodada. Foram, contudo, localizadas referências acadêmicas específicas ao n.º 5, com indicação de páginas e temas.
+
+A dissertação de Leonardo Ferreira de Jesus, UFBA (2014), cita o n.º 5, março de 1870, p. 211, ao tratar da recepção e circulação de mensagens atribuídas a médiuns e autores espíritas. O mesmo trabalho cita o n.º 5, p. 226, em discussão relacionada à filosofia espiritualista e à controvérsia sobre a identidade religiosa do Espiritismo. Essas referências confirmam que o número foi utilizado como fonte primária por pesquisa acadêmica, mas os excertos disponíveis nesta busca não fornecem transcrição suficiente para reconstruir integralmente os textos.
+
+Outra pesquisa acadêmica sobre a imprensa espírita brasileira registra, a partir do n.º 5, p. 226, que Teles de Menezes agradeceu o recebimento de um exemplar de *Os Quatro Evangelhos*, de J.-B. Roustaing, enviado pelo próprio autor em 1870. O dado deve ser interpretado com precisão: agradecer o recebimento e registrar a obra não equivale, por si só, a adesão irrestrita a todas as suas teses. A apreciação editorial mais explícita de *Os Quatro Evangelhos* já identificada no dossiê encontra-se no n.º 6, maio de 1870, cuja resenha recomenda a leitura com ressalvas sobre a necessidade de confirmação de determinados ensinos.
+
+**Leitura histórica possível:** a sequência n.º 5–n.º 6 oferece uma trilha para estudar a recepção inicial de Roustaing no círculo editorial de Teles de Menezes: primeiro, registro de recebimento do livro; depois, apreciação bibliográfica com recomendação acompanhada de reserva. Essa sequência não deve ser convertida em prova de adesão doutrinária integral, nem de rejeição.
+
+**Limite:** sem o fac-símile do n.º 5, não é possível conferir a redação do agradecimento, o contexto da menção, a autoria da nota ou se há outros textos sobre Roustaing no mesmo número. A referência à p. 211 sobre mensagens também precisa de transcrição e contextualização direta.
+
+Fontes historiográficas:
+- Leonardo Ferreira de Jesus, dissertação UFBA (2014), “Ventos venenosos”: https://repositorio.ufba.br/bitstream/ri/18783/1/Disserta%C3%A7%C3%A3o_Leonardo%20F%20de%20Jesus.pdf
+- Alessandro Santos da Rocha, *Imprensa Espírita e Educação no Brasil* (dissertação; registro e reprodução parcial consultados): https://pt.scribd.com/document/481481311/ROCHA-ALESSANDRO-SANTOS-DA
+- Hemeroteca Digital, coleção do periódico: https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=706728&pagfis=1
+
+### 4.5 Quadro de leitura atualizado dos seis números
+
+| Número | Data | Estado da fonte | Resultado registrado |
+|---|---|---|---|
+| 1 | julho de 1869 | PDF localizado; leitura parcial direta | Programa editorial, introdução, manifestações e estrutura temática |
+| 2 | setembro de 1869 | PDF localizado; leitura aprofundada parcial direta | Discurso do Grêmio, financiamento coletivo, isenções de assinatura e contatos internacionais |
+| 3 | novembro de 1869 | PDF localizado; leitura parcial/ampla direta | Defesa do Espiritismo, autodefinição religiosa e conteúdo doutrinário |
+| 4 | janeiro de 1870 | Edição catalogada; conteúdo mediado por artigo acadêmico | Ciência como revelação e progresso do espírito, com referências às pp. 153–154 e 182 |
+| 5 | março de 1870 | Edição catalogada; conteúdo mediado por estudos acadêmicos | Referências às pp. 211 e 226; mensagens e recepção inicial de Roustaing a conferir |
+| 6 | maio de 1870 | PDF localizado; leitura parcial/ampla direta | Resenha de Roustaing com ressalvas, intercâmbio internacional e encerramento do primeiro ano |
+
+**Conclusão desta rodada:** os números 4 e 5 foram incorporados à análise por meio de referências acadêmicas rastreáveis e referências precisas de páginas, mas ainda não foram lidos diretamente em fac-símile. O dossiê distingue expressamente evidência primária direta de testemunho historiográfico mediado. A série de seis números está identificada, porém a leitura integral e a colação de todos os exemplares permanecem pendentes.
+
+**Próxima diligência prioritária:** obter os PDFs dos números 4 e 5 pela opção “Edições em PDF” da Hemeroteca, pelo microfilme R-0061 da FFCH/UFBA ou por consulta ao volume encadernado. Depois, transcrever e conferir diretamente as passagens das pp. 153–154, 182, 211 e 226, além de completar o inventário de títulos, autoria, traduções, correspondência e anúncios.
