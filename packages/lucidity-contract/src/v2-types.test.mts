@@ -1,3 +1,9 @@
+import type { LuciditySqliteStore } from './v2-store.mjs';
+type LucidityStoreConstructor = typeof LuciditySqliteStore;
+type LucidityStoreInstance = InstanceType<LucidityStoreConstructor>;
+declare const typedStore: LucidityStoreInstance;
+typedStore.createCheckpoint('record-id');
+
 import type { LucidityV2Event, LucidityV2Record, LucidityV2Kind } from './index.mjs';
 
 const kind: LucidityV2Kind = 'CANON_CANDIDATE';
