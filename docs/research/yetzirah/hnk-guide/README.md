@@ -115,6 +115,8 @@ Nenhuma. As 22 fichas foram aprovadas editorialmente.
 
 As transliterações *hemsess*, *kivah* e *korkeban*, preservadas na tabela de correspondências da versão curta conforme Kaplan, apresentam dificuldade de identificação anatômica. Não devem ser convertidas automaticamente em nomes de órgãos humanos modernos. A tradução e a identificação desses termos variam entre autores; qualquer equivalência deverá ser documentada como proposta filológica, não como certeza textual. Até que haja cotejo específico com a edição e o aparato utilizados, o guia preserva as formas transliteradas e mantém a questão aberta.
 
+- [Proposta de metadados e ajustes lexicais — Fase XXXVIII](../SEFER-YETZIRAH-METADATA-AND-LEXICAL-PROPOSALS-STAGE-XXXVIII-001.md)
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
