@@ -215,6 +215,10 @@ O PDF institucional do fascículo *Tarbiz* 89/2 (2023) confirma que o apêndice 
 
 A página impressa 315 [85] do apêndice de Bar-Asher foi consultada diretamente no PDF institucional. O texto apresenta “שלש אמות אש רוח מים...” e duas ocorrências de “חקק מכריע בינתים”. O aparato localiza variantes nos itens §57 e §§59–62: S acrescenta “אש רוח ומים” após “אמש”; T omite partes da sequência genealógica e “חקק” em §60; há variantes em “בטבעת/בשבעת”, “ומחולל” e na cláusula final. A extração OCR lê “בוכר”, que não será normalizado como “זכר” sem exame da imagem. Trata-se de leitura da edição impressa e de seu aparato, ainda não de colação paleográfica independente dos fragmentos. Ver relatório XXXIX-G, seção 2.11.
 
+## 6.16 Conferência visual da p. 315 — correção זכר
+
+O fac-símile da página impressa 315 [85], PDF p. 89, foi consultado diretamente. A leitura impressa é “אמש אותם בטבעת ומחולל זכר ונקבה”; portanto, o OCR anterior “בוכר” estava errado e deve ser substituído por זכר (“masculino”). A sequência “אותם בטבעת ומחולל” também é legível na edição. Seu sentido sintático/lexical permanece em estudo. A tradução interpretativa provisória não é ainda definitiva. Ver relatório XXXIX-G, seção 2.12.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
