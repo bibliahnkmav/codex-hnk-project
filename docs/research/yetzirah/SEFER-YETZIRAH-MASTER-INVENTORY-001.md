@@ -163,6 +163,10 @@ O relatório `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-0
 
 Foi localizada a reprodução digital portuguesa baseada em Lipiner (Livro 1, Capítulo III) e comparada com Hayman §§23–26. Divergências internas e recensionais foram documentadas; F-03 passa a “reprodução baseada em Lipiner localizada; edição impressa e cadeia recensional pendentes”. Ver `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md`. Nenhuma ficha aprovada alterada.
 
+## 6.3 Tabela sinótica das Três Mães — Fase XXXIX-B
+
+Criada `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`, com comparação de §§23–26 e das correspondências de Alef, Mem e Shin entre Hayman (reconstrução), Kaplan (Short) e reprodução portuguesa baseada em Lipiner. Long/Saadyan e identificação da recensão de Lipiner continuam pendentes. Nenhuma ficha HNK foi alterada.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
