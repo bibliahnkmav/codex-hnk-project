@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "HNK-LUCIDITY-RECORD-V2",
+  "recordId": "hnk:lucidity:record:revoked-fixture-001",
+  "kind": "CANON",
+  "statement": "A revoked decision missing its predecessor reference.",
+  "epistemic": {
+    "epistemicStatus": "SUPPORTED",
+    "belief": "Fixture.",
+    "doubt": "Fixture.",
+    "proofScope": "DOCUMENTARY"
+  },
+  "provenance": {
+    "origin": "automated-contract-fixture",
+    "author": "CODEX-HNK",
+    "enteredBy": "test-suite",
+    "recordedAt": "2026-12-22T12:00:00Z"
+  },
+  "references": {
+    "sources": [],
+    "practices": [],
+    "evidence": [],
+    "interpretations": [],
+    "contestations": [],
+    "reviews": [],
+    "canon": []
+  },
+  "reviewStatus": "NOT_SUBMITTED",
+  "authorityStatus": "REVOKED",
+  "authorityDecision": {
+    "decisionRef": "DEC-FIXTURE-002",
+    "decidedBy": "TW",
+    "decidedAt": "2026-12-22T12:00:00Z",
+    "outcome": "REVOKED",
+    "scope": "Fixture only"
+  },
+  "lifecycleStatus": "ACTIVE",
+  "audit": {
+    "createdAt": "2026-12-22T12:00:00Z",
+    "version": 1
+  }
+}
