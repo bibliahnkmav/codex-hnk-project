@@ -453,6 +453,31 @@ O catálogo/registro de identificação e a informação bibliográfica foram lo
 - Bar-Asher, artigo em *Aleph*: https://www.academia.edu/121578701/The_Earliest_Version_of_Sefer_Ye%E1%B9%A3irah_Text_Format_Structure_and_Genre_Aleph_23_1_2_2023_7_50
 
 
+
+## 2.17. Correção de localização: não atribuir os fólios 107a–110a a Oxford Pococke 256
+
+A releitura direta da seção 5.2 e das notas sobre os manuscritos em Hayman (2004) exige corrigir a identificação dos fólios. Na listagem de testemunhos, Hayman distingue:
+- **Z:** Oxford, Bodleian Library, Pococke 256 (Cat. Neubauer 1533), escrita oriental semicursiva, Bagdá, 1262 (na descrição de Hayman);
+- **E:** British Library, Harley 5510 (Cat. Margoliouth 754/6), fols. 107a–110a, escrita semicursiva italiana, séculos XIV–XV.
+
+A paginação 107a–110a pertence, portanto, ao testemunho E, não a Oxford Z. A nota de Hayman que explica a antiga paginação 212a–216a e a nova paginação 107a–110a refere-se igualmente ao manuscrito E. Não usar esses fólios para localizar a passagem em Pococke 256.
+
+Hayman informa ainda que Z é o único códice completo sobrevivente do comentário de Saadia; o texto hebraico do tratado está incorporado ao comentário. A descrição de Z informa oito capítulos, mas a seção consultada não fornece a paginação exata da unidade §4א8. A localização do fólio de חותם em Oxford permanece, portanto, **não determinada**.
+
+### Evidência de controle
+- Hayman, seção 5.2, p. 13 da introdução: lista Z e E separadamente.
+- Hayman, seção 8.2, pp. 19–20: descreve C e Z; as notas 59–63 referem-se à descrição do manuscrito E e à conversão de sua paginação antiga para a nova.
+- A busca do registro Digital Bodleian confirma a existência de digitalização de MS Pococke 256, mas o visualizador não foi acessado de forma estável nesta sessão; nenhuma imagem de fólio foi examinada.
+
+### Procedimento correto a partir daqui
+1. Abrir o registro institucional do MS Pococke 256 e recuperar seu manifesto IIIF.
+2. Verificar a sequência de imagens e a paginação antiga/nova do próprio códice.
+3. Localizar no comentário de Saadia o capítulo e a unidade que correspondem ao trecho reconstruído por Bar-Asher.
+4. Examinar a imagem do fólio e registrar a forma hebraica efetivamente escrita, distinguindo texto do tratado, comentário judaico-árabe, rubricas e margens.
+5. Só então confirmar paleograficamente חותם e a extensão do texto correspondente.
+
+Não atribuir número de fólio ao trecho até que a imagem ou catálogo institucional o confirme.
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
