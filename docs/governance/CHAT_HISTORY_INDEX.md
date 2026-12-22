@@ -97,3 +97,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — CHAT-053: Crosswalk Editorial 7×7 V0.1](chat-history/CHAT-2026-12-22-053-CODEX-EDITORIAL-CROSSWALK-7X7.md)
 
 - [2026-12-22 — Fase XXXIX-G: conferência visual do fac-símile da p. 315](chat-history/CHAT-2026-12-22-018-YETZIRAH-P315-FACSIMILE-VERIFICATION.md)
+
+- [2026-12-22 — CHAT-054: Inventário Editorial Granular Atziluth V0.1](chat-history/CHAT-2026-12-22-054-ATZILUTH-34-UNIT-INVENTORY.md)
