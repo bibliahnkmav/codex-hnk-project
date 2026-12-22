@@ -175,6 +175,10 @@ A tabela sinótica foi ampliada com consulta das colunas Short, Long e Saadyana 
 
 O relatório sinótico registra as correspondências cosmológicas e antropológicas de Alef, Mem e Shin, as permutações e os verbos de formação/selamento. Permanecem abertas decisões de tradução para רויה (revayah), נפש (nefesh) e גויה (geviyah), e a identificação recensional de Lipiner. Ver `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`, seções 13–16.
 
+## 6.6 Fase XXXIX-E — consolidação textual das Três Mães
+
+A tabela sinótica registra as decisões terminológicas provisórias para רוח, רויה, נפש e גויה, corrige o estatuto das permutações de Shin na apresentação Part I e distingue os verbos de selamento da Part I dos verbos de formação da Gra Version. A tradução HNK ainda não foi aprovada. Ver tabela sinótica, seções 17–18.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
