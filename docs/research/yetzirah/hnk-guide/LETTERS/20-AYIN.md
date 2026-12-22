@@ -13,12 +13,12 @@ Esta proposta segue a versão curta de Aryeh Kaplan como referência de trabalho
 
 | Correspondência | Ayin |
 |---|---|
-| Faculdade | Riso (*mirth*) |
+| Faculdade | Riso (*laughter*) |
 | Signo | Capricórnio |
 | Mês | Tevet |
 | Parte do corpo | Hemsess |
 
-Em *Sefer Yetzirah* 5:1, as faculdades são apresentadas em pares. Ayin integra o quinto par, Samekh-Ayin. Na tabela da versão curta utilizada por Kaplan, Samekh corresponde à ira (*anger*) e Ayin ao riso (*laughter*; na formulação da lista, *mirth*).
+Em *Sefer Yetzirah* 5:1, as faculdades são apresentadas em pares. Ayin integra o quinto par, Samekh-Ayin. Na tabela da versão curta utilizada por Kaplan, Samekh corresponde à ira (*anger*) e Ayin ao riso (*laughter*).
 
 A correspondência corporal aparece transliterada como “hemsess” na tradução inglesa de Kaplan. Esta ficha preserva a forma da fonte, sem convertê-la em nome anatômico moderno. Comentários e traduções podem apresentar equivalentes distintos; isso exige estudo filológico específico e não deve ser resolvido por conjectura.
 
