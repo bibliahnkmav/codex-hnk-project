@@ -203,6 +203,10 @@ A indicação anterior de páginas impressas 252–260 para o bloco das Três M�
 
 A consulta direta ao artigo integral de Bar-Asher confirmou que o apêndice experimental completo ocupa as páginas impressas 245–252. Essa faixa não corresponde exclusivamente ao agrupamento §§45–55; a localização exata desse trecho dentro do apêndice ainda precisa ser isolada. A estrutura genizática identifica §§45–55 como “três mães simples”, mas não se afirma que essas unidades já tenham sido transcritas. Ver relatório XXXIX-G, seção 2.8.
 
+## 6.13 Leitura direta da edição hebraica — pp. 242–249
+
+A extração integral do artigo de Bar-Asher permite consultar a tabela estrutural da p. 242, a discussão das pp. 243–244 e as unidades hebraicas §ג1–§ג7 nas pp. 248–249. Nessas unidades aparecem: dez Sefirot (§ג1–§ג2), ar/água/fogo (§ג3–§ג4), sete duplas (§ג5) e doze simples (§ג6), seguidas de fecho (§ג7). Isso não deve ser confundido com os §§45–55 da numeração estrutural genizática. A leitura continua baseada em extração OCR/HTML, não em transcrição diplomática nem inspeção paleográfica. Ver relatório XXXIX-G, seção 2.9.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
