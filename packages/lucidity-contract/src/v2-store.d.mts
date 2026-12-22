@@ -52,6 +52,8 @@ export class LuciditySqliteStore {
   getRecord(recordId: string): LucidityStoredRecord | null;
   listEvents(recordId: string): LucidityV2Event[];
   replay(recordId: string): LucidityReplayResult;
+  replayFromCheckpoint(recordId: string, eventSequence: number): LucidityReplayResult & { checkpointUsed: boolean; checkpointFallback?: string; checkpointSequence?: number };
   createCheckpoint(recordId: string): LucidityCheckpointResult;
+  backupTo(destination: string): Promise<number>;
   verifyCheckpoints(recordId: string): Array<{ eventSequence: number; valid: boolean; stateDigest: string }>;
 }
