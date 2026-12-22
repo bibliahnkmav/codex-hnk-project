@@ -420,6 +420,39 @@ A nota 56 identifica a fonte da suplementação, mas não explica por si só a n
 
 Fonte: Bar-Asher, *Tarbiz* 89/2 (2023), pp. 248–249 [18–19], PDF institucional pp. 22–23: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=22
 
+
+## 2.16. Cotejo de Oxford Pococke 256 com Hayman e Bar-Asher — estatuto do testemunho
+
+A bibliografia e a edição crítica permitem agora precisar a relação entre o fragmento da Genizá e o texto de Saadia.
+
+### Identificação do manuscrito
+- Oxford, Bodleian Library, MS Pococke 256 (catálogo Neubauer 1533).
+- Conteúdo: comentário de Saadia Gaon ao *Kitāb al-Mabādi* (obra conhecida como *Sefer Yeṣirah*).
+- Língua do comentário: judaico-árabe; o texto-base hebraico do tratado está incorporado ao comentário.
+- Hayman descreve o manuscrito como testemunho Z da recensão saadianita; escrita oriental semicursiva, copiado em Bagdá em 1262/1263 conforme catálogo/colofão.
+- Bar-Asher confirma que o manuscrito conserva integralmente o comentário de Saadia e que o testemunho da Genizá (C) e o texto incorporado no comentário (Z) são ramos independentes, não devendo C ser tratado como cópia derivada de Z.
+
+### O que isso significa para חותם
+A nota 56 de Bar-Asher identifica a palavra *חותם como suplemento “segundo Oxford Poc. 256”. Isso indica que o testemunho C tem lacuna no ponto correspondente e que Z oferece a leitura usada para preencher a lacuna. Não significa que Oxford seja apenas uma cópia da Genizá nem que a palavra seja invenção do editor. Z é um testemunho manuscrito medieval do texto hebraico incorporado ao comentário de Saadia, enquanto C é testemunho material anterior, da Genizá. A leitura de Z pode, portanto, preservar uma forma textual independente, mas deve ser citada com seu estatuto e data.
+
+### Cautela cronológica e terminológica
+O comentário de Saadia foi composto em 931; o códice Oxford Pococke 256 é uma cópia do século XIII (Hayman: Bagdá, 1262; Bar-Asher: Bagdá, 1263). Não chamar o próprio manuscrito de “manuscrito do século X”. A data 931 pertence à composição do comentário/tratado comentado, não ao códice sobrevivente.
+
+### Referências metodológicas
+- Hayman, *Sefer Yesira* (2004), introdução, seção 5.2 “The Saadyan Recension”, especialmente descrição dos testemunhos C e Z e notas sobre manuscritos: Oxford Pococke 256 é o único códice completo sobrevivente do comentário; o texto do Sêfer está incorporado ao comentário.
+- Bar-Asher, “The Earliest Version of Sefer Yeṣirah: Text, Format, Structure, and Genre”, *Aleph* 23:1–2 (2023), pp. 7–50, especialmente apêndice, pp. 43–46: o rolo da Genizá e o texto incorporado ao comentário de Saadia são testemunhos independentes da forma antiga.
+- Bar-Asher, “ספר יצירה בנוסחו הקדום”, *Tarbiz* 89/2 (2023), pp. 248–249 [18–19], nota 56: suplemento *חותם segundo Oxford Poc. 256.
+- Karr, Don, *Notes on Editions of Sefer Yetzirah in English* (2019), nota 30, reproduz identificação e link da digitalização Bodleian; fonte secundária útil para localizar o objeto, não substitui o catálogo institucional.
+
+### Situação da inspeção direta
+O catálogo/registro de identificação e a informação bibliográfica foram localizados, assim como o endereço da digitalização Bodleian. Ainda não foi possível inspecionar, nesta etapa, a imagem folio a folio do códice nem localizar a página exata que contém §4א8. Portanto, a leitura específica de חותם está confirmada pela colação publicada de Bar-Asher, mas a conferência paleográfica independente do fólio Oxford permanece pendente.
+
+### Links de consulta
+- Digital Bodleian (registro do MS Pococke 256): https://digital.bodleian.ox.ac.uk/inquire/Discover/Search/#/?p=c+o+t,rsrs+o,rsps+io,fa+,so+ox%3Asort%5Easc,s cids+,pid+66d8064e-9a5e-4757-a73d-88df263c663,vi+fed9d348-9ecf-4de8-8a37-5c3f5d4f
+- Hayman, *Sefer Yesira*, seção 5.2 (consulta bibliográfica): https://www.scribd.com/doc/92433457/Hayman-A-Peter-Sefer-Yesira-Edition-Translation-and-Text-critical-Commentary-TSAJ-104-Tubingen-2004-split
+- Bar-Asher, artigo em *Aleph*: https://www.academia.edu/121578701/The_Earliest_Version_of_Sefer_Ye%E1%B9%A3irah_Text_Format_Structure_and_Genre_Aleph_23_1_2_2023_7_50
+
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
