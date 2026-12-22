@@ -41,7 +41,8 @@
       "secondary_cells": [
         "P01-L01"
       ],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-02",
@@ -63,7 +64,8 @@
       "secondary_cells": [
         "P01-L01"
       ],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-03",
@@ -85,7 +87,8 @@
       "secondary_cells": [
         "P01-L01"
       ],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-04",
@@ -105,7 +108,8 @@
       "source_sha": "9bfb52d4823ebb5444d1447b9d59b1096e6e174f",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-05",
@@ -125,7 +129,8 @@
       "source_sha": "bbf1384666744c5971c7f90d8a4cb3747260eb07",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-06",
@@ -145,7 +150,8 @@
       "source_sha": "41f52e4eed804b360fcefd7c39dd7c9ed15198b2",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-07",
@@ -165,7 +171,8 @@
       "source_sha": "927b95d8dcf5d041ec341e2757701b3d2a006ec7",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-08",
@@ -185,7 +192,8 @@
       "source_sha": "af3050ab0b639cd9b5e82ba1fea701b3d6206106",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-09",
@@ -205,7 +213,8 @@
       "source_sha": "c2a309ece50c372eb7aa245b7a8b57b0a57b39c8",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-10",
@@ -225,7 +234,8 @@
       "source_sha": "8a03d5e88d3c6373aa3e4a0ea9281c33b3fcf365",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-11",
@@ -245,7 +255,8 @@
       "source_sha": "aab0e509cb493f1987eae24c6a7317709cf8f184",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-12",
@@ -265,7 +276,8 @@
       "source_sha": "fbbff6f1c5982a584536b12a11e5163dfb036154",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-13",
@@ -285,7 +297,8 @@
       "source_sha": "9b839136d9b1a73f5a492085c9e0c672dae4c353",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-14",
@@ -305,7 +318,8 @@
       "source_sha": "9b65c258be261c873852e84e3ebbd47a0cafb8f2",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-15",
@@ -325,7 +339,8 @@
       "source_sha": "2b8fab73931da8039f9bbcae3c11346320280be0",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA"
     },
     {
       "id": "HNK-LETTER-16",
@@ -345,7 +360,8 @@
       "source_sha": "40e1286ef4afcb4a7cd6a8924e907fdb02350d0a",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA — FICHA EDITORIAL HNK"
     },
     {
       "id": "HNK-LETTER-17",
@@ -365,7 +381,8 @@
       "source_sha": "e942daac066b27f6e05731f9bfc9b3190d1be03b",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA — FICHA EDITORIAL HNK"
     },
     {
       "id": "HNK-LETTER-18",
@@ -385,7 +402,8 @@
       "source_sha": "64cf176636be5f1cf88cafe272fae6116c8ae504",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA — FICHA EDITORIAL HNK"
     },
     {
       "id": "HNK-LETTER-19",
@@ -405,7 +423,8 @@
       "source_sha": "63f0a1a7249c8bf7c7ae059eebf56ca8739fd441",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA — FICHA EDITORIAL HNK"
     },
     {
       "id": "HNK-LETTER-20",
@@ -425,7 +444,8 @@
       "source_sha": "168a3a115c0cac6a0bf0f439e0e29520d1aea087",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA — FICHA EDITORIAL HNK"
     },
     {
       "id": "HNK-LETTER-21",
@@ -445,7 +465,8 @@
       "source_sha": "2d2e30ccd474aaa53e6041ad2c4fab0b9c77f3a0",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA — FICHA EDITORIAL HNK"
     },
     {
       "id": "HNK-LETTER-22",
@@ -465,7 +486,8 @@
       "source_sha": "7f508237ab43554fbd163417b6f3013e5cdd0c59",
       "primary_cell": "P05-L03",
       "secondary_cells": [],
-      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY"
+      "review_status": "INDIVIDUALLY_INSPECTED_DOCUMENTARY_INVENTORY",
+      "declared_status": "APROVADA — FICHA EDITORIAL HNK"
     }
   ]
 }
