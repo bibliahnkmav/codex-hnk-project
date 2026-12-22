@@ -181,6 +181,10 @@ A leitura do artigo integral confirmou que a forma genizática organiza os mater
 
 A referência anterior às páginas 252–260 para os §§45–55 foi corrigida. A inspeção do artigo mostra que o apêndice começa mais adiante (p. 278 em diante); a faixa exata das Três Mães ainda não foi confirmada. [Relatório XXXIX-G, seção 2.7](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Delimitação do apêndice de Bar-Asher — pp. 245–252
+
+A faixa correta do apêndice experimental completo é pp. 245–252. Ela não pode ser atribuída integralmente aos §§45–55; a localização exata do agrupamento das Três Mães dentro do apêndice ainda está em conferência. [Relatório XXXIX-G, seção 2.8](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
