@@ -10,7 +10,7 @@
 
 Foram inventariados individualmente os 34 caminhos encontrados na árvore `main`: Dias 040–072 em Chokmah e Dia 074 em Binah. O inventário registra metadados visíveis, resumo do conteúdo, proveniência declarada, classificação preliminar 7×7 e limites epistemológicos/de segurança.
 
-A leitura é documental. Não houve alteração nos arquivos-fonte, validação clínica/científica independente, revisão teológica integral, nem autorização de execução. A classificação editorial não muda o estado declarado no front matter.
+A leitura foi individual e preliminar: conferimos metadados/front matter ou metadados no corpo, regra epistemológica, descrição inicial, procedimento central e salvaguardas visíveis. **Não é uma auditoria linha a linha de todas as instruções, subseções e referências de origem.** Não houve alteração nos arquivos-fonte, validação clínica/científica independente, revisão teológica integral, nem autorização de execução. A classificação editorial não muda o estado declarado no front matter.
 
 ## 2. Resumo
 
