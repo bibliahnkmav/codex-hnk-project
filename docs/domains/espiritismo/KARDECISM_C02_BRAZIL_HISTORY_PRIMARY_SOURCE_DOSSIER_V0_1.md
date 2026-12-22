@@ -55,17 +55,27 @@ Fonte: https://www.unirio.br/cchs/ppgh/producao-academica/teses-de-doutorado-e-e
 
 ### 3.1 Conferência historiográfica do episódio do *Diário da Bahia*
 
-A consulta à dissertação de Leonardo Ferreira de Jesus, *“Ventos venenosos”: o catolicismo diante da inserção do protestantismo e do espiritismo na Bahia durante o arcebispado de Dom Manoel Joaquim da Silveira (1862–1874)* (Mestrado em História Social, UFBA, 2014), introduziu uma correção importante na cronologia que circula em narrativas posteriores.
+A conferência cruzada das fontes permitiu separar dois acontecimentos que haviam sido parcialmente confundidos na formulação preliminar: (a) a publicação seriada do artigo crítico de Amédée Déchambre; (b) a resposta dos espíritas baianos.
 
-Na página impressa 85 da dissertação, o autor informa que o texto de Amédée Déchambre, intitulado “Doutrina Espirítica”, foi publicado pelo *Diário da Bahia* em três partes: 26 e 27 de setembro e 6 de outubro de 1865. A dissertação identifica a primeira parte em 26/9 e a terceira em 6/10. O trabalho também registra, em seu levantamento documental, a existência de transcrições das três partes na Biblioteca da Federação Espírita do Estado da Bahia.
+A dissertação de Leonardo Ferreira de Jesus, *“Ventos venenosos”: o catolicismo diante da inserção do protestantismo e do espiritismo na Bahia durante o arcebispado de Dom Manoel Joaquim da Silveira (1862–1874)* (Mestrado em História Social, UFBA, 2014), p. 85, identifica três partes de “Doutrina Espirítica”, atribuídas a Déchambre, no *Diário da Bahia*: 26 e 27 de setembro e 6 de outubro de 1865. A autora Magali Oliveira Fernandes, em “Vozes do céu — os primeiros momentos do impresso kardecista no Brasil” (Intercom, 2002), também identifica os títulos “Doutrina Espirítica I”, “II” e “III” nessas três datas.
 
-Fonte acadêmica: https://repositorio.ufba.br/bitstream/ri/18783/1/Disserta%C3%A7%C3%A3o_Leonardo%20F%20de%20Jesus.pdf
+Fontes acadêmicas:
+- Leonardo Ferreira de Jesus (UFBA, 2014): https://repositorio.ufba.br/bitstream/ri/18783/1/Disserta%C3%A7%C3%A3o_Leonardo%20F%20de%20Jesus.pdf
+- Magali Oliveira Fernandes (Intercom, 2002): https://www.intercom.org.br/papers/nacionais/2002/Congresso2002_Anais/2002_NP4fernandes.pdf
 
-O estudo de Magali Oliveira Fernandes, “Vozes do céu — os primeiros momentos do impresso kardecista no Brasil” (Intercom, 2002), também enumera as três partes de Déchambre em 26/9, 27/9 e 6/10/1865. Isso contrasta com páginas de divulgação que resumem o episódio como se a refutação assinada por Teles de Menezes e colaboradores tivesse saído em 28 de setembro. Allan Kardec, na *Revue Spirite* de novembro de 1865, confirma que os textos de Déchambre apareceram em 26 e 27 de setembro e reproduz um extrato atribuído ao *Diário da Bahia*, mas essa referência, por si só, não autentica a data de 28/9 nem permite identificar com segurança a edição original da resposta.
+Separadamente, a *Revue Spirite* de novembro de 1865, no texto “O Espiritismo no Brasil”, relata que o *Diário da Bahia* publicou os dois primeiros artigos de Déchambre em 26 e 27 de setembro e afirma que, “no número seguinte”, de 28 de setembro, foi inserida a refutação dirigida pelos espíritas baianos ao redator. A revista reproduz a resposta, assinada por Luís Olímpio Teles de Menezes, José Álvares do Amaral e Joaquim Carneiro de Campos, solicitando a publicação de uma passagem de *O Livro dos Espíritos* para corrigir o que consideravam citações infiéis de Déchambre.
 
-**Conclusão provisória:** a sequência “Déchambre em 26 e 27/9; resposta em 28/9” não deve ser repetida como fato estabelecido até que o exemplar de 28/9 seja localizado. A documentação acadêmica consultada identifica ainda uma terceira parte de Déchambre em 6/10, dado que precisa ser incorporado à busca primária. É possível que a resposta tenha sido publicada em outra data, ou que a tradição posterior tenha condensado episódios distintos; no momento, nenhuma dessas explicações está demonstrada.
+Fonte contemporânea que registra e transcreve a resposta: Allan Kardec, *Revue Spirite*, novembro de 1865, “O Espiritismo no Brasil”. A transcrição consultada está disponível em: https://www.bibleoftheway.com/ocaminho/TKP/Re65/Nov/Re65NovA03.html
 
-**Nova tarefa documental:** localizar e comparar os exemplares do *Diário da Bahia* de 26/9, 27/9, 28/9 e 6/10/1865; verificar título, autoria, assinatura, conteúdo integral e sequência das colunas. A dissertação informa que a Biblioteca da FEEB possui transcrições dos textos de Déchambre, o que constitui pista concreta para uma segunda via de conferência, sem substituir o jornal original.
+**Conclusão documental provisória, agora mais precisa:**
+1. Déchambre teve seu artigo publicado em três partes, identificadas pela historiografia em 26/9, 27/9 e 6/10/1865.
+2. A resposta assinada por Teles de Menezes, Álvares do Amaral e Carneiro de Campos é registrada por Kardec como publicada em 28/9/1865.
+3. Portanto, a data de 28 de setembro não deve ser descartada: ela se refere à resposta, não à terceira parte do artigo de Déchambre.
+4. A referência de Kardec é testemunho contemporâneo importante, mas ainda não substitui o exame direto do exemplar do *Diário da Bahia* de 28/9. O jornal original permitirá conferir título, redação integral, assinatura e contexto editorial.
+
+A cronologia a testar diretamente na Hemeroteca é, assim: Déchambre I — 26/9; Déchambre II — 27/9; resposta dos três signatários — 28/9; Déchambre III — 6/10/1865. Não se deve apresentar o terceiro texto de Déchambre como se fosse a resposta espírita.
+
+**Próxima tarefa documental:** localizar e comparar os quatro exemplares do *Diário da Bahia* (26, 27 e 28 de setembro e 6 de outubro de 1865). A dissertação de Jesus agradece à Biblioteca da Federação Espírita do Estado da Bahia pelo acesso a documentos, o que mantém a instituição como pista útil para localizar transcrições ou reproduções; a existência específica de transcrições dos três artigos, porém, precisa ser confirmada antes de afirmá-la.
 
 ## 4. Imprensa: *O Écho d’Além-Túmulo* (1869)
 
