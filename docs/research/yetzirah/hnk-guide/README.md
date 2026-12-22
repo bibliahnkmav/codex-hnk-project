@@ -127,6 +127,12 @@ As 22 fichas receberam bloco uniforme de proveniência, com distinção entre a 
 - [Dossiê lexical — Fase XXXVII](../SEFER-YETZIRAH-LEXICAL-DOSSIER-STAGE-XXXVII-001.md)
 - [Verificação Kaplan — Fase XXXVI](../SEFER-YETZIRAH-KAPLAN-EDITION-TABLE-VERIFICATION-STAGE-XXXVI-001.md)
 
+## Pesquisa filológica — Fase XXXIX
+
+A colação filológica das 22 letras foi iniciada. Os primeiros achados no artigo de Bar-Asher (2023), pp. 243–247, demonstram a necessidade de comparar separadamente a forma antiga da Genizá e as recensões curta, longa e Saadyana. A colação integral e a identificação de testemunhos por locus permanecem em andamento; nenhuma ficha aprovada foi alterada.
+
+- [Colação filológica das 22 letras — Fase XXXIX](../SEFER-YETZIRAH-22-LETTER-COLLATION-STAGE-XXXIX-001.md)
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
