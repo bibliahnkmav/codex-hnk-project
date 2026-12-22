@@ -24,10 +24,14 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Install pinned JSON Schema validator
+      - name: Install pinned validation tools
         run: npm install --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1 typescript@5.8.3
       - name: Run Lucidity V2 Draft 2020-12 schema and fixture tests
         run: node --test packages/lucidity-contract/src/v2-schema.test.mjs
-      - name: Run Lucidity V2 core validation and parsing tests\n        run: node --test packages/lucidity-contract/src/v2-core.test.mjs\n      - name: Typecheck Lucidity V2 public declarations\n        run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts\n      - name: Run legacy Lucidity V1 tests (informational, separate from V2 gate)
+      - name: Run Lucidity V2 core validation and parsing tests
+        run: node --test packages/lucidity-contract/src/v2-core.test.mjs
+      - name: Typecheck Lucidity V2 public declarations
+        run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
+      - name: Run legacy Lucidity V1 tests (informational, separate from V2 gate)
         continue-on-error: true
         run: node --test packages/lucidity-contract/src/index.test.mjs
