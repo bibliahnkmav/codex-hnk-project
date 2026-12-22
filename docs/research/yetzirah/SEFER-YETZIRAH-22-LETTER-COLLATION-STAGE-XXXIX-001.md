@@ -98,6 +98,10 @@ Os primeiros dados já demonstram que a matriz de colação não pode reduzir o 
 
 A semelhança na classificação 3/7/12 não prova que as listas, a ordem, as correspondências ou a organização sejam idênticas em todas as recensões.
 
+## 4.1. Subetapa XXXIX-A — Três Mães
+
+Relatório preliminar publicado: `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md`. A sequência אמש é comum às fontes consultadas, mas as formulações da Genizá antiga (Bar-Asher) e da tradução da Short Version (Kaplan) não foram harmonizadas. Os testemunhos-base de Hayman foram identificados, mas o aparato do locus específico e a fonte impressa de Lipiner ainda não foram diretamente cotejados. Nenhuma ficha HNK foi alterada.
+
 ## 5. Matriz de trabalho para a colação das 22 letras
 
 | Grupo | Letras | Base HNK vigente | Alvo da colação | Estado |
