@@ -54,3 +54,34 @@ Evitar ciclos de infraestrutura e auditoria sem entrega de conteúdo. Toda valid
 O CODEX-HNK deve permanecer utilizável, compreensível, pesquisável e evolutivo diretamente no GitHub, mesmo que nenhum aplicativo seja desenvolvido ou publicado.
 
 **Aprovação:** mensagem do proprietário em 2026-12-22: “AS. mas quero saber se o codex em si esta sendo trabalhado, o app é algo futuro que vai consumir o repo”.
+
+
+## 6. Definição do produto CODEX-HNK — grimório teórico e prático
+
+O CODEX-HNK é desenvolvido como um **grimório teórico e prático**, diretamente no repositório. Não é apenas uma base técnica que aguarda uma interface, nem um aplicativo em construção.
+
+Seu corpo de produto deve reunir, de forma navegável e versionada:
+
+- **Fundamentos e teoria:** princípios, cosmologia/ontologia declarada, conceitos, sistemas, escolas, tradições e modelos, sempre com atribuição, fontes e estado epistemológico.
+- **Conhecimento estruturado:** pilares, domínios, verbetes, relações, símbolos, correspondências e mapas conceituais, sem presumir equivalência onde ela não foi demonstrada.
+- **Métodos e procedimentos:** métodos de estudo, análise, experimentação documental, criação e avaliação, com finalidade, condições, limites e critérios de registro.
+- **Práticas:** instruções práticas governadas, com pré-requisitos, materiais quando aplicáveis, sequência, possibilidade de interrupção, riscos, cuidados, fonte, revisão e estado de autorização. A presença de uma prática no repositório não significa autorização automática para executá-la.
+- **Laboratório e criação:** espaço documental para hipóteses, projetos, artefatos, símbolos e experimentos, preservando autoria, proveniência, versões, evidências e distinção entre proposta e conteúdo aprovado.
+- **Governança e rastreabilidade:** decisões humanas, revisão, direitos, segurança, histórico de alterações e ligações entre teoria, método, prática e fontes.
+
+O conceito já expresso em `docs/lab/HNK-LIVING-GRIMOIRE-UI-V1.md` — **grimório + grafo de conhecimento + laboratório + artefato computacional** — deve ser entendido como definição do produto no repositório. A interface visual é uma possível forma futura de navegação, não o produto em si.
+
+### Critério de conclusão de uma unidade de conhecimento
+
+Uma unidade relevante do grimório deve permitir ao leitor identificar:
+1. o que está sendo apresentado e em qual domínio;
+2. de onde vem a informação e qual sua proveniência;
+3. o que é fonte, descrição, interpretação, hipótese ou decisão HNK;
+4. como se relaciona com outros conceitos e conteúdos;
+5. se possui método ou aplicação prática associada;
+6. quais são os limites, riscos, pré-requisitos e estado de autorização da aplicação;
+7. como revisar, contestar ou atualizar o conteúdo sem apagar seu histórico.
+
+### Fronteira com os chats de pesquisa por domínio
+
+Chats dedicados a tradições, escolas ou temas específicos podem produzir pesquisas e conteúdos de domínio. Este fluxo de CODEX-HNK trata da construção do produto, da sua arquitetura de conhecimento, dos padrões editoriais e práticos, da organização do grimório e da integração governada dos materiais. Não deve assumir nem duplicar a pesquisa substantiva que está sendo conduzida em outro chat.
