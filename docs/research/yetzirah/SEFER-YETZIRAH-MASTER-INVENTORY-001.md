@@ -1,0 +1,179 @@
+# Inventário mestre de integridade — Projeto Sêfer Yetzirá / HNK
+
+**ID:** HNK-YETZIRAH-MASTER-INVENTORY-001  
+**Versão:** 1.0.0  
+**Data de conferência:** 2026-12-22  
+**Repositório:** `bibliahnkmav/codex-hnk-project`  
+**Branch:** `main`  
+**Estado:** INVENTÁRIO PUBLICADO — CONFERÊNCIA DA ÁRVORE CONCLUÍDA; VALIDAÇÃO INTEGRAL DE CONTEÚDO PENDENTE  
+**Escopo:** arquivos do repositório cujos caminhos contêm `yetzirah`, mais documentos de pesquisa diretamente relacionados ao projeto.
+
+## 1. Objetivo
+
+Este inventário registra o que está efetivamente preservado no CODEX-HNK, onde está, qual é sua função e quais limites de validação permanecem. É o ponto de controle documental do projeto, não uma declaração de que todos os estudos estejam concluídos ou que todas as fontes primárias estejam armazenadas.
+
+## 2. Resultado da conferência da árvore
+
+Na consulta à árvore recursiva da branch `main`, foram identificados **67 arquivos** com “yetzirah” no caminho:
+
+| Núcleo | Quantidade | O que representa |
+|---|---:|---|
+| Pesquisa e documentação textual em `docs/research/yetzirah/` | 39 | Fundamentos, corpus, recensões, colações, estudos de fontes, evidências e protocolos. |
+| Guia HNK em `docs/research/yetzirah/hnk-guide/` | 26 | README, 22 fichas, duas auditorias e padrão editorial. |
+| Material editorial relacionado em `docs/editorial-drafts/` | 1 | Pacote de errata do Livro 2. |
+| Documento de interface com outro eixo HNK | 1 | Matriz cromática que menciona operadores do Sêfer Yetzirá. |
+| **Total** | **67** | Arquivos identificados por caminho na árvore consultada. |
+
+**Limite da contagem:** a busca por nome de caminho pode não incluir documentos relacionados cujo nome não contenha “yetzirah”. Por isso, 67 é a contagem do conjunto identificado por esse critério, não uma garantia de que todos os documentos conceitualmente relacionados ao projeto estejam incluídos.
+
+## 3. Guia HNK das 22 letras
+
+Diretório: `docs/research/yetzirah/hnk-guide/`
+
+### 3.1 Estado editorial
+
+O README declara **22 de 22 fichas aprovadas**. A primeira rodada editorial está concluída. As fichas estão separadas em três Mães, sete Duplas e doze Simples.
+
+| Grupo | Fichas | Estado declarado |
+|---|---:|---|
+| Três Mães | 3 | Aprovadas |
+| Sete Duplas | 7 | Aprovadas |
+| Doze Simples | 12 | Aprovadas |
+| **Total** | **22** | **Aprovadas** |
+
+Arquivos:
+- `LETTERS/01-ALEF.md`
+- `LETTERS/02-MEM.md`
+- `LETTERS/03-SHIN.md`
+- `LETTERS/04-BET.md`
+- `LETTERS/05-GIMEL.md`
+- `LETTERS/06-DALET.md`
+- `LETTERS/07-KAF.md`
+- `LETTERS/08-PE.md`
+- `LETTERS/09-RESH.md`
+- `LETTERS/10-TAV.md`
+- `LETTERS/11-HE.md`
+- `LETTERS/12-VAV.md`
+- `LETTERS/13-ZAYIN.md`
+- `LETTERS/14-CHET.md`
+- `LETTERS/15-TET.md`
+- `LETTERS/16-YOD.md`
+- `LETTERS/17-LAMED.md`
+- `LETTERS/18-NUN.md`
+- `LETTERS/19-SAMEKH.md`
+- `LETTERS/20-AYIN.md`
+- `LETTERS/21-TSADI.md`
+- `LETTERS/22-QOF.md`
+
+Documentos de governança do guia:
+- `README.md` — índice e estado editorial.
+- `EDITORIAL-STANDARD-001.md` — estrutura e processo de revisão.
+- `AUDIT-EDITORIAL-TEXTUAL-2026-12-21.md` — auditoria editorial e textual.
+- `AUDIT-FILOLOGICA-RECENSIONAL-2026-12-21.md` — auditoria filológica e recensional.
+
+**Atenção:** “aprovada” descreve a decisão editorial HNK. Não significa que cada afirmação histórica ou filológica esteja definitivamente demonstrada por manuscritos.
+
+## 4. Pesquisa, corpus e fundamentos
+
+Diretório: `docs/research/yetzirah/`
+
+### 4.1 Fundamentos e fontes adotadas
+- `SEFER-YETZIRAH-HNK-FOUNDATION-001.md`
+- `SEFER-YETZIRAH-ADOPTED-BOOKS-001.md`
+- `SEFER-YETZIRAH-BOOKS-INVENTORY-STAGE-I-001.md`
+- `SEFER-YETZIRAH-BOOKS-STAGE-II-VISUAL-CATALOG-001.md`
+- `SEFER-YETZIRAH-TEXTUAL-CORPUS-001.md`
+
+### 4.2 Estrutura das letras, evidências e loci
+- `SEFER-YETZIRAH-22-LETTERS-STAGE-C-001.md`
+- `SEFER-YETZIRAH-SEVEN-EVIDENCES-STAGE-III-001.md`
+- `SEFER-YETZIRAH-SEVEN-LOCI-CROSSWALK-STAGE-V-001.md`
+- `SEFER-YETZIRAH-SETE-DUPLAS-TEXTUAL-RESOLUTION-STAGE-XXVIII-001.md`
+- `SEFER-YETZIRAH-LIVRO2-SETE-SIMPLES-LOCUS-STAGE-XXVII-001.md`
+- `SEFER-YETZIRAH-CRITICAL-EDITION-LOCUS-43-STAGE-XI-001.md`
+- `SEFER-YETZIRAH-LOCUS-AUDIT-STAGE-VI-001.md`
+
+### 4.3 Recensões, variantes e colação
+- `SEFER-YETZIRAH-RECENSIONAL-AUDIT-STAGE-IV-001.md`
+- `SEFER-YETZIRAH-RECENSIONAL-COLLATION-STAGE-D-001.md`
+- `SEFER-YETZIRAH-VARIANT-MATRIX-STAGE-E-001.md`
+- `SEFER-YETZIRAH-LEXICAL-RECENSIONAL-CONTROL-STAGE-VII-001.md`
+- `SEFER-YETZIRAH-COLLATION-PILOT-001.md`
+- `SEFER-YETZIRAH-VISUAL-COLLATION-PILOT-STAGE-G-001.md`
+- `SEFER-YETZIRAH-VISUAL-SOURCE-AUDIT-STAGE-VIII-001.md`
+- `SEFER-YETZIRAH-WITNESS-ACCESS-AUDIT-STAGE-F-001.md`
+
+### 4.4 Alinhamento hebraico, aparato e proveniência
+- `SEFER-YETZIRAH-HEBREW-ALIGNMENT-PROTOCOL-STAGE-IX-001.md`
+- `SEFER-YETZIRAH-CRITICAL-APPARATUS-ACCESS-AUDIT-STAGE-XII-001.md`
+- `SEFER-YETZIRAH-SOURCE-ACQUISITION-DOSSIER-STAGE-XIII-001.md`
+- `SEFER-YETZIRAH-BAR-ASHER-LOCUS-ACCESS-AUDIT-STAGE-XIV-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-COLLATION-READINESS-MATRIX-STAGE-XV-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-EVIDENCE-ACQUISITION-EXECUTION-PLAN-STAGE-XVI-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-SOURCE-AVAILABILITY-AUDIT-STAGE-XVII-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-AUTHORIZED-EVIDENCE-INTAKE-STAGE-XVIII-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-EVIDENCE-REGISTER-STAGE-XIX-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-AUTHORIZED-ACQUISITION-KIT-STAGE-XX-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-PUBLIC-ACCESS-ROUTE-AUDIT-STAGE-XXI-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-ACCESS-VALIDATION-RUNBOOK-STAGE-XXII-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-BAR-ASHER-ACCESS-EVIDENCE-STAGE-XXIII-001.md`
+- `SEFER-YETZIRAH-LOCUS-43-BAR-ASHER-PDF-VALIDATION-STAGE-XXIV-001.md`
+- `SEFER-YETZIRAH-HAYMAN-ACCESS-PROVENANCE-STAGE-XXV-001.md`
+- `SEFER-YETZIRAH-LIVRO2-PAGE-COORDINATE-AUDIT-STAGE-XXVI-001.md`
+- `SEFER-YETZIRAH-LIVRO2-SOURCE-PROVENANCE-STAGE-XXIX-001.md`
+- `SEFER-YETZIRAH-STAGE-H-READINESS-001.md`
+
+## 5. Materiais relacionados fora da pasta principal
+
+- `docs/editorial-drafts/SEFER-YETZIRAH-LIVRO2-ERRATUM-PACKAGE-STAGE-XXX-001.md` — material editorial relacionado ao Livro 2; não é uma ficha aprovada do guia.
+- `docs/research/chromatic-genesis/HNK-CG-MATRIX-001-YETZIRAH-OPERATORS.md` — documento de outro eixo de pesquisa HNK que faz interface com operadores do Sêfer Yetzirá. Deve permanecer no seu domínio próprio, com referência cruzada, sem ser confundido com o corpus textual do Sêfer.
+
+## 6. Fontes e materiais de origem: o que o inventário não comprova
+
+Há documentos que registram o uso de arquivos fornecidos pelo responsável pelo projeto, incluindo:
+- Livro 1 em PDF, descrito como digitalização de dez páginas, com texto português baseado em Elias Lipiner (Imago, 1992).
+- Livro 2 em PDF, cuja proveniência e cadeia de tradução são objeto de investigação documental.
+- Estudos e referências de Aryeh Kaplan, A. Peter Hayman e Avishai Bar-Asher.
+
+A presença de relatórios de acesso, proveniência ou aquisição **não significa** que todos os PDFs, livros integrais, imagens de manuscritos ou arquivos de evidência estejam versionados neste repositório. A árvore consultada confirma os documentos de registro, não a posse ou disponibilidade permanente de cada fonte externa.
+
+## 7. Pendências e limites conhecidos
+
+1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
+2. **Aparato de Hayman:** o acesso e a validação de loci específicos foram documentados, mas o cotejo integral de todos os manuscritos não está demonstrado.
+3. **Bar-Asher (2023):** há estudos de acesso e validação de loci; isso não equivale a inspeção independente de todas as imagens de manuscritos.
+4. **Livro 2:** a origem exata de certas formulações portuguesas permanece parcialmente não identificada, conforme o relatório de proveniência.
+5. **Livro 1/Lipiner:** a referência bibliográfica está identificada; páginas e loci específicos precisam ser completados quando o exemplar-fonte estiver disponível para conferência.
+6. **F-01 a F-05:** propostas registradas na auditoria filológica. Não foram aplicadas por esse relatório.
+7. **Arquivos-fonte externos:** confirmar, em inventário de ativos separado, quais PDFs e imagens estão preservados em armazenamento institucional e quais são apenas referenciados.
+8. **Documentos por conteúdo, não por nome:** fazer busca adicional no repositório por arquivos sem “yetzirah” no caminho que possam integrar o projeto.
+
+## 8. Estados que devem ser usados daqui em diante
+
+- **ARQUIVADO:** arquivo localizado e preservado no repositório.
+- **APROVADO EDITORIALMENTE:** conteúdo aprovado pelo responsável editorial; não implica validação histórica definitiva.
+- **PESQUISA EM ANDAMENTO:** estudo documentado, mas com questões em aberto.
+- **VALIDAÇÃO PARCIAL:** afirmação verificada em escopo limitado, edição ou testemunho identificado.
+- **PENDENTE DE EVIDÊNCIA:** falta fonte primária, página, imagem, manuscrito ou cotejo necessário.
+- **PROPOSTA NÃO APLICADA:** correção sugerida, ainda não autorizada ou executada.
+
+Nenhum documento deve ser marcado como “concluído” apenas porque foi criado ou arquivado.
+
+## 9. Protocolo de manutenção
+
+A cada nova etapa:
+1. Criar ou atualizar o documento no diretório correto.
+2. Registrar fonte, edição, versão, locus e limite da afirmação.
+3. Identificar claramente o estado editorial e probatório.
+4. Atualizar este inventário e o README pertinente.
+5. Verificar a árvore e reler os arquivos após a gravação.
+6. Não substituir nem apagar evidência anterior sem histórico e justificativa.
+7. Preservar a distinção entre texto do Sêfer, comentário histórico e construção HNK.
+
+## 10. Conclusão
+
+O CODEX-HNK já preserva um corpo documental substancial do projeto Sêfer Yetzirá: pesquisa textual e recensional, documentação de fontes e evidências, além do guia HNK com 22 fichas aprovadas e seus instrumentos editoriais.
+
+O estado correto é: **documentação amplamente arquivada; primeira rodada editorial das 22 fichas concluída; validação filológica/manuscritológica integral ainda aberta**.
+
+Este inventário é o índice de integridade e manutenção do projeto, sujeito a atualização a cada nova entrega.
