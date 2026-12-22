@@ -36,9 +36,11 @@ Não foi identificado erro sistêmico que justifique invalidar as 22 fichas. For
 
 **Severidade:** MÉDIA — rastreabilidade textual  
 **Arquivos:** `LETTERS/01-ALEF.md`, `02-MEM.md`, `03-SHIN.md`  
-**Evidência:** as fichas citam Lipiner, capítulo III, mas os loci são apresentados como intervalos de versículos e a referência bibliográfica não informa página. A própria ficha reconhece que numeração e segmentação variam por edição.  
-**Análise:** a cautela recensional é correta, mas a referência atual não permite localizar rapidamente a passagem na edição efetivamente usada. Kaplan 3:3–3:8 oferece um controle comparativo claro: mundo, ano e alma/corpo, seguidos da entronização individual de Alef, Mem e Shin.  
-**Proposta:** acrescentar páginas de Lipiner após consulta ao exemplar utilizado e identificar o incipit ou a seção correspondente. Não transferir automaticamente a numeração de Kaplan para Lipiner. Registrar separadamente o cotejo de Kaplan como controle, caso tenha sido efetivamente usado na revisão.
+**Evidência inicial:** as fichas citavam Lipiner, capítulo III, sem paginação verificável.  
+**Resultado parcial (2026-12-22):** o Livro 1 adotado pelo projeto foi identificado como digitalização de 10 páginas baseada em Lipiner. Uma reprodução pública declara a mesma base e localiza o Capítulo III no segmento PDF consultado, com paginação interna 8–9. Os vv. 6, 7 e 8 correspondem, respectivamente, a Alef, Mem e Shin. Esses números são localizadores da reprodução, não páginas comprovadas do livro impresso.  
+**Limite:** a reprodução pública não prova ser fac-símile integral do livro impresso nem que sua paginação corresponda à edição Imago.  
+**Ação aplicada:** as três fichas agora identificam o Livro 1, o capítulo e o versículo específico, e distinguem página do visualizador/paginação interna da paginação impressa.  
+**Pendência:** confirmar as páginas impressas do Capítulo III em exemplar físico ou digitalização bibliograficamente verificável de Lipiner. Ver `SEFER-YETZIRAH-LIPINER-PROVENANCE-STAGE-XXXI-001.md`.
 
 ### F-04 — Referências acadêmicas genéricas nas fichas
 
