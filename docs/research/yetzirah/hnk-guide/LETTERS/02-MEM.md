@@ -14,6 +14,10 @@ Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especia
 
 “A Gestadora” e as capacidades listadas não são títulos nem definições literais do texto antigo. São desenvolvimento editorial HNK inspirado na função formativa atribuída à Água nessa passagem.
 
+## Camada interpretativa
+
+A associação de Mem à Água, ao Frio e ao Ventre permite uma leitura de receptividade, interioridade e condição de formação. A relação com o ventre pode sugerir imagem de gestação, mas o texto apresenta correspondências cosmológicas e corporais, não uma teoria psicológica nem a personalidade “Gestadora”. A passagem da correspondência para a ideia de gestação é interpretação simbólica.
+
 ## Camada HNK
 
 **Personalidade simbólica:** A Gestadora.  
