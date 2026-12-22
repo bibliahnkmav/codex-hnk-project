@@ -144,7 +144,7 @@ A presença de relatórios de acesso, proveniência ou aquisição **não signif
 3. **Bar-Asher (2023):** há estudos de acesso e validação de loci; isso não equivale a inspeção independente de todas as imagens de manuscritos.
 4. **Livro 2:** a origem exata de certas formulações portuguesas permanece parcialmente não identificada, conforme o relatório de proveniência.
 5. **Livro 1/Lipiner:** a referência bibliográfica está identificada; páginas e loci específicos precisam ser completados quando o exemplar-fonte estiver disponível para conferência.
-6. **F-01 a F-05:** propostas registradas na auditoria filológica. Não foram aplicadas por esse relatório.
+6. **Auditoria filológica:** F-01 (Ayin: *laughter*) e F-02 (Tsadi: *kiva*) foram aplicadas após aprovação; F-03 a F-05 permanecem pendentes de pesquisa ou decisão editorial.
 7. **Arquivos-fonte externos:** confirmar, em inventário de ativos separado, quais PDFs e imagens estão preservados em armazenamento institucional e quais são apenas referenciados.
 8. **Documentos por conteúdo, não por nome:** fazer busca adicional no repositório por arquivos sem “yetzirah” no caminho que possam integrar o projeto.
 
