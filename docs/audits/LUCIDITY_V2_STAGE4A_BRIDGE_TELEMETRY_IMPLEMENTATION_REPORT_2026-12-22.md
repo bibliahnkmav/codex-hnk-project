@@ -72,7 +72,11 @@ Nenhuma alteração foi feita no validador V1, na semântica de seus estados ou 
 
 Nenhum schema normativo Record/Event V0.3, módulo Store, API, UI, consumidor externo, repositório Bíblia, migração V1, dual-write, rollout ou desativação V1 foi alterado.
 
-## 6. Estado final e pendências
+## 6. Workflow de app separado (fora da Etapa 4A)
+
+No mesmo merge commit foi disparado o workflow Day 001 Web E2E (run 51054337525), que falhou antes do build: o passo de instalação usa pnpm install --frozen-lockfile, mas o repositório não contém pnpm-lock.yaml. Build Web e testes Playwright foram ignorados. Essa falha pertence ao pipeline do app, não ao gate Lucidity V2 Stage 4A, e não bloqueou a integração do código no repositório. Nenhum arquivo do app ou desse workflow foi alterado nesta etapa.
+
+## 7. Estado final e pendências
 
 **Etapa 4A:** implementação V2 concluída e integrada na main pelo PR #106 (merge commit 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f).
 
