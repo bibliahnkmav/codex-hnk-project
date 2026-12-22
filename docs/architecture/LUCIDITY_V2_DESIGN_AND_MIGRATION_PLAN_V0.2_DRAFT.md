@@ -197,3 +197,21 @@ Após a conclusão da Etapa 1, foi preparada a proposta `LUCIDITY_V2_STAGE2_IMPL
 A proposta preserva a superfície V1, não altera os schemas V0.3 e não inclui registry transacional, event store, invariantes globais operacionais, Bridge, Telemetry, APIs, UI, consumidores, migração ou rollout. As duas falhas informativas da suíte V1 registradas na Etapa 1 permanecem fora do escopo.
 
 **Estado:** proposta documental publicada; Etapa 2 aguarda autorização explícita. Etapas 3–5 permanecem não autorizadas. F-01 continua aberto.
+
+
+## 14. Resultado da Etapa 2 — tipos e núcleo Record/Event (2026-12-22)
+
+O proprietário autorizou explicitamente a Etapa 2 por `AS`, conforme a proposta publicada em `LUCIDITY_V2_STAGE2_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md`.
+
+A implementação foi iniciada de forma aditiva em `packages/lucidity-contract`:
+- tipos TypeScript públicos V2 em `src/v2.d.mts`, com vocabulários fechados, estados de autoridade/revisão condicionais e restrição de ator humano nos eventos de decisão de autoridade/reabertura de revisão;
+- API de validação/parsing em `src/v2.mjs`, exportada por `src/index.mjs` sem substituir exports V1;
+- fábrica de validadores que recebe Ajv configurado para Draft 2020-12 e os dois schemas normativos V0.3 exatos, sem adicionar dependência runtime implícita;
+- testes automatizados de validação e parsing usando as fixtures existentes;
+- teste de compilação de tipos TypeScript;
+- comandos dedicados no pacote e CI para schema, núcleo e tipos;
+- documentação de uso e limites no README do pacote.
+
+**Limites:** schemas V0.3 não foram alterados; V1 não foi reescrita; nenhuma persistência, registry, event store, Bridge, Telemetry, API, UI, consumidor, migração ou rollout foi incluído. A validação de instâncias depende do Ajv e dos schemas fornecidos pelo consumidor. O helper não normaliza nem muta valores.
+
+**Estado:** implementação publicada; aguardando resultado do CI para declarar a Etapa 2 testada/concluída. As duas falhas informativas da suíte V1 permanecem separadas. F-01 continua aberto quanto a runtime integrado e consumidores.
