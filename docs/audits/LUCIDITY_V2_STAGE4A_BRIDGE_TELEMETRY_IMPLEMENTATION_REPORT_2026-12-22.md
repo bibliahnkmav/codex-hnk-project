@@ -2,10 +2,14 @@
 
 - Data: 2026-12-22
 - Decisão: DEC-2026-12-22-014
-- Estado: IMPLEMENTAÇÃO V2 CONCLUÍDA NO ESCOPO; PR #106 AGUARDA INTEGRAÇÃO
+- Estado: IMPLEMENTAÇÃO V2 CONCLUÍDA E INTEGRADA — PR #106 MERGED
 - Branch: lucidity-v2-stage4a-bridge-telemetry
 - Pull request: https://github.com/bibliahnkmav/codex-hnk-project/pull/106
 - CI: https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51054016849
+
+## Integração na main
+
+PR #106 foi integrado em 2026-12-22. Merge commit: 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f. O CI V2 executado sobre o HEAD do PR foi SUCCESS (run 51054016849).
 
 ## 1. Entregas
 
@@ -70,7 +74,7 @@ Nenhum schema normativo Record/Event V0.3, módulo Store, API, UI, consumidor ex
 
 ## 6. Estado final e pendências
 
-**Etapa 4A:** implementação V2 concluída no escopo autorizado; PR #106 aguarda integração na main.
+**Etapa 4A:** implementação V2 concluída e integrada na main pelo PR #106 (merge commit 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f).
 
 **F-01:** permanece aberto porque a coexistência sistêmica das famílias V1 e V2 e a conformidade dos consumidores legados ainda não estão resolvidas.
 
