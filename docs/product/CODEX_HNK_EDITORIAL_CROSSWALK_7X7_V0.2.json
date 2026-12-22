@@ -1,0 +1,1110 @@
+{
+  "crosswalk_id": "CODEX-HNK-EDITORIAL-CROSSWALK-7X7",
+  "version": "0.2",
+  "status": "DOCUMENTARY_MAPPING_EXPANDED",
+  "supersedes": "0.1",
+  "decision_refs": [
+    "DEC-2026-12-22-019",
+    "DEC-2026-12-22-020"
+  ],
+  "matrix_source": "docs/library/HNK-7-PILLARS.md",
+  "previous_version": "docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.1.json",
+  "summary": {
+    "cells_total": 49,
+    "cells_mapped": 13,
+    "cells_unmapped": 36,
+    "units_mapped": 41,
+    "atziluth_units": 34,
+    "scope": "Expanded documentary mapping: previous 11 units retained and 30 additional Atziluth units added; not a full-repository census."
+  },
+  "rules": {
+    "matrix_changed": false,
+    "multiple_cells_allowed": true,
+    "association_requires_path_evidence": true,
+    "placement_changes_admission": false,
+    "placement_authorizes_practice": false,
+    "unmapped_means_not_yet_mapped_not_empty": true
+  },
+  "cells": [
+    {
+      "id": "P01-L01",
+      "pillar": "ESPIRITUALIDADE",
+      "level": "FUNDAMENTO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-001"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P01-L02",
+      "pillar": "ESPIRITUALIDADE",
+      "level": "PERCEPÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "ATZ-062"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P01-L03",
+      "pillar": "ESPIRITUALIDADE",
+      "level": "LINGUAGEM",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P01-L04",
+      "pillar": "ESPIRITUALIDADE",
+      "level": "OPERAÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-008",
+        "CW-UNIT-009",
+        "ATZ-052",
+        "ATZ-059",
+        "ATZ-065"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P01-L05",
+      "pillar": "ESPIRITUALIDADE",
+      "level": "INTEGRAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P01-L06",
+      "pillar": "ESPIRITUALIDADE",
+      "level": "CRIAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P01-L07",
+      "pillar": "ESPIRITUALIDADE",
+      "level": "MANIFESTAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P02-L01",
+      "pillar": "MAGIA",
+      "level": "FUNDAMENTO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P02-L02",
+      "pillar": "MAGIA",
+      "level": "PERCEPÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P02-L03",
+      "pillar": "MAGIA",
+      "level": "LINGUAGEM",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P02-L04",
+      "pillar": "MAGIA",
+      "level": "OPERAÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "ATZ-051",
+        "ATZ-056",
+        "ATZ-067",
+        "ATZ-070",
+        "ATZ-071",
+        "ATZ-072"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P02-L05",
+      "pillar": "MAGIA",
+      "level": "INTEGRAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P02-L06",
+      "pillar": "MAGIA",
+      "level": "CRIAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P02-L07",
+      "pillar": "MAGIA",
+      "level": "MANIFESTAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P03-L01",
+      "pillar": "CIÊNCIA",
+      "level": "FUNDAMENTO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P03-L02",
+      "pillar": "CIÊNCIA",
+      "level": "PERCEPÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-007",
+        "ATZ-042",
+        "ATZ-046",
+        "ATZ-047",
+        "ATZ-049",
+        "ATZ-050",
+        "ATZ-060",
+        "ATZ-069"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P03-L03",
+      "pillar": "CIÊNCIA",
+      "level": "LINGUAGEM",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P03-L04",
+      "pillar": "CIÊNCIA",
+      "level": "OPERAÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-004",
+        "CW-UNIT-005",
+        "CW-UNIT-010",
+        "ATZ-054",
+        "ATZ-055",
+        "ATZ-057"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P03-L05",
+      "pillar": "CIÊNCIA",
+      "level": "INTEGRAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P03-L06",
+      "pillar": "CIÊNCIA",
+      "level": "CRIAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P03-L07",
+      "pillar": "CIÊNCIA",
+      "level": "MANIFESTAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P04-L01",
+      "pillar": "FILOSOFIA",
+      "level": "FUNDAMENTO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P04-L02",
+      "pillar": "FILOSOFIA",
+      "level": "PERCEPÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P04-L03",
+      "pillar": "FILOSOFIA",
+      "level": "LINGUAGEM",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P04-L04",
+      "pillar": "FILOSOFIA",
+      "level": "OPERAÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-011",
+        "ATZ-063"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P04-L05",
+      "pillar": "FILOSOFIA",
+      "level": "INTEGRAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P04-L06",
+      "pillar": "FILOSOFIA",
+      "level": "CRIAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P04-L07",
+      "pillar": "FILOSOFIA",
+      "level": "MANIFESTAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P05-L01",
+      "pillar": "ARTE",
+      "level": "FUNDAMENTO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P05-L02",
+      "pillar": "ARTE",
+      "level": "PERCEPÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "ATZ-043"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P05-L03",
+      "pillar": "ARTE",
+      "level": "LINGUAGEM",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-002",
+        "CW-UNIT-003",
+        "ATZ-051",
+        "ATZ-066",
+        "ATZ-070"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P05-L04",
+      "pillar": "ARTE",
+      "level": "OPERAÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "ATZ-044",
+        "ATZ-054",
+        "ATZ-058",
+        "ATZ-064"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P05-L05",
+      "pillar": "ARTE",
+      "level": "INTEGRAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P05-L06",
+      "pillar": "ARTE",
+      "level": "CRIAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P05-L07",
+      "pillar": "ARTE",
+      "level": "MANIFESTAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P06-L01",
+      "pillar": "TECNOLOGIA",
+      "level": "FUNDAMENTO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P06-L02",
+      "pillar": "TECNOLOGIA",
+      "level": "PERCEPÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P06-L03",
+      "pillar": "TECNOLOGIA",
+      "level": "LINGUAGEM",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-006"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P06-L04",
+      "pillar": "TECNOLOGIA",
+      "level": "OPERAÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "ATZ-045",
+        "ATZ-061",
+        "ATZ-068"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P06-L05",
+      "pillar": "TECNOLOGIA",
+      "level": "INTEGRAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P06-L06",
+      "pillar": "TECNOLOGIA",
+      "level": "CRIAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P06-L07",
+      "pillar": "TECNOLOGIA",
+      "level": "MANIFESTAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P07-L01",
+      "pillar": "PRÁXIS",
+      "level": "FUNDAMENTO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P07-L02",
+      "pillar": "PRÁXIS",
+      "level": "PERCEPÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P07-L03",
+      "pillar": "PRÁXIS",
+      "level": "LINGUAGEM",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P07-L04",
+      "pillar": "PRÁXIS",
+      "level": "OPERAÇÃO",
+      "status": "MAPPED",
+      "unit_ids": [
+        "CW-UNIT-008",
+        "CW-UNIT-009",
+        "CW-UNIT-010",
+        "CW-UNIT-011",
+        "ATZ-042",
+        "ATZ-043",
+        "ATZ-044",
+        "ATZ-045",
+        "ATZ-046",
+        "ATZ-047",
+        "ATZ-048",
+        "ATZ-049",
+        "ATZ-050",
+        "ATZ-052",
+        "ATZ-055",
+        "ATZ-056",
+        "ATZ-057",
+        "ATZ-058",
+        "ATZ-059",
+        "ATZ-060",
+        "ATZ-061",
+        "ATZ-062",
+        "ATZ-063",
+        "ATZ-064",
+        "ATZ-065",
+        "ATZ-066",
+        "ATZ-067",
+        "ATZ-068",
+        "ATZ-069",
+        "ATZ-071",
+        "ATZ-072"
+      ],
+      "note": "Há unidade(s) inspecionada(s) com associação justificada."
+    },
+    {
+      "id": "P07-L05",
+      "pillar": "PRÁXIS",
+      "level": "INTEGRAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P07-L06",
+      "pillar": "PRÁXIS",
+      "level": "CRIAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    },
+    {
+      "id": "P07-L07",
+      "pillar": "PRÁXIS",
+      "level": "MANIFESTAÇÃO",
+      "status": "UNMAPPED",
+      "unit_ids": [],
+      "note": "Sem associação demonstrada nesta versão; não significa ausência de conteúdo."
+    }
+  ],
+  "units": [
+    {
+      "id": "CW-UNIT-001",
+      "path": "docs/research/yetzirah/SEFER-YETZIRAH-HNK-FOUNDATION-001.md",
+      "title": "Sefer Yetzirah como fundamento espiritual e cosmológico do HNK",
+      "primary": [
+        "P01-L01"
+      ],
+      "secondary": [],
+      "status": "RESEARCH / APPROVED FOUNDATIONAL DIRECTION",
+      "rationale": "O próprio documento declara finalidade de registrar adoção como fundamento espiritual e cosmológico, mantendo separadas fonte histórica, interpretação e construção HNK.",
+      "evidence": "Seções 1–3; declaração de princípio aprovado pelo Human Gate.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-002",
+      "path": "docs/research/yetzirah/hnk-guide/README.md",
+      "title": "Guia HNK — As 22 Letras e suas Funções na Criação",
+      "primary": [
+        "P05-L03"
+      ],
+      "secondary": [],
+      "status": "CONCLUÍDO — 22 DE 22 FICHAS APROVADAS (editorial)",
+      "rationale": "O guia organiza letras como símbolos e funções, com camada textual, interpretativa e elaboração HNK explicitamente separadas. O vínculo é de linguagem e representação simbólica; não declara que o conteúdo seja arte ou cânone por essa associação.",
+      "evidence": "Finalidade, regra epistemológica e estrutura das 22 letras.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-003",
+      "path": "docs/library/circulo-cabalistico/README.md",
+      "title": "Círculo Cabalístico — Cânone HNK / Cabala",
+      "primary": [
+        "P05-L03"
+      ],
+      "secondary": [],
+      "status": "CANÔNICO HNK (conforme declaração do README)",
+      "rationale": "A unidade documenta uma fonte diagramática composta por posições, nomes, letras, símbolos, cores e correspondências. P05-L03 é usado aqui no sentido de representação visual/simbólica e linguagem diagramática, não como validação de todas as interpretações da fonte.",
+      "evidence": "Seções 1–2: escopo de canonização e descrição do objeto.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-004",
+      "path": "docs/research/mandala/README.md",
+      "title": "HNK Mandala Research Workspace",
+      "primary": [
+        "P03-L04"
+      ],
+      "secondary": [],
+      "status": "RESEARCH WORKSPACE — SOURCE_LOCK PENDING",
+      "rationale": "O README define um protocolo de pesquisa com censo de fontes, hash, dimensionamento, proveniência e gates antes da calibração geométrica. A associação é à operação metodológica de investigação; o próprio documento bloqueia avanço sem fonte original travada.",
+      "evidence": "Current gate, gate to advance e research invariants.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-005",
+      "path": "docs/research/m5/HNK_MATRIX_V0.2_DOCUMENTARY_PILOT_REPORT.md",
+      "title": "Piloto Documental — Aplicação da Matriz Analítica HNK V0.2",
+      "primary": [
+        "P03-L04"
+      ],
+      "secondary": [],
+      "status": "PILOTO DOCUMENTAL CONCLUÍDO — ESCOPO DELIMITADO",
+      "rationale": "O relatório documenta procedimento de aplicação, revisão de registros, critérios e ajustes metodológicos. É operação analítica documental, não aplicação ritual ou prática de campo.",
+      "evidence": "Cabeçalho, objetivo e procedimento, resultado executivo e limites.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-006",
+      "path": "docs/research/chromatic-genesis/HNK-CG-MATRIX-001-YETZIRAH-OPERATORS.md",
+      "title": "HNK Chromatic Genesis — Matrix 001",
+      "primary": [
+        "P06-L03"
+      ],
+      "secondary": [],
+      "status": "RESEARCH / HYPOTHESIS MATRIX — NON-CANONICAL",
+      "rationale": "A matriz representa operadores, arquitetura cromática e correspondências como modelo formal de linguagem/sistema. Mantém hipóteses separadas de estruturas canônicas.",
+      "evidence": "Status, propósito e seções sobre invariantes e estruturas HNK.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-007",
+      "path": "KNOWLEDGE/RELIGIOUS-STUDIES/README.md",
+      "title": "Estudo das Tradições Espirituais — CODEX-HNK",
+      "primary": [
+        "P03-L02"
+      ],
+      "secondary": [],
+      "status": "APPROVED — domínio de pesquisa",
+      "rationale": "O documento define investigação histórica, cultural, doutrinária e religiosa, com fontes identificáveis, diversidade interna, divergências e revisão. P03-L02 representa observação e reconhecimento disciplinado do fenômeno/documentação; não afirma validação científica das doutrinas estudadas.",
+      "evidence": "Apresentação, objetivo e limites/princípios.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-008",
+      "path": "content/canon/atziluth/chokmah/dia-040.md",
+      "title": "Dia 040 — Chokmah / Atziluth",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P01-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Treino operacional de auto-observação e autoindução, com liberdade explícita de interromper.",
+      "evidence": "Autoindução ocular voluntária; truísmos verificáveis; observação de relaxamento e reversibilidade. Limites: Não interpretar peso palpebral como catalepsia, mecanismo cerebral ou controle externo; interromper diante de dor, tontura, cefaleia ou ansiedade.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-009",
+      "path": "content/canon/atziluth/chokmah/dia-041.md",
+      "title": "Dia 041 — Chokmah / Atziluth",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P01-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Método de investigação da experiência intuitiva com interpretação adiada e comparação de condições.",
+      "evidence": "Pergunta espiritual seguida de silêncio receptivo; registro de imagens, sensações, palavras, memórias ou ausência de resposta. Limites: Experiência interna não equivale automaticamente a revelação divina, previsão ou conhecimento externo; verificar antes de agir.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-010",
+      "path": "content/canon/atziluth/chokmah/dia-053.md",
+      "title": "Dia 053 — Chokmah / Atziluth",
+      "primary": [
+        "P03-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Experimento documental/cego para comparar impressões prévias com alvo conhecido posteriormente.",
+      "evidence": "Protocolo cego com identificador aleatório, registro prévio selado e fotografia revelada somente após o registro. Limites: Acertos aparentes não provam percepção extrassensorial; registrar erros, pré-registro, controle, integridade e alternativas.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "CW-UNIT-011",
+      "path": "content/canon/atziluth/binah/dia-074.md",
+      "title": "Dia 074 — O Bisturi da Sacerdotisa",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P04-L04"
+      ],
+      "status": "NOT_MACHINE_DECLARED; internal Binah / Atziluth",
+      "rationale": "Exercício de linguagem e auto-observação cognitiva, com foco em clarificar referentes.",
+      "evidence": "Exercício de especificação linguística para identificar referentes omitidos em autoacusações recorrentes. Limites: Não presumir que toda autoacusação seja falsa; não substituir cuidado terapêutico quando necessário; distinguir pergunta, evidência e interpretação.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-042",
+      "path": "content/canon/atziluth/chokmah/dia-042.md",
+      "title": "Dia 042 — Haziel",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P03-L02"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Exercício perceptivo estruturado que separa contato físico, sensação e interpretação.",
+      "evidence": "Estímulo tátil suave na região frontal e observação da sensação residual; Ajna como operador tradicional e Brodmann 10 como referência anatômica. Limites: Sensação na testa não demonstra ativação cortical, abertura energética ou percepção externa; não confundir referência anatômica com medição.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-043",
+      "path": "content/canon/atziluth/chokmah/dia-043.md",
+      "title": "Dia 043 — Haziel",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P05-L02"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Treino de atenção e imagem interna com registro de estabilidade e ausência de efeito.",
+      "evidence": "Visualização/concentração na Pérola Azul; distingue imagem deliberada, pós-imagem e fenômeno espontâneo. Limites: Brilho subjetivo não comprova clarividência nem objeto externo; evitar tensão ocular e registrar ausência de imagem.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-044",
+      "path": "content/canon/atziluth/chokmah/dia-044.md",
+      "title": "Dia 044 — Haziel",
+      "primary": [
+        "P05-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "A unidade central é a criação de linguagem/script, com uso prático voluntário.",
+      "evidence": "Composição de roteiro de truísmos verificáveis e sugestões permissivas para auto-organização da atenção. Limites: Sugestões devem ser recusáveis; não prometer efeitos absolutos nem usar linguagem para coerção.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-045",
+      "path": "content/canon/atziluth/chokmah/dia-045.md",
+      "title": "Dia 045 — Haziel",
+      "primary": [
+        "P06-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Ferramenta sonora digital parametrizada para prática de atenção.",
+      "evidence": "Uso de áudio binaural com diferença-alvo de 12 Hz como estímulo comparável de foco; preset sujeito ao contrato de áudio. Limites: 12 Hz é parâmetro do protocolo, não prova de sincronização neural; carriers, diferença, duração, volume e provenance precisam de validação no Audio Contract.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-046",
+      "path": "content/canon/atziluth/chokmah/dia-046.md",
+      "title": "Dia 046 — Haziel",
+      "primary": [
+        "P03-L02"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Observação perceptiva com distinção entre sensação corporal e interpretação tradicional de aura vegetal.",
+      "evidence": "Atenção cinestésica à mão próxima de planta; registro de temperatura, pressão, formigamento, ar e ausência de sensação. Limites: Não comprova campo etérico ou comunicação vegetal; registrar ambiente e expectativa; não converter sensação em medição.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-047",
+      "path": "content/canon/atziluth/chokmah/dia-047.md",
+      "title": "Dia 047 — Aladiah",
+      "primary": [
+        "P03-L02"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Percepção visual comparativa com controle de fundo e iluminação.",
+      "evidence": "Observação periférica das mãos em fundos preto e branco; registro de halo, contraste, cor, brilho ou ausência. Limites: Fenômeno visual não comprova aura externa ou poder espiritual mensurável; conforto visual e reversibilidade.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-048",
+      "path": "content/canon/atziluth/chokmah/dia-048.md",
+      "title": "Dia 048 — Aladiah",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Procedimento prático de atenção, memória e fechamento narrativo.",
+      "evidence": "Exercício narrativo de três histórias interrompidas e encerradas em ordem inversa. Limites: Não inferir mecanismo psicológico universal a partir de sensação de fechamento; observar confusão e esforço de memória.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-049",
+      "path": "content/canon/atziluth/chokmah/dia-049.md",
+      "title": "Dia 049 — Aladiah",
+      "primary": [
+        "P03-L02"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Observação de sensação corporal com condição de comparação e registro estruturado.",
+      "evidence": "Atenção interoceptiva ao pulso e visualização simbólica de calor; condição comparativa sem visualização. Limites: Sensação de calor/pulso não mede energia externa; não usar como diagnóstico ou tratamento; respeitar sinais de desconforto.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-050",
+      "path": "content/canon/atziluth/chokmah/dia-050.md",
+      "title": "Dia 050 — Aladiah",
+      "primary": [
+        "P03-L02"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Investigação perceptiva visual comparativa e descritiva.",
+      "evidence": "Observação do contorno acima da cabeça e ombros, com fundo e iluminação controlados; alternativa com espelho/silhueta. Limites: Halo ou brilho não comprova aura; consentimento obrigatório quando houver outra pessoa; não diagnosticar nem julgar.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-051",
+      "path": "content/canon/atziluth/chokmah/dia-051.md",
+      "title": "Dia 051 — Aladiah",
+      "primary": [
+        "P02-L04"
+      ],
+      "secondary": [
+        "P05-L03"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Método de sigilização simbólica com finalidade declarada de foco e lembrança.",
+      "evidence": "Redução alfanumérica e desenho de sigilo para uma regra pessoal de atenção e prudência. Limites: Sensação de proteção ou foco não demonstra mecanismo externo; manter o sigilo como símbolo e ferramenta pessoal.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-052",
+      "path": "content/canon/atziluth/chokmah/dia-052.md",
+      "title": "Dia 052 — Lauviah",
+      "primary": [
+        "P01-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Prática contemplativa espiritual com registro fenomenológico e retorno voluntário.",
+      "evidence": "Meditação imaginativa de expansão do campo de atenção para incluir o ambiente. Limites: Sensação de expansão não prova expansão física da consciência ou mecanismo externo; interromper diante de estranheza/desconforto.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-054",
+      "path": "content/canon/atziluth/chokmah/dia-054.md",
+      "title": "Dia 054 — Lauviah",
+      "primary": [
+        "P05-L04"
+      ],
+      "secondary": [
+        "P03-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Produção e análise de material sonoro, com observação de parâmetros acústicos.",
+      "evidence": "Gravação consentida da própria voz e comparação de variações tonais previamente marcadas. Limites: Gravar apenas a própria voz ou com consentimento; separar diferença acústica mensurável de interpretação subjetiva.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-055",
+      "path": "content/canon/atziluth/chokmah/dia-055.md",
+      "title": "Dia 055 — Lauviah",
+      "primary": [
+        "P03-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Procedimento comparativo com registro prévio e verificação posterior de descrições.",
+      "evidence": "Descrição VAKOG imaginativa de monumento selecionado antes de consultar referências fixas. Limites: Correspondências pós-hoc não comprovam visão remota; reconhecer memória prévia, divergências e erro.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-056",
+      "path": "content/canon/atziluth/chokmah/dia-056.md",
+      "title": "Dia 056 — Lauviah",
+      "primary": [
+        "P02-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Ação ritual simbólica aplicada à autorregulação e ao encerramento de sessão.",
+      "evidence": "Ritual simbólico de expiração e gargalhada breve para marcar encerramento de ruminação e retorno. Limites: Não hiperventilar nem forçar respiração; interromper diante de tontura ou desconforto; efeito subjetivo não prova mecanismo externo.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-057",
+      "path": "content/canon/atziluth/chokmah/dia-057.md",
+      "title": "Dia 057 — Hahaiah",
+      "primary": [
+        "P03-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Protocolo comparativo de hipótese de transmissão simbólica com registro de acertos e erros.",
+      "evidence": "Teste parceiro-parceiro com alvo sorteado, registro prévio do emissor e percepção registrada antes do feedback. Limites: Não afirmar telepatia com base em coincidência; consentimento, pré-registro, ausência de feedback antecipado e proteção contra inferência sobre parceiro.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-058",
+      "path": "content/canon/atziluth/chokmah/dia-058.md",
+      "title": "Dia 058 — Hahaiah",
+      "primary": [
+        "P05-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Técnica de formulação de linguagem com aplicação consentida e foco em comunicação.",
+      "evidence": "Estudo de estruturas linguísticas de dupla alternativa com opção real de recusa, pausa e encerramento. Limites: Evitar coerção disfarçada; consentimento explícito e atenção à assimetria de poder/vulnerabilidade.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-059",
+      "path": "content/canon/atziluth/chokmah/dia-059.md",
+      "title": "Dia 059 — Hahaiah",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P01-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Treino contemplativo de concentração com reversibilidade e aceitação de pensamentos.",
+      "evidence": "Concentração na Pérola Azul por quinze minutos, observando distração, imagem e retorno sem luta. Limites: Não exigir eliminação de pensamentos nem classificar imagem como acesso astral; permitir interrupção e retorno.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-060",
+      "path": "content/canon/atziluth/chokmah/dia-060.md",
+      "title": "Dia 060 — Hahaiah",
+      "primary": [
+        "P03-L02"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Treino de descrição observacional que separa fato visível de inferência psicológica.",
+      "evidence": "Observação social de micro-movimentos respiratórios e sinais visíveis, com restrição de inferências sobre terceiros. Limites: Não filmar, identificar, diagnosticar ou inferir mentira/trauma/atração; usar parceiro consentido quando necessário.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-061",
+      "path": "content/canon/atziluth/chokmah/dia-061.md",
+      "title": "Dia 061 — Hahaiah",
+      "primary": [
+        "P06-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Operação de organização digital com preservação de alertas críticos e responsabilidades.",
+      "evidence": "Auditoria pessoal de notificações e organização do smartphone para recuperar escolha atencional. Limites: Não desativar alertas de emergência, segurança, família, trabalho essencial ou autenticação sem avaliar contexto.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-062",
+      "path": "content/canon/atziluth/chokmah/dia-062.md",
+      "title": "Dia 062 — Iezalel",
+      "primary": [
+        "P01-L02"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Percepção contemplativa e discriminação entre sensação auditiva, pensamento e interpretação.",
+      "evidence": "Quietude auditiva e observação de sons internos ou ausência de fenômeno, com retorno imediato ao ambiente. Limites: Não aumentar pressão nem insistir com desconforto; tampões seguros; não substituir avaliação de sintomas auditivos persistentes.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-063",
+      "path": "content/canon/atziluth/chokmah/dia-063.md",
+      "title": "Dia 063 — Iezalel",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P04-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Técnica prática de representação interna e reavaliação da resposta subjetiva.",
+      "evidence": "Alteração voluntária de submodalidades da voz crítica interna para observar distância e flexibilidade. Limites: Não negar problemas reais; conteúdo privado; não reforçar vozes percebidas como externas; orientar apoio se experiência persistente/perturbadora.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-064",
+      "path": "content/canon/atziluth/chokmah/dia-064.md",
+      "title": "Dia 064 — Iezalel",
+      "primary": [
+        "P05-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Prática expressiva vocal e escrita, com conteúdo integral mantido em espaço privado.",
+      "evidence": "Glossolália seguida de escrita livre imediata, com separação entre associação, inspiração, hipótese e fato. Limites: Não declarar texto como profecia objetiva; revisão posterior; privacidade de material íntimo; não agir em decisões de alto risco sem verificação.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-065",
+      "path": "content/canon/atziluth/chokmah/dia-065.md",
+      "title": "Dia 065 — Iezalel",
+      "primary": [
+        "P01-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Prática espiritual de oração e intenção de cuidado.",
+      "evidence": "Oração/intercessão compassiva e visualização simbólica, sem alegação de tratamento remoto. Limites: Não alegar cura, diagnosticar ou substituir atendimento; respeitar consentimento e privacidade de terceiros.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-066",
+      "path": "content/canon/atziluth/chokmah/dia-066.md",
+      "title": "Dia 066 — Iezalel",
+      "primary": [
+        "P05-L03"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Representação visual/espacial de um modelo simbólico próprio com contemplação guiada.",
+      "evidence": "Visualização do Cockpit Astral Gneo Geo como arquitetura simbólica HNK, mantendo distinção entre nós e circuitos. Limites: Sensação de voo/deslocamento permanece subjetiva; não declarar saída física do corpo ou percepção remota comprovada.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-067",
+      "path": "content/canon/atziluth/chokmah/dia-067.md",
+      "title": "Dia 067 — Mebahel",
+      "primary": [
+        "P02-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Técnica ritual-simbólica de associação entre lugar, gesto e atenção.",
+      "evidence": "Ancoragem espacial com círculo azul como pista contextual para estado de quietude aprendido. Limites: Círculo é simbólico, não barreira física; não executar em movimento, direção ou tarefa de risco; manter retorno voluntário.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-068",
+      "path": "content/canon/atziluth/chokmah/dia-068.md",
+      "title": "Dia 068 — Mebahel",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P06-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Prática de gestão da atenção e uso consciente de tecnologia.",
+      "evidence": "Jejum eletrônico temporário e identificação de gatilhos digitais coletivos que fragmentam a atenção. Limites: Preservar exceções de emergência, família, trabalho, autenticação e deveres; não promover isolamento social.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-069",
+      "path": "content/canon/atziluth/chokmah/dia-069.md",
+      "title": "Dia 069 — Mebahel",
+      "primary": [
+        "P07-L04"
+      ],
+      "secondary": [
+        "P03-L02"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Exercício corporal/atencional com monitoramento de sintomas e limites.",
+      "evidence": "Movimentos oculares laterais confortáveis com observação de atenção e conforto, sem alegações neurocientíficas não comprovadas. Limites: Interromper diante de dor, visão turva, tontura, náusea ou cefaleia; condições oculares/vestibulares exigem cautela.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-070",
+      "path": "content/canon/atziluth/chokmah/dia-070.md",
+      "title": "Dia 070 — Mebahel",
+      "primary": [
+        "P02-L04"
+      ],
+      "secondary": [
+        "P05-L03"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Contemplação de símbolo e prática ritual estruturada.",
+      "evidence": "Visualização do Pantáculo Tetragrammaton em três posições como linguagem ritual de limite e responsabilidade. Limites: Símbolo não cria campo físico impenetrável nem substitui segurança cotidiana, cuidado médico ou prudência legal.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-071",
+      "path": "content/canon/atziluth/chokmah/dia-071.md",
+      "title": "Dia 071 — Mebahel",
+      "primary": [
+        "P02-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Prática ritual de encerramento com grounding e ação cotidiana concreta.",
+      "evidence": "Ritual de banimento simbólico para encerrar ciclo e lidar com ruminação, sem diagnosticar entidades externas. Limites: Não alimentar medo ou vigilância de presenças invisíveis; círculo não é proteção física; não converter metáfora em diagnóstico.",
+      "confidence": "DIRECT"
+    },
+    {
+      "id": "ATZ-072",
+      "path": "content/canon/atziluth/chokmah/dia-072.md",
+      "title": "Dia 072 — Portal",
+      "primary": [
+        "P02-L04"
+      ],
+      "secondary": [
+        "P07-L04"
+      ],
+      "status": "canon; internal Chokmah / Atziluth",
+      "rationale": "Prática simbólica de contemplação e registro fenomenológico no portal.",
+      "evidence": "Portal Chokmah→Binah com contemplação/vidência em espelho ou tigela; registro das condições e experiência. Limites: Reflexos/sombras/formas não provam presença astral; chama real requer alternativa segura; interpretação separada da observação.",
+      "confidence": "DIRECT"
+    }
+  ]
+}
