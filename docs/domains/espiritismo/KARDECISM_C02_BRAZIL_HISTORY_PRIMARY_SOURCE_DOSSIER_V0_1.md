@@ -73,6 +73,25 @@ Fontes:
 
 **Cotejo textual necessário:** localizar a 13ª edição francesa de *Le Livre des Esprits* (1865) em fac-símile; identificar o texto exato da “Introdução ao estudo da doutrina espírita”; comparar a sequência de seções, parágrafos, omissões, acréscimos, terminologia e escolhas tradutórias com o texto de Teles de Menezes, quando o exemplar estiver disponível. A indicação “sobre a décima terceira edição” deve ser tratada como declaração editorial transcrita, não como prova independente de que o tradutor efetivamente usou aquele exemplar específico.
 
+
+### 2.4 Cotejo textual preliminar: o que é possível afirmar nesta etapa
+
+Foram localizadas três bases de comparação:
+
+1. **Texto francês de Kardec:** há registro da 13ª edição de *Le Livre des Esprits*, Paris, 1865, inclusive com identificação do exemplar da Bibliothèque nationale de France, cota R 39914, em bibliografia de edições históricas. A página da KardecPedia disponibiliza a sequência de edições e identifica a 13ª como Paris, 1865. https://www.kardecpedia.com.br/fr/obra/2
+2. **Transcrição do impresso baiano:** Fernandes (2002) identifica a publicação de 1866, descreve Teles de Menezes como responsável por tradução e organização editorial e caracteriza sua atividade como tradução, compilação, colagem, criação e recriação de materiais. O artigo é uma síntese de sua dissertação, não uma edição crítica integral do folheto. https://www.intercom.org.br/papers/nacionais/2002/Congresso2002_Anais/2002_NP4fernandes.pdf
+3. **Extrato de 1865:** a *Revue Spirite* de novembro de 1865 reproduz a carta dos três signatários e afirma que a resposta foi seguida por “um extrato muito extenso da introdução” de *O Livro dos Espíritos*. A publicação não transcreve, no trecho consultado, o extrato integral. https://www.ipeak.net/site/estudo/5844/1/o-espiritismo-no-brasil/1
+
+**Limite decisivo:** não foi localizada nesta etapa uma reprodução integral, verificável e paginada do folheto baiano de 1866. Também não foi obtida uma transcrição integral do extrato publicado no *Diário da Bahia* em 28/9/1865. Sem esses dois testemunhos, não é metodologicamente possível produzir uma colação linha a linha, medir omissões ou afirmar equivalência textual entre o extrato de 1865 e o folheto de 1866.
+
+**Resultado que já pode ser sustentado:**
+- O título e a folha de rosto transcritos por Fernandes apresentam o impresso como introdução ao estudo da doutrina espírita, extraída de *O Livro dos Espíritos* e traduzida do francês sobre a 13ª edição.
+- A *Revue Spirite* confirma que uma passagem extensa da introdução foi mobilizada na resposta pública de 1865.
+- Fernandes interpreta Teles de Menezes como editor intelectual, não apenas tradutor: seu estudo descreve práticas de tradução, compilação, seleção e reelaboração. Essa é uma interpretação acadêmica da atividade editorial, não prova de que cada uma dessas operações ocorreu especificamente no folheto de 1866.
+- A edição francesa de 1865 pode ser identificada bibliograficamente; um fac-símile digital encontrado em outro registro, catalogado como publicação de 1866, não deve ser confundido automaticamente com a 13ª edição de 1865, pois pode corresponder à 14ª edição.
+
+**Próxima diligência:** solicitar ou localizar o exemplar de 1866 em acervos patrimoniais baianos e consultar a cópia da 13ª edição francesa (BNF, R 39914). Quando o folheto estiver disponível, transcrever integralmente o texto e cotejá-lo com a introdução francesa e com o trecho de 1865, registrando variantes em tabela sinóptica. Até lá, manter a classificação “cotejo textual preliminar — inconclusivo”.
+
 ### 3.1 Conferência historiográfica do episódio do *Diário da Bahia*
 
 A conferência cruzada das fontes permitiu separar dois acontecimentos que haviam sido parcialmente confundidos na formulação preliminar: (a) a publicação seriada do artigo crítico de Amédée Déchambre; (b) a resposta dos espíritas baianos.
