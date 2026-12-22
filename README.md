@@ -6,7 +6,9 @@
 
 **[ABRIR O GRIMÓRIO CODEX-HNK — ÍNDICE MESTRE](GRIMORIO.md)**  
 [Mapa de Cobertura Editorial V0.1](docs/product/CODEX_HNK_EDITORIAL_COVERAGE_MAP_V0.1.md)  
-[Crosswalk Editorial 7×7 V0.1](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.1.md)
+[Crosswalk Editorial 7×7 V0.1](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.1.md)  
+[Inventário Atziluth — 34 unidades V0.1](docs/product/ATZILUTH_34_UNIT_EDITORIAL_INVENTORY_V0.1.md)  
+[Crosswalk Editorial 7×7 V0.2](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.2.md)
 
 O CODEX-HNK é um grimório teórico e prático construído diretamente neste repositório. O índice mestre organiza fundamentos, pilares, biblioteca, domínios, pesquisas, métodos, práticas, cânone, laboratório e governança. O aplicativo é um consumidor futuro; não é necessário para estudar ou consultar o CODEX.
 
