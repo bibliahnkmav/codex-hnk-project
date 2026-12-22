@@ -114,3 +114,48 @@ As equivalências acima são possibilidades lexicais, não uma tradução final 
 **Pendente:** transcrição diplomática de cada testemunho e conferência direta das imagens; inspeção visual do locus de Bar-Asher; cotejo direto de Lipiner; exame mais detalhado das variantes de §§24–25; tradução filológica final.
 
 Nenhuma das fichas HNK aprovadas foi modificada.
+
+## 8. Conferência ampliada — reprodução portuguesa baseada em Lipiner
+
+Foi localizado o PDF público *Livro 1*, cujo próprio frontispício declara: “Este texto, em língua portuguesa, foi baseado na tradução feita por Elias Lipiner no livro As Letras do Alfabeto na Criação do Mundo, Imago, 1992.” O Capítulo III está disponível nas linhas 43–55 da extração textual do PDF. Esta é uma reprodução digital derivada de Lipiner, não o exemplar original da Imago; por isso, permite conferir a redação portuguesa transmitida, mas não confirmar paginação impressa, aparato, notas ou eventuais alterações editoriais posteriores.
+
+### 8.1. Texto português efetivamente reproduzido
+
+A reprodução apresenta oito versículos no Capítulo III:
+1. Três matrizes: Alef, Mem, Shin; lado da culpa e lado do mérito; fiel da balança.
+2. Grande segredo, oculto e selado por seis selos; dela procedem água e fogo; divisão masculino/feminino; fundamento dos progenitores.
+3. No Espaço: ar, água e fogo; céu do fogo, terra da água, ar mediador.
+4. No Tempo: fogo, água e ar; calor, frio e temperado; no Corpo: cabeça, ventre e peito.
+5. Formação, talhe e combinação; selamento das três matrizes no Espaço, Tempo e Corpo; masculino e feminino.
+6. Alef entronizada no ar; ar no Espaço, temperado no Tempo, peito no Corpo; permutações masculina AMSh e feminina AShM.
+7. Mem entronizada na água; terra, frio, ventre; permutações masculina MAS e feminina MSA.
+8. Shin entronizada no fogo; céu, calor, cabeça; permutações masculina ShAM e feminina ShMA.
+
+### 8.2. Divergências internas que precisam ser preservadas
+
+- O Capítulo II, versículo 1, na mesma reprodução, diz “lado do mérito e lado da culpa”; já o Capítulo III, versículo 1, inverte a ordem para “lado da culpa e lado do mérito”. Não corrigir silenciosamente: registrar como variação interna da edição/reprodução até consultar o exemplar impresso.
+- O Capítulo III, versículo 2, menciona água e fogo, sem ar na frase “Delas procedem, a água e o fogo”. Hayman §24 inclui fogo, água e ar na redação da Short/Long; sua discussão registra expansões e divisões na forma Saadyana. A ausência de ar na reprodução portuguesa pode refletir a fonte traduzida, uma variante ou uma omissão editorial; não é possível decidir sem cotejo do exemplar e da coluna hebraica correspondente.
+- O versículo 4 traduz a terceira qualidade temporal como “temperado”. O texto de Hayman §29 usa “humidity” (umidade) em sua tradução inglesa para a forma editada. Essa diferença não pode ser nivelada: o versículo 4 português pode refletir outro locus/recensão ou opção de tradução. Deve-se conferir o hebraico e a correspondência exata antes de harmonizar.
+- A reprodução usa “Espaço”, “Tempo” e “Corpo”, enquanto Hayman frequentemente traduz as categorias como universo, ano e humanidade. São escolhas tradutórias/editoriais; não presumir equivalência perfeita sem examinar os termos hebraicos e a estrutura de cada recensão.
+- O §23 de Hayman traduz a imagem como “scale of acquittal” e “scale of guilt”, com a linguagem da lei mantendo o equilíbrio. A reprodução portuguesa verte a imagem como “lado da culpa” e “lado do mérito” e “fiel da balança”. A ideia geral de oposição e equilíbrio permanece, mas a imagem da balança é menos explícita na frase portuguesa.
+
+### 8.3. Hayman §§23–26 — ajuste da descrição anterior
+
+A descrição anterior de §§24–25 foi simplificada e fica substituída por esta leitura mais precisa:
+
+- **§23:** texto quase uniforme em todos os manuscritos colacionados por Hayman; pertence à etapa mais antiga recuperável segundo o editor. A posição varia: em A e K abre o capítulo das Três Mães; em MNFIQ também aparece depois do §9.
+- **§24:** posição fixa após §§20–23 nas recensões curta e longa; na Saadyana é dividido em 24a e 24b e redistribuído entre os capítulos 2:2 e 3:2. Hayman propõe uma trajetória de expansão Short → Long → Saadyana. A frase sobre selamento em masculino e feminino presente nas formas Longa e Saadyana não está atestada na Short.
+- **§25:** texto amplamente divergente. Hayman recomenda começar pelo núcleo comum atestado nas três recensões e trata separadamente expansões. A Short o coloca no meio do §59; Longa e Saadyana o mantêm no conjunto das Três Mães. Hayman considera secundária uma expansão presente na Longa e Saadyana, que retoma material de §§28 e 35 e cria tensão com a sequência cosmológica.
+- **§26:** “Mem eleva-se, Shin sibila e Alef é o elemento equilibrador” (tradução de Hayman). Sua posição na Short é instável: manuscritos o inserem em diferentes pontos e alguns o repetem; na Longa está no capítulo das Três Mães; a Saadyana integra §§25–26 e 24b sob a rubrica geral do §9. Isso demonstra que a análise das Três Mães não pode parar no §25.
+
+### 8.4. Conclusão documental sobre Lipiner
+
+A fonte portuguesa baseada em Lipiner agora está localizada e sua redação do Capítulo III foi confrontada com Hayman. Ainda não se pode dizer que Lipiner foi validado integralmente: faltam consulta direta ao livro impresso, confirmação de páginas, identificação explícita da recensão usada e conferência do hebraico subjacente. O estado de F-03 passa de “locus português não localizado” para “reprodução baseada em Lipiner localizada; edição impressa e cadeia recensional ainda pendentes”.
+
+## 9. Fontes adicionais desta atualização
+
+- Reprodução portuguesa baseada em Lipiner, Livro 1, Capítulos II–III: https://seferyetzirah.com.br/download/Livro1.pdf
+- Hayman, edição e comentário, §§23–26: https://www.scribd.com/doc/92433457/Hayman-A-Peter-Sefer-Yesira-Edition-Translation-and-Text-critical-Commentary-TSAJ-104-Tubingen-2004-split
+- Bar-Asher, ficha acadêmica e PDF: https://cris.iucc.ac.il/en/publications/%D7%A1%D7%A4%D7%A8-%D7%99%D7%A6%D7%99%D7%A8%D7%94-%D7%91%D7%A0%D7%95%D7%A1%D7%97%D7%95-%D7%94%D7%A7%D7%93%D7%95%D7%9D/
+
+**Estado após esta atualização:** texto português derivado de Lipiner localizado; §§23–26 de Hayman comparados em nível de edição e comentário; divergências anotadas. Cotejo de manuscritos originais, inspeção paleográfica de Bar-Asher e conferência do exemplar impresso de Lipiner continuam pendentes. Nenhuma ficha HNK aprovada foi modificada.
