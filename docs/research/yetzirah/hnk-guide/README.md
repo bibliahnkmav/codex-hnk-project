@@ -161,6 +161,10 @@ O cotejo das Três Mães foi ampliado para os domínios Mundo, Ano e Ser Humano,
 
 Foram corrigidas generalizações sobre as permutações de Shin na Part I, os sentidos de רויה (revayah), נפש (nefesh) e גויה (geviyah), e a diferença entre os verbos de selar e formar nas apresentações Part I e Gra. As opções são propostas de estudo, não mudanças nas fichas aprovadas. [Consultar a consolidação](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md#17-consolidação-crítica--decisões-terminológicas-e-correções).
 
+### Fase XXXIX-F — tradução crítica das Três Mães
+
+Proposta não aprovada de texto hebraico e tradução portuguesa de estudo para as três Mães, com distinção entre testemunho Hagalil, Part I, Gra e Saadyana. A tradução e as decisões lexicais permanecem abertas até o cotejo crítico com Hayman e Bar-Asher. [Consultar o documento de trabalho](../SEFER-YETZIRAH-THREE-MOTHERS-CRITICAL-TRANSLATION-STAGE-XXXIX-F-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
