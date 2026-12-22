@@ -16,11 +16,11 @@ Esta proposta segue a versão curta de Aryeh Kaplan como referência de trabalho
 | Faculdade | Pensamento |
 | Signo | Aquário |
 | Mês | Shevat |
-| Parte do corpo | Kiva |
+| Parte do corpo | Kivah |
 
 Em *Sefer Yetzirah* 5:1, as doze faculdades são apresentadas nesta sequência: visão, audição, olfato, fala, paladar, união sexual, ação, movimento, ira, riso, pensamento e sono. Tsadi corresponde à décima primeira faculdade: pensamento (*thought*).
 
-Em 5:2, na tabela da versão curta, Tsadi é associada a Aquário, ao mês de Shevat e à parte do corpo transliterada por Kaplan como *kiva*. A grafia “kiva” é preservada aqui como forma da fonte de referência; não será convertida em equivalência anatômica moderna sem estudo filológico próprio.
+Em 5:2, na tabela da versão curta, Tsadi é associada a Aquário, ao mês de Shevat e à parte do corpo transliterada por Kaplan como *Kivah*. Kaplan imprime “Kivah” na coluna Short da Tabela 48, p. 219. O termo é associado ao abomaso/coalheira de ruminantes, mas as identificações em humanos variam entre comentaristas. A ficha preserva o termo sem impor equivalência anatômica moderna.
 
 ## 2. Camada interpretativa
 
@@ -30,7 +30,7 @@ Pensamento não é sinônimo automático de sabedoria, verdade ou discernimento.
 
 Na sequência das doze faculdades, pensamento vem depois do riso e antes do sono. A ordem textual, por si só, não estabelece uma teoria psicológica sobre a relação entre essas capacidades.
 
-As correspondências Aquário, Shevat e kivah pertencem ao quadro da versão curta adotado nesta ficha. Não se devem combinar essas atribuições com tabelas de outras recensões. Em especial, a versão Gra apresenta correspondências diferentes para Tsadi; elas não serão incorporadas a esta ficha.
+As correspondências Aquário, Shevat e Kivahh pertencem ao quadro da versão curta adotado nesta ficha. Não se devem combinar essas atribuições com tabelas de outras recensões. Em especial, a versão Gra apresenta correspondências diferentes para Tsadi; elas não serão incorporadas a esta ficha.
 
 ## 3. Camada HNK — A Reflexiva
 
@@ -73,7 +73,7 @@ Pensamento e sono são faculdades distintas na enumeração textual. Não se dev
 
 ## 5. Controle recensional e terminológico
 
-Esta ficha utiliza a correspondência da versão curta: pensamento, Aquário, Shevat e *kiva*. A forma transliterada *kiva* é mantida sem equivalência anatômica definitiva.
+Esta ficha utiliza a correspondência da versão curta: pensamento, Aquário, Shevat e *Kivah*. A forma transliterada *Kivah* é mantida sem equivalência anatômica definitiva; Kaplan registra interpretações divergentes para sua identificação em humanos.
 
 A versão Gra apresenta outra distribuição de faculdades e partes corporais para Tsadi. Por isso, suas correspondências não serão misturadas com a tabela curta adotada nesta sequência.
 
