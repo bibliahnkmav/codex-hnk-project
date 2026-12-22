@@ -153,6 +153,10 @@ Localizada a reprodução portuguesa baseada em Lipiner (Capítulo III) e compar
 
 A tabela sinótica foi ampliada com comparação direta das colunas Short, Long e Saadyana na edição de Hayman. Diferenças de §§24–26 e a distribuição dos parágrafos foram registradas; a genealogia das recensões não é tratada como sequência linear simples. [Consultar tabela atualizada](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md). A inspeção dos manuscritos originais permanece pendente.
 
+### Fase XXXIX-D — correspondências e terminologia
+
+O cotejo das Três Mães foi ampliado para os domínios Mundo, Ano e Ser Humano, as permutações e os verbos de gravação, talhe, combinação, selamento e entronização. As opções “temperado/moderação”, “Alma/Ser Humano” e “peito/tronco” continuam em análise; nenhuma ficha aprovada foi modificada. [Consultar tabela e notas](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md#fase-xxxix-d-cotejo-ampliado-das-correspondencias-e-dos-atos-27-34--cap-iii-3-3-8).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
