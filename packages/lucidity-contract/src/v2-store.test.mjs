@@ -1,14 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, rmSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
-import recordSchema from '../lucidity-record-v2.schema.v0.3-draft.json' with { type: 'json' };
-import eventSchema from '../lucidity-event-v2.schema.v0.3-draft.json' with { type: 'json' };
 import { LuciditySqliteStore, applyLucidityChangeSet, canonicalizeJcs, generateLucidityId, lucidityStateDigest } from './v2-store.mjs';
 
+const readSchema = (name) => JSON.parse(readFileSync(new URL('../' + name, import.meta.url), 'utf8'));
+const recordSchema = readSchema('lucidity-record-v2.schema.v0.3-draft.json');
+const eventSchema = readSchema('lucidity-event-v2.schema.v0.3-draft.json');
 function validators() {
   const ajv = new Ajv2020({ allErrors: true, strict: false });
   addFormats(ajv);
