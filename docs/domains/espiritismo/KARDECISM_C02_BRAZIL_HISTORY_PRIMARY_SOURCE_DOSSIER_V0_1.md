@@ -53,6 +53,20 @@ Fonte: https://www.unirio.br/cchs/ppgh/producao-academica/teses-de-doutorado-e-e
 
 **Cuidado:** a tese é estudo acadêmico sobre período posterior, útil para contextualização e referências, mas não é testemunho contemporâneo de 1865. A data exata, a composição do grupo e sua natureza organizacional ainda precisam de comprovação direta em jornais, atas ou documentos coevos.
 
+### 3.1 Conferência historiográfica do episódio do *Diário da Bahia*
+
+A consulta à dissertação de Leonardo Ferreira de Jesus, *“Ventos venenosos”: o catolicismo diante da inserção do protestantismo e do espiritismo na Bahia durante o arcebispado de Dom Manoel Joaquim da Silveira (1862–1874)* (Mestrado em História Social, UFBA, 2014), introduziu uma correção importante na cronologia que circula em narrativas posteriores.
+
+Na página impressa 85 da dissertação, o autor informa que o texto de Amédée Déchambre, intitulado “Doutrina Espirítica”, foi publicado pelo *Diário da Bahia* em três partes: 26 e 27 de setembro e 6 de outubro de 1865. A dissertação identifica a primeira parte em 26/9 e a terceira em 6/10. O trabalho também registra, em seu levantamento documental, a existência de transcrições das três partes na Biblioteca da Federação Espírita do Estado da Bahia.
+
+Fonte acadêmica: https://repositorio.ufba.br/bitstream/ri/18783/1/Disserta%C3%A7%C3%A3o_Leonardo%20F%20de%20Jesus.pdf
+
+O estudo de Magali Oliveira Fernandes, “Vozes do céu — os primeiros momentos do impresso kardecista no Brasil” (Intercom, 2002), também enumera as três partes de Déchambre em 26/9, 27/9 e 6/10/1865. Isso contrasta com páginas de divulgação que resumem o episódio como se a refutação assinada por Teles de Menezes e colaboradores tivesse saído em 28 de setembro. Allan Kardec, na *Revue Spirite* de novembro de 1865, confirma que os textos de Déchambre apareceram em 26 e 27 de setembro e reproduz um extrato atribuído ao *Diário da Bahia*, mas essa referência, por si só, não autentica a data de 28/9 nem permite identificar com segurança a edição original da resposta.
+
+**Conclusão provisória:** a sequência “Déchambre em 26 e 27/9; resposta em 28/9” não deve ser repetida como fato estabelecido até que o exemplar de 28/9 seja localizado. A documentação acadêmica consultada identifica ainda uma terceira parte de Déchambre em 6/10, dado que precisa ser incorporado à busca primária. É possível que a resposta tenha sido publicada em outra data, ou que a tradição posterior tenha condensado episódios distintos; no momento, nenhuma dessas explicações está demonstrada.
+
+**Nova tarefa documental:** localizar e comparar os exemplares do *Diário da Bahia* de 26/9, 27/9, 28/9 e 6/10/1865; verificar título, autoria, assinatura, conteúdo integral e sequência das colunas. A dissertação informa que a Biblioteca da FEEB possui transcrições dos textos de Déchambre, o que constitui pista concreta para uma segunda via de conferência, sem substituir o jornal original.
+
 ## 4. Imprensa: *O Écho d’Além-Túmulo* (1869)
 
 A Biblioteca Nacional Digital, em seu dossiê sobre periódicos religiosos na Hemeroteca Digital Brasileira, identifica *Écho d’Alêm-Tumulo*, edição 01, julho de 1869. O dossiê situa o periódico no contexto de disputas públicas entre imprensa religiosa católica e espírita e descreve o papel da imprensa na defesa e legitimação de posições religiosas.
