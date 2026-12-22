@@ -159,6 +159,10 @@ A presença de relatórios de acesso, proveniência ou aquisição **não signif
 
 O relatório `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md` foi ampliado com leitura de Hayman §§23–25. O §23 é atestado em todos os manuscritos colacionados com texto quase uniforme; §§24–25 apresentam divergências e reorganizações recensionais. Foi corrigida a tradução provisória da balança para refletir כף זכות / כף חובה. A inspeção direta dos manuscritos e o cotejo integral de Lipiner continuam pendentes. Nenhuma ficha HNK foi alterada.
 
+## 6.2 Conferência ampliada das Três Mães — Lipiner e Hayman §§23–26
+
+Foi localizada a reprodução digital portuguesa baseada em Lipiner (Livro 1, Capítulo III) e comparada com Hayman §§23–26. Divergências internas e recensionais foram documentadas; F-03 passa a “reprodução baseada em Lipiner localizada; edição impressa e cadeia recensional pendentes”. Ver `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md`. Nenhuma ficha aprovada alterada.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
