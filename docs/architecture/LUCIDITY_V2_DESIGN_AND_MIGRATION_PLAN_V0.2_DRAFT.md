@@ -290,3 +290,19 @@ A Etapa 4A cobre módulos aditivos Bridge V2 e Telemetry V2, integração Claim 
 **Fora do escopo:** APIs, consumidores externos, UI, migração V1, dual-write, rollout, desativação V1, alteração dos schemas normativos V0.3 e Etapa 5. A Etapa 4B e a Etapa 5 exigem autorização própria. F-01 permanece aberto até integração sistêmica e conformidade dos consumidores serem comprovadas.
 
 **Estado:** implementação Bridge/Telemetry V2 concluída e integrada na main pelo PR #106 (merge commit 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f); CI runs 51054016849 and 51054337628 SUCCESS (21 schema, 24 core, 15 store/recovery, 2 integração V2, TypeScript aprovado). Relatório: ../audits/LUCIDITY_V2_STAGE4A_BRIDGE_TELEMETRY_IMPLEMENTATION_REPORT_2026-12-22.md. A incompatibilidade legada Bridge/Telemetry V1 foi confirmada e preservada como pendência de F-01; suítes V1 são informativas e não bloqueiam o gate V2. A Etapa 4A está integrada na main. 4B e Etapa 5 permanecem não autorizadas.
+
+
+## 19. Proposta da Etapa 4B — Read API, publicação controlada e consumidores (2026-12-22)
+
+Após a integração da Etapa 4A pelo PR #106, foi revalidada a arquitetura do consumidor Web. `apps/web/next.config.ts` declara `output: 'export'`; o app não depende ainda de Lucidity V2 e o painel Day 001 continua explicitamente em `LEGACY_UNCLASSIFIED`. O Store V2 usa SQLite local e Node >=22.21.0 <23. O workflow Day 001 E2E falhou antes do build porque usa `pnpm install --frozen-lockfile` sem `pnpm-lock.yaml`.
+
+**Recomendação arquitetural:** dividir 4B em dois gates:
+- **4B.1 — Read API + publicação controlada:** contrato de leitura sem escrita, schema de projeção pública, manifesto explícito por ID/campo, exportador offline determinístico e fail-closed, fixtures, testes, documentação e CI.
+- **4B.2 — Consumidores + UI estática:** app consome JSON publicado no build; atualização do painel Day 001; build/export/E2E. Depende de 4B.1 e correção do pipeline Web.
+
+O Store SQLite permanece fonte operacional; não será aberto no browser nem copiado integralmente para GitHub. O app estático não receberá API HTTP dinâmica nesta arquitetura. A publicação exige manifesto explícito e independente da autoridade canônica; HNK_APPROVED/REVIEWED não implicam divulgação. Ausência de autorização significa não publicar. Backup, WAL/SHM, payload privado e dados sem base de divulgação ficam fora da projeção.
+
+Proposta: `LUCIDITY_V2_STAGE4B_READ_API_PUBLICATION_AND_CONSUMERS_PROPOSAL_V0.1_DRAFT.md`.
+Registro: `../governance/chat-history/CHAT-2026-12-22-043-LUCIDITY-V2-STAGE4B-PROPOSAL.md`.
+
+**Estado:** proposta documental publicada após AS para preparação. 4B.1 aguarda autorização explícita de implementação; 4B.2 e Etapa 5 não autorizadas. Nenhum código/app/schema/Store foi alterado nesta fase. F-01 permanece aberto.
