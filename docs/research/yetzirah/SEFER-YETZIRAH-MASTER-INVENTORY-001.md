@@ -137,6 +137,10 @@ Diretório: `docs/research/yetzirah/`
 
 - `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md` — comparação inicial de אמש em Bar-Asher, Hayman, Kaplan e Lipiner; limites de acesso e pendências declarados. Não representa colação crítica concluída e não altera fichas aprovadas.
 
+## 4.8 Aprofundamento das Três Mães — Hayman §§23–25
+
+O relatório XXXIX-A foi aprofundado com leitura do texto e notas de Hayman. §23 é quase uniforme nos manuscritos colacionados; §§24–25 variam entre recensões. Corrigida a tradução provisória da balança para refletir כף זכות / כף חובה. Nenhuma ficha HNK alterada.
+
 ## 5. Materiais relacionados fora da pasta principal
 
 - `docs/editorial-drafts/SEFER-YETZIRAH-LIVRO2-ERRATUM-PACKAGE-STAGE-XXX-001.md` — material editorial relacionado ao Livro 2; não é uma ficha aprovada do guia.
