@@ -5,7 +5,10 @@
   "type": "module",
   "exports": {
     ".": "./src/index.mjs",
-    "./v2-store": "./src/v2-store.mjs"
+    "./v2-store": {
+      "types": "./src/v2-store.d.mts",
+      "import": "./src/v2-store.mjs"
+    }
   },
   "scripts": {
     "test": "node --test ./src/index.test.mjs",
