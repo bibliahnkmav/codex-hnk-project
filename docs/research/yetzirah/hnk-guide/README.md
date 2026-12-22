@@ -145,6 +145,10 @@ O relatório das Três Mães foi ampliado com a leitura do §23 e das notas crí
 
 Localizada a reprodução portuguesa baseada em Lipiner (Capítulo III) e comparada com Hayman §§23–26. Divergências de tradução e de organização recensional foram registradas; a edição impressa de Lipiner e os manuscritos originais ainda precisam ser cotejados. [Ver relatório atualizado](../SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md).
 
+### Tabela sinótica das Três Mães — Fase XXXIX-B
+
+[Consultar a tabela sinótica de Alef, Mem e Shin](../SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md). O documento separa a reconstrução de Hayman, a Short Version de Kaplan e a reprodução portuguesa baseada em Lipiner; as recensões Longa e Saadyana ainda exigem cotejo integral. Nenhuma ficha aprovada foi modificada.
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
