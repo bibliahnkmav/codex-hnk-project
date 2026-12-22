@@ -112,6 +112,15 @@ A conferência realizada permite afirmar a estrutura geral e a localização rel
 A leitura direta do artigo não equivale à leitura paleográfica do manuscrito. A edição experimental de Bar-Asher é um testemunho editorial crítico, que deve ser citada como tal.
 
 
+
+## 2.7. Correção da localização das páginas do apêndice
+
+A inspeção do texto integral renderizado na página da Academia.edu corrigiu a indicação anterior de páginas impressas 252–260: essa faixa não corresponde ao bloco do apêndice experimental das Três Mães. O apêndice começa mais adiante; a versão digital consultada mostra a discussão e a reconstrução do texto genizático nas páginas impressas 278 em diante. As páginas 278–284 já contêm material de reconstrução estrutural e crítica de transmissão, mas não constituem ainda a transcrição completa do agrupamento final §§45–55.
+
+Assim, a referência anterior a “páginas 252–260” deve ser considerada retificada e não deve orientar a transcrição. A próxima delimitação deve localizar, no apêndice, o segmento editorial correspondente aos lemas finais das Três Mães, verificando incipit, numeração de parágrafo e página impressa. Não se atribui ainda uma faixa de páginas exata para §§45–55 sem essa conferência.
+
+A versão online permite ler com clareza suficiente, apesar de corrupção OCR em vários caracteres hebraicos, o aparato metodológico e trechos da reconstrução dos primeiros lemas. Ela confirma que Bar-Asher apresenta texto reconstruído com sinais editoriais, lacunas, suplementos e aparato; portanto, qualquer citação deve preservar a diferença entre texto do manuscrito, suplemento editorial e conjectura.
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
