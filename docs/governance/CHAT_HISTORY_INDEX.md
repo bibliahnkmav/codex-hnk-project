@@ -85,3 +85,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Verificação da paginação do apêndice de Bar-Asher](chat-history/CHAT-2026-12-22-014-YETZIRAH-APPENDIX-PAGINATION-VERIFICATION.md)
 
 - [2026-12-22 — Fase XXXIX-G: leitura das unidades hebraicas da edição de Bar-Asher](chat-history/CHAT-2026-12-22-015-YETZIRAH-HEBREW-EDITION-UNITS.md)
+
+- [2026-12-22 — Fase XXXIX-G: passagem das três Mães no PDF institucional](chat-history/CHAT-2026-12-22-016-YETZIRAH-INSTITUTIONAL-PDF-MOTHERS-PASSAGE.md)
