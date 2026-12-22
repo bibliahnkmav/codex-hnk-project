@@ -210,7 +210,7 @@
     "references": {
       "type": "array",
       "items": {
-        "$ref": "lucidity-record-v2.schema.json#/$defs/reference"
+        "$ref": "lucidity-record-v2.schema.v0.3-draft.json#/$defs/reference"
       },
       "uniqueItems": true
     },
