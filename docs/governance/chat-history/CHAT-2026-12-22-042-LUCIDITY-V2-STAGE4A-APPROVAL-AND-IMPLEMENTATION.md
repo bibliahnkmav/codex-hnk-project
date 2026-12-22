@@ -43,7 +43,11 @@ O teste L2 teve seus imports alinhados aos exports reais; sua implementação V1
 
 Relatório: docs/audits/LUCIDITY_V2_STAGE4A_BRIDGE_TELEMETRY_IMPLEMENTATION_REPORT_2026-12-22.md.
 
-## 6. Estado e próximos gates
+## 6. Workflow do app separado
+
+O merge também disparou Day 001 Web E2E (run 51054337525), que falhou na instalação porque usa pnpm install --frozen-lockfile sem existir pnpm-lock.yaml. O build e os testes E2E não foram executados. É falha do pipeline do app, fora da Etapa 4A; não bloqueou o merge do CODEX e nenhum código do app foi alterado.
+
+## 7. Estado e próximos gates
 
 - Etapa 4A: implementação V2 concluída e integrada na main; PR #106 MERGED.
 - F-01: aberto até coexistência sistêmica V1/V2 e consumidores legados serem resolvidos.
