@@ -2,7 +2,7 @@
 
 - **Identificador:** CODEX-PRODUCT-EDITORIAL-001
 - **Versão:** 0.1
-- **Estado:** DRAFT — proposta estrutural para revisão do proprietário
+- **Estado:** APPROVED — padrão editorial aprovado pela DEC-2026-12-22-018
 - **Produto:** CODEX-HNK
 - **Repositório de autoridade:** `bibliahnkmav/codex-hnk-project`
 - **Natureza:** arquitetura editorial do produto; não é especificação de aplicativo nem aprovação de conteúdo de domínio.
