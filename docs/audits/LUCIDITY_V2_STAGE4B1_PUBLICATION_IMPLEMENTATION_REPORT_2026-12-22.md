@@ -142,4 +142,4 @@ Não houve publicação de banco integral, backup, WAL/SHM, testemunhos ou paylo
 
 **F-01 permanece aberto** até que a integração sistêmica e a conformidade dos consumidores sejam demonstradas.
 
-**Etapa 4B.2** (consumidores e UI estática) e **Etapa 5** (migração/rollout) continuam sem autorização. A próxima recomendação é preparar proposta específica da Etapa 4B.2, após decisão própria, sem antecipar implementação.
+**Etapa 4B.2** (consumidores e UI estática) tem proposta específica publicada em `../architecture/LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_AND_DAY001_UI_PROPOSAL_V0.1_DRAFT.md` e aguarda autorização própria de implementação. **Etapa 5** (migração/rollout) continua sem autorização.
