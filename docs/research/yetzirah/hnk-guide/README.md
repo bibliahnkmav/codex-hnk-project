@@ -189,6 +189,10 @@ A faixa correta do apêndice experimental completo é pp. 245–252. Ela não po
 
 A extração integral do artigo de Bar-Asher permite ler as unidades §ג1–§ג7 (pp. 248–249): dez Sefirot, ar/água/fogo, sete duplas e doze simples. Essa numeração da edição não equivale aos §§45–55 da estrutura genizática. A leitura ainda depende de conferência visual para transcrição diplomática. [Relatório XXXIX-G, seção 2.9](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Passagem das três Mães no PDF institucional — p. 315
+
+O apêndice de Bar-Asher começa na página impressa 312. Na p. 315, a edição apresenta “שלש אמות אש רוח מים...” e a correspondência céu/fogo, ar/sopro e terra/água, com sopro mediando entre fogo e água. A cláusula seguinte contém OCR corrompido e permanece sem reconstrução. A indicação anterior de pp. 245–252 como paginação do apêndice foi revogada. [Relatório XXXIX-G, seção 2.10](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
