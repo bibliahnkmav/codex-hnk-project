@@ -91,6 +91,7 @@ export class LuciditySqliteStore {
       CREATE TABLE IF NOT EXISTS checkpoints(record_id TEXT NOT NULL REFERENCES records(record_id),event_sequence INTEGER NOT NULL,record_version INTEGER NOT NULL,state_digest TEXT NOT NULL,body_json TEXT NOT NULL,created_at TEXT NOT NULL,PRIMARY KEY(record_id,event_sequence)) STRICT;
       CREATE TRIGGER IF NOT EXISTS events_no_update BEFORE UPDATE ON events BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
       CREATE TRIGGER IF NOT EXISTS events_no_delete BEFORE DELETE ON events BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
+      CREATE TRIGGER IF NOT EXISTS events_no_duplicate_insert BEFORE INSERT ON events WHEN EXISTS(SELECT 1 FROM events WHERE event_id=NEW.event_id OR (record_id=NEW.record_id AND event_sequence=NEW.event_sequence)) BEGIN SELECT RAISE(ABORT,'EVENTS_APPEND_ONLY'); END;
     `);
   }
   close(){this.#db.close();}
