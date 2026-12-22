@@ -231,6 +231,10 @@ A análise lexical favorece חותם como particípio qal de חתם (“selar”
 
 Na edição de Bar-Asher, §4א8, lê-se “אמש *חותם בטבעת ומחולל בזכר ונקבה”. O asterisco remete à nota 56, p. 249 [19]: “השלמה על פי כ״י אוקספורד Poc. 256” (“suplementação segundo o manuscrito Oxford Poc. 256”). Assim, חותם foi suprido editorialmente com base nesse testemunho; não está preservado no ponto correspondente do fragmento da Genizá. Traduções que incluam “sela” devem assinalar o suplemento. Para uma transcrição diplomática da Genizá, manter lacuna/sinal de suplemento. A nota não resolve, sozinha, a forma exata do testemunho Oxford nem a relação com o texto do comentário de Saadia. Ver relatório XXXIX-G, seção 2.15.
 
+## 6.20 Cotejo de Oxford Pococke 256 com Hayman e Bar-Asher
+
+Oxford, Bodleian Library MS Pococke 256 (cat. Neubauer 1533) é o único códice completo sobrevivente do comentário de Saadia ao *Kitāb al-Mabādi*. O texto hebraico do tratado está incorporado ao comentário judaico-árabe. Hayman classifica-o como testemunho Z da recensão saadianita; descreve cópia oriental semicursiva feita em Bagdá em 1262/1263. O comentário foi composto em 931, mas o códice preservado é do século XIII. O rolo da Genizá (C) e o texto incorporado no comentário (Z) são testemunhos independentes, não sendo C derivado de Z (Bar-Asher, *Aleph* 23:1–2, 2023, apêndice, pp. 43–46). Em Bar-Asher, *חותם é suplemento explicitamente baseado em Oxford Poc. 256 (nota 56). Assim, C apresenta lacuna e Z fornece a leitura para preenchê-la. A colação publicada está confirmada; a inspeção paleográfica direta do fólio Oxford específico ainda está pendente. Ver relatório XXXIX-G, seção 2.16.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
