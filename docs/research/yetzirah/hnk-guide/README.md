@@ -137,6 +137,10 @@ A colação filológica das 22 letras foi iniciada. Os primeiros achados no arti
 
 Relatório preliminar publicado: [Colação das Três Mães](../SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md). A comparação inicial preserva separadas a forma antiga da Genizá em Bar-Asher e a tradução da Short Version em Kaplan. Cotejo do aparato de Hayman por locus e consulta direta a Lipiner permanecem pendentes. Nenhuma ficha aprovada foi modificada.
 
+### Aprofundamento XXXIX-A — Hayman §§23–25
+
+O relatório das Três Mães foi ampliado com a leitura do §23 e das notas críticas, além do cotejo estrutural preliminar de §§24–25. A tradução provisória da balança foi corrigida para distinguir mérito/absolvição de culpa. A colação manuscrita direta e a validação de Lipiner continuam pendentes.
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
