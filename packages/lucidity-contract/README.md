@@ -118,3 +118,62 @@ node --test packages/lucidity-contract/src/v2-schema.test.mjs
 node --test packages/lucidity-contract/src/v2-core.test.mjs
 ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
 ```
+
+
+## Lucidity V2 — Registry e Event Store (Stage 3)
+
+The Stage 3 reference store is local SQLite through Node.js \`node:sqlite\`.
+The supported runtime for this module is Node.js \`>=22.21.0 <23\`. The Node
+22.21 SQLite API is classified as **Stability 1.1 — Active development**;
+this is an explicit compatibility risk, and the CI pins Node 22.21.0.
+
+The store is file-backed and local. It does not require a database server or
+external account. The SQLite file is operational data, not a Git-tracked live
+database. Do not synchronize an open database using Git or generic cloud-file
+sync. Use SQLite-consistent backup procedures.
+
+The Stage 3 module provides:
+- transactional identity registry for Record/Event IDs within one database;
+- atomic Record + creation Event writes and atomic Event + next Record writes;
+- append-only event table protected by SQLite update/delete triggers;
+- expected-version and expected-digest concurrency checks;
+- required idempotency keys, with conflicts for key reuse with different payloads;
+- JCS/RFC 8785 canonicalization and SHA-256 Record state digests;
+- deterministic JSON Pointer changeSet application and event replay;
+- verifiable checkpoints that never replace or delete the event log.
+
+Example construction (after configuring Ajv 2020-12 and loading the exact
+approved V0.3 schemas):
+
+\`\`\`js
+import Ajv2020 from 'ajv/dist/2020.js';
+import addFormats from 'ajv-formats';
+import { readFileSync } from 'node:fs';
+import { LuciditySqliteStore } from '@hnk/lucidity-contract/src/v2-store.mjs';
+
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+addFormats(ajv);
+const recordSchema = JSON.parse(readFileSync('./lucidity-record-v2.schema.v0.3-draft.json', 'utf8'));
+const eventSchema = JSON.parse(readFileSync('./lucidity-event-v2.schema.v0.3-draft.json', 'utf8'));
+ajv.addSchema(recordSchema);
+const validateRecord = ajv.getSchema(recordSchema.$id);
+const validateEvent = ajv.compile(eventSchema);
+
+const store = new LuciditySqliteStore({
+  path: './data/lucidity-v2.sqlite',
+  validateRecord,
+  validateEvent
+});
+\`\`\`
+
+The API expects callers to supply fully formed and schema-valid Record/Event
+objects. It does not generate human authority decisions, provenance, reasons,
+timestamps, or semantic field defaults. \`createRecord\` and \`appendEvent\`
+require an explicit idempotency key. \`appendEvent\` additionally requires the
+expected current Record version and digest.
+
+The current implementation is an initial Stage 3 increment. Production
+readiness is not claimed until transaction rollback, multi-connection
+concurrency, replay corruption detection, checkpoint verification, and CI
+have all been exercised and reported. The API remains separate from V1 and
+does not integrate Bridge, Telemetry, public APIs, UI, consumers, or migration.
