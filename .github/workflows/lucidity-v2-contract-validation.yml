@@ -35,7 +35,7 @@ jobs:
       - name: Run Lucidity V2 publication exporter and read API tests
         run: node --test packages/lucidity-contract/src/v2-publication.test.mjs
       - name: Typecheck Lucidity V2 public declarations
-        run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
+        run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts packages/lucidity-contract/src/v2-publication-types.test.mts
       - name: Run legacy Lucidity V1 tests (informational, separate from V2 gate)
         continue-on-error: true
         run: node --test packages/lucidity-contract/src/index.test.mjs
