@@ -65,3 +65,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Aprofundamento da colação das Três Mães em Hayman](chat-history/CHAT-2026-12-22-004-YETZIRAH-THREE-MOTHERS-HAYMAN-DETAIL.md)
 
 - [2026-12-22 — Conferência da reprodução baseada em Lipiner e Hayman §§23–26](chat-history/CHAT-2026-12-22-005-YETZIRAH-LIPINER-HAYMAN-23-26.md)
+
+- [2026-12-22 — Fase XXXIX-B: tabela sinótica das Três Mães](chat-history/CHAT-2026-12-22-006-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE.md)
