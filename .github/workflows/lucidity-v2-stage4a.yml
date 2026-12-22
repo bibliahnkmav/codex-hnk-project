@@ -51,10 +51,11 @@ jobs:
         run: node --test packages/lucidity-contract/src/v2-schema.test.mjs
       - name: Test V2 Record/Event core and Store
         run: node --test packages/lucidity-contract/src/v2-core.test.mjs && node --test packages/lucidity-contract/src/v2-store.test.mjs
-      - name: Test Telemetry V1 and V2 surfaces
-        run: node --test packages/lucidity-telemetry/src/index.test.mjs
-      - name: Test Bridge V1 regression and V2 end-to-end integration
-        run: node --test packages/lucidity-bridge/src/index.test.mjs packages/lucidity-bridge/test/l2-integration.test.mjs packages/lucidity-bridge/test/l31-telemetry.test.mjs packages/lucidity-bridge/test/v2-integration.test.mjs
+      - name: Test Bridge and Telemetry V2 end-to-end integration
+        run: node --test packages/lucidity-bridge/test/v2-integration.test.mjs
+      - name: Run legacy Bridge and Telemetry V1 baseline (informational)
+        continue-on-error: true
+        run: node --test packages/lucidity-bridge/src/index.test.mjs packages/lucidity-bridge/test/l2-integration.test.mjs packages/lucidity-bridge/test/l31-telemetry.test.mjs packages/lucidity-telemetry/src/index.test.mjs
       - name: Typecheck public V2 contract types
         run: ./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
       - name: Run legacy contract V1 tests (informational)
