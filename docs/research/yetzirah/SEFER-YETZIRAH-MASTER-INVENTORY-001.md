@@ -219,6 +219,10 @@ A página impressa 315 [85] do apêndice de Bar-Asher foi consultada diretamente
 
 O fac-símile da página impressa 315 [85], PDF p. 89, foi consultado diretamente. A leitura impressa é “אמש אותם בטבעת ומחולל זכר ונקבה”; portanto, o OCR anterior “בוכר” estava errado e deve ser substituído por זכר (“masculino”). A sequência “אותם בטבעת ומחולל” também é legível na edição. Seu sentido sintático/lexical permanece em estudo. A tradução interpretativa provisória não é ainda definitiva. Ver relatório XXXIX-G, seção 2.12.
 
+## 6.17 Retificação da transcrição da p. 315 — seção 2.13
+
+A releitura ampliada do texto integral indexado do PDF institucional revelou que a transcrição anterior continha erros além de בוכר/זכר. O texto principal recuperado lê “שלוש אמות אמ״ש ... רוח חק מכריע בינתים. מהן דוגמת שלש שורקת אלף חוץ מכריע בינתים. אמש *חותם בטבעת ומחולל בזכר ונקבה...”. Assim, “אותם” deve ser retirado em favor de “*חותם”; “מה דוממת שין ... אלף חקק” deve ser substituído pela nova leitura provisória “מהן דוגמת שלש ... אלף חוץ”; e “חק” aparece na primeira ocorrência. As seções 2.11–2.12 permanecem como histórico, mas suas transcrições estão superadas. Tradução deve ser refeita, não apenas ajustada. Ver relatório XXXIX-G, seção 2.13.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
