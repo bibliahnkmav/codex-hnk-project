@@ -289,6 +289,49 @@ A imagem confirma a existência do aparato crítico abaixo do texto principal e 
 
 Fonte: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=89
 
+
+## 2.13. Releitura do texto integral e correção da transcrição — p. 315 [85]
+
+A recuperação textual ampliada do PDF institucional (resultado indexado da própria página PDF 89) revelou que a transcrição registrada em 2.11–2.12 continha erros adicionais, não limitados ao OCR da palavra זכר. A leitura anterior “אמש אותם בטבעת ומחולל זכר ונקבה” deve ser retirada como transcrição do texto principal.
+
+### Texto principal recuperado na edição
+
+“שלוש אמות אמ"ש תולדות שמים אש תולדות אויר רוח תולדות ארץ מים. אש למעלה ומים למטה רוח חק מכריע בינתים. מהן דוגמת שלש שורקת אלף חוץ מכריע בינתים. אמש *חותם בטבעת ומחולל בזכר ונקבה. דע וחשב וצור שהאש נושא מים:”
+
+Esta leitura recuperada indica correções relevantes:
+- “שלוש אמות אמ"ש” (não apenas “שלש אמות אש רוח מים” na abertura desta unidade);
+- “רוח חק מכריע בינתים” (חק, não חקק, no texto principal recuperado);
+- “מהן דוגמת שלש שורקת אלף חוץ מכריע בינתים” (não “מה דוממת שין שורקת אלף חקק...”);
+- “אמש *חותם בטבעת ומחולל בזכר ונקבה” (não “אמש אותם בטבעת ומחולל זכר ונקבה”).
+
+O asterisco em *חותם é marca editorial a preservar. A extração não substitui a inspeção visual de alta resolução, mas é suficientemente explícita para invalidar a transcrição anterior como texto consolidado.
+
+### Aparato recuperado — resumo provisório
+
+- §57: variantes em “עשרים ושתים”, “שלוש”, “אמות”, “שבע” e “ושתים עשרה”.
+- §59: variante em “שלש”; após “אמש”, S acrescenta “[אש רוח ומים]”; T não contém “ותולדות שמים”, “ורוח” e “ותולדות”.
+- §60: T omite “חקק”; há variantes em “בינתים” e “מים”; “דוממת” é leitura atestada em T.
+- §61: “חקק” é atestado em T; há variantes em “בינתים”.
+- §62: variantes registradas para “תום”, “בטבעת/בשבעת” e “ומחולל”; o aparato registra “ונקבה” e a variante final “נושא את”.
+
+A extração HTML/PDF não preserva perfeitamente a disposição tipográfica do aparato. Os dados acima são transcrição de trabalho, não edição independente.
+
+### Consequência para a tradução
+
+A tradução anterior da oração “AMSh [estão] unidos/selados em um anel...” não deve ser tratada como estabelecida. A nova leitura “אמש *חותם בטבעת ומחולל בזכר ונקבה” exige reanálise de:
+- חותם — forma verbal ou nominal ligada a selo/selar;
+- בטבעת — “no anel”, “com um anel” ou outra construção contextual;
+- ומחולל — forma derivada de חולל, cujo valor exato depende da sintaxe;
+- בזכר ונקבה — “em masculino e feminino” / “como macho e fêmea”, a determinar pelo contexto.
+
+Também precisa ser reavaliada a frase “מהן דוגמת שלש שורקת אלף חוץ מכריע בינתים”. Não manter a interpretação anterior sobre “silêncio”, “Shin sibila” e “Alef mediadora” sem nova análise gramatical e consulta ao aparato.
+
+### Retificação editorial
+
+As seções 2.11 e 2.12 registram etapas históricas da investigação e não devem ser apagadas, mas suas transcrições devem ser explicitamente consideradas superadas por esta seção 2.13. A leitura correta de trabalho para novas análises é a transcrição acima, sujeita à conferência visual da página e do aparato em alta resolução.
+
+Fonte: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=89
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
