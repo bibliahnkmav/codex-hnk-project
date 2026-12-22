@@ -45,7 +45,7 @@
       ],
       "classification_rationale": "Treino operacional de auto-observação e autoindução, com liberdade explícita de interromper.",
       "epistemic_and_safety_limits": "Não interpretar peso palpebral como catalepsia, mecanismo cerebral ou controle externo; interromper diante de dor, tontura, cefaleia ou ansiedade.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-041",
@@ -71,7 +71,7 @@
       ],
       "classification_rationale": "Método de investigação da experiência intuitiva com interpretação adiada e comparação de condições.",
       "epistemic_and_safety_limits": "Experiência interna não equivale automaticamente a revelação divina, previsão ou conhecimento externo; verificar antes de agir.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-042",
@@ -97,7 +97,7 @@
       ],
       "classification_rationale": "Exercício perceptivo estruturado que separa contato físico, sensação e interpretação.",
       "epistemic_and_safety_limits": "Sensação na testa não demonstra ativação cortical, abertura energética ou percepção externa; não confundir referência anatômica com medição.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-043",
@@ -123,7 +123,7 @@
       ],
       "classification_rationale": "Treino de atenção e imagem interna com registro de estabilidade e ausência de efeito.",
       "epistemic_and_safety_limits": "Brilho subjetivo não comprova clarividência nem objeto externo; evitar tensão ocular e registrar ausência de imagem.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-044",
@@ -149,7 +149,7 @@
       ],
       "classification_rationale": "A unidade central é a criação de linguagem/script, com uso prático voluntário.",
       "epistemic_and_safety_limits": "Sugestões devem ser recusáveis; não prometer efeitos absolutos nem usar linguagem para coerção.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-045",
@@ -175,7 +175,7 @@
       ],
       "classification_rationale": "Ferramenta sonora digital parametrizada para prática de atenção.",
       "epistemic_and_safety_limits": "12 Hz é parâmetro do protocolo, não prova de sincronização neural; carriers, diferença, duração, volume e provenance precisam de validação no Audio Contract.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-046",
@@ -201,7 +201,7 @@
       ],
       "classification_rationale": "Observação perceptiva com distinção entre sensação corporal e interpretação tradicional de aura vegetal.",
       "epistemic_and_safety_limits": "Não comprova campo etérico ou comunicação vegetal; registrar ambiente e expectativa; não converter sensação em medição.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-047",
@@ -227,7 +227,7 @@
       ],
       "classification_rationale": "Percepção visual comparativa com controle de fundo e iluminação.",
       "epistemic_and_safety_limits": "Fenômeno visual não comprova aura externa ou poder espiritual mensurável; conforto visual e reversibilidade.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-048",
@@ -251,7 +251,7 @@
       "secondary_cells": [],
       "classification_rationale": "Procedimento prático de atenção, memória e fechamento narrativo.",
       "epistemic_and_safety_limits": "Não inferir mecanismo psicológico universal a partir de sensação de fechamento; observar confusão e esforço de memória.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-049",
@@ -277,7 +277,7 @@
       ],
       "classification_rationale": "Observação de sensação corporal com condição de comparação e registro estruturado.",
       "epistemic_and_safety_limits": "Sensação de calor/pulso não mede energia externa; não usar como diagnóstico ou tratamento; respeitar sinais de desconforto.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-050",
@@ -303,7 +303,7 @@
       ],
       "classification_rationale": "Investigação perceptiva visual comparativa e descritiva.",
       "epistemic_and_safety_limits": "Halo ou brilho não comprova aura; consentimento obrigatório quando houver outra pessoa; não diagnosticar nem julgar.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-051",
@@ -329,7 +329,7 @@
       ],
       "classification_rationale": "Método de sigilização simbólica com finalidade declarada de foco e lembrança.",
       "epistemic_and_safety_limits": "Sensação de proteção ou foco não demonstra mecanismo externo; manter o sigilo como símbolo e ferramenta pessoal.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-052",
@@ -355,7 +355,7 @@
       ],
       "classification_rationale": "Prática contemplativa espiritual com registro fenomenológico e retorno voluntário.",
       "epistemic_and_safety_limits": "Sensação de expansão não prova expansão física da consciência ou mecanismo externo; interromper diante de estranheza/desconforto.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-053",
@@ -381,7 +381,7 @@
       ],
       "classification_rationale": "Experimento documental/cego para comparar impressões prévias com alvo conhecido posteriormente.",
       "epistemic_and_safety_limits": "Acertos aparentes não provam percepção extrassensorial; registrar erros, pré-registro, controle, integridade e alternativas.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-054",
@@ -407,7 +407,7 @@
       ],
       "classification_rationale": "Produção e análise de material sonoro, com observação de parâmetros acústicos.",
       "epistemic_and_safety_limits": "Gravar apenas a própria voz ou com consentimento; separar diferença acústica mensurável de interpretação subjetiva.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-055",
@@ -433,7 +433,7 @@
       ],
       "classification_rationale": "Procedimento comparativo com registro prévio e verificação posterior de descrições.",
       "epistemic_and_safety_limits": "Correspondências pós-hoc não comprovam visão remota; reconhecer memória prévia, divergências e erro.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-056",
@@ -459,7 +459,7 @@
       ],
       "classification_rationale": "Ação ritual simbólica aplicada à autorregulação e ao encerramento de sessão.",
       "epistemic_and_safety_limits": "Não hiperventilar nem forçar respiração; interromper diante de tontura ou desconforto; efeito subjetivo não prova mecanismo externo.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-057",
@@ -485,7 +485,7 @@
       ],
       "classification_rationale": "Protocolo comparativo de hipótese de transmissão simbólica com registro de acertos e erros.",
       "epistemic_and_safety_limits": "Não afirmar telepatia com base em coincidência; consentimento, pré-registro, ausência de feedback antecipado e proteção contra inferência sobre parceiro.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-058",
@@ -511,7 +511,7 @@
       ],
       "classification_rationale": "Técnica de formulação de linguagem com aplicação consentida e foco em comunicação.",
       "epistemic_and_safety_limits": "Evitar coerção disfarçada; consentimento explícito e atenção à assimetria de poder/vulnerabilidade.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-059",
@@ -537,7 +537,7 @@
       ],
       "classification_rationale": "Treino contemplativo de concentração com reversibilidade e aceitação de pensamentos.",
       "epistemic_and_safety_limits": "Não exigir eliminação de pensamentos nem classificar imagem como acesso astral; permitir interrupção e retorno.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-060",
@@ -563,7 +563,7 @@
       ],
       "classification_rationale": "Treino de descrição observacional que separa fato visível de inferência psicológica.",
       "epistemic_and_safety_limits": "Não filmar, identificar, diagnosticar ou inferir mentira/trauma/atração; usar parceiro consentido quando necessário.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-061",
@@ -589,7 +589,7 @@
       ],
       "classification_rationale": "Operação de organização digital com preservação de alertas críticos e responsabilidades.",
       "epistemic_and_safety_limits": "Não desativar alertas de emergência, segurança, família, trabalho essencial ou autenticação sem avaliar contexto.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-062",
@@ -615,7 +615,7 @@
       ],
       "classification_rationale": "Percepção contemplativa e discriminação entre sensação auditiva, pensamento e interpretação.",
       "epistemic_and_safety_limits": "Não aumentar pressão nem insistir com desconforto; tampões seguros; não substituir avaliação de sintomas auditivos persistentes.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-063",
@@ -641,7 +641,7 @@
       ],
       "classification_rationale": "Técnica prática de representação interna e reavaliação da resposta subjetiva.",
       "epistemic_and_safety_limits": "Não negar problemas reais; conteúdo privado; não reforçar vozes percebidas como externas; orientar apoio se experiência persistente/perturbadora.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-064",
@@ -667,7 +667,7 @@
       ],
       "classification_rationale": "Prática expressiva vocal e escrita, com conteúdo integral mantido em espaço privado.",
       "epistemic_and_safety_limits": "Não declarar texto como profecia objetiva; revisão posterior; privacidade de material íntimo; não agir em decisões de alto risco sem verificação.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-065",
@@ -693,7 +693,7 @@
       ],
       "classification_rationale": "Prática espiritual de oração e intenção de cuidado.",
       "epistemic_and_safety_limits": "Não alegar cura, diagnosticar ou substituir atendimento; respeitar consentimento e privacidade de terceiros.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-066",
@@ -719,7 +719,7 @@
       ],
       "classification_rationale": "Representação visual/espacial de um modelo simbólico próprio com contemplação guiada.",
       "epistemic_and_safety_limits": "Sensação de voo/deslocamento permanece subjetiva; não declarar saída física do corpo ou percepção remota comprovada.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-067",
@@ -745,7 +745,7 @@
       ],
       "classification_rationale": "Técnica ritual-simbólica de associação entre lugar, gesto e atenção.",
       "epistemic_and_safety_limits": "Círculo é simbólico, não barreira física; não executar em movimento, direção ou tarefa de risco; manter retorno voluntário.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-068",
@@ -771,7 +771,7 @@
       ],
       "classification_rationale": "Prática de gestão da atenção e uso consciente de tecnologia.",
       "epistemic_and_safety_limits": "Preservar exceções de emergência, família, trabalho, autenticação e deveres; não promover isolamento social.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-069",
@@ -797,7 +797,7 @@
       ],
       "classification_rationale": "Exercício corporal/atencional com monitoramento de sintomas e limites.",
       "epistemic_and_safety_limits": "Interromper diante de dor, visão turva, tontura, náusea ou cefaleia; condições oculares/vestibulares exigem cautela.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-070",
@@ -823,7 +823,7 @@
       ],
       "classification_rationale": "Contemplação de símbolo e prática ritual estruturada.",
       "epistemic_and_safety_limits": "Símbolo não cria campo físico impenetrável nem substitui segurança cotidiana, cuidado médico ou prudência legal.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-071",
@@ -849,7 +849,7 @@
       ],
       "classification_rationale": "Prática ritual de encerramento com grounding e ação cotidiana concreta.",
       "epistemic_and_safety_limits": "Não alimentar medo ou vigilância de presenças invisíveis; círculo não é proteção física; não converter metáfora em diagnóstico.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-072",
@@ -875,7 +875,7 @@
       ],
       "classification_rationale": "Prática simbólica de contemplação e registro fenomenológico no portal.",
       "epistemic_and_safety_limits": "Reflexos/sombras/formas não provam presença astral; chama real requer alternativa segura; interpretação separada da observação.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     },
     {
       "id": "ATZ-074",
@@ -902,7 +902,8 @@
       ],
       "classification_rationale": "Exercício de linguagem e auto-observação cognitiva, com foco em clarificar referentes.",
       "epistemic_and_safety_limits": "Não presumir que toda autoacusação seja falsa; não substituir cuidado terapêutico quando necessário; distinguir pergunta, evidência e interpretação.",
-      "review_status": "DOCUMENTARILY_INSPECTED_PRELIMINARY_CLASSIFICATION"
+      "review_status": "PRELIMINARY_INDIVIDUAL_REVIEW_NOT_LINE_BY_LINE"
     }
-  ]
+  ],
+  "review_method": "Individual preliminary review of each source file's front matter or body metadata, epistemic rule, opening doctrinal description, central procedure and visible safeguards. This is not a line-by-line audit of every instruction, all subsections, or all source references."
 }
