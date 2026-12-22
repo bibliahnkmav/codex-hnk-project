@@ -29,4 +29,6 @@ Esse bloqueio pertence ao consumidor web, não ao núcleo do Codex. Não invalid
 
 ## 4. Diretriz para as próximas entregas
 
+PR #110 foi integrado em 2026-12-22 (merge commit `3bfd641f0f3e30733b4420f1f14ed7665c6b298d`) antes da conclusão deste registro. O merge integrou o lockfile e servidor estático de teste, entre outros ajustes de suporte, mas não criou `apps/web-static` nem concluiu o build/export. O CI pós-merge falhou no build de `apps/web` pelos Route Handlers privados `/api/research/artifacts` e `/api/correspondences`; o E2E de navegador não executou. A decisão repo-first posterga novas implementações de interface.
+
 A próxima recomendação deve identificar uma entrega substantiva do CODEX-HNK no repositório — conteúdo, pesquisa, modelo, governança ou contrato necessário — e mostrar progresso e pendências. Não iniciar outra frente de app apenas para manter a sequência de etapas.
