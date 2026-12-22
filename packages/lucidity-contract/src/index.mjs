@@ -90,3 +90,7 @@ export function createLucidityRecord(input) {
   assertLucidityRecord(record);
   return Object.freeze(record);
 }
+
+
+// Lucidity V2 is additive; the V1 API above remains unchanged.
+export * from './v2.mjs';
