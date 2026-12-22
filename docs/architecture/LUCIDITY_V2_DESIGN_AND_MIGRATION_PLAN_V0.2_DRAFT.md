@@ -236,24 +236,28 @@ A seleção de backend deverá garantir atomicidade real e priorizar execução 
 **Estado:** proposta publicada; aguarda decisão explícita do proprietário. Etapas 4 e 5 continuam não autorizadas. A proposta não altera DEC-011, schemas V0.3 ou V1, e não autoriza Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout. F-01 permanece aberto.
 
 
-## 16. Etapa 3 — autorização, backend e primeiro incremento (2026-12-22)
+## 16. Etapa 3 — Registry, Event Store, recuperação e backup (2026-12-22)
 
-O proprietário respondeu \`AS\` à proposta específica de Registry e Event Store. A autorização e a escolha do backend foram registradas na DEC-2026-12-22-013.
+A Etapa 3 foi autorizada por AS e formalizada na DEC-2026-12-22-013. O backend de referência é SQLite local por \`node:sqlite\`, com Node.js 22.21.0 fixado no CI. A API nativa está em Stability 1.1 — Active development; o risco e a ausência de serviço externo obrigatório estão documentados na decisão.
 
-**Backend de referência:** SQLite local por \`node:sqlite\`, com Node.js 22.21.x fixado no CI. A API nativa é classificada oficialmente como Stability 1.1 — Active development; essa limitação foi aceita e registrada como risco explícito. Não há serviço de banco externo obrigatório. O banco operacional local não é sincronizado como arquivo Git em tempo real.
+**Entregas concluídas:**
+- Registry transacional de IDs Record/Event por store.
+- Event Store append-only, protegido contra UPDATE, DELETE e INSERT OR REPLACE.
+- Escrita atômica Record+Event; rollback demonstrado após falha.
+- Controle de concorrência por expectedVersion/expectedDigest.
+- Idempotência vinculada ao payload e às precondições da atualização.
+- JCS/RFC 8785, SHA-256 do estado e changeSet por JSON Pointer.
+- Replay integral, replay por checkpoint validado e fallback para replay integral.
+- Backup consistente via API online SQLite e teste de reabertura/restauração.
+- Declarações TypeScript, README, testes e CI.
 
-**Primeiro incremento integrado pelo PR #101 (merge commit 755cd1be):**
-- registry transacional de IDs Record/Event por store;
-- escrita atômica de Record+Event;
-- Event Store append-only com triggers de proteção;
-- controle de versão, sequência, before/after digest e changeSet;
-- idempotência e conflito para chave reutilizada com payload diferente;
-- canonicalização JCS/RFC 8785 e SHA-256 do estado Record;
-- replay integral e checkpoints verificáveis;
-- testes automatizados e CI V2 ampliado.
+**Evidência final:** run 51050109244 — SUCCESS; 21 testes de schema, 24 do núcleo, 15 do Registry/Event Store/recovery e TypeScript aprovados. A suíte V1 informativa teve 5/7 aprovações e duas falhas legadas conhecidas, sem bloquear o gate V2.
 
-**Validação observada no PR #101:** CI V2 SUCCESS no run 51048361905: 21 testes de schema, 24 testes de núcleo, 7 testes do store e TypeScript aprovados. A suíte V1 informativa apresentou 5/7 (duas falhas legadas conhecidas), sem bloquear o gate V2. O PR #101 foi integrado no merge commit 755cd1be.\n\n**Resultado do PR #102:** integrado pelo merge commit \`e085118d9579b6bc634464eeee811310e8389f58\`. O run 51048828732 aprovou 21 testes de schema, 24 de núcleo, 12 do store e TypeScript; V1 permaneceu informativo com 5/7.
+**Pull requests integrados:** #101, #102, #103 e #105. O PR #104 foi fechado sem merge por base não alinhada; seu conteúdo foi reaplicado no #105.
 
-**Hardening adicional no PR #103:** encapsulamento privado da conexão SQLite, uso de conexões independentes nos testes, proteção contra \`INSERT OR REPLACE\` no Event Store, segurança de JSON Pointer para \`__proto__\`, idempotência vinculada à versão/digest esperado e validação do busy timeout. O run 51049236218 aprovou 21 testes de schema, 24 de núcleo, 12 do store e TypeScript. PR #103 aguarda integração.
+Relatório: \`../audits/LUCIDITY_V2_STAGE3_REGISTRY_EVENT_STORE_IMPLEMENTATION_REPORT_2026-12-22.md\`.
+Registro: \`../governance/chat-history/CHAT-2026-12-22-040-LUCIDITY-V2-STAGE3-RECOVERY-CLOSEOUT.md\`.
 
-**Limites restantes:** PR #103 precisa ser integrado. Depois, concluir checkpoint como via de recuperação otimizada e revisar procedimentos de backup/restauração testados. O replay integral já existe; checkpoints são criados e verificados, mas ainda não são usados como ponto de partida de replay. A Etapa 3 ainda não está concluída. Não há integração de consumidores, migração V1, Bridge, Telemetry, APIs ou UI. F-01 permanece aberto.
+**Estado:** ETAPA 3 CONCLUÍDA NO ESCOPO DA DEC-013. O replay por checkpoint confia no checkpoint previamente validado como estado inicial; \`replay(recordId)\` continua disponível para auditoria integral. O banco SQLite é operacional local, não um arquivo Git sincronizado em tempo real.
+
+**Limites:** F-01 permanece aberto até integração sistêmica. Etapa 4 (Bridge, Telemetry, APIs, UI e consumidores) e Etapa 5 (migração/rollout) não estão autorizadas. Próximo gate permitido: preparar proposta específica da Etapa 4, sem iniciar implementação.
