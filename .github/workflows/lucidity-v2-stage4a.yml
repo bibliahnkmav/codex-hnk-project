@@ -1,0 +1,64 @@
+name: Lucidity V2 Stage 4A Bridge and Telemetry
+
+on:
+  push:
+    paths:
+      - "packages/lucidity-bridge/**"
+      - "packages/lucidity-telemetry/**"
+      - "packages/lucidity-contract/**"
+      - "packages/claim-dossier/**"
+      - "packages/evidence-review-gate/**"
+      - ".github/workflows/lucidity-v2-stage4a.yml"
+  pull_request:
+    paths:
+      - "packages/lucidity-bridge/**"
+      - "packages/lucidity-telemetry/**"
+      - "packages/lucidity-contract/**"
+      - "packages/claim-dossier/**"
+      - "packages/evidence-review-gate/**"
+      - ".github/workflows/lucidity-v2-stage4a.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bridge-telemetry-v2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.1.0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.21.0
+          cache: pnpm
+      - name: Install workspace dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Install pinned JSON Schema test tools outside the repository
+        run: |
+          npm install --prefix "$RUNNER_TEMP/lucidity-tools" --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1 typescript@5.8.3
+          mkdir -p node_modules
+          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/ajv" node_modules/ajv
+          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/ajv-formats" node_modules/ajv-formats
+          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/fast-uri" node_modules/fast-uri
+          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/fast-deep-equal" node_modules/fast-deep-equal
+          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/fast-json-stable-stringify" node_modules/fast-json-stable-stringify
+          ln -s "$RUNNER_TEMP/lucidity-tools/node_modules/json-schema-traverse" node_modules/json-schema-traverse
+      - name: Validate normative V2 schemas and fixtures
+        run: pnpm --filter @hnk/lucidity-contract test:v2-contract
+      - name: Test V2 Record/Event core and Store
+        run: pnpm --filter @hnk/lucidity-contract test:v2-core && pnpm --filter @hnk/lucidity-contract test:v2-store
+      - name: Test Telemetry V1 and V2 surfaces
+        run: pnpm --filter @hnk/lucidity-telemetry test
+      - name: Test Bridge V1 regression and V2 end-to-end integration
+        run: pnpm --filter @hnk/lucidity-bridge test
+      - name: Typecheck public V2 contract types
+        run: pnpm --filter @hnk/lucidity-contract typecheck:v2
+      - name: Run legacy contract V1 tests (informational)
+        continue-on-error: true
+        run: pnpm --filter @hnk/lucidity-contract test
