@@ -165,6 +165,10 @@ Foram corrigidas generalizações sobre as permutações de Shin na Part I, os s
 
 Proposta não aprovada de texto hebraico e tradução portuguesa de estudo para as três Mães, com distinção entre testemunho Hagalil, Part I, Gra e Saadyana. A tradução e as decisões lexicais permanecem abertas até o cotejo crítico com Hayman e Bar-Asher. [Consultar o documento de trabalho](../SEFER-YETZIRAH-THREE-MOTHERS-CRITICAL-TRANSLATION-STAGE-XXXIX-F-001.md).
 
+### Fase XXXIX-G — colação crítica das Três Mães
+
+Iniciada a preparação do cotejo direto dos testemunhos K (Short), A (Long) e C (Genizá/Saadyana) de Hayman, em diálogo com a proposta de Bar-Asher (2023). A tradução XXXIX-F está aprovada apenas como preliminar de trabalho. A matriz de variantes permanece aberta até acesso e conferência das leituras. [Consultar relatório de colação](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
