@@ -177,3 +177,20 @@ readiness is not claimed until transaction rollback, multi-connection
 concurrency, replay corruption detection, checkpoint verification, and CI
 have all been exercised and reported. The API remains separate from V1 and
 does not integrate Bridge, Telemetry, public APIs, UI, consumers, or migration.
+
+
+### Checkpoint replay and consistent backup
+
+\`replayFromCheckpoint(recordId, eventSequence)\` verifies the stored checkpoint
+against its canonical Record digest and the Event at that sequence, then replays
+only later Events. If the checkpoint is missing or invalid, it falls back to a
+full replay from the beginning of the Event log. A checkpoint is a recovery
+optimization, not a replacement for the append-only log. Use \`replay(recordId)\`
+for a full-history integrity pass; checkpoint-based replay trusts the validated
+checkpoint as its starting state and does not re-audit earlier Events on each run.
+
+\`backupTo(destination)\` uses Node's SQLite online backup API, producing a
+consistent database copy while the source connection is open. Restore validation
+should open the backup as a new store and verify Records by replay before using
+it as the active local database. Do not copy an open SQLite file and its WAL/SHM
+files manually, and do not commit operational database files to Git.
