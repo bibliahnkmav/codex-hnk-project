@@ -2,7 +2,7 @@
 
 - **Data:** 2026-12-22
 - **Elemento CODEX:** Lucidity V2 — Etapa 3: Registry e Event Store
-- **Estado:** PR #101 E PR #102 INTEGRADOS; CI V2 APROVADO; HARDENING FINAL NO PR #103.
+- **Estado:** ETAPA 3 CONCLUÍDA; PRs #101, #102, #103 e #105 INTEGRADOS; CI FINAL SUCCESS.
 - **Repositório:** \`bibliahnkmav/codex-hnk-project\`
 - **PR:** https://github.com/bibliahnkmav/codex-hnk-project/pull/101
 
@@ -36,50 +36,31 @@ O PR #101 foi integrado pelo merge commit 755cd1be4bb31b56df677014afd6286640c483
 
 ## 5. Resultado do PR #101
 
-O PR #101 foi integrado pelo merge commit \`755cd1be4bb31b56df677014afd6286640c48368\`.
-
-Run 51048361905:
-- schemas/fixtures: 21 aprovados;
-- núcleo Record/Event: 24 aprovados;
-- store: 7 aprovados;
-- TypeScript: aprovado;
-- V1 informativo: 5 aprovados, 2 falhas legadas conhecidas (HNK_APPROVED sem canonDecision), sem bloquear o gate V2.
+O PR #101 foi integrado pelo merge commit \`755cd1be4bb31b56df677014afd6286640c48368\`. CI run 51048361905: 21 testes de schema, 24 de núcleo, 7 do store e TypeScript aprovados. V1 informativo: 5/7, duas falhas legadas conhecidas.
 
 ## 6. Resultado do PR #102
 
-O PR #102 foi integrado pelo merge commit \`e085118d9579b6bc634464eeee811310e8389f58\`.
+O PR #102 foi integrado pelo merge commit \`e085118d9579b6bc634464eeee811310e8389f58\`. Incluiu declarações TypeScript e testes ampliados de rollback, lock entre conexões, corrupção, JCS Unicode e JSON Pointer. CI run 51048828732: 21 schema, 24 núcleo, 12 store e TypeScript aprovados.
 
-Incluiu a declaração TypeScript do subpath e ampliou testes para rollback, lock entre conexões SQLite, corrupção de Event/checkpoint, Unicode JCS e JSON Pointer. O run 51048828732 concluiu SUCCESS:
-- schemas/fixtures: 21 aprovados;
-- núcleo: 24 aprovados;
-- store: 12 aprovados;
-- TypeScript: aprovado;
-- V1 informativo: 5/7, duas falhas legadas conhecidas.
+## 7. Hardening do PR #103
 
-## 7. Hardening adicional no PR #103
+O PR #103 foi integrado antes da recuperação. Encapsulou a conexão SQLite como campo privado, adicionou proteção contra INSERT OR REPLACE, testou conexões independentes, tratou \`__proto__\` como dado JSON e vinculou idempotência a expectedVersion/expectedDigest. CI run 51049236218: 21 schema, 24 núcleo, 12 store e TypeScript aprovados.
 
-O PR #103 contém:
-- conexão SQLite encapsulada como campo privado;
-- testes usando conexões independentes, sem acesso público à conexão interna;
-- trigger BEFORE INSERT para impedir INSERT OR REPLACE de regravar Events, inclusive em conexões com recursive_triggers desabilitado;
-- proteção de JSON Pointer contra mutação de protótipo via \`__proto__\`;
-- idempotência vinculada a expectedVersion e expectedDigest;
-- retorno \`replayed=true\` em repetição idempotente;
-- validação do busyTimeoutMs.
+## 8. Recuperação e backup do PR #105
 
-O run 51049236218 concluiu SUCCESS:
-- schemas/fixtures: 21 aprovados;
-- núcleo: 24 aprovados;
-- store: 12 aprovados;
-- TypeScript: aprovado;
-- V1 informativo: 5/7, duas falhas legadas conhecidas.
+O PR #105 foi integrado pelo merge commit \`1a0eae6dafbb7c68acafa54a671eb03aac6e8f78\`.
+- \`replayFromCheckpoint\` valida checkpoint e Event âncora, aplica eventos posteriores e faz fallback para replay integral.
+- \`backupTo\` usa a API online backup do SQLite.
+- Testes abrem a cópia de backup como novo store e validam o Record por replay.
 
-O PR #103 aguarda integração. Os commits mais recentes ainda não fazem parte do branch principal até merge.
+CI final run 51050109244: 21 testes de schema, 24 de núcleo, 15 do store/recovery e TypeScript aprovados. Workflow SUCCESS. V1 informativo: 5/7, duas falhas legadas conhecidas.
 
-## 8. Salvaguardas e pendências
+O PR #104 foi fechado sem merge porque sua branch não herdava a hardening do PR #103; o conteúdo foi reaplicado na branch correta e integrado pelo PR #105.
 
-Schemas normativos V0.3 e DEC-011 permanecem inalterados. Lucidity V1 e seus testes permanecem separados. Não foram iniciadas Etapas 4 ou 5, Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout.
+## 9. Salvaguardas e estado
 
-Ainda falta concluir a via de recuperação otimizada por checkpoint e documentar procedimentos de backup/restauração testados. O replay integral já existe; checkpoints são criados e verificados, mas ainda não são usados como ponto de partida de replay. A Etapa 3 não está concluída e F-01 permanece aberto.
+Schemas normativos V0.3 e DEC-011 permanecem inalterados. Lucidity V1 permanece preservada. Não foram iniciadas Etapas 4 ou 5, Bridge, Telemetry, APIs, UI, consumidores, migração, escrita dupla ou rollout.
 
-**Conclusão:** PR #101 e PR #102 integrados; CI V2 aprovado. PR #103 contém hardening adicional validado em CI e aguarda merge. A Etapa 3 continua EM ANDAMENTO.
+A Etapa 3 está concluída no escopo da DEC-013. F-01 permanece aberto até integração sistêmica nas etapas futuras. O relatório final está em \`docs/audits/LUCIDITY_V2_STAGE3_REGISTRY_EVENT_STORE_IMPLEMENTATION_REPORT_2026-12-22.md\`.
+
+**Conclusão:** Registry, Event Store, atomicidade, idempotência, replay, checkpoints e backup foram implementados e validados no CI V2. Próximo gate permitido: preparar proposta da Etapa 4, sem iniciar sua implementação antes de nova autorização.
