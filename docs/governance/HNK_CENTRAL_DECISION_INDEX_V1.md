@@ -85,6 +85,8 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-031 — Revisão crítica Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-031-LUCIDITY-V2-V0.3-CROSS-REVIEW.md) | REGISTRO PUBLICADO | Registra AS, achados, correções, limites de validação e próximo gate de aprovação normativa. |
 | [DEC-011 — Aprovação normativa Lucidity V2 V0.3](DEC-2026-12-22-011-LUCIDITY-V2-V0.3-NORMATIVE-APPROVAL.md) | APROVADA | Aprova o contrato documental Record/Event V0.3; não autoriza implementação, migração ou rollout. |
 | [CHAT-032 — Aprovação normativa Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-032-LUCIDITY-V2-V0.3-NORMATIVE-APPROVAL.md) | REGISTRO PUBLICADO | Registra AS, decisão normativa, escopo aprovado, limites e próximos gates separados. |
+| [Proposta de autorização de implementação Lucidity V2 V0.1](../architecture/LUCIDITY_V2_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md) | DRAFT — AGUARDA DECISÃO | Recomenda autorizar somente validação formal Draft 2020-12 e testes dos schemas Record/Event; etapas posteriores não autorizadas. |
+| [CHAT-033 — Proposta de autorização de implementação Lucidity V2](chat-history/CHAT-2026-12-22-033-LUCIDITY-V2-IMPLEMENTATION-AUTHORIZATION-PROPOSAL.md) | REGISTRO PUBLICADO | Registra AS para preparação da proposta, escopo, limites e gate de autorização pendente. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
