@@ -44,10 +44,16 @@ jobs:
       - name: Enable pnpm
         run: |
           corepack enable
-          corepack prepare pnpm@12.1.0 --activate
+          corepack prepare pnpm@12.22.0 --activate
 
       - name: Install workspace dependencies
         run: pnpm install --frozen-lockfile
+
+      - name: Install workspace dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Test static export server
+        run: node --test apps/web/scripts/serve-static.test.mjs
 
       - name: Build Web application
         run: pnpm --filter @hnk/web build
@@ -58,12 +64,12 @@ jobs:
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: Start production Web server
+      - name: Serve static export
         run: |
-          pnpm --filter @hnk/web exec next start --hostname 127.0.0.1 --port 3000 > /tmp/day001-web.log 2>&1 &
+          STATIC_EXPORT_DIR=apps/web/out PORT=3000 node apps/web/scripts/serve-static.mjs > /tmp/day001-web.log 2>&1 &
           echo $! > /tmp/day001-web.pid
           for attempt in $(seq 1 60); do
-            if curl --fail --silent http://127.0.0.1:3000/day-001 > /dev/null; then
+            if curl --fail --silent http://127.0.0.1:3000/day-001/ > /dev/null; then
               exit 0
             fi
             sleep 2
