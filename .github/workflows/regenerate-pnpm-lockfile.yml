@@ -43,18 +43,15 @@ jobs:
 
       - name: Validate workspace importer coverage
         run: |
-          node --input-type=module <<'NODE'
-          import fs from 'node:fs';
-          import YAML from 'yaml';
-          const lock = YAML.parse(fs.readFileSync('pnpm-lock.yaml', 'utf8'));
-          const importers = Object.keys(lock.importers ?? {});
-          const packages = Object.keys(lock.packages ?? {});
-          const snapshots = Object.keys(lock.snapshots ?? {});
-          console.log(JSON.stringify({importers: importers.length, packages: packages.length, snapshots: snapshots.length, importerNames: importers}, null, 2));
-          if (importers.length < 57 || packages.length < 10 || snapshots.length < 10) {
-            throw new Error('Lockfile does not cover the expected 57 workspace projects and dependency graph.');
-          }
-          NODE
+          ruby <<'RUBY'
+          require 'yaml'
+          lock = YAML.load_file('pnpm-lock.yaml')
+          importers = (lock['importers'] || {}).keys
+          packages = (lock['packages'] || {}).keys
+          snapshots = (lock['snapshots'] || {}).keys
+          puts({importers: importers.length, packages: packages.length, snapshots: snapshots.length, importer_names: importers}.to_yaml)
+          abort 'Lockfile does not cover the expected 57 workspace projects and dependency graph.' if importers.length < 57 || packages.length < 10 || snapshots.length < 10
+          RUBY
 
       - name: Prove frozen installation in a clean runner
         run: pnpm install --frozen-lockfile --ignore-scripts
