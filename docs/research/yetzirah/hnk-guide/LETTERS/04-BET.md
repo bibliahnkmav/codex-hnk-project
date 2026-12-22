@@ -14,7 +14,7 @@
 - **Estado da verificação:** edição e tabela identificadas; testemunhos manuscritos e aparato crítico pendentes.
 - **Limite da evidência:** não universalizar estas correspondências para todas as recensões do *Sefer Yetzirah*.
 
-## ## Camada textual
+## Camada textual
 
 **Recensão de trabalho:** versão curta, conforme a tabela de correspondências de Aryeh Kaplan adotada nesta sequência editorial.
 
