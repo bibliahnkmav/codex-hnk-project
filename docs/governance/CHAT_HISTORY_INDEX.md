@@ -69,3 +69,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-B: tabela sinótica das Três Mães](chat-history/CHAT-2026-12-22-006-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE.md)
 
 - [2026-12-22 — Cotejo das recensões Longa e Saadyana, Três Mães §§23–26](chat-history/CHAT-2026-12-22-007-YETZIRAH-LONG-SAADYAN-COLLATION.md)
+
+- [2026-12-22 — Fase XXXIX-D: correspondências das Três Mães (§§27–34)](chat-history/CHAT-2026-12-22-008-YETZIRAH-THREE-MOTHERS-27-34.md)
