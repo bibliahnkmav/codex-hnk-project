@@ -155,6 +155,10 @@ Há documentos que registram o uso de arquivos fornecidos pelo responsável pelo
 
 A presença de relatórios de acesso, proveniência ou aquisição **não significa** que todos os PDFs, livros integrais, imagens de manuscritos ou arquivos de evidência estejam versionados neste repositório. A árvore consultada confirma os documentos de registro, não a posse ou disponibilidade permanente de cada fonte externa.
 
+## 6.1 Aprofundamento das Três Mães — Fase XXXIX-A
+
+O relatório `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md` foi ampliado com leitura de Hayman §§23–25. O §23 é atestado em todos os manuscritos colacionados com texto quase uniforme; §§24–25 apresentam divergências e reorganizações recensionais. Foi corrigida a tradução provisória da balança para refletir כף זכות / כף חובה. A inspeção direta dos manuscritos e o cotejo integral de Lipiner continuam pendentes. Nenhuma ficha HNK foi alterada.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
