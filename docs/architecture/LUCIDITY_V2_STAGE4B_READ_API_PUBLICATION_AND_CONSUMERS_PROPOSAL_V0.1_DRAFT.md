@@ -142,8 +142,8 @@ A execução de 4B.2 só será proposta após 4B.1 demonstrar uma publicação s
 
 - Etapas 1–3: concluídas.
 - Etapa 4A: concluída e integrada na main pelo PR #106.
-- Etapa 4B.1: concluída e integrada pelo PR #107; CI SUCCESS.\n- Etapa 4B.2: proposta específica publicada em `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_AND_DAY001_UI_PROPOSAL_V0.1_DRAFT.md`; aguarda AS de implementação.
-- Etapa 4B.2: não autorizada — consumidores e UI.
+- Etapa 4B.1: concluída e integrada pelo PR #107; CI SUCCESS.
+- Etapa 4B.2: proposta específica publicada em `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_AND_DAY001_UI_PROPOSAL_V0.1_DRAFT.md`; aguarda AS de implementação.
 - Etapa 5: não autorizada — migração e rollout.
 - F-01: permanece aberto até a integração sistêmica e a conformidade dos consumidores serem demonstradas.
 
