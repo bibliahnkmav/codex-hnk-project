@@ -72,12 +72,13 @@ export function applyLucidityChangeSet(source,changes) {
   return root;
 }
 function validate(fn,value,label){const r=fn(value);if(r===true||r?.valid===true)return;fail('SCHEMA_VALIDATION_FAILED',label+' failed schema validation.',{errors:r?.errors??fn.errors??[]});}
-function hashPayload(record,event){return lucidityStateDigest({record,event});}
+function hashPayload(record,event,context={}){return lucidityStateDigest({record,event,context});}
 
 export class LuciditySqliteStore {
   #db;
   constructor({path,validateRecord,validateEvent,busyTimeoutMs=5000}) {
     need(typeof path==='string'&&path.length,'STORE_PATH_REQUIRED','Database path required.');
+    need(Number.isSafeInteger(busyTimeoutMs)&&busyTimeoutMs>=0,'INVALID_BUSY_TIMEOUT','busyTimeoutMs must be a non-negative safe integer.');
     need(typeof validateRecord==='function'&&typeof validateEvent==='function','VALIDATORS_REQUIRED','Record/Event validators required.');
     this.validateRecord=validateRecord;this.validateEvent=validateEvent;
     this.#db=new DatabaseSync(path,{timeout:busyTimeoutMs,enableForeignKeyConstraints:true});
@@ -94,7 +95,7 @@ export class LuciditySqliteStore {
   }
   close(){this.#db.close();}
   tx(fn){this.#db.exec('BEGIN IMMEDIATE');try{const v=fn();this.#db.exec('COMMIT');return v;}catch(e){if(this.#db.isTransaction)this.#db.exec('ROLLBACK');throw e;}}
-  idem(key,digest){const r=this.#db.prepare('SELECT payload_digest,result_json FROM idempotency WHERE idempotency_key=?').get(key);if(!r)return null;need(r.payload_digest===digest,'IDEMPOTENCY_KEY_REUSED','Idempotency key reused with different content.');return JSON.parse(r.result_json);}
+  idem(key,digest){const r=this.#db.prepare('SELECT payload_digest,result_json FROM idempotency WHERE idempotency_key=?').get(key);if(!r)return null;need(r.payload_digest===digest,'IDEMPOTENCY_KEY_REUSED','Idempotency key reused with different content.');return {...JSON.parse(r.result_json),replayed:true};}
   saveIdem(key,digest,result,now){this.#db.prepare('INSERT INTO idempotency VALUES(?,?,?,?)').run(key,digest,JSON.stringify(result),now);}
   register(id,type,now){try{this.#db.prepare('INSERT INTO id_registry VALUES(?,?,?)').run(id,type,now);}catch(e){if(String(e.message).includes('UNIQUE'))fail('ID_COLLISION','Identifier already registered: '+id);throw e;}}
   createRecord(record,event,{idempotencyKey}={}) {
@@ -117,7 +118,7 @@ export class LuciditySqliteStore {
   appendEvent(next,event,{idempotencyKey,expectedVersion,expectedDigest}={}) {
     need(typeof idempotencyKey==='string'&&idempotencyKey.length,'IDEMPOTENCY_KEY_REQUIRED','idempotencyKey required.');
     validate(this.validateRecord,next,'Record');validate(this.validateEvent,event,'Event');
-    const pd=hashPayload(next,event),now=new Date().toISOString();
+    const pd=hashPayload(next,event,{expectedVersion,expectedDigest}),now=new Date().toISOString();
     return this.tx(()=>{
       const prior=this.idem(idempotencyKey,pd);if(prior)return prior;
       const row=this.#db.prepare('SELECT body_json,version,state_digest FROM records WHERE record_id=?').get(event.recordId);
