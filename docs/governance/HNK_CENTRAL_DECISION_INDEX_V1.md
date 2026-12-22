@@ -96,6 +96,8 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-036 — Implementação da Etapa 2](chat-history/CHAT-2026-12-22-036-LUCIDITY-V2-STAGE2-IMPLEMENTATION.md) | REGISTRO PUBLICADO | Registra autorização AS, implementação, CI SUCCESS e limites preservados. |
 | [DEC-012 — Autorização da Etapa 2 Lucidity V2](DEC-2026-12-22-012-LUCIDITY-V2-STAGE2-AUTHORIZATION.md) | APROVADA | Autoriza tipos públicos e núcleo Record/Event V2; exclui Etapas 3–5, integrações e migração. |
 | [Relatório de implementação Lucidity V2 — Etapa 2](../audits/LUCIDITY_V2_STAGE2_CORE_IMPLEMENTATION_REPORT_2026-12-22.md) | ETAPA 2 CONCLUÍDA — CI V2 APROVADO | 21 testes schema, 24 testes de núcleo, TypeScript aprovado; duas falhas V1 informativas preservadas. |
+| [Proposta de autorização Lucidity V2 — Etapa 3: Registry e Event Store](../architecture/LUCIDITY_V2_STAGE3_IMPLEMENTATION_AUTHORIZATION_PROPOSAL_V0.1_DRAFT.md) | DRAFT — AGUARDA DECISÃO | Propõe registry, Event Store append-only, transação atômica, idempotência, replay e checkpoints; não autoriza implementação até decisão específica. |
+| [CHAT-037 — Proposta de autorização da Etapa 3](chat-history/CHAT-2026-12-22-037-LUCIDITY-V2-STAGE3-AUTHORIZATION-PROPOSAL.md) | REGISTRO PUBLICADO | Registra AS para preparar a proposta e esclarece que a implementação ainda aguarda autorização explícita. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
