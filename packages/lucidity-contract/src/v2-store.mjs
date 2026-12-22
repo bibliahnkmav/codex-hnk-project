@@ -1,5 +1,6 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { DatabaseSync, backup as sqliteBackup } from 'node:sqlite';
+import { resolve } from 'node:path';
 
 export class LucidityStoreError extends Error {
   constructor(code, message, details = {}) { super(message); this.name = 'LucidityStoreError'; this.code = code; this.details = details; }
@@ -200,7 +201,7 @@ export class LuciditySqliteStore {
   }
   async backupTo(destination) {
     need(typeof destination==='string'&&destination.length>0,'BACKUP_PATH_REQUIRED','Backup destination is required.');
-    need(destination!==this.#path,'BACKUP_DESTINATION_IS_SOURCE','Backup destination must differ from the active database path.');
+    need(destination!==':memory:'&&(this.#path===':memory:'||resolve(destination)!==this.#path),'BACKUP_DESTINATION_IS_SOURCE','Backup destination must differ from the active database path.');
     return sqliteBackup(this.#db,destination);
   }
   verifyCheckpoints(id){
