@@ -1,9 +1,9 @@
 # Lucidity V2 — Proposta da Etapa 4B: publicação de leitura, consumidores e UI V0.1
 
 - **Data:** 2026-12-22
-- **Estado:** PROPOSTA DOCUMENTAL — AGUARDA DECISÃO EXPLÍCITA
+- **Estado:** PROPOSTA HISTÓRICA — 4B.1 CONCLUÍDA; 4B.2 DESDOBRADA EM PROPOSTA ESPECÍFICA
 - **Base normativa:** DEC-011 (Record/Event V0.3)
-- **Etapa anterior:** 4A concluída e integrada pelo PR #106
+- **Etapa anterior:** 4A e 4B.1 concluídas e integradas pelos PRs #106 e #107
 - **Repositório:** `bibliahnkmav/codex-hnk-project`
 
 ## 1. Objetivo
@@ -142,9 +142,9 @@ A execução de 4B.2 só será proposta após 4B.1 demonstrar uma publicação s
 
 - Etapas 1–3: concluídas.
 - Etapa 4A: concluída e integrada na main pelo PR #106.
-- Etapa 4B.1: proposta documental publicada; aguarda AS específico.
+- Etapa 4B.1: concluída e integrada pelo PR #107; CI SUCCESS.\n- Etapa 4B.2: proposta específica publicada em `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_AND_DAY001_UI_PROPOSAL_V0.1_DRAFT.md`; aguarda AS de implementação.
 - Etapa 4B.2: não autorizada — consumidores e UI.
 - Etapa 5: não autorizada — migração e rollout.
 - F-01: permanece aberto até a integração sistêmica e a conformidade dos consumidores serem demonstradas.
 
-**Recomendação final:** aprovar primeiro 4B.1. É o caminho que respeita o app estático, mantém o GitHub como centro, protege o Store e impede publicação acidental de conteúdo não liberado.
+**Atualização de estado:** a 4B.1 foi concluída pelo PR #107. A proposta original permanece como registro histórico da divisão de escopo; a proposta específica da 4B.2 está em `LUCIDITY_V2_STAGE4B2_STATIC_CONSUMER_AND_DAY001_UI_PROPOSAL_V0.1_DRAFT.md`. A 4B.2 aguarda decisão própria.
