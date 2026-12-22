@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://hnk.local/schemas/lucidity-record-v2.schema.json",
+  "$id": "https://hnk.local/schemas/lucidity-record-v2.schema.v0.3-draft.json",
   "title": "HNK Lucidity Record V2 V0.3 (candidate)",
   "description": "V0.3 candidate; not normative until owner approval. Explicit review, authority and migration semantics; no epistemic or authority inference.",
   "type": "object",
@@ -538,6 +538,9 @@
             "properties": {
               "outcome": {
                 "const": "REJECTED"
+              },
+              "decidedBy": {
+                "const": "TW"
               }
             }
           }
@@ -564,6 +567,9 @@
             "properties": {
               "outcome": {
                 "const": "SUPERSEDED"
+              },
+              "decidedBy": {
+                "const": "TW"
               }
             },
             "required": [
@@ -587,7 +593,10 @@
       "then": {
         "properties": {
           "reviewStatus": {
-            "const": "REVIEWED"
+            "enum": [
+              "REVIEWED",
+              "REJECTED_AT_SCOPE"
+            ]
           }
         }
       }
@@ -676,6 +685,9 @@
             "properties": {
               "outcome": {
                 "const": "REVOKED"
+              },
+              "decidedBy": {
+                "const": "TW"
               }
             },
             "required": [
