@@ -3,7 +3,7 @@ name: Regenerate and validate pnpm workspace lockfile
 on:
   push:
     branches:
-      - feat/lucidity-v2-stage4b2
+      - feat/lucidity-v2-stage4b2-followup
     paths:
       - ".github/workflows/regenerate-pnpm-lockfile.yml"
       - "package.json"
@@ -26,7 +26,7 @@ jobs:
       - name: Check out authorized feature branch
         uses: actions/checkout@v4
         with:
-          ref: feat/lucidity-v2-stage4b2
+          ref: feat/lucidity-v2-stage4b2-followup
           fetch-depth: 0
 
       - name: Set up Node.js 22
@@ -79,4 +79,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add pnpm-lock.yaml
           git commit -m "build: regenerate complete pnpm workspace lockfile"
-          git push origin HEAD:feat/lucidity-v2-stage4b2
+          git push origin HEAD:feat/lucidity-v2-stage4b2-followup
