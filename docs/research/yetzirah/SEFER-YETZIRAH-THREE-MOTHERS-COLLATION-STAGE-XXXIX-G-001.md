@@ -255,6 +255,40 @@ PDF institucional: https://jstudies.huji.ac.il/sites/default/files/jstudies/file
 
 A extração textual da p. 315 e do aparato foi consultada diretamente no PDF institucional. Falta ainda examinar o fac-símile em resolução suficiente e colacionar as imagens físicas/digitais dos testemunhos. A página impressa e o aparato são evidência editorial direta; não constituem, por si, prova de cada traço paleográfico dos manuscritos.
 
+
+## 2.12. Conferência visual do fac-símile — p. impressa 315 [85]
+
+Em 22/12/2026 foi aberta a página 315 diretamente no PDF institucional de *Tarbiz* 89/2 (2023), página PDF 89 (índice zero-based 88). A imagem da página permite conferir visualmente a passagem principal e corrigir erros da extração OCR.
+
+### Texto hebraico confirmado visualmente na edição
+
+“שלש אמות אש רוח מים תולדות שמים אש תולדות אויר רוח תולדות ארץ מים. אש למעלה ומים למטה רוח חקק מכריע בינתים. מה דוממת שין שורקת אלף חקק מכריע בינתים. אמש אותם בטבעת ומחולל זכר ונקבה. דע וחשב וצור שהאש נושא מים:”
+
+### Correção decisiva do OCR
+
+A leitura impressa é **זכר** (zachar, “masculino”), e não “בוכר”, como aparecia na extração OCR anterior. A expressão é visualmente legível como “זכר ונקבה” (“masculino e feminino”). A transcrição de trabalho deve, portanto, deixar de marcar essa palavra como duvidosa.
+
+A imagem também confirma a sequência “אותם בטבעת ומחולל” na linha principal. Sua interpretação sintática permanece aberta: a imagem resolve a leitura das letras, mas não determina sozinha o sentido preciso de “בטבעת” e “ומחולל”. Não traduzir automaticamente como “em um anel” ou “cria” sem examinar o aparato e o uso lexical no contexto.
+
+### Texto principal — tradução provisória revista
+
+“Três Mães: fogo, sopro e água. Do fogo [são] as origens dos céus; do sopro, as origens do ar; da água, as origens da terra. O fogo está acima e a água abaixo; o sopro foi gravado como mediador entre eles. [Quanto ao que é] silencioso, Shin sibila; Alef foi gravada como mediadora entre eles. AMSh [estão] unidos/selados em um anel e [são] formados como masculino e feminino. Sabe, considera e forma: o fogo sustenta a água.”
+
+A oração “AMSh [estão] unidos/selados em um anel e [são] formados como masculino e feminino” é uma proposta de tradução interpretativa, não uma equivalência lexical fechada. A palavra “בטבעת” pode remeter a anel/anelamento, e “מחולל” pode comportar sentidos de formação/produção; a construção precisa ser cotejada com variantes e paralelos antes de fixar a tradução final.
+
+### Aparato — limite da conferência visual atual
+
+A imagem confirma a existência do aparato crítico abaixo do texto principal e permite reconhecer as entradas numeradas §57 e §§59–62. A leitura de cada sigla e variante em corpo pequeno ainda requer ampliação/cotejo linha a linha; não se declara nesta etapa a transcrição integral do aparato. O resumo anterior dos testemunhos deve continuar classificado como leitura de trabalho até essa ampliação.
+
+### Estado metodológico atualizado
+
+- **Confirmado visualmente:** texto principal da edição impressa na p. 315; especialmente זכר ונקבה e אותם בטבעת ומחולל.
+- **Corrigido:** OCR “בוכר” → leitura impressa “זכר”.
+- **Ainda aberto:** sentido exato de בטבעת ומחולל; transcrição integral do aparato; colação independente dos fragmentos K, V, S e T.
+- **Não alegado:** inspeção paleográfica dos manuscritos originais. O que foi conferido é a página impressa da edição crítica de Bar-Asher.
+
+Fonte: https://jstudies.huji.ac.il/sites/default/files/jstudies/files/tarbiz_-_8902_-_book.pdf#page=89
+
 ## 3. Inventário dos testemunhos e o que ainda falta
 
 | Sigla Hayman | Recensão | Testemunho-base | Estado de conferência nesta fase |
