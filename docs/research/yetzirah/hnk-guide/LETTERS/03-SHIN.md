@@ -17,7 +17,7 @@
 - **Estado da verificação:** tradução portuguesa de trabalho identificada; paginação impressa e testemunho hebraico subjacente pendentes.
 - **Limite da evidência:** as correspondências são reportadas conforme Lipiner; não se afirma colação manuscrita independente.
 
-## ## Camada textual
+## Camada textual
 
 Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especialmente vv. 3, 4 e 8, Shin é associada ao Fogo. O v. 8 apresenta Shin entronizada no Fogo e, por ela, selados Céu no espaço, Calor no tempo e Cabeça no corpo.
 
