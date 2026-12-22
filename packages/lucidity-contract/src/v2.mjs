@@ -51,7 +51,10 @@ export function createLucidityV2Validators({ ajv, recordSchema, eventSchema }) {
   const registeredRecord = typeof ajv.getSchema === 'function'
     ? ajv.getSchema(LUCIDITY_V2_RECORD_SCHEMA_ID)
     : undefined;
-  if (!registeredRecord) ajv.addSchema(recordSchema);
+  if (registeredRecord) {
+    throw new TypeError('Use a fresh Ajv instance; the approved Record V2 schema identifier is already registered.');
+  }
+  ajv.addSchema(recordSchema);
 
   const validateRecordSchema = typeof ajv.getSchema === 'function'
     ? ajv.getSchema(LUCIDITY_V2_RECORD_SCHEMA_ID)
