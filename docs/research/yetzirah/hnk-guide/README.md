@@ -217,6 +217,10 @@ Na edição de Bar-Asher, o asterisco em “אמש *חותם בטבעת ומחו
 
 Oxford, Bodleian Library MS Pococke 256 é o único códice completo sobrevivente do comentário de Saadia ao *Kitāb al-Mabādi*; o texto hebraico do tratado está incorporado ao comentário judaico-árabe. O códice foi copiado em Bagdá no século XIII (Hayman: 1262; Bar-Asher: 1263), embora o comentário seja do século X (931). Hayman o identifica como testemunho Z. O rolo da Genizá (C) e Z são testemunhos independentes. A palavra *חותם em Bar-Asher é suplemento apoiado por Z, para preencher lacuna de C. A leitura publicada está confirmada, mas a inspeção paleográfica direta do fólio Oxford ainda não foi feita. [Relatório XXXIX-G, seção 2.16](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Correção de localização: fólios de Oxford e Harley
+
+A paginação 107a–110a é de British Library Harley 5510 (testemunho E), não de Oxford Bodleian Pococke 256 (testemunho Z). Hayman distingue expressamente os dois códices. O fólio de חותם em Oxford Z ainda não foi localizado; não atribuir paginação sem inspeção do manuscrito. [Relatório XXXIX-G, seção 2.17](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
