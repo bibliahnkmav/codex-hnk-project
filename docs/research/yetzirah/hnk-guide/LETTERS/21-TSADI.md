@@ -16,11 +16,11 @@ Esta proposta segue a versão curta de Aryeh Kaplan como referência de trabalho
 | Faculdade | Pensamento |
 | Signo | Aquário |
 | Mês | Shevat |
-| Parte do corpo | Kivah |
+| Parte do corpo | Kiva |
 
 Em *Sefer Yetzirah* 5:1, as doze faculdades são apresentadas nesta sequência: visão, audição, olfato, fala, paladar, união sexual, ação, movimento, ira, riso, pensamento e sono. Tsadi corresponde à décima primeira faculdade: pensamento (*thought*).
 
-Em 5:2, na tabela da versão curta, Tsadi é associada a Aquário, ao mês de Shevat e à parte do corpo transliterada por Kaplan como *kivah*. A grafia “kivah” é preservada aqui como forma da fonte de referência; não será convertida em equivalência anatômica moderna sem estudo filológico próprio.
+Em 5:2, na tabela da versão curta, Tsadi é associada a Aquário, ao mês de Shevat e à parte do corpo transliterada por Kaplan como *kiva*. A grafia “kiva” é preservada aqui como forma da fonte de referência; não será convertida em equivalência anatômica moderna sem estudo filológico próprio.
 
 ## 2. Camada interpretativa
 
@@ -73,7 +73,7 @@ Pensamento e sono são faculdades distintas na enumeração textual. Não se dev
 
 ## 5. Controle recensional e terminológico
 
-Esta ficha utiliza a correspondência da versão curta: pensamento, Aquário, Shevat e *kivah*. A forma transliterada *kivah* é mantida sem equivalência anatômica definitiva.
+Esta ficha utiliza a correspondência da versão curta: pensamento, Aquário, Shevat e *kiva*. A forma transliterada *kiva* é mantida sem equivalência anatômica definitiva.
 
 A versão Gra apresenta outra distribuição de faculdades e partes corporais para Tsadi. Por isso, suas correspondências não serão misturadas com a tabela curta adotada nesta sequência.
 
