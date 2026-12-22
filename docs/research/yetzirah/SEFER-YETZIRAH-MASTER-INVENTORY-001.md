@@ -171,6 +171,10 @@ Criada `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`, com c
 
 A tabela sinótica foi ampliada com consulta das colunas Short, Long e Saadyana na edição de Hayman. Foram registradas diferenças de conteúdo e distribuição em §§24–26 e corrigida qualquer leitura genealógica linear das recensões. A consulta é à edição digital pesquisável, não nova inspeção paleográfica dos manuscritos. Ver `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`.
 
+## 6.5 Fase XXXIX-D — correspondências e terminologia das Três Mães
+
+O relatório sinótico registra as correspondências cosmológicas e antropológicas de Alef, Mem e Shin, as permutações e os verbos de formação/selamento. Permanecem abertas decisões de tradução para רויה (revayah), נפש (nefesh) e גויה (geviyah), e a identificação recensional de Lipiner. Ver `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-001.md`, seções 13–16.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
