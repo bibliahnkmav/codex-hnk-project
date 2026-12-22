@@ -133,6 +133,10 @@ Diretório: `docs/research/yetzirah/`
 
 - `SEFER-YETZIRAH-22-LETTER-COLLATION-STAGE-XXXIX-001.md` — base documental e primeiros achados hebraicos de Bar-Asher (2023); colação letra a letra ainda pendente. A fase mantém as 22 fichas aprovadas sem alterações e distingue recensões, testemunhos, traduções e elaboração HNK.
 
+## 4.7 Colação preliminar das Três Mães — Fase XXXIX-A
+
+- `SEFER-YETZIRAH-THREE-MOTHERS-PRELIMINARY-COLLATION-STAGE-XXXIX-A-001.md` — comparação inicial de אמש em Bar-Asher, Hayman, Kaplan e Lipiner; limites de acesso e pendências declarados. Não representa colação crítica concluída e não altera fichas aprovadas.
+
 ## 5. Materiais relacionados fora da pasta principal
 
 - `docs/editorial-drafts/SEFER-YETZIRAH-LIVRO2-ERRATUM-PACKAGE-STAGE-XXX-001.md` — material editorial relacionado ao Livro 2; não é uma ficha aprovada do guia.
