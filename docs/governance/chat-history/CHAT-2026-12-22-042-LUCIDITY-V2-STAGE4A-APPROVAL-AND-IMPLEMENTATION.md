@@ -26,7 +26,7 @@ V1 preservada; schemas V0.3 intactos; sem API, UI, consumidores, migração, dua
 Implementação concluída na branch lucidity-v2-stage4a-bridge-telemetry e integrada na main pelo PR #106 (merge commit 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f):
 https://github.com/bibliahnkmav/codex-hnk-project/pull/106
 
-CI run 51054016849: SUCCESS.
+CI run 51054016849: SUCCESS; pós-merge na main, run 51054337628: SUCCESS.
 - Schemas/fixtures V0.3: 21/21.
 - Núcleo Record/Event V2: 24/24.
 - Registry/Event Store/recovery: 15/15.
