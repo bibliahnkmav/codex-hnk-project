@@ -227,6 +227,10 @@ A releitura ampliada do texto integral indexado do PDF institucional revelou que
 
 A análise lexical favorece חותם como particípio qal de חתם (“selar”) e בטבעת como instrumento (“com/por meio de um anel-sinete”), em paralelo à construção bíblica בְּטַבַּעַת הַמֶּלֶךְ (Ester 8:8, 10). ומחולל pode ser particípio piel de חולל, “produzir/fazer surgir/gerar”, com paralelos em Deuteronômio 32:18, Isaías 51:2 e Provérbios 25:23. בזכר ונקבה indica configuração masculina e feminina, sem definir por si só se o referente é biológico, simbólico ou cosmológico. Tradução provisória recomendada: “AMSh sela com um anel-sinete e faz surgir [as configurações] masculina e feminina.” A sintaxe com AMSh como sujeito coletivo é hipótese preferencial, não certeza. Ver relatório XXXIX-G, seção 2.14.
 
+## 6.19 Estatuto textual do suplemento *חותם
+
+Na edição de Bar-Asher, §4א8, lê-se “אמש *חותם בטבעת ומחולל בזכר ונקבה”. O asterisco remete à nota 56, p. 249 [19]: “השלמה על פי כ״י אוקספורד Poc. 256” (“suplementação segundo o manuscrito Oxford Poc. 256”). Assim, חותם foi suprido editorialmente com base nesse testemunho; não está preservado no ponto correspondente do fragmento da Genizá. Traduções que incluam “sela” devem assinalar o suplemento. Para uma transcrição diplomática da Genizá, manter lacuna/sinal de suplemento. A nota não resolve, sozinha, a forma exata do testemunho Oxford nem a relação com o texto do comentário de Saadia. Ver relatório XXXIX-G, seção 2.15.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
