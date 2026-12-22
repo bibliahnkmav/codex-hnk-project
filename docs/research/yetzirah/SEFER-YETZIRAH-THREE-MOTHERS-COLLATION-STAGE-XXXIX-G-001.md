@@ -22,12 +22,12 @@ A edição de A. Peter Hayman é a primeira edição crítica abrangente do Sêf
 
 Os testemunhos-base identificados nas informações bibliográficas e no estudo da edição:
 - **Short Recension:** Parma, Biblioteca Palatina, ms. 2784.14 (Ms K de Hayman).
-- **Long Recension:** Vaticano, BAV Vat. ebr. 299, fols. 66a–71b (Ms A de Hayman).
-- **Saadyan Recension:** rolo da Genizá de Cambridge, composto pelos fragmentos Taylor-Schechter K21/56 + Glass 32/5 + Glass 12/813 (Ms C de Hayman).
+- **Long Recension:** Vaticano, BAV Vat. ebr. 299 (Ms A de Hayman). O catálogo digital da Biblioteca Apostólica Vaticana descreve o Sêfer Yetzirá nos fólios 65r–71v; Bar-Asher menciona a cópia vaticana no contexto da tradição longa. O trecho relevante para a colação deve ser delimitado diretamente nas imagens, não apenas pelo intervalo geral do catálogo.
+- **Saadyan Recension:** rolo da Genizá do acervo Taylor-Schechter de Cambridge, com os fragmentos T-S K 21.56, T-S 32.5 e T-S 12.813 (Ms C de Hayman na identificação de trabalho). Bar-Asher descreve também outros testemunhos antigos da forma genizática; não reduzir a tradição inteira a esses três fragmentos.
 
 Hayman adverte que a tradição manuscrita é instável e que uma edição definitiva é inviável no estado atual da documentação. Prefere falar em “earliest recoverable text” (texto mais antigo recuperável), não “texto original”. Para ele, o denominador comum entre recensões permite em geral recuar a uma fase anterior aos manuscritos conservados, aproximadamente à segunda metade do século IX, mas não recuperar o autógrafo.
 
-**Limite de acesso desta etapa:** o preview público consultável da monografia disponibiliza sobretudo a introdução, não as páginas sinóticas completas do capítulo das Três Mães nem o aparato correspondente. Assim, este relatório não afirma ter conferido diretamente cada leitura de K, A e C nas páginas integrais de Hayman. Essa colação permanece pendente até acesso verificável ao texto integral ou a reproduções acadêmicas autorizadas dos testemunhos.
+**Limite de acesso a Hayman:** o preview público consultável da monografia disponibiliza sobretudo a introdução, não as páginas sinóticas completas do capítulo das Três Mães nem o aparato correspondente. Assim, não afirmamos ter conferido diretamente cada leitura de K, A e C nas páginas integrais de Hayman. Essa colação específica permanece pendente.
 
 ### 2.2. Bar-Asher (2023)
 
@@ -36,6 +36,49 @@ Avishai Bar-Asher, “ספר יצירה בנוסחו הקדום” [A forma anti
 Em artigo correlato, “The Earliest Version of Sefer Yeirah: Text, Format, Structure, and Genre” (*Aleph* 23/1–2, 2023, pp. 7–50), Bar-Asher propõe designar a tradição como “earliest Genizah-attested version” e argumenta que a forma antiga serviu de base para a reorganização posterior em Long, seguida da Short.
 
 **Cuidado metodológico:** a tese de Bar-Asher é uma proposta acadêmica fundamentada em evidência manuscrita, não autorização para chamar toda redação Saadyana posterior de “original”. O nome histórico “Saadyana” e a identificação da forma mais antiga atestada devem ser distinguidos. A cronologia proposta deve ser avaliada no detalhe do artigo e do apêndice experimental.
+
+
+## 2.3. Evidência documental adicional localizada em 22/12/2026
+
+### Artigo integral de Bar-Asher (Tarbiz 89/2, 2023)
+
+Foi localizado o artigo integral em página pública da Academia.edu, com extração textual extensa e indicação de PDF de 94 páginas. A versão também é referenciada no repositório institucional da Universidade Hebraica de Jerusalém, que fornece o PDF do volume de *Tarbiz*.
+
+O artigo permite confirmar diretamente:
+- o conjunto de testemunhos de Genizá considerados pelo estudo, incluindo a coleção Lewis-Gibson (Westminster College, Talmudica I 11), os fragmentos Cambridge Taylor-Schechter T-S K 21.56, T-S 32.5 e T-S 12.813, e os manuscritos Paris BnF héb. 763 e 770;
+- a existência de um rolo de Genizá com a forma antiga e a importância de distinguir a disposição lemmática dessa tradição da organização posterior em capítulos;
+- que o fragmento T-S 32.5 constitui a maior parte do rolo identificado, complementado pelos fragmentos T-S K 21.56 e T-S 12.813, conforme a discussão do artigo;
+- que a proposta de Bar-Asher não é simplesmente “Saadyana é original”: o autor propõe nomear a tradição de “forma mais antiga atestada na Genizá” e argumenta que a forma lemmática foi reorganizada na recensão longa, da qual a curta resultou por abreviação.
+
+O apêndice apresenta uma edição experimental dessa forma antiga, com nova divisão em unidades e indicação de lacunas, suprimentos e problemas de transmissão. Isso é evidência primária editorial muito mais útil do que apenas o resumo do artigo, mas continua sendo uma edição crítica moderna, não a imagem do manuscrito em si.
+
+**Cuidado:** a leitura OCR da página pública contém erros de reconhecimento em hebraico. Não copiar texto hebraico do OCR como transcrição diplomática. A edição impressa/PDF deve ser conferida visualmente nas páginas pertinentes antes de fixar cada palavra.
+
+### Manuscrito Vaticano Vat.ebr.299
+
+O catálogo oficial DigiVatLib confirma que o manuscrito Vat.ebr.299 contém o *Sefer Yetsirah* nos fólios 65r–71v e disponibiliza manifesto IIIF para visualização das imagens. O registro também informa restrições de reprodução: uso pessoal ou estudo e necessidade de autorização para publicação/reprodução. A referência de Hayman aos fólios específicos do capítulo deve ser conferida contra as imagens do manuscrito, sem assumir que o intervalo catalográfico inteiro corresponde ao capítulo III.
+
+**Estado:** testemunho identificado e visualizador oficial localizado; leitura paleográfica das unidades das Três Mães ainda não concluída nesta atualização.
+
+## 2.4. Revisão de nomenclatura e siglas
+
+A forma mais precisa para o conjunto Cambridge, conforme Bar-Asher, é:
+- T-S K 21.56
+- T-S 32.5
+- T-S 12.813
+
+Não usar “Glass 32/5” ou “Glass 12/813” como se fossem as únicas cotas, nem sugerir que o rolo inteiro se reduz a uma cota isolada. Manter a sigla C de Hayman apenas quando se estiver falando da identificação do testemunho-base na edição de Hayman; ao discutir o estudo de Bar-Asher, identificar as cotas físicas e a tradição genizática.
+
+## 2.5. Estado real do cotejo após a descoberta
+
+| Material | Acesso localizado | Leitura direta feita nesta atualização | Consequência |
+|---|---|---|---|
+| Hayman 2004, aparato sinótico | Preview da introdução e página editorial do livro | Não, páginas sinóticas não disponíveis no preview | K/A/C continuam pendentes |
+| Bar-Asher 2023, Tarbiz | Artigo integral com apêndice experimental em Academia.edu e PDF institucional do volume | Sim, estrutura, descrição dos testemunhos e argumento geral; OCR hebraico requer conferência visual | Base documental ampliada; ainda não equivale à colação diplomática das unidades das Três Mães |
+| Vat.ebr.299 | Visualizador oficial DigiVatLib e manifesto IIIF | Catálogo confirmado; leitura paleográfica do fólio não concluída | A Long tem testemunho digital acessível para próxima etapa |
+| Parma 2784 | Registro de catálogo e amostras paleográficas localizadas | Não foi localizado nesta atualização um visualizador completo do fólio do Sêfer Yetzirá | K permanece pendente |
+| Rolo Cambridge | Cotas identificadas no artigo de Bar-Asher | Não foi feita colação das imagens fragmentárias nesta atualização | C permanece pendente |
+
 
 ## 3. Inventário dos testemunhos e o que ainda falta
 
@@ -109,6 +152,11 @@ Para cada unidade pertinente do capítulo III:
 - HAYMAN, preview da introdução e metodologia editorial: https://api.pageplace.de/preview/DT0400.9783161587955_A40613273/preview-9783161587955_A40613273.pdf
 - ZOHAR ONLINE, Part I, Capítulo III: https://www.zoharonline.org/sefer-yetzirah/english/text/chapter-3/
 - ZOHAR ONLINE, Gra Version, Capítulo III: https://www.zoharonline.org/sefer-yetzirah/english/gra-version/chapter-3/
+
+
+- BAR-ASHER, Avishai. Artigo integral e apêndice experimental, *Tarbiz* 89/2 (2023), Academia.edu: https://www.academia.edu/106463330/_The_Earliest_Extant_Version_of_Sefer_Ye%E1%B9%A3irah_Tarbiz_A_Quarterly_for_Jewish_Studies_89_2023_231_323
+- BAR-ASHER, Avishai. Registro institucional e acesso ao PDF de *Tarbiz* 89/2: https://cris.huji.ac.il/en/publications/ספר-יצירה-בנוסחו-הקדום/
+- BIBLIOTECA APOSTOLICA VATICANA. DigiVatLib, Vat.ebr.299, descrição dos fólios 65r–71v e manifesto IIIF: https://digi.vatlib.it/view/MSS_Vat.ebr.299
 
 ## 9. Próxima ação
 
