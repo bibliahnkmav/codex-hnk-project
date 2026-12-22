@@ -122,6 +122,10 @@ A edição sinótica pesquisável de Hayman foi consultada diretamente para §§
 
 A tabela sinótica foi ampliada com cotejo de עולם (olam), שנה (shanah) e נפש (nefesh); das correspondências ar/terra/céus, temperança/frio/calor e tronco/ventre/cabeça; das permutações AMSh e suas formas; e dos verbos חקק, חצב, צרף, חתם e המליך. Foram registradas questões de tradução para רויה (revayah), נפש (nefesh) e גויה (geviyah), sem fechar decisão HNK. A reprodução baseada em Lipiner usa “temperado”, “Corpo” e “peito”; outras traduções usam “moderação”, “Alma/Ser Humano” e “tronco”. Nenhuma ficha aprovada foi alterada.
 
+## 4.7. Consolidação crítica das Três Mães — Fase XXXIX-E
+
+A tabela sinótica recebeu uma consolidação terminológica. Correções registradas: na apresentação Part I, as permutações masculinas/femininas de Shin aparecem em nota editorial, não no corpo principal; a Gra Version as inclui no corpo. רויה (revayah) permanece semanticamente aberta, com plenitude/saturação e moderação contextual; נפש (nefesh) é traduzido contextualmente como ser humano/ser vivente; גויה (geviyah) como tronco, registrando peito/corpo como variantes. As sequências verbais Part I (termina em selar) e Gra (inclui pesar, permutar e formar) não serão harmonizadas. Ver tabela sinótica, seções 17–18. Nenhuma ficha HNK alterada.
+
 ## 5. Matriz de trabalho para a colação das 22 letras
 
 | Grupo | Letras | Base HNK vigente | Alvo da colação | Estado |
