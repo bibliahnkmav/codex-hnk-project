@@ -48,7 +48,7 @@ jobs:
           pnpm config list
           pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
           node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
-          pnpm install --no-frozen-lockfile --ignore-scripts
+          pnpm install --no-frozen-lockfile --ignore-scripts --filter '*'
 
       - name: Diagnose generated lockfile locations
         run: |
@@ -72,7 +72,7 @@ jobs:
           RUBY
 
       - name: Prove frozen installation in a clean runner
-        run: pnpm install --frozen-lockfile --ignore-scripts --shared-workspace-lockfile
+        run: pnpm install --frozen-lockfile --ignore-scripts --filter '*' --shared-workspace-lockfile
 
       - name: Show generated lockfile header
         run: sed -n '1,120p' pnpm-lock.yaml
