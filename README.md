@@ -2,6 +2,13 @@
 
 > Kether · Chokhmah · Binah · successor canônico Atziluth 109/109
 
+## Acesse o grimório
+
+**[ABRIR O GRIMÓRIO CODEX-HNK — ÍNDICE MESTRE](GRIMORIO.md)**
+
+O CODEX-HNK é um grimório teórico e prático construído diretamente neste repositório. O índice mestre organiza fundamentos, pilares, biblioteca, domínios, pesquisas, métodos, práticas, cânone, laboratório e governança. O aplicativo é um consumidor futuro; não é necessário para estudar ou consultar o CODEX.
+
+
 ## Estado executivo — 2026-12-19
 
 O HNK CODEX está sendo consolidado como núcleo independente de conteúdo, regras, contratos, dados e governança. O repositório canônico de trabalho é `bibliahnkmav/codex-hnk-project`. O foco desta fase é concluir e validar esse núcleo diretamente no GitHub. Aplicativos e integrações externas serão tratados depois, como consumidores dos contratos publicados, sem se tornarem fontes de autoridade.
