@@ -405,3 +405,67 @@ Nova consulta a duas pesquisas acadêmicas com referências explícitas aos exem
 3. ARRIBAS, Célia da Graça. *Afinal, espiritismo é religião? A doutrina espírita na formação da diversidade religiosa brasileira.* Referência consultada para a notícia do envio de *Os Quatro Evangelhos* por Roustaing; conferir a passagem e sua referência primária antes de fixar página do n.º 5: https://www.academia.edu/105347148/Afinal_espiritismo_%C3%A9_religi%C3%A3o_A_doutrina_esp%C3%ADrita_na_forma%C3%A7%C3%A3o_da_diversidade_religiosa_brasileira
 
 **Estado documental após a complementação:** os números 4 e 5 têm agora mais conteúdo recuperado por transcrições acadêmicas identificadas, mas permanecem sem leitura direta integral nesta investigação. As páginas acima são referências secundárias precisas, não substitutos do fac-símile. A prioridade continua sendo obter e conferir os exemplares da Hemeroteca ou do microfilme UFBA R-0061.
+
+
+### 4.7 Trajetória institucional baiana, 1865–1874: do grupo de estudos à associação
+
+Esta seção reconstrói a sequência institucional com base principalmente na dissertação de Leonardo Ferreira de Jesus (UFBA, 2014), cotejada com o estudo biográfico de Zêus Wantuil e com referências aos documentos produzidos pela própria Associação Espírita Brasileira. É necessário distinguir a documentação contemporânea reproduzida/citada pelos pesquisadores da interpretação historiográfica posterior.
+
+#### 1865 — Grupo Familiar do Espiritismo
+
+A historiografia consultada situa em 17 de setembro de 1865 a formação do Grupo Familiar do Espiritismo, em Salvador, associado à liderança de Luís Olímpio Teles de Menezes. A data é reiterada por fontes memorialísticas espíritas e por estudos acadêmicos; a confirmação documental ideal continua sendo o estatuto, ata ou registro contemporâneo do grupo. A existência de uma rede de participantes e a atuação pública de Teles de Menezes tornam-se mais visíveis na controvérsia publicada no *Diário da Bahia* em setembro de 1865 e na notícia reproduzida por Kardec na *Revue Spirite* de novembro daquele ano, já tratadas nas seções anteriores deste dossiê.
+
+Não se deve projetar retrospectivamente sobre o grupo de 1865 a forma jurídica e a estrutura administrativa que a associação assumiria anos depois.
+
+#### 1869 — Grêmio dos Estudos Espíritas e imprensa
+
+O discurso publicado no n.º 2 de *O Écho d’Alêm-Túmulo* registra uma reunião do Grêmio dos Estudos Espíritas da Bahia em 8 de março de 1869. O testemunho mostra que havia uma instância coletiva de estudos e mobilização editorial antes do lançamento do periódico. Ainda não está demonstrado, por documento constitutivo, se “Grupo Familiar” e “Grêmio” eram nomes alternativos da mesma organização, órgãos com funções distintas ou etapas de reorganização.
+
+O lançamento de *O Écho* em julho de 1869 ampliou a capacidade de divulgação e conexão com outros círculos. Em discurso de 12 de dezembro de 1873, Teles de Menezes avaliou retrospectivamente que o periódico havia despertado a curiosidade dos baianos e circulado por pouco mais de um ano, chegando apenas a iniciar o segundo. Trata-se de memória do próprio protagonista, registrada em 1873, não de uma contabilidade independente da circulação.
+
+#### 1871 — requerimento para a Sociedade Espírita Brasileira
+
+Segundo a reconstrução de Wantuil, em 24 de agosto de 1871 um requerimento com trinta assinaturas, encabeçado por Teles de Menezes, foi dirigido ao vice-presidente da Província, Francisco José da Rocha. Solicitava autorização para incorporar a Sociedade Espírita Brasileira em Salvador e aprovar estatutos anexos.
+
+A dissertação de Jesus confirma a tentativa e examina o processo administrativo a partir de documentação do Arquivo Público do Estado da Bahia e de arquivos eclesiásticos. Há divergência numérica entre referências secundárias quanto aos signatários: uma passagem menciona trinta assinaturas; outra pesquisa registra 29 cidadãos. Até conferência do requerimento original, manter o número como **29/30, divergente nas fontes consultadas**, sem escolher arbitrariamente um.
+
+A apresentação estatutária como associação literária e beneficente não garantiu aprovação. O processo recebeu pareceres de autoridades civis e religiosas, incluindo o arcebispo D. Manuel Joaquim da Silveira. A dissertação registra que o pedido foi indeferido no fim de 1872, após tramitação prolongada. O conflito revela que a organização espírita buscava não apenas reconhecimento simbólico, mas condições de existência civil e institucional no regime jurídico do Império.
+
+**Cuidado interpretativo:** a oposição eclesiástica está documentada no processo reconstruído por Jesus, mas não se deve resumir todo o indeferimento a uma única causa sem analisar integralmente os pareceres e o despacho administrativo. A relação entre religião oficial, Decreto n.º 2.711/1860 e autorização de associações é parte central do contexto jurídico.
+
+#### 1873 — Associação Espírita Brasileira
+
+Após o indeferimento, os integrantes do Grupo Familiar reorganizaram-se. A dissertação de Jesus situa em 28 de novembro de 1873 a constituição da Associação Espírita Brasileira como sociedade de caráter científico. A reconstrução de Wantuil também a situa em novembro de 1873 e afirma que foi regida por quase a totalidade das disposições estatutárias do Grupo Familiar, embora com nova forma institucional.
+
+O discurso de Teles de Menezes, lido em sessão de 12 de dezembro de 1873 e impresso em 1874, é fonte contemporânea fundamental. Nele, Teles apresenta a associação como centro de convergência para o estudo e a propagação do Espiritismo, enfatizando sua utilidade moral e regeneradora. O discurso também registra sua solicitação de exoneração da presidência por motivos pessoais e familiares. Assim, a liderança fundadora não deve ser confundida com permanência contínua no cargo.
+
+A classificação como sociedade científica deve ser compreendida no contexto jurídico e político do Império. Não basta, isoladamente, para concluir que a associação abandonou convicções religiosas ou se tornou uma instituição secular no sentido contemporâneo. Os objetivos morais, filosóficos e caritativos expressos nos documentos devem ser analisados em conjunto com a forma legal escolhida.
+
+#### 1874 — direção, relatório e expansão declarada
+
+O relatório da Associação, apresentado em 17 de setembro de 1874 por Teles de Menezes, é identificado pela bibliografia como impresso em Salvador pela Tipografia de Francisco Queirolo. A dissertação de Jesus informa que, após a saída de Teles da presidência, Guilherme Pereira Rebello foi eleito presidente, mas faleceu em maio de 1874; Joaquim Carneiro de Campos não assumiu em razão de problemas de saúde; e novas eleições ocorreram em julho. Teles aparece no relatório como segundo vice-presidente e continuava exercendo papel de liderança intelectual e porta-voz.
+
+O estudo de Wantuil reproduz trechos do relatório nos quais Teles afirma que o *Écho* havia levado a ideia espírita a diferentes províncias e menciona grupos ou sociedades no Pará, Maranhão, Pernambuco e Rio de Janeiro. Esse testemunho é valioso para conhecer a percepção e a reivindicação de alcance nacional da liderança baiana em 1874. Não constitui, sozinho, comprovação independente da data de fundação, composição ou continuidade de cada grupo mencionado; cada caso requer verificação local.
+
+A bibliografia memorialística também menciona a formação do Grupo Santa Teresa de Jesus em Salvador em 1874 por membros da Associação. Como ainda não foi examinado documento constitutivo ou notícia contemporânea nesta etapa, registrar como pista de pesquisa, não como fato institucional definitivamente estabelecido.
+
+#### Síntese interpretativa provisória
+
+A sequência mais bem sustentada neste momento é:
+1. **1865:** formação do Grupo Familiar do Espiritismo;
+2. **1869:** atividade do Grêmio dos Estudos Espíritas, documentada pelo discurso de 8 de março, e lançamento de *O Écho* em julho;
+3. **1871:** requerimento de reconhecimento da Sociedade Espírita Brasileira;
+4. **fim de 1872:** indeferimento do requerimento, segundo a pesquisa documental de Jesus;
+5. **novembro de 1873:** constituição da Associação Espírita Brasileira sob enquadramento científico;
+6. **1874:** reorganização da direção e apresentação de relatório por Teles de Menezes.
+
+Essa sequência permite falar em continuidade histórica e de participantes entre o Grupo Familiar e a Associação, mas a identidade jurídica não deve ser presumida: o projeto de 1871 foi uma tentativa de incorporação indeferida; a associação de 1873 surgiu em outra configuração legal. A afirmação de continuidade estatutária parcial é atribuída à historiografia de Wantuil e deve ser conferida nos textos dos estatutos de 1865, 1871 e 1873.
+
+#### Fontes e níveis de evidência
+
+- JESUS, Leonardo Ferreira de. *“Ventos venenosos”: o catolicismo diante da inserção do protestantismo e do espiritismo na Bahia durante o arcebispado de Dom Manoel Joaquim da Silveira (1862–1874).* Dissertação (Mestrado em História Social), UFBA, 2014. Pesquisa baseada, entre outros acervos, no Arquivo Público do Estado da Bahia e no Arquivo da Cúria Metropolitana. PDF: https://ppgh.ufba.br/sites/ppgh.ufba.br/files/6_ventos_venenosos_o_catolicismo_diante_da_insercao_do_protestantismo_e_do_espiritismo_na_bahia_durante_o_arcebispado_de_dom_manoel_joaquim_da_silveira_1862-1874.pdf
+- WANTUIL, Zêus. “Luís Olímpio Teles de Menezes — Pré-história do Espiritismo no Brasil.” Estudo biográfico que cita o requerimento de 24/08/1871, o discurso de 12/12/1873 e o relatório de 17/09/1874. Texto: https://espiritualidades.com.br/Artigos/W_autores/WANTUIL_Zeus_tit_Teles_de_Menezes_Pre_historia_do_Espiritismo.htm
+- TELES DE MENEZES, Luís Olímpio. *Discurso lido na Associação Espírita Brasileira na sessão de 12 de dezembro de 1873.* Bahia: Imprensa Econômica, 1874. Fonte contemporânea citada por Jesus e Wantuil; exemplar integral ainda precisa ser localizado e examinado diretamente.
+- TELES DE MENEZES, Luís Olímpio. *Relatório da Associação Espírita Brasileira, apresentado em sua sessão magna, celebrada em 17 de setembro de 1874.* Bahia, 1874. Fonte contemporânea identificada na bibliografia; exame direto integral pendente.
+
+**Pendências documentais específicas:** localizar e transcrever o requerimento de 24/08/1871 e seus estatutos; obter o despacho de indeferimento e todos os pareceres; comparar estatutos do Grupo Familiar e da Associação; examinar integralmente o discurso de 12/12/1873 e o relatório de 17/09/1874; verificar documentalmente o Grupo Santa Teresa de Jesus; conferir independentemente os grupos provinciais mencionados por Teles em 1874.
