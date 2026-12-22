@@ -30,7 +30,7 @@ Pensamento não é sinônimo automático de sabedoria, verdade ou discernimento.
 
 Na sequência das doze faculdades, pensamento vem depois do riso e antes do sono. A ordem textual, por si só, não estabelece uma teoria psicológica sobre a relação entre essas capacidades.
 
-As correspondências Aquário, Shevat e Kivahh pertencem ao quadro da versão curta adotado nesta ficha. Não se devem combinar essas atribuições com tabelas de outras recensões. Em especial, a versão Gra apresenta correspondências diferentes para Tsadi; elas não serão incorporadas a esta ficha.
+As correspondências Aquário, Shevat e Kivah pertencem ao quadro da versão curta adotado nesta ficha. Não se devem combinar essas atribuições com tabelas de outras recensões. Em especial, a versão Gra apresenta correspondências diferentes para Tsadi; elas não serão incorporadas a esta ficha.
 
 ## 3. Camada HNK — A Reflexiva
 
