@@ -111,3 +111,5 @@ O snapshot executivo consolidado está em:
 - [Crosswalk Editorial 7×7 V0.3](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md)
 
 - [Revisão Textual Comparativa do Sêfer Yetzirá V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_COMPARATIVE_REVIEW_V0.1.md)
+
+- [Preparação da Colação Textual com Hayman V0.1](docs/research/yetzirah/HNK_HAYMAN_COLLATION_PREPARATION_V0.1.md) — pesquisa documental; colação integral pendente.
