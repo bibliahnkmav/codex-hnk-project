@@ -77,6 +77,24 @@ A cronologia a testar diretamente na Hemeroteca é, assim: Déchambre I — 26/9
 
 **Próxima tarefa documental:** localizar e comparar os quatro exemplares do *Diário da Bahia* (26, 27 e 28 de setembro e 6 de outubro de 1865). A dissertação de Jesus agradece à Biblioteca da Federação Espírita do Estado da Bahia pelo acesso a documentos, o que mantém a instituição como pista útil para localizar transcrições ou reproduções; a existência específica de transcrições dos três artigos, porém, precisa ser confirmada antes de afirmá-la.
 
+
+### 3.2 Limite de acesso ao exemplar original e estado da verificação
+
+A busca por cópias digitalizadas dos quatro números do *Diário da Bahia* não localizou, nesta etapa, os exemplares de Salvador de 26, 27 e 28 de setembro e 6 de outubro de 1865. Os resultados da Hemeroteca Digital da Biblioteca Nacional para o ano de 1865 retornaram outros periódicos e outros títulos, não os números necessários do *Diário da Bahia*. Portanto, não se pode registrar que o jornal original foi examinado.
+
+A dissertação de Leonardo Ferreira de Jesus (UFBA, 2014) agradece expressamente à Biblioteca da Federação Espírita do Estado da Bahia pelo acesso a documentos (p. preliminares), mas isso **não comprova por si só** que aquela instituição possua transcrições dos artigos de Déchambre ou da resposta. A hipótese de existência dessas transcrições deve permanecer como pista de pesquisa, não como dado confirmado.
+
+A dissertação também situa a publicação de *Filosofia Espiritualista. O espiritismo* em fevereiro de 1866 (p. 11 e nota correspondente), enquanto o registro catalográfico NUPILL/UFSC informa apenas o ano de 1866. Até que o exemplar seja examinado, a formulação mais segura é: publicação em 1866, com indicação historiográfica mais específica de fevereiro de 1866.
+
+**Pistas de localização física para a próxima etapa:** a dissertação e estudos sobre a imprensa baiana indicam a Biblioteca Pública do Estado da Bahia (Biblioteca Central, setor de Periódicos Raros), o Arquivo Público do Estado da Bahia e o Instituto Geográfico e Histórico da Bahia como instituições que conservam coleções de jornais baianos. A disponibilidade específica dos números de setembro/outubro de 1865 deve ser consultada diretamente com cada instituição; não presumir que a coleção esteja completa ou em condição de manuseio.
+
+**Estado da evidência após esta busca:**
+- Resposta de 28/9/1865: conteúdo e atribuição confirmados por transcrição contemporânea publicada na *Revue Spirite* de novembro de 1865.
+- Artigos de Déchambre de 26 e 27/9/1865: confirmados pela *Revue Spirite* e pela historiografia acadêmica.
+- Terceiro artigo de Déchambre em 6/10/1865: identificado na dissertação de Jesus e no estudo de Fernandes.
+- Texto integral e disposição gráfica no *Diário da Bahia*: ainda não verificados diretamente.
+- Existência de transcrições na FEEB: não confirmada.
+
 ## 4. Imprensa: *O Écho d’Além-Túmulo* (1869)
 
 A Biblioteca Nacional Digital, em seu dossiê sobre periódicos religiosos na Hemeroteca Digital Brasileira, identifica *Écho d’Alêm-Tumulo*, edição 01, julho de 1869. O dossiê situa o periódico no contexto de disputas públicas entre imprensa religiosa católica e espírita e descreve o papel da imprensa na defesa e legitimação de posições religiosas.
