@@ -66,3 +66,55 @@ V2 schema validation does not implement or claim V2 runtime support.
 GitHub Actions runs the same command with pinned validator versions. A passing test
 run is evidence for schema structure and the covered fixtures only; it does not prove
 runtime, consumer, migration, replay, global uniqueness, or rollout conformance.
+
+
+## Lucidity V2 — core API (Stage 2)
+
+The V2 API is additive. Existing V1 exports and runtime behavior remain unchanged.
+The public TypeScript declarations are published at `src/index.d.mts`; the
+V2 types are closed unions derived from the approved Record/Event V0.3 contract.
+
+The runtime helper accepts an explicitly configured Ajv Draft 2020-12 instance
+and the exact approved schema objects. It does not bundle or silently select a
+validator dependency:
+
+```js
+import Ajv2020 from 'ajv/dist/2020.js';
+import addFormats from 'ajv-formats';
+import { readFileSync } from 'node:fs';
+import { createLucidityV2Validators } from '@hnk/lucidity-contract';
+
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+addFormats(ajv);
+
+const recordSchema = JSON.parse(readFileSync('./lucidity-record-v2.schema.v0.3-draft.json', 'utf8'));
+const eventSchema = JSON.parse(readFileSync('./lucidity-event-v2.schema.v0.3-draft.json', 'utf8'));
+
+const lucidityV2 = createLucidityV2Validators({ ajv, recordSchema, eventSchema });
+const result = lucidityV2.validateRecord(record);
+if (!result.valid) {
+  // result.errors contains structured JSON Schema validation errors.
+}
+```
+
+Available operations:
+- `validateRecord(value)` and `validateEvent(value)` validate parsed values.
+- `parseRecord(valueOrJsonText)` and `parseEvent(valueOrJsonText)` parse JSON text when given a string, then validate.
+- Successful results return the original parsed value; inputs are not normalized,
+  cloned, completed, promoted or mutated.
+- Malformed JSON and schema failures return structured errors.
+
+The schema objects supplied to the factory must carry the exact V0.3 identifiers.
+The caller is responsible for configuring Ajv for Draft 2020-12 and registering
+format support. Validation does not enforce global ID uniqueness, event-store
+continuity, replay, migration or consumer conformance.
+
+Run the Stage 2 checks from the repository root after installing the pinned,
+temporary validation tools used by CI:
+
+```sh
+npm install --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1 typescript@5.8.3
+node --test packages/lucidity-contract/src/v2-schema.test.mjs
+node --test packages/lucidity-contract/src/v2-core.test.mjs
+./node_modules/.bin/tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext packages/lucidity-contract/src/v2-types.test.mts
+```
