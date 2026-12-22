@@ -45,3 +45,5 @@ export function replayLucidityHistory(initialRecord, events) {
   }
   return current;
 }
+
+export * from './v2.mjs';
