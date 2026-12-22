@@ -43,3 +43,26 @@ invented reviewers, timestamps or references.
 The JSON Schema remains normative; runtime validation mirrors its review and
 canon-decision constraints. These additions are optional for records not marked
 `HNK_APPROVED`.
+
+
+## Lucidity V2 V0.3 — formal contract validation
+
+The Record/Event V0.3 schemas are normatively approved under DEC-2026-12-22-011.
+They are validated independently from the legacy V1 runtime and schemas.
+
+Install the pinned validator versions from the repository root:
+
+```sh
+npm install --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1
+node --test packages/lucidity-contract/src/index.test.mjs packages/lucidity-contract/src/v2-schema.test.mjs
+```
+
+The V2 test suite validates both schema documents against the Draft 2020-12 meta-schema,
+registers the Record schema by its declared `$id` for Event reference resolution,
+and checks positive and negative JSON fixtures under `fixtures/v0.3/`.
+The existing V1 runtime tests remain in the same test command as regression coverage;
+this does not implement or claim V2 runtime support.
+
+GitHub Actions runs the same command with pinned validator versions. A passing test
+run is evidence for schema structure and the covered fixtures only; it does not prove
+runtime, consumer, migration, replay, global uniqueness, or rollout conformance.
