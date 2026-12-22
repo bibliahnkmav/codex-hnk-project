@@ -84,7 +84,7 @@ O subpath Node-only `@hnk/lucidity-contract/v2-publication-exporter` expõe o ex
 
 ## 4. Evidência de validação
 
-<badge color="success">CI principal: SUCCESS</badge>
+**CI principal: SUCCESS**
 
 - [GitHub Actions — validação Lucidity V2 na main](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51080644725)
 - [GitHub Actions — validação no PR #107](https://github.com/bibliahnkmav/codex-hnk-project/actions/runs/51080421253)
