@@ -53,3 +53,12 @@ A branch ainda precisa de execução do workflow GitHub Actions, leitura dos job
 Nenhum arquivo de UI/consumidor foi alterado. Não há endpoint HTTP, migração, dual-write, rollout ou publicação de dados reais. O manifesto de exemplo está vazio. A publicação de qualquer Record exige decisão humana real e digest atualizado.
 
 4B.2 e Etapa 5 continuam sem autorização. F-01 permanece aberto até prova de conformidade sistêmica e dos consumidores.
+
+
+## 7. Ajustes após a primeira execução de CI
+
+A primeira execução da suíte identificou que o backup online SQLite pode manter arquivos WAL/SHM auxiliares. O exportador inicialmente os rejeitava, embora a API de backup do Store produza uma cópia consistente. A regra foi corrigida: o exportador permanece read-only e agora calcula o digest do snapshot sobre o arquivo principal e o WAL, quando presente, verificando que ambos permanecem estáveis durante a exportação. O arquivo SHM não é conteúdo persistente do banco e não integra o digest.
+
+A revisão arquitetural também separou a API de leitura em módulo browser-safe (v2-publication-read.mjs), sem imports Node/SQLite, usando Web Crypto SHA-256 de forma assíncrona. O exportador Node-only ficou isolado em v2-publication.mjs, exposto pelo subpath v2-publication-exporter. O subpath v2-publication agora aponta somente para a Read API browser-safe.
+
+A suíte foi ampliada com teste de tipos para ambos os subpaths. A validação posterior está em execução; este registro não antecipa seu resultado.
