@@ -179,6 +179,10 @@ O relatório sinótico registra as correspondências cosmológicas e antropológ
 
 A tabela sinótica registra as decisões terminológicas provisórias para רוח, רויה, נפש e גויה, corrige o estatuto das permutações de Shin na apresentação Part I e distingue os verbos de selamento da Part I dos verbos de formação da Gra Version. A tradução HNK ainda não foi aprovada. Ver tabela sinótica, seções 17–18.
 
+## 6.7 Fase XXXIX-F — tradução crítica das Três Mães
+
+Foi criada uma proposta de tradução de estudo com texto hebraico do testemunho eletrônico Hagalil, tradução portuguesa por unidade e comparação estrutural com Part I, Gra e Saadyana. O documento está explicitamente marcado como PROPOSTA NÃO APROVADA. A identificação recensional do testemunho Hagalil e o cotejo com Hayman/Bar-Asher ainda estão pendentes. Ver `SEFER-YETZIRAH-THREE-MOTHERS-CRITICAL-TRANSLATION-STAGE-XXXIX-F-001.md`.
+
 ## 7. Pendências e limites conhecidos
 
 1. **Cotejo manuscritológico integral:** não concluído. As etapas registradas descrevem colações parciais e acesso limitado a testemunhos e aparatos.
