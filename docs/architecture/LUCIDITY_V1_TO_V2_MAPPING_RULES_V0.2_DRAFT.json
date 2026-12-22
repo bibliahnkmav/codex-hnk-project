@@ -204,9 +204,6 @@
     "requiredFields": [
       "sourceFamily",
       "sourceSchemaVersion",
-      "sourceRef",
-      "sourceCommit",
-      "sourceByteDigest",
       "sourceCanonicalDigest",
       "digestAlgorithm",
       "canonicalization",
@@ -230,7 +227,14 @@
       "NOT_MIGRATABLE"
     ],
     "originalPayload": "Immutable external envelope; preserve byte-for-byte whenever original bytes are available.",
-    "targetRecordId": "Present only when a valid V2 Record is created."
+    "targetRecordId": "Present only when a valid V2 Record is created.",
+    "optionalFields": [
+      "sourceRef",
+      "sourceCommit",
+      "sourceByteDigest"
+    ],
+    "sourceRef": "Include when a resolvable source locator exists.",
+    "sourceCommit": "Include when source commit identity is known."
   },
   "identifierPolicy": {
     "recordPattern": "hnk:<domain>:record:<opaque-id>",
