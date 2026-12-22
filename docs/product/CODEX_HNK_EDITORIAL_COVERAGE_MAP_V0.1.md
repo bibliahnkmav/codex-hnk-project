@@ -112,7 +112,11 @@ Referência: [Relatório do piloto documental M5](../research/m5/HNK_MATRIX_V0.2
 | Laboratório | Há artefatos e pesquisas relevantes | Consolidar entradas editoriais e estados por experimento |
 | Navegação | Índice Mestre publicado | Acrescentar links granulares conforme os mapas por domínio amadureçam |
 
-## 5. Lacunas prioritárias
+## 5. Crosswalk Editorial 7×7 — primeira rodada publicada
+
+O [Crosswalk Editorial 7×7 V0.1](CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.1.md) e seu [registro estruturado JSON](CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.1.json) representam as 49 células oficiais. A primeira rodada associou 11 unidades diretamente inspecionadas a 6 células; 43 células permanecem UNMAPPED. Isso não significa ausência de conteúdo, mas ausência de associação demonstrada nesta rodada. A classificação não altera cânone, admissão ou autorização de práticas.
+
+## 6. Lacunas prioritárias
 
 ### Prioridade 1 — Crosswalk editorial 7×7
 
@@ -144,7 +148,7 @@ Priorizar os núcleos de maior densidade documental — Sêfer Yetzirá, Mandala
 
 Selecionar um conteúdo existente, com fontes e escopo delimitados, para piloto de aplicação do template V0.1. O piloto deve preservar a unidade original, registrar adaptação editorial e não alterar seu estado canônico.
 
-## 6. O que este mapa não afirma
+## 7. O que este mapa não afirma
 
 - Não afirma que os 2.987 arquivos sejam unidades de conhecimento.
 - Não afirma que toda a matriz 7×7 esteja preenchida ou vazia.
@@ -153,7 +157,7 @@ Selecionar um conteúdo existente, com fontes e escopo delimitados, para piloto 
 - Não transforma pesquisa, hipótese, fonte, artefato técnico ou implementação em doutrina HNK.
 - Não autoriza práticas, migrações em massa, alteração de contratos ou edição de projetos-fonte independentes.
 
-## 7. Próxima execução recomendada
+## 8. Próxima execução recomendada
 
 Começar pelo **Crosswalk Editorial 7×7**, usando os arquivos existentes como base e não como pretexto para reestruturar o repositório. A primeira entrega deve classificar apenas unidades com identidade e contexto suficientes; casos ambíguos permanecem `UNMAPPED` ou `AWAITING_REVIEW`.
 
