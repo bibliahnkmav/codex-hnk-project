@@ -1,5 +1,6 @@
 import { createHash, randomUUID } from 'node:crypto';
-import { DatabaseSync } from 'node:sqlite';
+import { DatabaseSync, backup as sqliteBackup } from 'node:sqlite';
+import { resolve } from 'node:path';
 
 export class LucidityStoreError extends Error {
   constructor(code, message, details = {}) { super(message); this.name = 'LucidityStoreError'; this.code = code; this.details = details; }
@@ -76,12 +77,13 @@ function hashPayload(record,event,context={}){return lucidityStateDigest({record
 
 export class LuciditySqliteStore {
   #db;
+  #path;
   constructor({path,validateRecord,validateEvent,busyTimeoutMs=5000}) {
     need(typeof path==='string'&&path.length,'STORE_PATH_REQUIRED','Database path required.');
     need(Number.isSafeInteger(busyTimeoutMs)&&busyTimeoutMs>=0,'INVALID_BUSY_TIMEOUT','busyTimeoutMs must be a non-negative safe integer.');
     need(typeof validateRecord==='function'&&typeof validateEvent==='function','VALIDATORS_REQUIRED','Record/Event validators required.');
-    this.validateRecord=validateRecord;this.validateEvent=validateEvent;
-    this.#db=new DatabaseSync(path,{timeout:busyTimeoutMs,enableForeignKeyConstraints:true});
+    this.validateRecord=validateRecord;this.validateEvent=validateEvent;this.#path=path===':memory:'?path:resolve(path);
+    this.#db=new DatabaseSync(this.#path,{timeout:busyTimeoutMs,enableForeignKeyConstraints:true});
     this.#db.exec('PRAGMA foreign_keys=ON; PRAGMA recursive_triggers=ON; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout='+Math.max(0,Math.trunc(busyTimeoutMs))+';');
     this.#db.exec(`
       CREATE TABLE IF NOT EXISTS id_registry(id TEXT PRIMARY KEY,entity_type TEXT NOT NULL CHECK(entity_type IN ('RECORD','EVENT')),registered_at TEXT NOT NULL) STRICT;
@@ -158,10 +160,53 @@ export class LuciditySqliteStore {
     need(current&&current.version===version&&current.stateDigest===digest&&eq(current.record,state),'REPLAY_CURRENT_STATE_MISMATCH','Replay differs from current Record.');
     return {record:state,version,eventSequence:sequence,stateDigest:digest};
   }
+  replayFromCheckpoint(id,eventSequence) {
+    const checkpoint=this.#db.prepare('SELECT * FROM checkpoints WHERE record_id=? AND event_sequence=?').get(id,eventSequence);
+    if(!checkpoint) return {...this.replay(id),checkpointUsed:false,checkpointFallback:'CHECKPOINT_NOT_FOUND'};
+    const eventAtCheckpoint=this.#db.prepare('SELECT body_json FROM events WHERE record_id=? AND event_sequence=?').get(id,eventSequence);
+    let state;
+    try { state=JSON.parse(checkpoint.body_json); } catch { return {...this.replay(id),checkpointUsed:false,checkpointFallback:'CHECKPOINT_JSON_INVALID'}; }
+    const checkpointEvent=eventAtCheckpoint?JSON.parse(eventAtCheckpoint.body_json):null;
+    const checkpointValid=Boolean(
+      checkpointEvent &&
+      checkpointEvent.recordId===id &&
+      checkpointEvent.eventSequence===eventSequence &&
+      checkpointEvent.afterVersion===checkpoint.record_version &&
+      checkpointEvent.afterDigest===checkpoint.state_digest &&
+      state.recordId===id &&
+      state.audit?.version===checkpoint.record_version &&
+      lucidityStateDigest(state)===checkpoint.state_digest
+    );
+    if(!checkpointValid) return {...this.replay(id),checkpointUsed:false,checkpointFallback:'CHECKPOINT_INVALID'};
+
+    let version=checkpoint.record_version,sequence=eventSequence,digest=checkpoint.state_digest;
+    const later=this.#db.prepare('SELECT body_json FROM events WHERE record_id=? AND event_sequence>? ORDER BY event_sequence').all(id,eventSequence);
+    for(const row of later) {
+      const event=JSON.parse(row.body_json);
+      validate(this.validateEvent,event,'Stored Event');
+      sequence++;
+      need(event.recordId===id&&event.eventSequence===sequence,'REPLAY_SEQUENCE_INVALID','Replay sequence mismatch after checkpoint.');
+      need(event.beforeVersion===version&&event.afterVersion===version+1,'REPLAY_VERSION_INVALID','Replay version mismatch after checkpoint.');
+      need(event.beforeDigest===digest,'REPLAY_DIGEST_CHAIN_INVALID','Replay digest mismatch after checkpoint.');
+      state=applyLucidityChangeSet(state,event.changeSet);
+      validate(this.validateRecord,state,'Replayed Record');
+      digest=lucidityStateDigest(state);
+      need(event.afterDigest===digest,'REPLAY_AFTER_DIGEST_INVALID','Replay afterDigest mismatch after checkpoint.');
+      version=event.afterVersion;
+    }
+    const current=this.getRecord(id);
+    need(current&&current.version===version&&current.stateDigest===digest&&eq(current.record,state),'REPLAY_CURRENT_STATE_MISMATCH','Checkpoint replay differs from current Record.');
+    return {record:state,version,eventSequence:sequence,stateDigest:digest,checkpointUsed:true,checkpointSequence:eventSequence};
+  }
   createCheckpoint(id){
     const r=this.replay(id),now=new Date().toISOString();
     this.tx(()=>this.#db.prepare('INSERT OR REPLACE INTO checkpoints VALUES(?,?,?,?,?,?)').run(id,r.eventSequence,r.version,r.stateDigest,canonicalizeJcs(r.record),now));
     return {recordId:id,eventSequence:r.eventSequence,version:r.version,stateDigest:r.stateDigest};
+  }
+  async backupTo(destination) {
+    need(typeof destination==='string'&&destination.length>0,'BACKUP_PATH_REQUIRED','Backup destination is required.');
+    need(destination!==':memory:'&&(this.#path===':memory:'||resolve(destination)!==this.#path),'BACKUP_DESTINATION_IS_SOURCE','Backup destination must differ from the active database path.');
+    return sqliteBackup(this.#db,destination);
   }
   verifyCheckpoints(id){
     const rows=this.#db.prepare('SELECT * FROM checkpoints WHERE record_id=? ORDER BY event_sequence').all(id),events=this.listEvents(id);
