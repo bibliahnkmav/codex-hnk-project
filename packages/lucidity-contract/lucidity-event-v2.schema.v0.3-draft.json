@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://hnk.local/schemas/lucidity-event-v2.schema.json",
+  "$id": "https://hnk.local/schemas/lucidity-event-v2.schema.v0.3-draft.json",
   "title": "HNK Lucidity Event V2 V0.3 (candidate)",
   "description": "V0.3 candidate; append-only audit event. Structural contract only; authorization, global uniqueness and replay continuity require domain validation.",
   "type": "object",
@@ -210,7 +210,7 @@
     "references": {
       "type": "array",
       "items": {
-        "$ref": "lucidity-record-v2.schema.v0.3-draft.json#/$defs/reference"
+        "$ref": "https://hnk.local/schemas/lucidity-record-v2.schema.v0.3-draft.json#/$defs/reference"
       },
       "uniqueItems": true
     },
