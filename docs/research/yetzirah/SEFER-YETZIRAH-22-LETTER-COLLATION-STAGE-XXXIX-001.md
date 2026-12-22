@@ -118,6 +118,10 @@ Publicada a tabela `SEFER-YETZIRAH-THREE-MOTHERS-SYNOPTIC-TABLE-STAGE-XXXIX-B-00
 
 A edição sinótica pesquisável de Hayman foi consultada diretamente para §§23–26. §24: Short e Long apresentam fogo, água e ar com diferenças de formulação; Saadyana divide em 24a/24b e redistribui o material. §25: Longa explicita as descendências céu/fogo, ar/Espírito e terra/água, enquanto Short e Saadyana apresentam forma mais breve sobre fogo acima, água abaixo e ar mediador. §26: posição fixa na Longa, sequência 25–26 em 3:2 na Saadyana e posição instável na Short. A hipótese linear Short → Long → Saadyana foi retirada: Hayman rejeita uma genealogia simples. Ver tabela sinótica atualizada. Manuscritos originais e transcrição diplomática permanecem pendentes.
 
+## 4.6. Fase XXXIX-D — correspondências e verbos (§§27–34)
+
+A tabela sinótica foi ampliada com cotejo de עולם (olam), שנה (shanah) e נפש (nefesh); das correspondências ar/terra/céus, temperança/frio/calor e tronco/ventre/cabeça; das permutações AMSh e suas formas; e dos verbos חקק, חצב, צרף, חתם e המליך. Foram registradas questões de tradução para רויה (revayah), נפש (nefesh) e גויה (geviyah), sem fechar decisão HNK. A reprodução baseada em Lipiner usa “temperado”, “Corpo” e “peito”; outras traduções usam “moderação”, “Alma/Ser Humano” e “tronco”. Nenhuma ficha aprovada foi alterada.
+
 ## 5. Matriz de trabalho para a colação das 22 letras
 
 | Grupo | Letras | Base HNK vigente | Alvo da colação | Estado |
