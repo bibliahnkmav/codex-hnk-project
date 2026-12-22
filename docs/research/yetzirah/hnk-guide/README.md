@@ -173,6 +173,10 @@ Iniciada a preparação do cotejo direto dos testemunhos K (Short), A (Long) e C
 
 Foi localizado o artigo integral de Bar-Asher (2023), com apêndice experimental da forma antiga atestada na Genizá, e o registro digital oficial do Vat.ebr.299. O rolo Cambridge é identificado pelas cotas T-S K 21.56, T-S 32.5 e T-S 12.813. O acesso documental avançou, mas a colação paleográfica das unidades das Três Mães permanece pendente. [Consultar o relatório atualizado](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Apêndice de Bar-Asher — estrutura lemmática
+
+A leitura do artigo integral confirmou que a forma genizática organiza os materiais em lemas: §§17–22 (“ar, água e fogo”) e §§45–55 (“três mães simples”), entre outros. A comparação com os capítulos posteriores deve ser temática e por incipit, não por numeração. A leitura palavra por palavra dos §§45–55 ainda depende de inspeção visual do apêndice, pois o OCR não é confiável para transcrição hebraica. [Relatório de colação XXXIX-G](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
