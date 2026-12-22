@@ -23,6 +23,7 @@ jobs:
     env:
       PNPM_CONFIG_SHARED_WORKSPACE_LOCKFILE: "true"
       COREPACK_ENABLE_PROJECT_SPEC: "0"
+      PNPM_CONFIG_PM_ON_FAIL: "ignore"
     steps:
       - name: Check out authorized feature branch
         uses: actions/checkout@v4
