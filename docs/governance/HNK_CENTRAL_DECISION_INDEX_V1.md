@@ -75,6 +75,12 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 | [CHAT-021 — Especificação técnica candidata V2](chat-history/CHAT-2026-12-21-021-LUCIDITY-V2-TECHNICAL-SPEC.md) | REGISTRO PUBLICADO | Registra AS, artefatos publicados, limites de validação e próximo gate decisório. |
 | [Revisão técnica das questões semânticas Lucidity V2](../audits/LUCIDITY_V2_SEMANTIC_DECISIONS_REVIEW_2026-12-21.md) | REVISÃO CONCLUÍDA — DECISÕES PENDENTES | Revalida F-01 sistêmico, recomenda fechamento das questões semânticas e registra lacunas dos schemas; não aprova especificação nem implementação. |
 | [CHAT-029 — Revisão semântica F-01/T04](chat-history/CHAT-2026-12-21-029-T04-LUCIDITY-F01-SEMANTIC-REVIEW.md) | REGISTRO PUBLICADO | Registra AS para avanço da revisão, evidências, publicação, limites e próximo gate de deliberação. |
+| [Especificação técnica candidata Lucidity V2 V0.3](../architecture/LUCIDITY_V2_TECHNICAL_SPEC_V0.3_DRAFT.md) | CANDIDATA — NÃO NORMATIVA | Consolida semântica de revisão, autoridade, eventos, replay, IDs e migração; aguarda revisão cruzada e aprovação normativa. |
+| [Schema candidato Lucidity Record V2 V0.3](../../packages/lucidity-contract/lucidity-record-v2.schema.v0.3-draft.json) | CANDIDATO — NÃO NORMATIVO | Versão documental do contrato Record; não substitui schema V1 nem habilita runtime. |
+| [Schema candidato Lucidity Event V2 V0.3](../../packages/lucidity-contract/lucidity-event-v2.schema.v0.3-draft.json) | CANDIDATO — NÃO NORMATIVO | Evento append-only com sequência e digests; regras globais dependem de runtime/registry. |
+| [Matriz de regras V1→V2 V0.2](../architecture/LUCIDITY_V1_TO_V2_MAPPING_RULES_V0.2_DRAFT.json) | CATÁLOGO DRAFT — NÃO EXECUTÁVEL | Declara envelope, digests, IDs e quarentena; não é migrador. |
+| [Plano Lucidity V2 V0.2](../architecture/LUCIDITY_V2_DESIGN_AND_MIGRATION_PLAN_V0.2_DRAFT.md) | PLANO DOCUMENTAL — NÃO NORMATIVO | Atualiza sequência de aprovação, implementação, testes e migração. |
+| [CHAT-030 — Consolidação Lucidity V2 V0.3](chat-history/CHAT-2026-12-22-030-LUCIDITY-V2-V0.3-CONSOLIDATION.md) | REGISTRO PUBLICADO | Registra AS, artefatos, limites e próximos gates da consolidação documental. |
 
 
 ## 3B. Matriz Analítica e Arquitetura LIBER HNK
@@ -100,7 +106,7 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 
 | Registro | Estado | Limite |
 |---|---|---|
-| [T04 — Auditoria do núcleo canônico e contratos](../audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md) | AUDITORIA DOCUMENTAL CONCLUÍDA; REMEDIAÇÃO PENDENTE | F-01 permanece bloqueador sistêmico: o contrato isolado segue o modelo documental, enquanto Bridge/Telemetry e consumidores mantêm o formato operacional legado. Ver baseline e revisão semântica V2. |
+| [T04 — Auditoria do núcleo canônico e contratos](../audits/T04_CORE_CANON_AND_CONTRACTS_AUDIT_2026-12-21.md) | AUDITORIA DOCUMENTAL CONCLUÍDA; F-01 EM REMEDIAÇÃO DOCUMENTAL | V0.3 candidata publicada; F-01 continua aberto até aprovação normativa, implementação e conformidade comprovada em contrato, runtime e consumidores. |
 | [CHAT-007 — Registro T04](chat-history/CHAT-2026-12-21-007-T04-CORE-CONTRACTS-AUDIT.md) | EM EXECUÇÃO | AS de início, resultados, achados e bloqueios da T04. |
 
 ## 4. Glossário operacional de estados
