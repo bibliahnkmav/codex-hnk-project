@@ -205,6 +205,10 @@ A imagem da p. 315 [85] de Bar-Asher confirma a leitura “אמש אותם בט�
 
 A releitura ampliada do PDF institucional corrigiu a transcrição anterior: “שלוש אמות אמ״ש ... רוח חק מכריע בינתים. מהן דוגמת שלש שורקת אלף חוץ מכריע בינתים. אמש *חותם בטבעת ומחולל בזכר ונקבה...”. A leitura “אותם” e a frase “מה דוממת שין ... אלף חקק” foram retiradas como transcrição principal. A tradução anterior está superada e deverá ser refeita. [Relatório XXXIX-G, seção 2.13](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Análise lexical de חותם בטבעת ומחולל
+
+A hipótese gramatical preferencial lê חותם como particípio de חתם (“selar”), בטבעת como instrumento (“com um anel-sinete”) e ומחולל como particípio de חולל (“produzir/gerar”). Tradução de trabalho: “AMSh sela com um anel-sinete e faz surgir [as configurações] masculina e feminina.” A sintaxe e o referente de “masculino e feminino” permanecem abertos; não converter a proposta em tradução definitiva. [Relatório XXXIX-G, seção 2.14](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
