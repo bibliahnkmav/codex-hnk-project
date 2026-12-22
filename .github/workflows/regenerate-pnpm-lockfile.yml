@@ -1,23 +1,33 @@
-name: Regenerate pnpm workspace lockfile (diagnostic)
+name: Regenerate and validate pnpm workspace lockfile
 
 on:
   push:
     branches:
-      - ops/regenerate-pnpm-lockfile
+      - feat/lucidity-v2-stage4b2
     paths:
       - ".github/workflows/regenerate-pnpm-lockfile.yml"
-  workflow_dispatch:
+      - "package.json"
+      - "pnpm-workspace.yaml"
+      - ".npmrc"
+      - "apps/**/package.json"
+      - "packages/**/package.json"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   regenerate:
+    name: Generate, validate and commit workspace lockfile
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    env:
+      PNPM_CONFIG_SHARED_WORKSPACE_LOCKFILE: "true"
     steps:
-      - name: Check out repository
+      - name: Check out authorized feature branch
         uses: actions/checkout@v4
+        with:
+          ref: feat/lucidity-v2-stage4b2
+          fetch-depth: 0
 
       - name: Set up Node.js 22
         uses: actions/setup-node@v4
@@ -31,28 +41,50 @@ jobs:
           node --version
           pnpm --version
 
-      - name: Regenerate workspace lockfile without installing packages
-        run: pnpm install --lockfile-only --no-frozen-lockfile --ignore-scripts
-
-      - name: Validate generated lockfile structure
+      - name: Regenerate complete workspace lockfile from manifests
         run: |
-          node --input-type=module <<'NODE'
-          import fs from 'node:fs';
-          import YAML from 'yaml';
-          const lock = YAML.parse(fs.readFileSync('pnpm-lock.yaml', 'utf8'));
-          const importers = Object.keys(lock.importers ?? {});
-          const packages = Object.keys(lock.packages ?? {});
-          const snapshots = Object.keys(lock.snapshots ?? {});
-          console.log(JSON.stringify({importers: importers.length, packages: packages.length, snapshots: snapshots.length, importerNames: importers}, null, 2));
-          if (importers.length < 2 || packages.length < 10 || snapshots.length < 10) {
-            throw new Error('Generated lockfile does not contain a complete workspace resolution.');
-          }
-          NODE
+          rm pnpm-lock.yaml
+          pnpm config get sharedWorkspaceLockfile
+          pnpm config list
+          pnpm -r list --depth -1 --json > /tmp/workspace-projects.json
+          node -e "const p=require('/tmp/workspace-projects.json'); console.log('Workspace projects:', p.length); if(p.length < 57) process.exit(1)"
+          pnpm -r install --no-frozen-lockfile --ignore-scripts
 
-      - name: Upload generated lockfile
-        uses: actions/upload-artifact@v4
-        with:
-          name: pnpm-lockfile-regenerated-node22-pnpm12
-          path: pnpm-lock.yaml
-          if-no-files-found: error
-          retention-days: 3
+      - name: Diagnose generated lockfile locations
+        run: |
+          echo 'Workspace lockfile setting:'
+          pnpm config get sharedWorkspaceLockfile
+          echo 'Lockfiles generated:'
+          find . -name pnpm-lock.yaml -not -path './node_modules/*' -print
+          echo 'Root lockfile:'
+          sed -n '1,100p' pnpm-lock.yaml
+
+      - name: Validate workspace importer coverage
+        run: |
+          ruby <<'RUBY'
+          require 'yaml'
+          lock = YAML.load_file('pnpm-lock.yaml')
+          importers = (lock['importers'] || {}).keys
+          packages = (lock['packages'] || {}).keys
+          snapshots = (lock['snapshots'] || {}).keys
+          puts({importers: importers.length, packages: packages.length, snapshots: snapshots.length, importer_names: importers}.to_yaml)
+          abort 'Lockfile does not cover the expected 57 workspace projects and dependency graph.' if importers.length < 57 || packages.length < 10 || snapshots.length < 10
+          RUBY
+
+      - name: Prove frozen installation in a clean runner
+        run: pnpm install --frozen-lockfile --ignore-scripts --shared-workspace-lockfile
+
+      - name: Show generated lockfile header
+        run: sed -n '1,120p' pnpm-lock.yaml
+
+      - name: Commit generated lockfile to the feature branch
+        run: |
+          if git diff --quiet -- pnpm-lock.yaml; then
+            echo "Lockfile is already complete and unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pnpm-lock.yaml
+          git commit -m "build: regenerate complete pnpm workspace lockfile"
+          git push origin HEAD:feat/lucidity-v2-stage4b2
