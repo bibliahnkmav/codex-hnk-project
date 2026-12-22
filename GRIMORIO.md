@@ -159,7 +159,11 @@ O laboratório documenta hipóteses, experimentos, projetos e artefatos. Uma hip
 
 Os estados não são intercambiáveis. A aprovação editorial de um documento não equivale a canonização, liberação de runtime ou autorização de prática.
 
-## 13. Próximas expansões do grimório
+## 13. Cobertura editorial e próximas expansões
+
+- [Mapa de Cobertura Editorial V0.1](docs/product/CODEX_HNK_EDITORIAL_COVERAGE_MAP_V0.1.md) — inventário inicial dos núcleos existentes, contagens documentais, limites e lacunas; não representa auditoria integral nem percentual de conclusão.
+
+## 14. Próximas expansões do grimório
 
 A estrutura de navegação está publicada. As próximas expansões devem ser guiadas por lacunas reais e entregas de conteúdo, não por criação de diretórios vazios ou desenvolvimento de interface.
 
