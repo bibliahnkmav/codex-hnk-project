@@ -1,3 +1,6 @@
+- **Estado do modelo:** APPROVED — DEC-2026-12-22-018
+- **Uso:** padrão editorial para novas unidades do grimório, conforme aplicabilidade do tipo de conteúdo.
+
 # Template — Unidade de Conhecimento CODEX-HNK V0.1
 
 > **Instrução:** copiar e preencher apenas as seções pertinentes. Remover instruções entre colchetes antes da revisão. Não inventar fontes, aprovações, relações, riscos ou resultados.
