@@ -36,5 +36,5 @@ O texto não denomina Alef “A Integradora” nem fornece a lista de capacidade
 
 ## Referência textual e proveniência
 
-- LIPINER, Elias. *As Letras do Alfabeto na Criação do Mundo*. Rio de Janeiro: Imago, 1992, cap. III, loci indicados na camada textual. A ficha utiliza a tradução portuguesa de referência fornecida ao projeto; não constitui tradução independente do hebraico.
+- LIPINER, Elias. *As Letras do Alfabeto na Criação do Mundo*. Rio de Janeiro: Imago, 1992. A referência de trabalho é o arquivo SY-HNK-LIVRO-1, digitalização de 10 páginas baseada na tradução de Lipiner, cap. III, especialmente v. 6 (Alef); no PDF consultado, cap. III aparece na página 5 do visualizador, com paginação interna 8–9. Esses números são localizadores da reprodução digital, não paginação comprovada do livro impresso de Lipiner. A ficha não constitui tradução independente do hebraico.
 - A numeração de versículos e a formulação portuguesa dependem dessa edição. Não se presume que a segmentação coincida com todas as recensões do *Sefer Yetzirah*.
