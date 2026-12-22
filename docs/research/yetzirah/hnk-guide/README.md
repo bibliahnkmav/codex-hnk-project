@@ -201,6 +201,10 @@ A página impressa 315 [85] do apêndice de Bar-Asher foi conferida no PDF insti
 
 A imagem da p. 315 [85] de Bar-Asher confirma a leitura “אמש אותם בטבעת ומחולל זכר ונקבה”. O OCR anterior “בוכר” foi corrigido para זכר (“masculino”). O sentido de “בטבעת ומחולל” ainda exige análise lexical e sintática; não fixar tradução definitiva. [Relatório XXXIX-G, seção 2.12](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Retificação da transcrição hebraica — p. 315
+
+A releitura ampliada do PDF institucional corrigiu a transcrição anterior: “שלוש אמות אמ״ש ... רוח חק מכריע בינתים. מהן דוגמת שלש שורקת אלף חוץ מכריע בינתים. אמש *חותם בטבעת ומחולל בזכר ונקבה...”. A leitura “אותם” e a frase “מה דוממת שין ... אלף חקק” foram retiradas como transcrição principal. A tradução anterior está superada e deverá ser refeita. [Relatório XXXIX-G, seção 2.13](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
