@@ -279,3 +279,14 @@ A inspeção documental/código do HEAD identificou:
 A proposta 4A exige aprovação prévia do mapeamento semântico, preservação V1, ausência de auto-canon, integração pelo Event Store e testes de replay/idempotência. Não autoriza APIs, UI, consumidores externos, migração V1, escrita dupla, rollout ou alteração dos schemas V0.3.
 
 **Estado:** proposta 4A publicada; aguarda decisão explícita. 4B e Etapa 5 continuam não autorizadas. F-01 permanece aberto.
+
+
+## 18. Autorização da Etapa 4A — Bridge + Telemetry V2 (2026-12-22)
+
+O proprietário respondeu AS à proposta da Etapa 4A. A autorização foi formalizada na DEC-2026-12-22-014 e o mapeamento semântico foi aprovado em docs/architecture/LUCIDITY_V2_BRIDGE_SEMANTIC_MAPPING_V0.1.md.
+
+A Etapa 4A cobre módulos aditivos Bridge V2 e Telemetry V2, integração Claim Dossier/Human Evidence Review Gate, persistência pelo LuciditySqliteStore, eventos V2, testes de integração/replay/idempotência/regressão V1, documentação e CI. O mapeamento conserva UNRESOLVED/NOT_ASSESSED/NONE quando a fonte não declara classificação epistêmica; não converte escopo em prova; preserva dossier-fonte por ID/versão/digest; e exige decisão humana TW explícita para autoridade canônica.
+
+**Fora do escopo:** APIs, consumidores externos, UI, migração V1, dual-write, rollout, desativação V1, alteração dos schemas normativos V0.3 e Etapa 5. A Etapa 4B e a Etapa 5 exigem autorização própria. F-01 permanece aberto até integração sistêmica e conformidade dos consumidores serem comprovadas.
+
+**Estado:** Etapa 4A AUTORIZADA; implementação em andamento na branch lucidity-v2-stage4a-bridge-telemetry. A conclusão dependerá de testes e CI identificáveis; autorização não equivale a implementação ou liberação.
