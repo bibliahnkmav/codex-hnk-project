@@ -81,3 +81,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-G: novas fontes da Genizá e do Vaticano](chat-history/CHAT-2026-12-22-012-YETZIRAH-GENIZAH-VATICAN-SOURCES.md)
 
 - [2026-12-22 — Fase XXXIX-G: leitura do apêndice experimental de Bar-Asher](chat-history/CHAT-2026-12-22-013-YETZIRAH-GENIZAH-APPENDIX-READING.md)
+
+- [2026-12-22 — Verificação da paginação do apêndice de Bar-Asher](chat-history/CHAT-2026-12-22-014-YETZIRAH-APPENDIX-PAGINATION-VERIFICATION.md)
