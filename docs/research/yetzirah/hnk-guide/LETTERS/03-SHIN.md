@@ -14,6 +14,10 @@ Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especia
 
 “A Transformadora” e as capacidades abaixo são uma construção editorial HNK, não uma personalidade explicitamente descrita pelo Sêfer Yetzirá.
 
+## Camada interpretativa
+
+A associação de Shin ao Fogo, ao Calor e à Cabeça permite interpretar a letra pelo campo simbólico da intensidade e da manifestação ativa. Essa leitura parte das correspondências apresentadas na fonte, mas “transformação”, “impulso” e “ativação” como capacidades pessoais são desenvolvimentos HNK, não afirmações literais do texto.
+
 ## Camada HNK
 
 **Personalidade simbólica:** A Transformadora.  
