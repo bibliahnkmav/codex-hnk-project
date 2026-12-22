@@ -161,6 +161,11 @@ Os estados não são intercambiáveis. A aprovação editorial de um documento n
 
 ## 13. Inventários de conhecimento e classificação 7×7
 
+- [Guia HNK das 22 Letras — Inventário Editorial V0.1](docs/product/HNK_22_LETTERS_EDITORIAL_INVENTORY_V0.1.md) — 3 Mães, 7 Duplas e 12 Simples; fontes, correspondências, camadas textual/interpretativa/HNK e pendências.
+- [Crosswalk Editorial 7×7 V0.3](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.3.md) — 63 unidades catalogadas, 13 células mapeadas; V0.2 preservada.
+
+## 13.1 Inventários anteriores
+
 - [Inventário Editorial Granular — Atziluth (34 unidades) V0.1](docs/product/ATZILUTH_34_UNIT_EDITORIAL_INVENTORY_V0.1.md) — 33 unidades Chokmah e 1 Binah, com metadados, proveniência, classificação e limites.
 - [Crosswalk Editorial 7×7 V0.2](docs/product/CODEX_HNK_EDITORIAL_CROSSWALK_7X7_V0.2.md) — expansão para 41 unidades catalogadas e 13 células mapeadas; V0.1 preservada.
 - [Mapa de Cobertura Editorial V0.1](docs/product/CODEX_HNK_EDITORIAL_COVERAGE_MAP_V0.1.md) — inventário inicial dos núcleos existentes e suas lacunas.
