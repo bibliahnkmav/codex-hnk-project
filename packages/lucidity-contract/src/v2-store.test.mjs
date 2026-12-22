@@ -261,5 +261,5 @@ test('SQLite backup creates a consistent restorable database copy', async (t) =>
   t.after(() => restored.close());
   assert.deepEqual(restored.replay(current.recordId).record, current);
   assert.equal(restored.listEvents(current.recordId).length, 1);
-  assert.throws(() => store.backupTo(path), { code: 'BACKUP_DESTINATION_IS_SOURCE' });
+  await assert.rejects(() => store.backupTo(path), { code: 'BACKUP_DESTINATION_IS_SOURCE' });
 });
