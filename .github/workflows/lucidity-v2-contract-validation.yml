@@ -1,0 +1,30 @@
+name: Lucidity V2 contract validation
+
+on:
+  push:
+    paths:
+      - "packages/lucidity-contract/**"
+      - ".github/workflows/lucidity-v2-contract-validation.yml"
+  pull_request:
+    paths:
+      - "packages/lucidity-contract/**"
+      - ".github/workflows/lucidity-v2-contract-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-v2-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install pinned JSON Schema validator
+        run: npm install --no-save --no-package-lock ajv@8.17.1 ajv-formats@3.0.1
+      - name: Run Lucidity V1 regression tests and V2 schema contract tests
+        run: node --test packages/lucidity-contract/src/index.test.mjs packages/lucidity-contract/src/v2-schema.test.mjs
