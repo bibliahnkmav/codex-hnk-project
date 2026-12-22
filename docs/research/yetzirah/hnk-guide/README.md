@@ -209,6 +209,10 @@ A releitura ampliada do PDF institucional corrigiu a transcrição anterior: “
 
 A hipótese gramatical preferencial lê חותם como particípio de חתם (“selar”), בטבעת como instrumento (“com um anel-sinete”) e ומחולל como particípio de חולל (“produzir/gerar”). Tradução de trabalho: “AMSh sela com um anel-sinete e faz surgir [as configurações] masculina e feminina.” A sintaxe e o referente de “masculino e feminino” permanecem abertos; não converter a proposta em tradução definitiva. [Relatório XXXIX-G, seção 2.14](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
 
+### Estatuto textual do suplemento חותם
+
+Na edição de Bar-Asher, o asterisco em “אמש *חותם בטבעת ומחולל בזכר ונקבה” remete à nota 56 (p. 249 [19]), que identifica חותם como suplementação baseada no manuscrito Oxford Poc. 256. A palavra não está preservada no ponto correspondente do fragmento da Genizá. Traduções devem sinalizar o suplemento; a transcrição diplomática da Genizá deve preservar a lacuna. A forma exata em Oxford e sua relação com o comentário de Saadia ainda precisam ser cotejadas. [Relatório XXXIX-G, seção 2.15](../SEFER-YETZIRAH-THREE-MOTHERS-COLLATION-STAGE-XXXIX-G-001.md).
+
 ## Fontes de trabalho e documentos relacionados
 
 Este guia complementa, não substitui, os documentos de pesquisa já existentes em `docs/research/yetzirah/`, especialmente:
