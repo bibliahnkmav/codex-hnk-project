@@ -75,3 +75,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-E: consolidação crítica das Três Mães](chat-history/CHAT-2026-12-22-009-YETZIRAH-THREE-MOTHERS-CONSOLIDATION.md)
 
 - [2026-12-22 — Fase XXXIX-F: texto e tradução de estudo das Três Mães](chat-history/CHAT-2026-12-22-010-YETZIRAH-THREE-MOTHERS-TRANSLATION.md)
+
+- [2026-12-22 — Fase XXXIX-G: colação crítica das Três Mães](chat-history/CHAT-2026-12-22-011-YETZIRAH-THREE-MOTHERS-COLLATION.md)
