@@ -9,7 +9,7 @@
 
 ## Integração na main
 
-PR #106 foi integrado em 2026-12-22. Merge commit: 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f. O CI V2 executado sobre o HEAD do PR foi SUCCESS (run 51054016849).
+PR #106 foi integrado em 2026-12-22. Merge commit: 8f4002fe0c1cc1913c76ce25a39c895f4f7a160f. O CI V2 executado sobre o HEAD do PR foi SUCCESS (run 51054016849) e repetido após o merge na main com SUCCESS (run 51054337628).
 
 ## 1. Entregas
 
