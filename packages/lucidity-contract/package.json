@@ -8,6 +8,9 @@
   },
   "scripts": {
     "test": "node --test ./src/index.test.mjs",
-    "test:v2-contract": "node --test ./src/v2-schema.test.mjs"
-  }
+    "test:v2-contract": "node --test ./src/v2-schema.test.mjs",
+    "test:v2-core": "node --test ./src/v2-core.test.mjs",
+    "typecheck:v2": "tsc --noEmit --strict --skipLibCheck --target ES2022 --module NodeNext --moduleResolution NodeNext ./src/v2-types.test.mts"
+  },
+  "types": "./src/index.d.mts"
 }
