@@ -117,3 +117,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-22 — Fase XXXIX-G: correção da identificação dos fólios de Oxford Pococke 256](chat-history/CHAT-2026-12-22-023-YETZIRAH-POCOCKE-FOLIO-IDENTIFICATION-CORRECTION.md)
 
 - [2026-12-22 — CHAT-058: Acesso legal à edição de Hayman](chat-history/CHAT-2026-12-22-058-HAYMAN-ACCESS-RESEARCH.md)
+
+- [2026-12-24 — CHAT-059: Procedimento COMUT para obter partes de Hayman](chat-history/CHAT-2026-12-24-059-COMUT-HAYMAN-REQUEST.md)
