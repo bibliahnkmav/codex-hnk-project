@@ -6,7 +6,7 @@ Este índice reúne registros duráveis do projeto. Determinações do propriet�
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
-| 2026-12-24 | [CHAT-2026-12-24-001-MATRIX-5X5-APPROVAL.md](chat-history/CHAT-2026-12-24-001-MATRIX-5X5-APPROVAL.md) | Aprovação da matriz 5×5 e início da investigação documental de Evocação | Decisão registrada; pesquisa autorizada |
+| 2026-12-24 | [CHAT-2026-12-24-001-MATRIX-5X5-APPROVAL.md](chat-history/CHAT-2026-12-24-001-MATRIX-5X5-APPROVAL.md) | Aprovação da matriz 5×5 e início da investigação documental de Evocação | Decisão registrada; pesquisa autorizada |\n| 2026-12-24 | [CHAT-2026-12-24-002-EVOCATION-SOURCE-MAP.md](chat-history/CHAT-2026-12-24-002-EVOCATION-SOURCE-MAP.md) | Primeira unidade documental de Evocação | Estudo preliminar publicado; pesquisa em andamento |
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
