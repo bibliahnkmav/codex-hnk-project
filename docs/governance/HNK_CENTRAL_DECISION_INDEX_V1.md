@@ -32,6 +32,10 @@ Centralizar a navegação entre decisões, documentos fundacionais, contratos de
 
 | Registro | Estado | Limite |
 |---|---|---|
+| [DEC-001 — Adoção da matriz 5×5](DEC-2026-12-24-001-ADOPTION-MATRIX-5X5.md) | APROVADA | Aprova a matriz como referência estrutural e autoriza iniciar pesquisa documental de Evocação; não autoriza práticas nem aprova os demais itens da proposta V2. |
+
+| Registro | Estado | Limite |
+|---|---|---|
 | [Architecture Evolution V2](../architecture/CODEX_HNK_ARCHITECTURE_EVOLUTION_V2.md) | PROPOSTA / NÃO CANÔNICA | Documento para avaliação; matriz 5×5 e critérios ainda não aprovados. |
 | [T03 — Governança e avaliação V2](T03_GOVERNANCE_AND_ARCHITECTURE_V2_ASSESSMENT_2026-12-21.md) | CONCLUÍDA COM DECISÕES PENDENTES | Consolida autoridade, estados, riscos, recomendações e decisões reservadas. |
 | [CHAT-006 — Registro de T03](chat-history/CHAT-2026-12-21-006-T03-ARCHITECTURE-V2.md) | REGISTRO DE ETAPA | Aprovação de início e execução documental da T03. |
