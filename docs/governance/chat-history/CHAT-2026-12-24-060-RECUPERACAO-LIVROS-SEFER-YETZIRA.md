@@ -26,3 +26,12 @@ Atualizada a seção 12 de `docs/research/yetzirah/HNK_HAYMAN_COLLATION_PREPARAT
 ## 5. Próximo elemento
 
 Retomar o **Guia do Sêfer Yetzirá — explicação geral e equivalência prática das 22 letras**, usando exclusivamente os dois PDFs recuperados e preservando a distinção entre texto-fonte, interpretação do Livro 2 e elaboração HNK.
+
+
+## 6. Leitura ampliada e preparação da próxima entrega
+
+A leitura visual do Livro 2 foi ampliada das páginas digitais 1–25 para 1–65 (de 66 páginas). Foram examinados os desenvolvimentos das três classes de letras, o processo de entronização/coroação, os 231 padrões, as 12 simples, os selos das matrizes, as sete duplas e as comparações com os quatro mundos e a Árvore da Vida.
+
+O inventário HNK de 22 unidades foi consultado. Ele registra as 3 Mães com base em Lipiner e as 7 Duplas/12 Simples com referência à tabela de Kaplan. O Livro 2 é um estudo ilustrado que cita Kaplan e outros autores; não é o livro integral de Kaplan. As proveniências já registradas não serão alteradas sem revisão editorial.
+
+O próximo conteúdo será o guia geral e a referência das 22 letras, separando texto/correspondência, interpretação visual do Livro 2 e síntese/aplicação HNK. Não atribuir poderes automáticos ou resultados garantidos às letras.
