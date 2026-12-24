@@ -83,6 +83,29 @@ A identificação correta dos três testemunhos-base é:
 
 A introdução de Hayman também registra uma ressalva necessária: a referência de Dunash sobre o material atribuído a comentaristas possui base textual problemática, conforme discussão de Vajda-Fenton (2002, p. 150–157). Portanto, o achado sobre comentário incorporado deve permanecer como pista histórica a verificar, não como prova isolada de interpolação.
 
+
+
+## 11. Procedimento COMUT confirmado para pessoa física
+
+A FAQ oficial do IBICT confirma que pessoa física pode se cadastrar diretamente no COMUT, sem vínculo institucional obrigatório. Após o cadastro, o usuário entra no sistema, escolhe **Solicitação → Formulário**, seleciona o tipo de material e preenche a referência bibliográfica. Para partes de livros, a solicitação depende da localização de biblioteca que possua o exemplar e da autorização nos limites da Lei 9.610/1998. O formulário permite indicar até sete bibliotecas quando conhecidas.
+
+**Portal oficial:** https://comut.tcti.ibict.br/  
+**FAQ oficial:** https://comut.tcti.ibict.br/faq/
+
+### Referência bibliográfica para o pedido
+
+HAYMAN, A. Peter. *Sefer Yesira: Edition, Translation and Text-Critical Commentary*. Texts and Studies in Ancient Judaism, 104. Tübingen: Mohr Siebeck, 2004. 206 p. ISBN 978-3-16-148381-3.
+
+### Descrição recomendada do material solicitado
+
+Solicitar à equipe do COMUT a localização do exemplar e a possibilidade legal de fornecimento de **partes delimitadas da edição crítica**, necessárias à colação dos parágrafos relativos às três Mães, sete Duplas e doze Simples, incluindo as páginas de aparato crítico correspondentes. Não solicitar a reprodução integral do livro. Como ainda não dispomos de paginação exata para todos os loci, pedir primeiro que a biblioteca informe a localização/paginação da seção “Edition and Commentary” e a extensão permitida; depois protocolar pedidos específicos, conforme a legislação e a política da biblioteca fornecedora.
+
+### Alternativa institucional
+
+A Biblioteca do Instituto de Biologia da Unicamp informa que recebe pedidos por e-mail em **biblib@unicamp.br**, mediante referência completa, e descreve valores por blocos de páginas. Contudo, a página geral do Sistema de Bibliotecas da Unicamp informa que o atendimento institucional via SBU está temporariamente indisponível aguardando formalização contratual. Portanto, não tratar a via institucional da Unicamp como garantida; a solicitação individual diretamente no portal COMUT é o caminho mais claramente confirmado pela FAQ do IBICT.
+
+**Estado:** procedimento documentado; nenhum pedido foi enviado, nenhuma taxa foi paga e nenhum exemplar foi localizado/confirmado.
+
 ## 8. Referências
 
 1. HAYMAN, A. Peter. *Sefer Yesira: Edition, Translation and Text-Critical Commentary*. Tübingen: Mohr Siebeck, 2004. DOI 10.1628/978-3-16-158795-5. https://www.mohrsiebeck.com/en/book/sefer-yesira-9783161587955/
