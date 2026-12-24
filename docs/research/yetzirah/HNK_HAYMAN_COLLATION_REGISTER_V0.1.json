@@ -43,6 +43,12 @@
     "collation_status": "PENDING_ACCESS_TO_FULL_CRITICAL_EDITION_OR_LAWFUL_EXCERPTS",
     "legal_options": [
       {
+        "option": "COMUT direct registration as individual user",
+        "status": "OFFICIALLY_CONFIRMED_BY_IBICT_FAQ",
+        "url": "https://comut.tcti.ibict.br/",
+        "note": "IBICT FAQ confirms individuals can register, choose Solicitação > Formulário, request parts of books, and indicate up to seven libraries where known. Supply is subject to copyright and holding availability."
+      },
+      {
         "option": "Publisher direct eBook PDF",
         "status": "AVAILABLE_FOR_PURCHASE",
         "url": "https://www.mohrsiebeck.com/en/book/sefer-yesira-9783161587955/",
@@ -66,7 +72,18 @@
         "url": "https://www.bu.ufmg.br/bu_atual/servicos/",
         "note": "UFMG describes bibliographic supply of parts of documents located in Brazilian and foreign libraries. Ask for lawful supply of the relevant pages/sections; availability and copyright limits must be confirmed by the service."
       }
-    ]
+    ],
+    "request_reference": {
+      "author": "A. Peter Hayman",
+      "title": "Sefer Yesira: Edition, Translation and Text-Critical Commentary",
+      "series": "Texts and Studies in Ancient Judaism 104",
+      "place": "Tübingen",
+      "publisher": "Mohr Siebeck",
+      "year": 2004,
+      "pages": 206,
+      "isbn": "978-3-16-148381-3",
+      "requested_material": "Legally permitted selected parts of critical edition and corresponding apparatus for the three Mothers, seven Doubles and twelve Simples; first ask the library to identify exact pagination and lawful extent; do not request whole book."
+    }
   },
   "methodological_findings": [
     {
