@@ -267,3 +267,27 @@ Este guia complementa, não substitui, os documentos de pesquisa já existentes 
 ## Limites materiais e de direitos
 
 Os PDFs integrais dos Livros 1 e 2 não são reproduzidos neste diretório. Registram-se metadados, proveniência, análises e referências permitidas. Trechos protegidos não serão copiados extensamente. Diagramas interpretativos do Livro 2 não serão tratados como imagens ou evidências do manuscrito antigo.
+
+
+## Redefinição aprovada do escopo — 2026-12-24
+
+O objetivo do trabalho não é produzir uma edição crítica acadêmica nem continuar uma investigação de manuscritos. O produto desejado é: (1) uma explicação geral, clara e organizada do Sêfer Yetzirá como obra; (2) um guia prático das 22 letras, com equivalência, explicação, habilidade/capacidade, função, correspondências e síntese HNK.
+
+### Fontes exclusivas fornecidas pelo usuário
+1. **Livro 1 — texto português do Sêfer Yetzirá:** arquivo sefer-yetzirah-Livro1.pdf, 10 páginas. O próprio documento informa que o texto português foi baseado na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo* (Imago, 1992). Usar este arquivo como texto-base do Sêfer, respeitando a forma e a organização nele apresentadas.
+2. **Livro 2 — estudo complementar HNK do Sêfer Yetzirá:** arquivo sefer-yetzirah-Livro2.pdf, 66 páginas. O documento declara que busca no texto do Sêfer sete evidências descritas em formas tridimensionais e desenvolve uma leitura explicativa/visual própria. Usar este arquivo como segunda fonte para explicação, organização e equivalências interpretativas, sem confundir sua elaboração com o texto-base.
+
+Não atribuir ao Livro 2 um título editorial que não esteja visível no próprio arquivo; identificá-lo pelo nome do arquivo e por sua finalidade descritiva.
+
+### Limites metodológicos aprovados
+- Utilizar exclusivamente os dois PDFs fornecidos pelo usuário.
+- Não realizar novas pesquisas externas, buscas de manuscritos, cotejos paleográficos ou investigação filológica prolongada.
+- Não acrescentar Kaplan, Hayman, Bar-Asher ou outras fontes independentes como bibliografia de trabalho para esta etapa.
+- Distinguir sempre: (a) o que o Livro 1 apresenta como texto do Sêfer; (b) explicações e esquemas apresentados no Livro 2; (c) equivalências HNK elaboradas para o guia.
+- Reaproveitar as 22 fichas anteriormente aprovadas como base de trabalho, mas adequá-las ao formato prático solicitado. Não descartar decisões aprovadas sem necessidade; quando houver divergência com os dois livros, sinalizar para revisão.
+- Produzir uma explicação geral do conjunto e fichas uniformes das 22 letras. Evitar aprofundamentos técnicos que não contribuam diretamente para esses entregáveis.
+
+### Modelo de cada letra
+Letra e pronúncia; significado/simbolismo; explicação; habilidade ou capacidade; função no conjunto; correspondências conforme os dois livros; equivalência HNK; síntese prática.
+
+**Estado:** escopo APROVADO pelo usuário (AS). A próxima entrega é a explicação geral do Sêfer Yetzirá; em seguida, revisar e consolidar as 22 fichas de forma objetiva.
