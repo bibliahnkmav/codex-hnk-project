@@ -6,6 +6,10 @@ Este índice reúne registros duráveis do projeto. Determinações do propriet�
 
 | Data | Registro | Assunto | Estado |
 |---|---|---|---|
+| 2026-12-24 | [CHAT-2026-12-24-001-MATRIX-5X5-APPROVAL.md](chat-history/CHAT-2026-12-24-001-MATRIX-5X5-APPROVAL.md) | Aprovação da matriz 5×5 e início da investigação documental de Evocação | Decisão registrada; pesquisa autorizada |
+
+| Data | Registro | Assunto | Estado |
+|---|---|---|---|
 | 2026-12-21 | [CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md](chat-history/CHAT-2026-12-21-001-SCOPE-AND-ROADMAP.md) | Fronteira de escopo e roteiro inicial | Histórico preservado; exclusão total supersedida pela DEC-007 |
 | 2026-12-21 | [CHAT-2026-12-21-002-SCOPE-REMEDIATION.md](chat-history/CHAT-2026-12-21-002-SCOPE-REMEDIATION.md) | Remediação de produto, Portal, catálogo e contratos | Executada sob entendimento anterior; reavaliações documentadas |
 | 2026-12-21 | [CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md](chat-history/CHAT-2026-12-21-003-BIBLIA-HNK-MAV-MODULAR-INTEGRATION.md) | Integração modular da Bíblia HNK-MAV | DEC-007 aprovada; fonte independente e somente leitura |
