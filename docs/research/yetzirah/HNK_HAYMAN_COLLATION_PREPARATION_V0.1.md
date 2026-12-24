@@ -140,3 +140,12 @@ Os dois arquivos foram localizados na Biblioteca do Projeto, pasta `/CODEX-HNK/`
 **Diretriz vinculante para o guia:** usar estes dois arquivos como fontes exclusivas, conforme instrução do proprietário. Livro 1 sustenta a exposição do texto e das correspondências tradicionais das 22 letras; Livro 2 fornece a proposta interpretativa visual/prática a ser apresentada como interpretação do material, não como texto bíblico ou consenso histórico. Não pesquisar Hayman, manuscritos, variantes ou novas fontes para esta etapa. Não solicitar reenvio.
 
 Os PDFs são imagens digitalizadas; a leitura precisa ser feita por páginas/imagens, e não por extração automática de texto. O Livro 1 contém 10 páginas digitais; o Livro 2, 66 páginas digitais. A leitura inicial das páginas 1–15 do Livro 2 confirma que o estudo inicia com o modelo dos doze limites e os 231 pares, e desenvolve a representação das emanações e das letras Mães.
+
+
+## 13. Leitura ampliada do Livro 2 e vínculo com o inventário HNK
+
+Após a identificação dos PDFs, a leitura visual do Livro 2 foi ampliada para as páginas digitais 1–65 (o PDF contém 66 páginas). Foram percorridos os diagramas e a exposição das 3 Mães, 7 Duplas e 12 Simples, incluindo as associações com elementos, tempo, corpo, signos, meses, faculdades, direções e os modelos de entronização/coroação. O último trecho também apresenta comparações com modelos cabalísticos de quatro mundos e representações da Árvore da Vida.
+
+O inventário HNK existente já contém as 22 unidades e seus dados de origem: as três Mães remetem a Lipiner; as sete Duplas e doze Simples estão registradas com referência à tabela de Kaplan. O segundo PDF é um estudo visual que cita e reproduz material de Kaplan e outros autores, mas não deve ser confundido com o livro integral de Kaplan. Preservar esta distinção e não substituir a proveniência já registrada sem revisão editorial própria.
+
+**Próxima produção de conteúdo:** guia geral da obra e guia de referência das 22 letras, estruturados por grupo. Cada ficha deverá separar (a) dados apresentados no Livro 1/texto, (b) explicações e modelos visuais do Livro 2, (c) síntese interpretativa HNK e (d) aplicação prática proposta, claramente identificada como elaboração HNK. Evitar afirmar que a obra atribui “poderes” ou resultados automáticos às letras; trabalhar com significado, função simbólica, capacidade formativa e exercício consciente, conforme o escopo aprovado.
