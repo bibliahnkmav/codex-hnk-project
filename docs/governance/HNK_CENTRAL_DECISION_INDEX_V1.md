@@ -231,3 +231,6 @@ Toda decisão material nova deve:
 | [CHAT-059 — Correção dos materiais do guia do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-059-CORRECAO-MATERIAIS-SEFER-YETZIRA.md) | REGISTRO PUBLICADO | Confirma que os dois livros já foram enviados; uso exclusivo; sem novas pesquisas filológicas ou pedido de reenvio. |
 
 | [CHAT-060 — Recuperação dos dois livros do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-060-RECUPERACAO-LIVROS-SEFER-YETZIRA.md) | REGISTRO PUBLICADO | Identifica os dois PDFs da pasta CODEX-HNK e corrige o escopo do guia para usar exclusivamente os materiais fornecidos. |
+
+| [Guia HNK do Sêfer Yetzirá — Fundamentos e mapa das 22 letras V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_GUIDE_FOUNDATIONS_AND_22_LETTERS_V0.1.md) | RASCUNHO V0.1 | Primeiro guia baseado nos dois PDFs fornecidos; separa texto, interpretação visual e elaboração HNK. |
+| [CHAT-061 — Guia geral do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-061-GUIA-GERAL-SEFER-YETZIRA-V0.1.md) | REGISTRO PUBLICADO | Recuperação e leitura dos dois livros; mapa geral e próxima sequência editorial. |
