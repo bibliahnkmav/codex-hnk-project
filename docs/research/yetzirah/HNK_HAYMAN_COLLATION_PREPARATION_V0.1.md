@@ -128,3 +128,15 @@ A diretriz recuperada dos chats do Projeto é:
 - manter a distinção entre o que os livros apresentam e a elaboração interpretativa HNK.
 
 Este documento de preparação crítica fica como registro histórico e não deve bloquear o desenvolvimento do guia. A colação filológica com Hayman fica suspensa fora do escopo atual. Não solicitar novo envio dos livros ao proprietário. A recuperação dos anexos deve ocorrer a partir dos chats/arquivos do próprio Projeto.
+
+
+## 12. Recuperação dos dois livros já enviados — 24/12/2026
+
+Os dois arquivos foram localizados na Biblioteca do Projeto, pasta `/CODEX-HNK/`. A afirmação anterior de que não era possível identificar os anexos estava incorreta.
+
+1. **`sefer-yetzirah-Livro1.pdf`** — arquivo de 10 páginas digitalizadas. A página introdutória declara que o texto em português foi baseado na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo*, Imago Editora, 1992. O arquivo contém a apresentação dos capítulos I–VI do Sêfer Yetzirá, com ênfase nas dez emanações, 22 letras, 3 Mães, 7 Duplas e 12 Simples. Trata-se de reprodução/compilação baseada em Lipiner; não atribuir automaticamente a autoria integral do PDF a Lipiner.
+2. **`sefer-yetzirah-Livro2.pdf`** — arquivo de 66 páginas digitalizadas, estudo ilustrado/interpretativo em português. O material trabalha sobretudo a visualização tridimensional das dez emanações, os 231 pares/portas, os doze limites diagonais, o cubo/espaço sagrado e o processo de entronização/coroação das letras. Dialoga explicitamente com interpretações de Aryeh Kaplan, David Allen Hulse e outros materiais citados no próprio documento. Não tratar todas as construções geométricas do compilador como afirmações literais do Sêfer Yetzirá.
+
+**Diretriz vinculante para o guia:** usar estes dois arquivos como fontes exclusivas, conforme instrução do proprietário. Livro 1 sustenta a exposição do texto e das correspondências tradicionais das 22 letras; Livro 2 fornece a proposta interpretativa visual/prática a ser apresentada como interpretação do material, não como texto bíblico ou consenso histórico. Não pesquisar Hayman, manuscritos, variantes ou novas fontes para esta etapa. Não solicitar reenvio.
+
+Os PDFs são imagens digitalizadas; a leitura precisa ser feita por páginas/imagens, e não por extração automática de texto. O Livro 1 contém 10 páginas digitais; o Livro 2, 66 páginas digitais. A leitura inicial das páginas 1–15 do Livro 2 confirma que o estudo inicia com o modelo dos doze limites e os 231 pares, e desenvolve a representação das emanações e das letras Mães.
