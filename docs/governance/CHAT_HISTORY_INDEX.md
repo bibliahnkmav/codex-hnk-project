@@ -129,3 +129,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-24 — CHAT-060: Recuperação dos dois livros do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-060-RECUPERACAO-LIVROS-SEFER-YETZIRA.md)
 
 - [2026-12-24 — CHAT-061: Guia geral do Sêfer Yetzirá V0.1](chat-history/CHAT-2026-12-24-061-GUIA-GERAL-SEFER-YETZIRA-V0.1.md)
+
+- [2026-12-24 — Redefinição aprovada do escopo do Sêfer Yetzirá e fontes exclusivas](chat-history/CHAT-2026-12-24-001-YETZIRAH-SCOPE-RESET-AND-SOURCES.md)
