@@ -31,7 +31,7 @@
 - [Mapa de Autoridade do Ecossistema HNK](docs/governance/HNK_ECOSYSTEM_AUTHORITY_MAP_V1.md) — fronteiras entre projetos e autoridades.
 - [7 Pilares × 7 Níveis](docs/library/HNK-7-PILLARS.md) — estrutura transversal de sete pilares e 49 domínios.
 - [Reconciliação Canônica da Matriz 7×7](docs/library/HNK-7X7-CANON-RECONCILIATION.md) — reconciliação e preservação da estrutura.
-- [Evolução da Arquitetura CODEX V2](docs/architecture/CODEX_HNK_ARCHITECTURE_EVOLUTION_V2.md) — evolução arquitetural documentada.
+- [Evolução da Arquitetura CODEX V2](docs/architecture/CODEX_HNK_ARCHITECTURE_EVOLUTION_V2.md) — matriz 5×5 aprovada como referência; demais decisões pendentes.\n- [DEC-001 — Adoção da matriz 5×5](docs/governance/DEC-2026-12-24-001-ADOPTION-MATRIX-5X5.md) — decisão de adoção estrutural e limites.
 
 ## 3. Biblioteca e conhecimento
 
@@ -64,7 +64,7 @@ Pesquisa é processo de investigação. Seus resultados devem preservar fonte, p
 - [Modelo de Registro de Pesquisa M4](docs/research/HNK_RESEARCH_RECORD_MODEL_V0.1.md) — estrutura de registros.
 - [Critérios de Compatibilidade M3](docs/governance/HNK_COMPATIBILITY_CRITERIA_M3_V0.1_APPROVED.md) — análise por dimensões e sem pontuação compensatória.
 - [Pesquisa M5 — piloto documental da Matriz HNK V0.2](docs/research/m5/HNK_MATRIX_V0.2_DOCUMENTARY_PILOT_REPORT.md) — relatório do piloto e seus limites.
-- [Pesquisa](docs/research/) — relatórios, estudos, matrizes, registros e evidências.
+- [Evocação — conceitos, fontes e distinções V0.1](docs/research/evocation/EVOCATION_CONCEPTS_SOURCE_MAP_V0.1.md) — primeiro estudo documental da operação Evocação; preliminar, não canônico.\n- [Pesquisa](docs/research/) — relatórios, estudos, matrizes, registros e evidências.
 
 ## 6. Métodos e práticas
 
