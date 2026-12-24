@@ -121,3 +121,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-24 — CHAT-059: Procedimento COMUT para obter partes de Hayman](chat-history/CHAT-2026-12-24-059-COMUT-HAYMAN-REQUEST.md)
 
 - [2026-12-24 — CHAT-059: Correção dos materiais do guia do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-059-CORRECAO-MATERIAIS-SEFER-YETZIRA.md)
+
+- [2026-12-24 — CHAT-060: Recuperação dos dois livros do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-060-RECUPERACAO-LIVROS-SEFER-YETZIRA.md)
