@@ -115,3 +115,16 @@ A Biblioteca do Instituto de Biologia da Unicamp informa que recebe pedidos por 
 ---
 
 **Conclusão:** esta rodada elevou a qualidade metodológica da pesquisa, mas não substitui a colação. O achado mais importante é que as correspondências das letras com elementos e partes do corpo precisam ser investigadas também como possível material de comentário incorporado. As 22 fichas HNK permanecem intactas.
+
+
+## 11. Correção de escopo — materiais já enviados pelo proprietário
+
+Em 24/12/2026, o proprietário esclareceu que **os dois livros destinados ao guia do Sêfer Yetzirá já foram enviados em outros chats deste Projeto**. A busca por aquisição, empréstimo ou novo fornecimento da edição de Hayman foi, portanto, desnecessária e não deve ser repetida como condição para continuar o guia.
+
+A diretriz recuperada dos chats do Projeto é:
+- utilizar **exclusivamente os dois livros já enviados** como base do guia;
+- desenvolver a explicação geral da obra e a equivalência prática de cada uma das 22 letras;
+- não transformar esta etapa em pesquisa filológica ou em busca de novas fontes;
+- manter a distinção entre o que os livros apresentam e a elaboração interpretativa HNK.
+
+Este documento de preparação crítica fica como registro histórico e não deve bloquear o desenvolvimento do guia. A colação filológica com Hayman fica suspensa fora do escopo atual. Não solicitar novo envio dos livros ao proprietário. A recuperação dos anexos deve ocorrer a partir dos chats/arquivos do próprio Projeto.
