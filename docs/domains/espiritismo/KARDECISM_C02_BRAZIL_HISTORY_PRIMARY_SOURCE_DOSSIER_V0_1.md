@@ -883,3 +883,53 @@ Também é necessário separar duas fontes: as expressões ofensivas são atribu
 5. Cotejar as transcrições acadêmicas com os exemplares primários antes de elevar qualquer passagem a citação direta.
 
 **Estado dos fascículos:** n.º 1 — leitura mediada; n.º 2 e n.º 3 — leitura direta; n.º 4 — conteúdo parcial mediado, leitura direta pendente; n.º 5 — identificação bibliográfica e localização da continuação de “A Loucura” confirmadas por fonte acadêmica, leitura direta pendente; n.º 6 — leitura direta pendente.
+
+
+### 5.15 Sexto fascículo (junho de 1875): leitura direta e encerramento da primeira série
+
+**Fonte primária examinada:** *Revista Espírita — Publicação mensal de estudos psychologicos*, ano I, n.º 6, junho de 1875, Hemeroteca Digital da Biblioteca Nacional: https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00006.pdf. O PDF contém 32 páginas digitais. A capa identifica “Primeiro anno, N. 6 — Junho de 1875”; a paginação impressa visível começa em torno de 171 e chega a 200, com erratas do n.º 5 no final. Leitura direta realizada pelo fac-símile digital; o OCR contém falhas, portanto transcrições literais devem ser conferidas visualmente.
+
+#### Conteúdo efetivamente localizado
+
+1. **Relato de sessão com Fay e Keller (pp. 171–175).** O redator narra uma demonstração diante de membros da imprensa e outras pessoas, envolvendo instrumentos musicais, escuridão, amarração de Fay e alegados movimentos de objetos. O próprio texto registra dúvida inicial entre fenômeno mediúnico e prestidigitação; depois, o autor declara considerar Fay médium de efeitos físicos. O relato documenta a interpretação do periódico e sua tentativa de avaliar uma demonstração pública; não constitui comprovação independente da explicação mediúnica. O redator também distingue fenômenos que prestidigitadores poderiam imitar de outros que julgava não imitáveis diante de observadores atentos.
+
+2. **“Resposta dada à pastoral do Arcebispo de Toulouse” (a partir de p. 175; texto assinado V. Tournier, termina p. 191).** O periódico reproduz uma resposta a uma pastoral católica francesa de 1875. O texto contesta acusações sobre evocação dos mortos, suposta infalibilidade das comunicações, reencarnação, desigualdade social, suicídio, aborto, casamento, família, patriotismo e alegada loucura causada pelo Espiritismo. O autor recorre repetidamente a Kardec, a passagens bíblicas e a autores eclesiásticos para argumentar que a pastoral teria apresentado citações truncadas ou distorcidas. A peça é uma fonte de controvérsia religiosa transnacional reproduzida no Rio, não uma manifestação original do Grupo Confúcio nem uma descrição neutra da posição católica. A assinatura impressa é “V. Tournier”; a identificação biográfica do autor e o cotejo com a pastoral original permanecem pendentes.
+
+3. **“Manifestações physicas e sua theoria” (pp. 191–198).** O artigo reúne relatos e explicações sobre ruídos, deslocamentos de móveis, aparições e movimentos de objetos. Reproduz material atribuído ao *Spiritualiste de la Nouvelle-Orléans* (1857), a comunicações atribuídas a Espíritos e a trechos de Kardec. Inclui lembranças pessoais do redator sobre acontecimentos que teria presenciado na infância, posteriormente reinterpretados como manifestações espirituais; esse testemunho retrospectivo deve ser classificado como memória pessoal publicada, não como registro contemporâneo independente. O texto formula uma teoria em torno do fluido universal, do perispírito, da combinação de fluidos do médium e do Espírito e da animação temporária de objetos. Trata-se de cosmologia e explicação doutrinária oitocentista, não de mecanismo científico comprovado.
+
+4. **“O Livro dos Espíritos e o periódico — Novo Mundo” / “Movimento litterario no Brazil” (aprox. pp. 198–200).** A revista responde a uma crítica atribuída ao periódico *Novo Mundo*, assinada por “Araucarius”, sobre a edição em português das obras de Allan Kardec, a metempsicose e a qualidade dos tradutores. O texto defende Kardec e a doutrina, reproduz uma apreciação atribuída a Maurício Lachâtre e critica a leitura ou interpretação do adversário. A leitura do fac-símile confirma a existência da controvérsia e a resposta editorial; a identificação completa do número do *Novo Mundo*, a data e o texto integral da crítica precisam de localização independente.
+
+5. **“A felicidade não é d'este mundo” (aprox. pp. 199–200).** Texto de caráter moral e consolatório que relativiza fortuna, poder e juventude como condições de felicidade, apresenta a Terra como lugar de provas e expiações e projeta a felicidade plena em outras moradas espirituais, associadas ao progresso e aperfeiçoamento. Atribuição impressa ao final: François-Nicolas-Madeleine Cardel Marlot, Paris, 1853. A fonte original e a cadeia de tradução/reprodução não foram conferidas.
+
+6. **“Mortes prematuras” (aprox. pp. 200 e continuação final).** Comunicação consoladora que interpreta a morte precoce dentro de uma perspectiva providencial e reencarnacionista. O texto procura responder ao luto familiar, sustentando que a morte não significa separação eterna e que a vida espiritual prossegue. A assinatura/apresentação final aparece como “(Oanson)” no OCR, leitura que exige conferência visual antes de fixar a grafia do nome. Não converter a interpretação doutrinária do texto em afirmação histórica ou teológica independente.
+
+7. **Erratas do n.º 5 (última página).** O fascículo termina com correções de leitura referentes ao número de maio. Esse elemento confirma uma prática editorial de correção entre fascículos e ajuda a compreender a sequência material da coleção.
+
+#### Observações históricas e editoriais
+
+- O sexto fascículo mostra a revista combinando demonstrações públicas, defesa doutrinária, controvérsia anticlerical, teoria das manifestações físicas, crítica literária e textos morais/consolatórios.
+- A reprodução de uma resposta francesa à pastoral de Toulouse e de material atribuído a periódicos estrangeiros evidencia circulação transnacional de textos e argumentos. Não prova, por si só, uma rede institucional formal entre os grupos citados.
+- A peça de Tournier defende que comunicações espirituais não são infalíveis e que devem ser submetidas à razão e à lógica; essa formulação deve ser lida como argumento interno do texto e comparada com as obras de Kardec citadas.
+- O artigo sobre manifestações físicas combina fontes impressas estrangeiras, comunicações atribuídas a Espíritos e memória pessoal do redator. Essas modalidades de evidência não devem ser niveladas.
+- O conteúdo do fascículo não autoriza atribuir autoria de todas as seções a A. da Silva Netto. A identificação de autoria deve respeitar assinaturas explícitas, atribuições internas, reproduções e trechos anônimos.
+- A ficha do IAPSOP registra seis números e descreve a revista como órgão do Grupo Confúcio; a leitura direta do n.º 6 confirma a identificação do fascículo de junho, mas não resolve sozinha a data exata de encerramento institucional do periódico ou do grupo.
+
+#### O que o sexto fascículo acrescenta
+
+O n.º 6 encerra a sequência de seis fascículos de 1875 catalogada pelo IAPSOP. Em seu conteúdo, a revista aparece como veículo de defesa pública do Espiritismo, circulação de textos internacionais e sistematização de explicações sobre manifestações físicas. O fascículo também oferece material para estudar a relação entre imprensa espírita, controvérsia católico-espírita, autoridade de Kardec e pretensões de racionalidade/observação.
+
+**Limite importante:** a leitura direta do n.º 6 não permite afirmar que todas as linhas editoriais do Grupo Confúcio estejam integralmente representadas nele, nem que o periódico tenha cessado exclusivamente por uma causa específica. A duração de seis meses é corroborada pelo inventário bibliográfico de seis fascículos, mas causas do encerramento e história posterior do grupo exigem fontes próprias.
+
+#### Pendências específicas
+
+1. Conferir visualmente a capa e as páginas de transição para fixar com precisão a paginação impressa completa e a ordem dos textos.
+2. Localizar a pastoral original do Arcebispo de Toulouse e o texto francês de V. Tournier, comparando as citações e acusações reproduzidas.
+3. Identificar o número e a edição de *Novo Mundo* que publicou a crítica de “Araucarius”.
+4. Localizar a fonte original de Cardel Marlot e verificar a tradução de “A felicidade não é deste mundo”.
+5. Conferir a grafia da assinatura final do texto “Mortes prematuras”.
+6. Cotejar “Manifestações físicas e sua teoria” com os textos de Kardec citados e identificar as passagens importadas de periódicos estrangeiros.
+7. Investigar, com documentação institucional independente, a trajetória do Grupo Confúcio após junho de 1875 e as razões do fim da revista.
+
+**Estado atualizado dos seis fascículos:** n.º 1 — conteúdo recuperado por transcrições acadêmicas e reprodução da capa, leitura direta integral pendente; n.º 2 — leitura direta realizada; n.º 3 — leitura direta realizada; n.º 4 — conteúdo parcial mediado por tese acadêmica, leitura direta pendente; n.º 5 — conteúdo parcial mediado por referências acadêmicas, leitura direta pendente; n.º 6 — leitura direta realizada. A coleção tem seis números, janeiro a junho de 1875, conforme inventário do IAPSOP. Não declarar a leitura integral dos seis enquanto n.º 1, n.º 4 e n.º 5 não forem examinados diretamente.
+
+**Fontes de controle:** Hemeroteca Digital, fascículo n.º 6: https://hemeroteca-pdf.bn.gov.br/810002/per810002_1875_00006.pdf; IAPSOP, inventário do periódico e dos seis fascículos: https://iapsop.com/archive/materials/revista_espirita_rio_de_janeiro/; catálogo da Hemeroteca: https://bndigital.bn.gov.br/acervo-digital/revista/810002.
