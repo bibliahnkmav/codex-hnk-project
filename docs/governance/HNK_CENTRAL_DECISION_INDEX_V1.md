@@ -224,3 +224,6 @@ Toda decisão material nova deve:
 | [CHAT-057 — Preparação da Colação](chat-history/CHAT-2026-12-22-057-HAYMAN-COLLATION-PREPARATION.md) | REGISTRO PUBLICADO | Limite de acesso, achados e próxima necessidade documental. |
 
 | [CHAT-058 — Acesso legal a Hayman e testemunhos](chat-history/CHAT-2026-12-22-058-HAYMAN-ACCESS-RESEARCH.md) | REGISTRO PUBLICADO | Rotas legais de acesso, mapeamento Short/Long/Saadyan e ressalva sobre a referência de Dunash. |
+
+| [CHAT-059 — Procedimento COMUT para Hayman](chat-history/CHAT-2026-12-24-059-COMUT-HAYMAN-REQUEST.md) | REGISTRO PUBLICADO | Pessoa física pode solicitar partes de livros diretamente ao COMUT; pedido preparado, ainda não enviado. |
+| [Preparação da Colação — atualização COMUT](../research/yetzirah/HNK_HAYMAN_COLLATION_PREPARATION_V0.1.md) | ATUALIZADA | Referência bibliográfica e escopo legal do pedido registrados. |
