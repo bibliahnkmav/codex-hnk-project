@@ -227,3 +227,5 @@ Toda decisão material nova deve:
 
 | [CHAT-059 — Procedimento COMUT para Hayman](chat-history/CHAT-2026-12-24-059-COMUT-HAYMAN-REQUEST.md) | REGISTRO PUBLICADO | Pessoa física pode solicitar partes de livros diretamente ao COMUT; pedido preparado, ainda não enviado. |
 | [Preparação da Colação — atualização COMUT](../research/yetzirah/HNK_HAYMAN_COLLATION_PREPARATION_V0.1.md) | ATUALIZADA | Referência bibliográfica e escopo legal do pedido registrados. |
+
+| [CHAT-059 — Correção dos materiais do guia do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-059-CORRECAO-MATERIAIS-SEFER-YETZIRA.md) | REGISTRO PUBLICADO | Confirma que os dois livros já foram enviados; uso exclusivo; sem novas pesquisas filológicas ou pedido de reenvio. |
