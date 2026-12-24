@@ -229,3 +229,5 @@ Toda decisão material nova deve:
 | [Preparação da Colação — atualização COMUT](../research/yetzirah/HNK_HAYMAN_COLLATION_PREPARATION_V0.1.md) | ATUALIZADA | Referência bibliográfica e escopo legal do pedido registrados. |
 
 | [CHAT-059 — Correção dos materiais do guia do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-059-CORRECAO-MATERIAIS-SEFER-YETZIRA.md) | REGISTRO PUBLICADO | Confirma que os dois livros já foram enviados; uso exclusivo; sem novas pesquisas filológicas ou pedido de reenvio. |
+
+| [CHAT-060 — Recuperação dos dois livros do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-060-RECUPERACAO-LIVROS-SEFER-YETZIRA.md) | REGISTRO PUBLICADO | Identifica os dois PDFs da pasta CODEX-HNK e corrige o escopo do guia para usar exclusivamente os materiais fornecidos. |
