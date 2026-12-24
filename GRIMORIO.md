@@ -202,3 +202,5 @@ Prioridades:
 ---
 
 **Princípio central:** o CODEX-HNK deve ser estudável, consultável, verificável e útil diretamente pelo GitHub. O aplicativo futuro apenas consumirá o grimório; não o define nem o substitui.
+
+- [Guia HNK do Sêfer Yetzirá — Fundamentos e mapa das 22 letras V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_GUIDE_FOUNDATIONS_AND_22_LETTERS_V0.1.md) — texto-base, 3 Mães, 7 Duplas, 12 Simples e método de equivalência prática HNK.
