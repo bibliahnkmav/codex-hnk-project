@@ -257,3 +257,6 @@ Toda decisão material nova deve:
 
 | [DEC-016 — Hierarquia de fontes do Sêfer Yetzirá](DEC-2026-12-30-016-SEFER-YETZIRAH-SOURCE-HIERARCHY.md) | APROVADA | Livro 1 e Livro 2 são fontes principais; Kaplan é referência secundária explicitamente identificada. |
 | [CHAT-067 — Aprovação da hierarquia de fontes](chat-history/CHAT-2026-12-30-067-APROVACAO-FONTES-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Aprovação do proprietário e aplicação da regra de proveniência. |
+
+| [Cotejo documental das 22 letras V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md) | RELATÓRIO DE PESQUISA | Correspondências principais conferidas nos dois PDFs; revisão das fichas pendente. |
+| [CHAT-068 — Cotejo documental das 22 letras](chat-history/CHAT-2026-12-30-068-COTEJO-22-LETRAS.md) | REGISTRO PUBLICADO | Primeira conferência dos dois livros e achados editoriais. |
