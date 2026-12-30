@@ -88,7 +88,7 @@ O Livro 1 apresenta sete pares de qualidades:
 | ד | Dalet | Sabedoria / Insensatez | Marte | Terça-feira | Ouvido direito |
 | כ | Kaf | Riqueza / Pobreza | Sol | Quarta-feira | Ouvido esquerdo |
 | פ | Pe | Graça / Fealdade | Vênus | Quinta-feira | Narina direita |
-| ר | Resh | Semente / Desolação | Mercúrio | Sexta-feira | Narina esquerda |
+| ר | Resh | Fertilidade / Desolação | Mercúrio | Sexta-feira | Narina esquerda |
 | ת | Tav | Domínio / Subjugação | Lua | Shabat | Boca |
 
 A grafia/transliteração e as correspondências seguem o inventário HNK já existente. A redação final das fichas deve preservar a forma de cada fonte e registrar eventuais diferenças entre o Livro 1 e o quadro do inventário, sem harmonização silenciosa.
@@ -103,14 +103,14 @@ O Livro 1 apresenta doze faculdades, doze signos, doze meses e doze correspondê
 | ו | Vav | Audição | Touro | Iyar | Mão esquerda |
 | ז | Zayin | Olfato | Gêmeos | Sivan | Pé direito |
 | ח | Chet | Fala | Câncer | Tamuz | Pé esquerdo |
-| ט | Tet | Paladar | Leão | Av | Rim direito |
-| י | Yod | União sexual | Virgem | Elul | Rim esquerdo |
-| ל | Lamed | Ação | Libra | Tishrei | Fígado |
-| נ | Nun | Movimento | Escorpião | Mar-Cheshvan | Baço |
-| ס | Samekh | Ira | Sagitário | Kislev | Vesícula biliar |
-| ע | Ayin | Riso | Capricórnio | Tevet | “Massas” — grafia a preservar e revisar editorialmente |
-| צ | Tsadi | Pensamento | Aquário | Shevat | “Kivah” — termo a preservar até decisão editorial |
-| ק | Qof | Sono | Peixes | Adar | “Korkeban” — termo a preservar até decisão editorial |
+| ט | Tet | Deglutição | Leão | Av | Rim direito |
+| י | Yod | Cópula | Virgem | Elul | Rim esquerdo |
+| ל | Lamed | Trabalho | Libra | Tishrei | Fígado |
+| נ | Nun | Andar | Escorpião | Marcheshvan | Baço |
+| ס | Samekh | Cólera | Sagitário | Kislev | Bilia |
+| ע | Ayin | Riso | Capricórnio | Tevet | Estômago |
+| צ | Tsadi | Pensamento | Aquário | Shevat | Moela |
+| ק | Qof | Sono | Peixes | Adar | Intestinos |
 
 **Nota editorial:** os três últimos termos corporais acima aparecem com grafias específicas no inventário HNK. Não substituí-los por equivalentes presumidos. A explicação deverá mostrar a forma registrada e, se necessário, abrir uma nota de vocabulário baseada exclusivamente nos dois materiais fornecidos.
 
@@ -1214,3 +1214,8 @@ A divergência de hierarquia de fontes foi resolvida pela decisão **DEC-2026-12
 - A elaboração HNK continua separada da fonte e da referência secundária.
 
 A decisão resolve a regra editorial, mas não declara que todas as correspondências foram cotejadas diretamente. A verificação pontual das tabelas e dos termos incertos continua pendente.
+
+
+## 10. Atualização após cotejo documental — fichas e inventário
+
+As fichas coletivas das Sete Duplas e Doze Simples e o inventário estruturado foram atualizados para refletir o cotejo publicado em `HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md`. As correspondências principais passam a ser atribuídas ao Livro 1, com retomada/representação no Livro 2; Kaplan permanece referência secundária recensional. Correções textuais incluem Resh como **Fertilidade/Desolação**; Tet como **Deglutição**; Yod como **Cópula**; Lamed como **Trabalho**; Nun como **Andar**; Samekh como **Cólera**; e os termos corporais do Livro 1 **bilia, estômago, moela e intestinos**. As personalidades e capacidades HNK foram preservadas.
