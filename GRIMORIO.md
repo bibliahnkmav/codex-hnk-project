@@ -220,3 +220,5 @@ Prioridades:
 - [DEC-016 — Hierarquia de fontes do Sêfer Yetzirá](docs/governance/DEC-2026-12-30-016-SEFER-YETZIRAH-SOURCE-HIERARCHY.md) — Livro 1 e Livro 2 como fontes principais; Kaplan apenas como referência secundária identificada.
 
 - [Cotejo documental das 22 letras V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md) — correspondências conferidas nos dois PDFs principais, com proveniência e pendências explícitas.
+
+- [Atualização das fichas das 22 letras após cotejo documental](docs/research/yetzirah/HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md) — fichas das Duplas e Simples e inventário alinhados às fontes principais.
