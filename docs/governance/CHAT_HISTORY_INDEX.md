@@ -151,3 +151,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-30 — CHAT-069: Atualização das fichas após cotejo dos dois livros](chat-history/CHAT-2026-12-30-069-ATUALIZACAO-FICHAS-SEFER-YETZIRAH.md)
 
 - [2026-12-30 — CHAT-070: Revisão das três Letras-Mães](chat-history/CHAT-2026-12-30-070-REVISAO-TRES-MAES.md)
+
+- [2026-12-30 — CHAT-071: Revisão integrada editorial do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-071-REVISAO-INTEGRADA-SEFER-YETZIRAH.md)
