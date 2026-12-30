@@ -1,79 +1,62 @@
 # ר Resh — A Germinadora
 
-**ID:** HNK-YETZIRAH-LETTER-RESH  
-**Estado:** APROVADA  
-**Grupo:** Sete Letras Duplas  
-**Letra:** ר  
+**Estado:** APROVADA — CONSOLIDAÇÃO PRÁTICA  
+**Grupo:** 7 Duplas  
 **Transliteração:** Resh  
-**Valor numérico:** 200
+**Valor numérico:** 200  
+**Personalidade simbólica HNK:** A Germinadora
 
-## Proveniência e controle textual
+## 1. Significado e fundamento textual
 
-- **Fonte de correspondências:** Aryeh Kaplan, *Sefer Yetzirah: The Book of Creation*, Revised Edition, Weiser Books, 1997, ISBN 978-0-87728-855-8.
-- **Recensão/coluna:** Tabela 33, linha B — “Short Version, Raavad”. Designação editorial da tabela de Kaplan, não colação manuscrita independente.
-- **Locus comparativo:** Tabela 33, pp. 178–179; texto corrido da Short Version no Apêndice I, locus específico ainda a localizar.
-- **Forma original/transliteração:** conforme tradução/tabela inglesa de Kaplan; leitura hebraica por testemunho ainda não cotejada.
-- **Estado da verificação:** edição e tabela identificadas; testemunhos manuscritos e aparato crítico pendentes.
-- **Limite da evidência:** não universalizar estas correspondências para todas as recensões do *Sefer Yetzirah*.
+Resh integra as sete Duplas. No sistema de correspondências apresentado no Livro 1, sua polaridade é **Semente ↔ Desolação**.
 
-## 1. Camada textual — versão curta
+A semente representa algo que contém potencial de desenvolvimento, mas que ainda precisa encontrar condições para germinar e produzir frutos. A desolação representa o polo contrário: ausência de desenvolvimento, perda ou esterilidade do potencial.
 
-Para esta ficha, adota-se a versão curta do *Sefer Yetzirah*, conforme a linha identificada por Aryeh Kaplan como “Short Version, Raavad” em sua tabela comparativa.
+## 2. Explicação
 
-| Correspondência | Resh |
-|---|---|
-| Qualidade | Semente |
-| Oposto | Desolação |
-| Astro | Mercúrio |
-| Dia | Sexta-feira |
-| Parte do corpo | Narina esquerda |
+A semente contém uma possibilidade que ainda não alcançou sua expressão plena. Para que ela se desenvolva, precisa de condições adequadas, continuidade e um processo de crescimento.
 
-A tradução da qualidade/oposição pode variar entre tabelas e traduções. “Desolação” acompanha mais de perto a tradução adotada de Kaplan para o polo contrário de “semente”. “Esterilidade” pode ser mencionada como interpretação explicativa da ausência de semente ou fruto, mas não como tradução direta do termo nesta ficha. A nuance lexical não deve ser confundida com a redação de cada testemunho.
+Resh representa, na interpretação HNK, o princípio que desperta potenciais, favorece seu desenvolvimento e conduz possibilidades à manifestação.
 
-## 2. Camada interpretativa
+## 3. Habilidades e capacidades — elaboração HNK
 
-A semente representa um potencial que ainda não alcançou sua expressão plena. Ela contém a possibilidade de desenvolvimento, mas precisa de condições adequadas para germinar, crescer e frutificar.
+- **Despertamento:** reconhecer e ativar potenciais ainda não manifestados.
+- **Germinação:** favorecer o início de processos de desenvolvimento.
+- **Desenvolvimento:** sustentar o crescimento progressivo de uma possibilidade.
+- **Frutificação:** conduzir o desenvolvimento à produção de resultados.
+- **Renovação:** favorecer novos ciclos de crescimento a partir de sementes e experiências anteriores.
 
-Essa explicação é uma leitura simbólica da correspondência “semente”; não é uma definição literal de personalidade oferecida pelo texto antigo.
+## 4. Personalidade simbólica HNK — A Germinadora
 
-## 3. Camada HNK — A Germinadora
+A Germinadora representa uma natureza capaz de identificar potencialidades e favorecer seu desenvolvimento.
 
-**Personalidade HNK:** A Germinadora.
+**Potencial:** criatividade, crescimento, renovação, produtividade e capacidade de transformar possibilidades em resultados.
 
-**Princípio:** despertar potencial, favorecer o desenvolvimento e conduzir possibilidades à manifestação.
+**Desequilíbrio interpretativo:** potencial não desenvolvido, projetos iniciados sem continuidade, crescimento prematuro, dispersão de energia ou expectativa de resultados sem cultivo.
 
-### Capacidades
+Essas características psicológicas e comportamentais são elaboração HNK; não são descrições literais do Sêfer Yetzirá.
 
-1. **Despertamento** — reconhecer e ativar potenciais ainda não manifestados.
-2. **Germinação** — favorecer o início de processos de desenvolvimento.
-3. **Desenvolvimento** — sustentar o crescimento progressivo de uma possibilidade.
-4. **Frutificação** — conduzir o desenvolvimento à produção de resultados.
-5. **Renovação** — favorecer novos ciclos de crescimento a partir de sementes e experiências anteriores.
+## 5. Função no sistema HNK
 
-**Função distintiva:** fazer com que aquilo que existe em potencial encontre condições para nascer, crescer e produzir frutos.
+Resh representa o princípio da germinação e desenvolvimento. Sua função é fazer com que aquilo que existe em potencial encontre condições para nascer, crescer e produzir frutos.
 
-### Possíveis desequilíbrios HNK
+## 6. Diferenciação dentro do sistema
 
-- Potencial não desenvolvido.
-- Projetos iniciados sem continuidade.
-- Crescimento prematuro ou sem estrutura.
-- Dispersão de energia em muitas possibilidades.
-- Expectativa de resultados sem cultivo.
+Dalet trabalha a geração e a aplicação do conhecimento em desenvolvimento e resultados. Resh concentra-se no potencial inicial que precisa germinar e desenvolver-se.
 
-**Síntese HNK:** DESPERTAR · GERMINAR · DESENVOLVER · FRUTIFICAR.
+Essa distinção é uma organização conceitual HNK, não uma sequência literal do Sêfer Yetzirá.
 
-## 4. Diferenciação editorial
+## 7. Síntese
 
-Dalet trabalha a geração e a aplicação do conhecimento em desenvolvimento e resultados. Resh, por sua vez, concentra-se no potencial inicial que precisa germinar e desenvolver-se. Essa distinção é uma organização conceitual HNK, não uma sequência literal do *Sefer Yetzirah*.
+**DESPERTAR · GERMINAR · DESENVOLVER · FRUTIFICAR**
 
-## 5. Controle recensional
+Resh é o princípio da germinação: desperta potenciais e favorece seu desenvolvimento até a manifestação dos frutos.
 
-A ficha segue a versão curta adotada pelo guia. Na versão Gra, Resh recebe correspondência diferente — paz, Saturno, sexta-feira e narina esquerda, conforme a tabela consultada. As recensões não devem ser fundidas.
+## 8. Proveniência e distinção das camadas
 
-## 6. Referências de trabalho
+- **Base textual:** Livro 1, reprodução portuguesa baseada na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo* (Imago, 1992), capítulo IV, passagem sobre as sete Duplas e a polaridade Semente/Desolação atribuída a Resh.
+- **Fonte complementar:** Livro 2, utilizado como apoio à leitura geral e espacial do sistema, sem atribuir a ele correspondências específicas que não estejam identificadas.
+- **Interpretação:** leitura da semente como potencial e da desolação como ausência ou frustração do desenvolvimento.
+- **Elaboração HNK:** personalidade “A Germinadora”, capacidades, potencial, desequilíbrio e diferenciação conceitual em relação a Dalet.
 
-- KAPLAN, Aryeh. *Sefer Yetzirah: The Book of Creation*. Tradução da versão curta, seção 4:10, e tabela comparativa 33.
-- HAYMAN, A. Peter. *Sefer Yesira: Edition, Translation and Text-Critical Commentary*. Tübingen: Mohr Siebeck, 2004.
-- BAR-ASHER, Avishai. Estudo da forma antiga atestada na Genizá. *Tarbiz*, v. 89, n. 2, 2023, p. 231–323.
-
-**Nota epistemológica:** “A Germinadora”, suas capacidades, função e desequilíbrios são elaboração editorial HNK. Não são apresentados como declarações literais do texto antigo.
+**Limite da evidência:** esta consolidação utiliza os dois livros fornecidos como fontes exclusivas desta etapa. Não constitui tradução independente do hebraico nem afirma colação manuscrita. Correspondências astrológicas, corporais ou de outras tabelas não são acrescentadas nesta ficha.
