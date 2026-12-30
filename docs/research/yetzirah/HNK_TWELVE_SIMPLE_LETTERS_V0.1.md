@@ -23,11 +23,11 @@ As capacidades, personalidades, funções, desequilíbrios e exercícios abaixo 
 | ו | Vav | Audição | Touro | Iyar | Mão esquerda | A Ouvinte |
 | ז | Zayin | Olfato | Gêmeos | Sivan | Pé direito | A Identificadora |
 | ח | Chet | Fala | Câncer | Tamuz | Pé esquerdo | A Comunicadora |
-| ט | Tet | Paladar | Leão | Av | Rim direito | A Apreciadora |
-| י | Yod | União sexual | Virgem | Elul | Rim esquerdo | A Vinculadora |
-| ל | Lamed | Ação | Libra | Tishrei | Fígado | A Realizadora |
-| נ | Nun | Movimento | Escorpião | Mar-Cheshvan | Baço | A Dinamizadora |
-| ס | Samekh | Ira | Sagitário | Kislev | Vesícula biliar | A Assertiva |
+| ט | Tet | Deglutição | Leão | Av | Rim direito | A Apreciadora |
+| י | Yod | Cópula | Virgem | Elul | Rim esquerdo | A Vinculadora |
+| ל | Lamed | Trabalho | Libra | Tishrei | Fígado | A Realizadora |
+| נ | Nun | Andar | Escorpião | Marcheshvan | Baço | A Dinamizadora |
+| ס | Samekh | Cólera | Sagitário | Kislev | Bilia | A Assertiva |
 | ע | Ayin | Riso | Capricórnio | Tevet | “Massas” | A Jubilosa |
 | צ | Tsadi | Pensamento | Aquário | Shevat | “Kivah” | A Reflexiva |
 | ק | Qof | Sono | Peixes | Adar | “Korkeban” | A Restauradora |
@@ -380,3 +380,8 @@ Registre as respostas e escolha uma ação adequada. O protocolo é ferramenta d
 - Verificação terminológica das três formas corporais transliteradas: pendente.
 
 **Conclusão:** as doze Letras Simples estão reunidas em uma unidade teórica e prática HNK. A unidade preserva a recensão curta adotada, mantém as incertezas terminológicas e distingue faculdade textual, interpretação e aplicação editorial HNK.
+
+
+## 14. Atualização de proveniência — cotejo dos dois livros
+
+O cotejo documental publicado em `HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md` confirmou que as faculdades, signos, meses e correspondências corporais principais das doze Simples estão expressos no Livro 1, capítulo V, versículos 1–3, e são retomados/representados no Livro 2, páginas impressas 102–114. Kaplan, Tabela 48, permanece referência secundária de identificação recensional. Correções textuais aplicadas: **deglutição** (Tet), **cópula** (Yod), **trabalho** (Lamed), **andar** (Nun), **cólera** (Samekh); termos corporais conforme a lista visível do Livro 1: **bilia**, **estômago**, **moela** e **intestinos**.
