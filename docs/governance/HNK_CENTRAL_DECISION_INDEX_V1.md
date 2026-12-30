@@ -250,3 +250,7 @@ Toda decisão material nova deve:
 
 | [Sêfer Yetzirá — Guia Integral de Estudo e Aplicação HNK V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRAL_GUIDE_V0.1.md) | RASCUNHO V0.1 | Consolidação dos fundamentos, 22 letras, matriz e protocolo prático; revisão e aprovação final pendentes. |
 | [CHAT-065 — Consolidação integral do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-065-CONSOLIDACAO-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Consolidação integral do material dos três grupos. |
+
+| [Sêfer Yetzirá — Guia Integral HNK V0.2 (revisão estrutural)](../research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRAL_GUIDE_V0.2_REVIEW.md) | RASCUNHO REVISADO | Hierarquia editorial corrigida; divergência de proveniência explicitada; aprovação pendente. |
+| [Revisão editorial cruzada do Sêfer Yetzirá](../research/yetzirah/HNK_SEFER_YETZIRAH_V0.1_EDITORIAL_CROSS_REVIEW.md) | RELATÓRIO | Achados estruturais, de proveniência e terminologia. |
+| [CHAT-066 — Revisão editorial cruzada do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-066-REVISAO-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Revisão, preservação e decisão de fontes pendente. |
