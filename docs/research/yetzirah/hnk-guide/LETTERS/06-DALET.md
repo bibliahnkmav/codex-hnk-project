@@ -1,59 +1,56 @@
 # ד Dalet — A Fecundadora
 
-**Estado:** APROVADA  
+**Estado:** APROVADA — CONSOLIDAÇÃO PRÁTICA  
 **Grupo:** 7 Duplas  
 **Transliteração:** Dalet  
-**Valor numérico:** 4
+**Valor numérico:** 4  
+**Personalidade simbólica HNK:** A Fecundadora
 
-## Proveniência e controle textual
+## 1. Significado e fundamento textual
 
-- **Fonte de correspondências:** Aryeh Kaplan, *Sefer Yetzirah: The Book of Creation*, Revised Edition, Weiser Books, 1997, ISBN 978-0-87728-855-8.
-- **Recensão/coluna:** Tabela 33, linha B — “Short Version, Raavad”. Designação editorial da tabela de Kaplan, não colação manuscrita independente.
-- **Locus comparativo:** Tabela 33, pp. 178–179; seção do texto corrido da Short Version no Apêndice I, a localizar individualmente.
-- **Forma original/transliteração:** conforme tradução/tabela inglesa de Kaplan; leitura hebraica por testemunho ainda não cotejada.
-- **Estado da verificação:** edição e tabela identificadas; testemunhos manuscritos e aparato crítico pendentes.
-- **Limite da evidência:** não universalizar estas correspondências para todas as recensões do *Sefer Yetzirah*.
+Dalet integra as sete letras Duplas. No sistema de correspondências apresentado no Livro 1, sua polaridade é **Sabedoria ↔ Insensatez**.
 
-## Camada textual
+Essa oposição coloca Dalet no campo simbólico do conhecimento, da compreensão e da diferença entre discernir corretamente e agir sem entendimento.
 
-**Recensão de trabalho:** versão curta, conforme a tabela de correspondências de Aryeh Kaplan adotada nesta sequência editorial.
+## 2. Explicação
 
-| Dimensão | Correspondência |
-|---|---|
-| Qualidade | Sabedoria |
-| Oposto | Insensatez |
-| Astro | Marte |
-| Dia | Terça-feira |
-| Corpo | Ouvido direito |
+A sabedoria permite reconhecer, compreender e aplicar o conhecimento de maneira apropriada. A insensatez representa a perda desse discernimento, quando o conhecimento não é utilizado adequadamente ou quando as decisões são tomadas sem compreensão suficiente.
 
-Dalet integra o inventário das sete Duplas. As atribuições acima pertencem à tabela recensional adotada.
+A personalidade HNK da Fecundadora desenvolve a ideia de que o conhecimento, quando bem compreendido e aplicado, pode gerar resultados, novas possibilidades e desenvolvimento.
 
-## O que o texto não afirma diretamente
+## 3. Habilidades e capacidades — elaboração HNK
 
-“A Fecundadora” e as capacidades abaixo são elaboração simbólica HNK, não uma personalidade ou definição literal do Sêfer Yetzirá.
-
-## Camada interpretativa
-
-A oposição Sabedoria/Insensatez permite interpretar Dalet como um eixo de discernimento entre compreensão e julgamento falho. Marte, Terça-feira e ouvido direito integram as correspondências da versão curta, mas não explicam isoladamente a personalidade HNK. A passagem de “sabedoria” para geração de frutos e aplicação prática é uma elaboração interpretativa, não uma definição literal da letra.
-
-## Camada HNK
-
-**Personalidade simbólica:** A Fecundadora.  
-**Princípio central:** transformar conhecimento em desenvolvimento e resultados.
-
-### Capacidades HNK
 - **Discernimento:** reconhecer o que é apropriado e verdadeiro numa situação.
 - **Geração:** fazer surgir possibilidades a partir do conhecimento.
 - **Fertilidade criativa:** produzir ideias, soluções e novos caminhos.
 - **Aplicação:** transformar compreensão em ação concreta.
-- **Multiplicação:** favorecer expansão dos frutos de uma realização.
+- **Multiplicação:** favorecer a expansão dos frutos de uma realização.
 
-**Função distintiva:** gerar frutos a partir do conhecimento e das condições existentes.
+## 4. Personalidade simbólica HNK — A Fecundadora
 
-**Possível desequilíbrio — interpretação HNK:** produção sem propósito, decisões prematuras, desperdício ou multiplicação de erros quando a geração se separa do discernimento.
+A Fecundadora representa uma natureza que transforma conhecimento e condições favoráveis em resultados.
 
-**Síntese HNK:** DISCERNIR · GERAR · MULTIPLICAR.
+**Potencial:** criatividade, inteligência prática, produtividade, desenvolvimento e capacidade de gerar novas possibilidades.
 
-## Controle recensional
+**Desequilíbrio interpretativo:** produção sem propósito, decisões prematuras, desperdício ou multiplicação de erros quando a geração se separa do discernimento.
 
-Na versão do Gra, Dalet recebe atribuições diferentes (semente, Sol, terceiro dia e narina direita). Não misturar essa tabela com a versão curta.
+Essas características psicológicas e comportamentais são elaboração HNK; não são descrições literais do Sêfer Yetzirá.
+
+## 5. Função no sistema HNK
+
+Dalet representa o princípio da geração fecunda: transformar conhecimento em desenvolvimento e produzir frutos a partir das condições existentes.
+
+## 6. Síntese
+
+**DISCERNIR · GERAR · MULTIPLICAR**
+
+Dalet é o princípio da fecundidade: transforma conhecimento em desenvolvimento e favorece a multiplicação dos resultados.
+
+## 7. Proveniência e distinção das camadas
+
+- **Base textual:** Livro 1, reprodução portuguesa baseada na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo* (Imago, 1992), capítulo IV, passagem sobre as sete Duplas e a polaridade Sabedoria/Insensatez atribuída a Dalet.
+- **Fonte complementar:** Livro 2, utilizado como apoio à leitura geral e espacial do sistema, sem atribuir a ele correspondências específicas que não estejam identificadas.
+- **Interpretação:** leitura da oposição Sabedoria/Insensatez como discernimento entre compreensão e julgamento falho.
+- **Elaboração HNK:** personalidade “A Fecundadora”, capacidades, potencial, desequilíbrio e aplicação prática.
+
+**Limite da evidência:** esta consolidação utiliza os dois livros fornecidos como fontes exclusivas desta etapa. Não constitui tradução independente do hebraico nem afirma colação manuscrita. Correspondências astrológicas, corporais ou de outras tabelas não são acrescentadas nesta ficha.
