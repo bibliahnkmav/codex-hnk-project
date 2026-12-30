@@ -208,3 +208,5 @@ Prioridades:
 - [As Três Letras-Mães — Alef, Mem e Shin V0.1](docs/research/yetzirah/HNK_THREE_MOTHERS_ALEF_MEM_SHIN_V0.1.md) — fichas, habilidades e aplicações práticas HNK, com separação entre texto e interpretação.
 
 - [As Sete Letras Duplas — Bet, Gimel, Dalet, Kaf, Pe, Resh e Tav V0.1](docs/research/yetzirah/HNK_SEVEN_DOUBLE_LETTERS_V0.1.md) — mapa, polaridades, personalidades simbólicas e aplicações práticas HNK.
+
+- [As Doze Letras Simples — He a Qof V0.1](docs/research/yetzirah/HNK_TWELVE_SIMPLE_LETTERS_V0.1.md) — doze faculdades, correspondências da versão curta e aplicações práticas HNK.
