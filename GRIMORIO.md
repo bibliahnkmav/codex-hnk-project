@@ -213,3 +213,6 @@ Prioridades:
 - [As Sete Letras Duplas — Bet, Gimel, Dalet, Kaf, Pe, Resh e Tav V0.1](docs/research/yetzirah/HNK_SEVEN_DOUBLE_LETTERS_V0.1.md) — mapa, polaridades, personalidades simbólicas e aplicações práticas HNK.
 
 - [As Doze Letras Simples — He a Qof V0.1](docs/research/yetzirah/HNK_TWELVE_SIMPLE_LETTERS_V0.1.md) — doze faculdades, correspondências da versão curta e aplicações práticas HNK.
+
+- [Sêfer Yetzirá — Guia Integral HNK V0.2 (revisão estrutural)](docs/research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRAL_GUIDE_V0.2_REVIEW.md) — estrutura editorial revisada; proveniência e aprovação final pendentes.
+- [Revisão editorial cruzada do Sêfer Yetzirá](docs/research/yetzirah/HNK_SEFER_YETZIRAH_V0.1_EDITORIAL_CROSS_REVIEW.md) — achados, divergências e pendências.
