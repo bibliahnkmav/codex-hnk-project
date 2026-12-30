@@ -139,3 +139,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-30 — CHAT-063: Desenvolvimento das sete Letras Duplas](chat-history/CHAT-2026-12-30-063-SETE-LETRAS-DUPLAS.md)
 
 - [2026-12-30 — CHAT-064: Desenvolvimento das doze Letras Simples](chat-history/CHAT-2026-12-30-064-DOZE-LETRAS-SIMPLES.md)
+
+- [2026-12-30 — CHAT-065: Consolidação integral do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-065-CONSOLIDACAO-SEFER-YETZIRAH.md)
