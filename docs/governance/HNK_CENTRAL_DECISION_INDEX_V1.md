@@ -262,3 +262,6 @@ Toda decisão material nova deve:
 | [CHAT-068 — Cotejo documental das 22 letras](chat-history/CHAT-2026-12-30-068-COTEJO-22-LETRAS.md) | REGISTRO PUBLICADO | Primeira conferência dos dois livros e achados editoriais. |
 
 | [CHAT-069 — Atualização das fichas do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-069-ATUALIZACAO-FICHAS-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Duplas, Simples, inventário e guia alinhados ao cotejo dos dois livros. |
+
+| [Revisão documental das três Letras-Mães](../research/yetzirah/HNK_THREE_MOTHERS_PRIMARY_SOURCE_REVIEW_V0.1.md) | RELATÓRIO DE PESQUISA | Correspondências de Alef, Mem e Shin conferidas no Livro 1; distinção elemento/Espaço preservada. |
+| [CHAT-070 — Revisão das três Letras-Mães](chat-history/CHAT-2026-12-30-070-REVISAO-TRES-MAES.md) | REGISTRO PUBLICADO | Revisão documental e correção das correspondências espaciais. |
