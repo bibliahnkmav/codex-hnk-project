@@ -91,7 +91,7 @@ O Livro 1 apresenta sete pares de qualidades:
 | ר | Resh | Fertilidade / Desolação | Mercúrio | Sexta-feira | Narina esquerda |
 | ת | Tav | Domínio / Subjugação | Lua | Shabat | Boca |
 
-A grafia/transliteração e as correspondências seguem o inventário HNK já existente. A redação final das fichas deve preservar a forma de cada fonte e registrar eventuais diferenças entre o Livro 1 e o quadro do inventário, sem harmonização silenciosa.
+As correspondências desta tabela foram conferidas no Livro 1, capítulo IV, versículos 1 e 5–11. O inventário editorial foi atualizado para refletir o texto-fonte. Kaplan permanece referência secundária para identificação recensional; não é a fonte primária destas atribuições.
 
 ## 6. As doze Simples
 
@@ -112,7 +112,7 @@ O Livro 1 apresenta doze faculdades, doze signos, doze meses e doze correspondê
 | צ | Tsadi | Pensamento | Aquário | Shevat | Moela |
 | ק | Qof | Sono | Peixes | Adar | Intestinos |
 
-**Nota editorial:** os três últimos termos corporais acima aparecem com grafias específicas no inventário HNK. Não substituí-los por equivalentes presumidos. A explicação deverá mostrar a forma registrada e, se necessário, abrir uma nota de vocabulário baseada exclusivamente nos dois materiais fornecidos.
+**Nota de proveniência:** a tabela registra os termos visíveis no Livro 1, capítulo V, versículos 1–2: bilia, estômago, moela e intestinos. Formas transliteradas diferentes que apareçam em rascunhos antigos não devem ser apresentadas como se fossem a redação deste Livro 1. Sua equivalência filológica permanece pendente.
 
 ## 7. As 231 portas e as combinações
 
@@ -139,7 +139,7 @@ Cada letra será desenvolvida numa ficha com os seguintes campos:
 9. **Equivalência prática HNK:** exercício ou aplicação concreta, voluntária e segura, coerente com a habilidade proposta.
 10. Síntese: como compreender e aplicar a correspondência sem confundir fonte e interpretação.
 
-As habilidades, funções e aplicações HNK são elaboração do CODEX, não traduções literais nem afirmações do Sêfer Yetzirá. Cada proposta deve indicar claramente essa autoria interpretativa.
+As habilidades, funções, personalidades e aplicações HNK são elaboração do CODEX, não traduções literais nem afirmações do Sêfer Yetzirá. Cada proposta deve indicar claramente essa autoria interpretativa.
 
 ## 9. Limites e cuidados de leitura
 
@@ -1232,3 +1232,33 @@ A leitura direta do Livro 1, capítulo III, versículos 3–8 (páginas impressa
 | Shin | Fogo | Céu | Calor | Cabeça |
 
 **Correção importante:** Água e Fogo são os elementos associados a Mem e Shin, mas os selos no Espaço são, respectivamente, Terra e Céu. Não se deve repetir o elemento como se fosse também a correspondência espacial. O Livro 1, cap. III, v. 4, ainda apresenta a cabeça como criada do Fogo, o ventre da Água e o peito do Ar mediador. O cap. III, v. 5, resume as três dimensões como Espaço, Tempo e Corpo. A tríade é apresentada em linguagem cosmológica/simbólica; não é descrição científica.
+
+
+## 15. Revisão integrada — estado editorial
+
+A revisão integrada das três Mães, sete Duplas e doze Simples confirma a estrutura de 22 letras e atualiza as correspondências para refletir o cotejo documental dos dois materiais fornecidos.
+
+### Controles finais obrigatórios
+
+- **Fonte primária textual:** Livro 1, com localizadores por capítulo e versículo.
+- **Fonte explicativa:** Livro 2, identificado como estudo ilustrado e interpretação tridimensional.
+- **Referência secundária:** Kaplan, somente quando sua contribuição específica estiver indicada; não promover referência recensional a evidência manuscrita direta.
+- **Camada HNK:** títulos de personalidade, habilidades, potenciais, desequilíbrios e exercícios são elaboração própria.
+- **Limites:** correspondências simbólicas não são diagnóstico, tratamento, causalidade física ou garantia de eficácia sobrenatural.
+
+### Correções integradas registradas
+
+1. Mem: elemento Água; selo no Espaço Terra; Tempo frio; Corpo ventre.
+2. Shin: elemento Fogo; selo no Espaço Céu; Tempo calor; Corpo cabeça.
+3. Resh: Fertilidade/Desolação; “semente” apenas como metáfora interpretativa HNK.
+4. Tet: Deglutição; Yod: Cópula; Lamed: Trabalho; Nun: Andar; Samekh: Cólera.
+5. Correspondências corporais das Simples conforme o Livro 1: bilia, estômago, moela e intestinos.
+
+### Pendências para a versão final
+
+- Revisar cada uma das 22 fichas individuais no diretório `docs/research/yetzirah/hnk-guide/LETTERS/`, preservando os conteúdos HNK já aprovados e corrigindo qualquer divergência residual.
+- Fazer cotejo filológico específico dos termos corporais e das transliterações, caso o proprietário autorize ampliação de fontes.
+- Resolver inconsistências de navegação e versões no índice mestre.
+- Submeter a versão integral consolidada à aprovação editorial do proprietário.
+
+**Estado:** revisão integrada documental concluída nesta versão; consolidação final das 22 fichas e aprovação editorial ainda pendentes. Não elevar este rascunho a cânone por inferência.
