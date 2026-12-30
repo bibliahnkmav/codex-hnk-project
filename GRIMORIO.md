@@ -224,3 +224,5 @@ Prioridades:
 - [Atualização das fichas das 22 letras após cotejo documental](docs/research/yetzirah/HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md) — fichas das Duplas e Simples e inventário alinhados às fontes principais.
 
 - [Revisão documental das três Letras-Mães](docs/research/yetzirah/HNK_THREE_MOTHERS_PRIMARY_SOURCE_REVIEW_V0.1.md) — correspondências de Alef, Mem e Shin conferidas no Livro 1.
+
+- [Revisão editorial integrada do Sêfer Yetzirá](docs/research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRATED_EDITORIAL_REVIEW_V0.1.md) — consolida correções, hierarquia de fontes e pendências para fechamento.
