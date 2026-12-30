@@ -1,51 +1,60 @@
 # מ Mem — A Gestadora
 
-**Estado:** APROVADA  
+**Estado:** APROVADA — CONSOLIDAÇÃO PRÁTICA  
 **Grupo:** 3 Mães  
 **Transliteração:** Mem  
 **Valor numérico:** 40  
-**Elemento:** Água
+**Elemento:** Água  
+**Personalidade simbólica HNK:** A Gestadora
 
-## Proveniência e controle textual
+## 1. Significado e fundamento textual
 
-- **Fonte textual de trabalho:** Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo*, tradução portuguesa, Imago, 1992; reprodução digital SY-HNK-LIVRO-1.
-- **Edição consultada:** Imago, 1992; a paginação impressa e os dados do testemunho hebraico subjacente ainda não foram confirmados.
-- **Recensão/coluna:** não identificada de modo independente na reprodução consultada; não atribuir uma recensão específica sem cotejo.
-- **Locus:** capítulo III, versículos indicados na referência textual desta ficha.
-- **Forma original/transliteração:** a ficha utiliza a forma portuguesa da tradução de Lipiner; não constitui transliteração nem tradução HNK independente do hebraico.
-- **Variantes relevantes:** numeração e segmentação dependem da edição consultada; não presumir identidade entre recensões.
-- **Estado da verificação:** tradução portuguesa de trabalho identificada; paginação impressa e testemunho hebraico subjacente pendentes.
-- **Limite da evidência:** as correspondências são reportadas conforme Lipiner; não se afirma colação manuscrita independente.
+No Livro 1, Mem é associada à Água. A passagem apresenta Mem entronizada na Água e, por ela, são selados:
+- **Espaço:** Terra.
+- **Tempo:** Frio.
+- **Corpo:** Ventre.
 
-## Camada textual
+Essa associação integra Mem à estrutura das três Mães, ao lado de Alef (Ar) e Shin (Fogo).
 
-Na tradução portuguesa baseada em Elias Lipiner (1992), capítulo III, especialmente vv. 3, 4 e 7, Mem é associada à Água. A passagem do v. 7 apresenta Mem entronizada na Água e, por ela, selados Terra no espaço, Frio no tempo e Ventre no corpo.
+## 2. Explicação
 
-## O que o texto não afirma diretamente
+A Água representa, nesta estrutura, o princípio de acolhimento e condição de formação. A associação com o Ventre permite desenvolver a imagem de gestação: algo é recebido, sustentado e passa por um processo de desenvolvimento até adquirir forma.
 
-“A Gestadora” e as capacidades listadas não são títulos nem definições literais do texto antigo. São desenvolvimento editorial HNK inspirado na função formativa atribuída à Água nessa passagem.
+A gestação é uma interpretação simbólica dessas correspondências, não uma definição literal apresentada pelo texto.
 
-## Camada interpretativa
+## 3. Habilidades e capacidades — elaboração HNK
 
-A associação de Mem à Água, ao Frio e ao Ventre permite uma leitura de receptividade, interioridade e condição de formação. A relação com o ventre pode sugerir imagem de gestação, mas o texto apresenta correspondências cosmológicas e corporais, não uma teoria psicológica nem a personalidade “Gestadora”. A passagem da correspondência para a ideia de gestação é interpretação simbólica.
-
-## Camada HNK
-
-**Personalidade simbólica:** A Gestadora.  
-**Princípio central:** acolhimento, contenção, formação e sustentação do desenvolvimento.
-
-### Capacidades HNK
-- **Acolhimento:** receber o que necessita de desenvolvimento.
-- **Contenção:** manter espaço adequado para a formação.
+- **Acolhimento:** receber aquilo que necessita de desenvolvimento.
+- **Contenção:** oferecer espaço e condições para a formação.
 - **Gestação:** sustentar processos até que adquiram forma.
 - **Conservação:** preservar condições necessárias à continuidade.
 - **Consolidação:** favorecer consistência e estabilidade.
 
-**Função distintiva:** oferecer condições para que algo se desenvolva e adquira consistência.
+## 4. Personalidade simbólica HNK — A Gestadora
 
-**Síntese HNK:** ACOLHER · GESTAR · CONSOLIDAR.
+A Gestadora representa a capacidade de acolher, sustentar e desenvolver algo durante seu processo de formação.
 
-## Referência textual e proveniência
+**Potencial:** paciência, nutrição, proteção, continuidade e amadurecimento.
 
-- LIPINER, Elias. *As Letras do Alfabeto na Criação do Mundo*. Rio de Janeiro: Imago, 1992. A referência de trabalho é o arquivo SY-HNK-LIVRO-1, digitalização de 10 páginas baseada na tradução de Lipiner, cap. III, especialmente v. 7 (Mem); no PDF consultado, cap. III aparece na página 5 do visualizador, com paginação interna 8–9. Esses números são localizadores da reprodução digital, não paginação comprovada do livro impresso de Lipiner. A ficha não constitui tradução independente do hebraico.
-- A numeração de versículos e a formulação portuguesa dependem dessa edição. Não se presume que a segmentação coincida com todas as recensões do *Sefer Yetzirah*.
+**Desequilíbrio interpretativo:** apego excessivo, retenção, superproteção ou dificuldade de permitir que aquilo que foi desenvolvido siga seu próprio caminho.
+
+Essas características são elaboração HNK, não descrições literais do Sêfer Yetzirá.
+
+## 5. Função no sistema HNK
+
+Mem representa o princípio da gestação e sustentação. Sua função é oferecer condições para que algo se desenvolva e adquira consistência.
+
+## 6. Síntese
+
+**ACOLHER · GESTAR · CONSOLIDAR**
+
+Mem é o princípio da gestação: acolhe, sustenta e favorece o desenvolvimento até que algo adquira forma.
+
+## 7. Proveniência e distinção das camadas
+
+- **Base textual:** Livro 1, reprodução portuguesa baseada na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo* (Imago, 1992), capítulo III, passagem sobre Mem e as três Mães.
+- **Fonte complementar:** Livro 2, utilizado como apoio à leitura geral e espacial do sistema, sem atribuir a ele correspondências específicas que não estejam identificadas.
+- **Interpretação:** a leitura da Água e do Ventre como imagens de acolhimento e formação.
+- **Elaboração HNK:** personalidade “A Gestadora”, capacidades, potencial, desequilíbrio e aplicação prática.
+
+**Limite da evidência:** a ficha utiliza os dois livros fornecidos como fontes exclusivas desta etapa. Não constitui tradução independente do hebraico nem afirma colação manuscrita. Nenhuma pesquisa externa foi utilizada para esta consolidação.
