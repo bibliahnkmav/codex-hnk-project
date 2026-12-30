@@ -57,6 +57,9 @@ Novos domínios devem ser ligados aqui quando possuírem uma entrada documental 
 
 ## 5. Pesquisa, análise e evidências
 
+- [Sêfer Yetzirá — Guia Integral de Estudo e Aplicação HNK V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRAL_GUIDE_V0.1.md) — entrada principal consolidada das 22 letras, fundamentos, matriz de consulta e protocolo prático integrado.
+
+
 Pesquisa é processo de investigação. Seus resultados devem preservar fonte, proveniência, método, incerteza e estado de revisão.
 
 - [Sistema Integrado de Pesquisa HNK](docs/research/HNK_INTEGRATED_RESEARCH_SYSTEM_V0.1_DRAFT.md) — arquitetura metodológica transversal.
