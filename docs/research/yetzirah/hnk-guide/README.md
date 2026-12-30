@@ -4,7 +4,7 @@
 
 ## Consolidação prática das fichas — baseada nos dois livros fornecidos
 
-A primeira ficha consolidada neste formato é [א Alef — A Integradora](LETTERS/01-ALEF.md). As demais fichas serão atualizadas uma a uma, preservando as personalidades HNK aprovadas e distinguindo base textual, interpretação e elaboração HNK. **Progresso da consolidação prática: 6/22.**
+A primeira ficha consolidada neste formato é [א Alef — A Integradora](LETTERS/01-ALEF.md). As demais fichas serão atualizadas uma a uma, preservando as personalidades HNK aprovadas e distinguindo base textual, interpretação e elaboração HNK. **Progresso da consolidação prática: 7/22.**
 
 # GUIA HNK — AS 22 LETRAS E SUAS FUNÇÕES NA CRIAÇÃO
 
