@@ -1,57 +1,58 @@
 # ג Gimel — A Provedora
 
-**Estado:** APROVADA  
+**Estado:** APROVADA — CONSOLIDAÇÃO PRÁTICA  
 **Grupo:** 7 Duplas  
 **Transliteração:** Gimel  
-**Valor numérico:** 3
+**Valor numérico:** 3  
+**Personalidade simbólica HNK:** A Provedora
 
-## Proveniência e controle textual
+## 1. Significado e fundamento textual
 
-- **Fonte de correspondências:** Aryeh Kaplan, *Sefer Yetzirah: The Book of Creation*, Revised Edition, Weiser Books, 1997, ISBN 978-0-87728-855-8.
-- **Recensão/coluna:** Tabela 33, linha B — “Short Version, Raavad”. Designação editorial da tabela de Kaplan, não colação manuscrita independente.
-- **Locus comparativo:** Tabela 33, pp. 178–179; seção do texto corrido da Short Version no Apêndice I, a localizar individualmente.
-- **Forma original/transliteração:** conforme tradução/tabela inglesa de Kaplan; leitura hebraica por testemunho ainda não cotejada.
-- **Estado da verificação:** edição e tabela identificadas; testemunhos manuscritos e aparato crítico pendentes.
-- **Limite da evidência:** não universalizar estas correspondências para todas as recensões do *Sefer Yetzirah*.
+Gimel integra as sete letras Duplas. Na organização das correspondências das Duplas apresentada no Livro 1, Gimel participa da estrutura de polaridades que relaciona qualidades e seus opostos.
 
-## Camada textual
+A polaridade associada a Gimel é **Paz ↔ Mal**. Essa oposição oferece o ponto de partida para compreender sua função simbólica.
 
-**Recensão de trabalho:** versão curta, conforme a tabela de correspondências de Aryeh Kaplan adotada nesta sequência editorial.
+## 2. Explicação
 
-| Dimensão | Correspondência |
-|---|---|
-| Qualidade | Paz |
-| Oposto | Mal |
-| Astro | Júpiter |
-| Dia | Segunda-feira |
-| Corpo | Olho esquerdo |
+A paz representa uma condição de harmonia, convivência e equilíbrio. Sua oposição ao mal evidencia aquilo que rompe, prejudica ou desorganiza essa condição.
 
-Gimel integra o inventário das sete Duplas. As atribuições acima pertencem à tabela recensional adotada.
+A personalidade HNK da Provedora desenvolve a ideia de que a harmonia também depende de condições que permitam o bem-estar e o desenvolvimento coletivo.
 
-## O que o texto não afirma diretamente
+Prover, portanto, não significa apenas oferecer recursos materiais, mas também favorecer condições para que pessoas e estruturas possam prosperar.
 
-“A Provedora” e suas capacidades são elaboração HNK, não uma definição literal da letra no texto antigo.
+## 3. Habilidades e capacidades — elaboração HNK
 
-## Camada interpretativa
-
-A oposição Paz/Mal apresenta Gimel por uma relação entre ordem harmoniosa e sua ruptura. Júpiter, Segunda-feira e olho esquerdo pertencem ao quadro de correspondências da versão curta adotada. A leitura de paz como condição de convivência e conciliação é uma interpretação possível; o texto não descreve diretamente Gimel como provedora de recursos nem formula as capacidades HNK abaixo.
-
-## Camada HNK
-
-**Personalidade simbólica:** A Provedora.  
-**Princípio central:** gerar condições de harmonia, suficiência e prosperidade compartilhada.
-
-### Capacidades HNK
-- **Provisão:** favorecer disponibilidade de recursos necessários.
+- **Provisão:** favorecer disponibilidade dos recursos necessários.
 - **Distribuição:** promover circulação equilibrada dos recursos.
 - **Conciliação:** aproximar partes em conflito e favorecer acordos.
 - **Prosperidade:** representar crescimento sustentável e abundância.
 - **Cooperação:** favorecer relações mutuamente benéficas.
 
-**Função distintiva:** favorecer harmonia e recursos para o desenvolvimento coletivo.
+## 4. Personalidade simbólica HNK — A Provedora
 
-**Síntese HNK:** PROVER · CONCILIAR · COOPERAR.
+A Provedora representa uma natureza que favorece a harmonia, a suficiência e o desenvolvimento compartilhado.
 
-## Controle recensional
+**Potencial:** generosidade, cooperação, conciliação, prosperidade e capacidade de suprir necessidades.
 
-Na versão do Gra, Gimel recebe atribuições diferentes (riqueza, Marte, segunda-feira e ouvido direito). Não misturar essa tabela com a versão curta.
+**Desequilíbrio interpretativo:** dependência excessiva, generosidade sem limites, desperdício ou tentativa de sustentar aquilo que precisa ser transformado.
+
+Essas características psicológicas e comportamentais são elaboração HNK; não são descrições literais do Sêfer Yetzirá.
+
+## 5. Função no sistema HNK
+
+Gimel representa o princípio da provisão e da cooperação. Sua função é favorecer condições para o desenvolvimento, a harmonia e a prosperidade coletiva.
+
+## 6. Síntese
+
+**PROVER · CONCILIAR · COOPERAR**
+
+Gimel é o princípio da provisão: favorece a harmonia e oferece condições para o desenvolvimento compartilhado.
+
+## 7. Proveniência e distinção das camadas
+
+- **Base textual:** Livro 1, reprodução portuguesa baseada na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo* (Imago, 1992), capítulo IV, passagem sobre as sete Duplas e a polaridade Paz/Mal atribuída a Gimel.
+- **Fonte complementar:** Livro 2, utilizado como apoio à leitura geral e espacial do sistema, sem atribuir a ele correspondências específicas que não estejam identificadas.
+- **Interpretação:** leitura da paz como condição de harmonia e convivência, em contraste com aquilo que rompe essa condição.
+- **Elaboração HNK:** personalidade “A Provedora”, capacidades, potencial, desequilíbrio e aplicação prática.
+
+**Limite da evidência:** esta consolidação não incorpora tabelas de fontes externas nem combina recensões. Utiliza os dois livros fornecidos como fontes exclusivas desta etapa. Não constitui tradução independente do hebraico nem afirma colação manuscrita.
