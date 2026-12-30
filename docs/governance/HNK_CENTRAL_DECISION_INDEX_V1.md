@@ -260,3 +260,5 @@ Toda decisão material nova deve:
 
 | [Cotejo documental das 22 letras V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md) | RELATÓRIO DE PESQUISA | Correspondências principais conferidas nos dois PDFs; revisão das fichas pendente. |
 | [CHAT-068 — Cotejo documental das 22 letras](chat-history/CHAT-2026-12-30-068-COTEJO-22-LETRAS.md) | REGISTRO PUBLICADO | Primeira conferência dos dois livros e achados editoriais. |
+
+| [CHAT-069 — Atualização das fichas do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-069-ATUALIZACAO-FICHAS-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Duplas, Simples, inventário e guia alinhados ao cotejo dos dois livros. |
