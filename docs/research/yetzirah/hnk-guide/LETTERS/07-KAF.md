@@ -1,59 +1,54 @@
 # כ Kaf — A Próspera
 
-**Estado:** APROVADA  
+**Estado:** APROVADA — CONSOLIDAÇÃO PRÁTICA  
 **Grupo:** 7 Duplas  
 **Transliteração:** Kaf  
-**Valor numérico:** 20
+**Valor numérico:** 20  
+**Personalidade simbólica HNK:** A Próspera
 
-## Proveniência e controle textual
+## 1. Significado e fundamento textual
 
-- **Fonte de correspondências:** Aryeh Kaplan, *Sefer Yetzirah: The Book of Creation*, Revised Edition, Weiser Books, 1997, ISBN 978-0-87728-855-8.
-- **Recensão/coluna:** Tabela 33, linha B — “Short Version, Raavad”. Designação editorial da tabela de Kaplan, não colação manuscrita independente.
-- **Locus comparativo:** Tabela 33, pp. 178–179; seção do texto corrido da Short Version no Apêndice I, a localizar individualmente.
-- **Forma original/transliteração:** conforme tradução/tabela inglesa de Kaplan; leitura hebraica por testemunho ainda não cotejada.
-- **Estado da verificação:** edição e tabela identificadas; testemunhos manuscritos e aparato crítico pendentes.
-- **Limite da evidência:** não universalizar estas correspondências para todas as recensões do *Sefer Yetzirah*.
+Kaf integra as sete Duplas. No Livro 1, sua polaridade é **Riqueza ↔ Pobreza**. Essa oposição apresenta o tema da disponibilidade e da carência de recursos, oferecendo uma base para desenvolver a relação entre prosperidade, sustento e capacidade de desenvolvimento.
 
-## Camada textual
+## 2. Explicação
 
-**Recensão de trabalho:** versão curta, conforme a tabela de correspondências de Aryeh Kaplan adotada nesta sequência editorial.
+Riqueza não precisa ser compreendida apenas como posse material. Na interpretação HNK, também pode representar disponibilidade de recursos, capacidades, oportunidades e condições para realizar algo. A pobreza, por sua vez, representa a limitação ou ausência desses recursos.
 
-| Dimensão | Correspondência |
-|---|---|
-| Qualidade | Riqueza |
-| Oposto | Pobreza |
-| Astro | Sol |
-| Dia | Quarta-feira |
-| Corpo | Ouvido esquerdo |
+Kaf desenvolve, assim, o princípio da prosperidade: administrar aquilo que existe, ampliar seu potencial e favorecer sua utilização para produzir desenvolvimento.
 
-Kaf integra o inventário das sete Duplas. As atribuições acima pertencem à tabela recensional adotada.
+## 3. Habilidades e capacidades — elaboração HNK
 
-## O que o texto não afirma diretamente
-
-“A Próspera” e as capacidades abaixo são elaboração HNK, não uma personalidade ou definição literal do Sêfer Yetzirá.
-
-## Camada interpretativa
-
-A oposição Riqueza/Pobreza permite examinar Kaf pelo tema da disponibilidade ou carência de recursos. Sol, Quarta-feira e ouvido esquerdo são correspondências do sistema recensional adotado; não autorizam, sem argumento adicional, uma doutrina econômica ou moral. Administração, sustentabilidade e compartilhamento são aplicações desenvolvidas na camada HNK, não significados explicitamente atribuídos à letra pelo texto.
-
-## Camada HNK
-
-**Personalidade simbólica:** A Próspera.  
-**Princípio central:** administrar, ampliar e fazer circular os recursos para favorecer o desenvolvimento.
-
-### Capacidades HNK
 - **Administração:** organizar e utilizar adequadamente os recursos disponíveis.
 - **Prosperidade:** favorecer condições para crescimento e desenvolvimento.
 - **Multiplicação de recursos:** ampliar o alcance e o potencial do que já existe.
 - **Distribuição:** promover circulação equilibrada dos recursos.
 - **Sustentabilidade:** preservar as condições necessárias à continuidade da prosperidade.
 
-**Função distintiva:** transformar recursos disponíveis em condições de desenvolvimento.
+## 4. Personalidade simbólica HNK — A Próspera
 
-**Possível desequilíbrio — interpretação HNK:** acumulação excessiva, ganância, desperdício, dependência dos bens materiais e retenção injusta de recursos.
+A Próspera representa uma natureza capaz de administrar, desenvolver e multiplicar recursos.
 
-**Síntese HNK:** ADMINISTRAR · PROSPERAR · COMPARTILHAR.
+**Potencial:** abundância, organização, capacidade administrativa, crescimento e generosidade.
 
-## Controle recensional
+**Desequilíbrio interpretativo:** acumulação excessiva, ganância, desperdício, dependência dos bens materiais ou retenção injusta de recursos.
 
-Na versão do Gra, Kaf recebe atribuições diferentes (vida, Vênus, quarto dia e olho esquerdo). Não misturar essa tabela com a versão curta.
+Essas características psicológicas e comportamentais são elaboração HNK; não são descrições literais do Sêfer Yetzirá.
+
+## 5. Função no sistema HNK
+
+Kaf representa o princípio da prosperidade e administração dos recursos. Sua função é transformar recursos disponíveis em condições de desenvolvimento, favorecendo crescimento e continuidade.
+
+## 6. Síntese
+
+**ADMINISTRAR · PROSPERAR · COMPARTILHAR**
+
+Kaf é o princípio da prosperidade: administra, desenvolve e faz circular recursos para favorecer o crescimento.
+
+## 7. Proveniência e distinção das camadas
+
+- **Base textual:** Livro 1, reprodução portuguesa baseada na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo* (Imago, 1992), capítulo IV, passagem sobre as sete Duplas e a polaridade Riqueza/Pobreza atribuída a Kaf.
+- **Fonte complementar:** Livro 2, utilizado como apoio à leitura geral e espacial do sistema, sem atribuir a ele correspondências específicas que não estejam identificadas.
+- **Interpretação:** leitura da oposição Riqueza/Pobreza como disponibilidade ou carência de recursos.
+- **Elaboração HNK:** personalidade “A Próspera”, capacidades, potencial, desequilíbrio e aplicação prática.
+
+**Limite da evidência:** esta consolidação utiliza os dois livros fornecidos como fontes exclusivas desta etapa. Não constitui tradução independente do hebraico nem afirma colação manuscrita. Correspondências astrológicas, corporais ou de outras tabelas não são acrescentadas nesta ficha.
