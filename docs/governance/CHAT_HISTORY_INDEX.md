@@ -147,3 +147,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-30 — CHAT-067: Aprovação da hierarquia de fontes do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-067-APROVACAO-FONTES-SEFER-YETZIRAH.md)
 
 - [2026-12-30 — CHAT-068: Cotejo documental das 22 letras](chat-history/CHAT-2026-12-30-068-COTEJO-22-LETRAS.md)
+
+- [2026-12-30 — CHAT-069: Atualização das fichas após cotejo dos dois livros](chat-history/CHAT-2026-12-30-069-ATUALIZACAO-FICHAS-SEFER-YETZIRAH.md)
