@@ -72,8 +72,8 @@ O texto também apresenta dez emanações, três dimensões de leitura (Espaço,
 | Letra | Nome | Correspondência no texto | Correspondências associadas |
 |---|---|---|---|
 | א | Alef | Ar | Espaço: Ar; Tempo: temperado; Corpo: peito. |
-| מ | Mem | Água | Espaço: Água; Tempo: frio; Corpo: ventre. |
-| ש | Shin | Fogo | Espaço: Fogo; Tempo: calor; Corpo: cabeça. |
+| מ | Mem | Água | Espaço: Terra; Tempo: frio; Corpo: ventre. |
+| ש | Shin | Fogo | Espaço: Céu; Tempo: calor; Corpo: cabeça. |
 
 A apresentação do texto também relaciona as três Mães a relações de equilíbrio, oposição e mediação. O Livro 2 utiliza cores e modelos tridimensionais para tornar visível a combinação dessas letras. A visualização será ensinada como recurso didático, não como prova de uma estrutura material invisível.
 
@@ -159,8 +159,8 @@ As habilidades, funções e aplicações HNK são elaboração do CODEX, não tr
 
 O Livro 1 apresenta Alef, Mem e Shin como três letras fundamentais. O capítulo III associa-as ao Ar, à Água e ao Fogo, respectivamente, e descreve uma relação em que o Ar medeia entre Fogo e Água. A exposição também relaciona as três letras às dimensões de Espaço, Tempo e Corpo:
 - **Alef / Ar:** Ar no Espaço, temperado no Tempo e peito no Corpo.
-- **Mem / Água:** Água no Espaço, frio no Tempo e ventre no Corpo.
-- **Shin / Fogo:** Fogo no Espaço, calor no Tempo e cabeça no Corpo.
+- **Mem / Água:** Terra no Espaço, frio no Tempo e ventre no Corpo.
+- **Shin / Fogo:** Céu no Espaço, calor no Tempo e cabeça no Corpo.
 
 O texto apresenta ainda a imagem de três progenitores e afirma que deles derivam Fogo, Ar e Água. No capítulo VI, a relação entre as três é retomada por meio da imagem da balança: o Fogo sustenta a Água, Mem é silenciosa, Shin é sibilante e Alef é a mediadora que decide entre ambas. Essas descrições devem ser lidas como linguagem cosmológica e simbólica própria da obra, não como explicação científica dos elementos físicos.
 
@@ -1219,3 +1219,16 @@ A decisão resolve a regra editorial, mas não declara que todas as correspondê
 ## 10. Atualização após cotejo documental — fichas e inventário
 
 As fichas coletivas das Sete Duplas e Doze Simples e o inventário estruturado foram atualizados para refletir o cotejo publicado em `HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md`. As correspondências principais passam a ser atribuídas ao Livro 1, com retomada/representação no Livro 2; Kaplan permanece referência secundária recensional. Correções textuais incluem Resh como **Fertilidade/Desolação**; Tet como **Deglutição**; Yod como **Cópula**; Lamed como **Trabalho**; Nun como **Andar**; Samekh como **Cólera**; e os termos corporais do Livro 1 **bilia, estômago, moela e intestinos**. As personalidades e capacidades HNK foram preservadas.
+
+
+## 11. Cotejo específico das três Mães — correção de correspondências
+
+A leitura direta do Livro 1, capítulo III, versículos 3–8 (páginas impressas 8–9), confirma a distinção entre o elemento da letra e o selo correspondente no Espaço:
+
+| Letra | Elemento associado | Espaço | Tempo | Corpo |
+|---|---|---|---|---|
+| Alef | Ar | Ar | Temperado | Peito |
+| Mem | Água | Terra | Frio | Ventre |
+| Shin | Fogo | Céu | Calor | Cabeça |
+
+**Correção importante:** Água e Fogo são os elementos associados a Mem e Shin, mas os selos no Espaço são, respectivamente, Terra e Céu. Não se deve repetir o elemento como se fosse também a correspondência espacial. O Livro 1, cap. III, v. 4, ainda apresenta a cabeça como criada do Fogo, o ventre da Água e o peito do Ar mediador. O cap. III, v. 5, resume as três dimensões como Espaço, Tempo e Corpo. A tríade é apresentada em linguagem cosmológica/simbólica; não é descrição científica.
