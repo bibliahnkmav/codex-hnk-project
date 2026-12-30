@@ -216,3 +216,5 @@ Prioridades:
 
 - [Sêfer Yetzirá — Guia Integral HNK V0.2 (revisão estrutural)](docs/research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRAL_GUIDE_V0.2_REVIEW.md) — estrutura editorial revisada; proveniência e aprovação final pendentes.
 - [Revisão editorial cruzada do Sêfer Yetzirá](docs/research/yetzirah/HNK_SEFER_YETZIRAH_V0.1_EDITORIAL_CROSS_REVIEW.md) — achados, divergências e pendências.
+
+- [DEC-016 — Hierarquia de fontes do Sêfer Yetzirá](docs/governance/DEC-2026-12-30-016-SEFER-YETZIRAH-SOURCE-HIERARCHY.md) — Livro 1 e Livro 2 como fontes principais; Kaplan apenas como referência secundária identificada.
