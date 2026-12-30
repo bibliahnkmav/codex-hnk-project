@@ -241,3 +241,6 @@ Toda decisão material nova deve:
 
 | [As Três Letras-Mães — Alef, Mem e Shin V0.1](../research/yetzirah/HNK_THREE_MOTHERS_ALEF_MEM_SHIN_V0.1.md) | RASCUNHO V0.1 | Três fichas práticas, ciclo integrado e distinção entre texto, interpretação visual e elaboração HNK. |
 | [CHAT-062 — Desenvolvimento das três Letras-Mães](chat-history/CHAT-2026-12-30-062-TRES-LETRAS-MAES.md) | REGISTRO PUBLICADO | Fontes conferidas e desenvolvimento das três Mães. |
+
+| [As Sete Letras Duplas — Bet, Gimel, Dalet, Kaf, Pe, Resh e Tav V0.1](../research/yetzirah/HNK_SEVEN_DOUBLE_LETTERS_V0.1.md) | RASCUNHO V0.1 | Unidade prática integrada das sete Duplas, preservando proveniência recensional e fichas individuais aprovadas. |
+| [CHAT-063 — Desenvolvimento das sete Letras Duplas](chat-history/CHAT-2026-12-30-063-SETE-LETRAS-DUPLAS.md) | REGISTRO PUBLICADO | Conteúdo coletivo V0.1 e próxima etapa das doze Simples. |
