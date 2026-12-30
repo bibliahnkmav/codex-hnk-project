@@ -206,3 +206,5 @@ Prioridades:
 - [Guia HNK do Sêfer Yetzirá — Fundamentos e mapa das 22 letras V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_GUIDE_FOUNDATIONS_AND_22_LETTERS_V0.1.md) — texto-base, 3 Mães, 7 Duplas, 12 Simples e método de equivalência prática HNK.
 
 - [As Três Letras-Mães — Alef, Mem e Shin V0.1](docs/research/yetzirah/HNK_THREE_MOTHERS_ALEF_MEM_SHIN_V0.1.md) — fichas, habilidades e aplicações práticas HNK, com separação entre texto e interpretação.
+
+- [As Sete Letras Duplas — Bet, Gimel, Dalet, Kaf, Pe, Resh e Tav V0.1](docs/research/yetzirah/HNK_SEVEN_DOUBLE_LETTERS_V0.1.md) — mapa, polaridades, personalidades simbólicas e aplicações práticas HNK.
