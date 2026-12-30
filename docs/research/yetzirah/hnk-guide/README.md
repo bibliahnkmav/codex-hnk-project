@@ -1,3 +1,7 @@
+## Explicação geral do Sêfer Yetzirá
+
+- [00 — Explicação geral: fundamentos, estrutura e organização das 22 letras](00-GENERAL-EXPLANATION.md) — primeira redação, baseada exclusivamente nos dois livros fornecidos.
+
 # GUIA HNK — AS 22 LETRAS E SUAS FUNÇÕES NA CRIAÇÃO
 
 **ID:** HNK-YETZIRAH-22-LETTERS-GUIDE  
