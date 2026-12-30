@@ -222,3 +222,5 @@ Prioridades:
 - [Cotejo documental das 22 letras V0.1](docs/research/yetzirah/HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md) — correspondências conferidas nos dois PDFs principais, com proveniência e pendências explícitas.
 
 - [Atualização das fichas das 22 letras após cotejo documental](docs/research/yetzirah/HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md) — fichas das Duplas e Simples e inventário alinhados às fontes principais.
+
+- [Revisão documental das três Letras-Mães](docs/research/yetzirah/HNK_THREE_MOTHERS_PRIMARY_SOURCE_REVIEW_V0.1.md) — correspondências de Alef, Mem e Shin conferidas no Livro 1.
