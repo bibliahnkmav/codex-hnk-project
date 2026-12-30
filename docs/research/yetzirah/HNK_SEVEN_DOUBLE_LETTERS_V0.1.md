@@ -3,14 +3,14 @@
 - **Domínio:** Sêfer Yetzirá
 - **Estado:** RASCUNHO DE ESTUDO E APLICAÇÃO HNK
 - **Grupo:** Sete Letras Duplas
-- **Base de correspondências:** inventário editorial HNK aprovado e fichas individuais existentes, que adotam a coluna “Short Version, Raavad” da Tabela 33 de Aryeh Kaplan (edição revisada, 1997).
+- **Base de correspondências:** Livro 1, capítulo IV, versículos 1 e 4–11, como fonte principal; Kaplan, Tabela 33, permanece apenas referência secundária para identificação recensional quando pertinente.
 - **Escopo:** integrar e desenvolver as sete letras como unidade prática, preservando as fichas aprovadas e suas ressalvas recensionais.
 
 ## 1. Fundamento do grupo
 
 As sete Duplas são apresentadas no Sêfer Yetzirá como um grupo distinto das três Mães e das doze Simples. A designação “Duplas” está relacionada à leitura de letras que comportam qualidades opostas. O inventário HNK em uso registra, para cada uma, uma qualidade e seu polo contrário, além de correspondências astrais, semanais e corporais.
 
-**Controle textual essencial:** as correspondências específicas deste documento seguem a coluna “Short Version, Raavad” da tabela comparativa de Kaplan. Não são uma colação independente dos manuscritos e não devem ser universalizadas para todas as recensões. Outras tabelas, como a versão do Gra, apresentam atribuições diferentes. As correspondências de recensões distintas não devem ser fundidas numa tabela híbrida.
+**Controle de proveniência atualizado:** o Livro 1, capítulo IV, versículo 1, apresenta diretamente os sete pares de opostos; os versículos 4–11 apresentam as correspondências individuais de planeta, dia e parte corporal. Kaplan permanece referência secundária para identificação recensional, não fonte primária dessas correspondências. A identificação “Short Version, Raavad” não equivale a colação independente de manuscritos. Não misturar recensões.
 
 As personalidades, capacidades, funções, desequilíbrios e exercícios apresentados abaixo pertencem à elaboração editorial HNK. Não são declarações literais do texto antigo, nem poderes automáticos atribuídos às letras.
 
@@ -23,7 +23,7 @@ As personalidades, capacidades, funções, desequilíbrios e exercícios apresen
 | ד | Dalet | Sabedoria | Insensatez | Marte | Terça-feira | Ouvido direito | A Fecundadora |
 | כ | Kaf | Riqueza | Pobreza | Sol | Quarta-feira | Ouvido esquerdo | A Próspera |
 | פ | Pe | Graça | Fealdade | Vênus | Quinta-feira | Narina direita | A Benevolente |
-| ר | Resh | Semente | Desolação | Mercúrio | Sexta-feira | Narina esquerda | A Germinadora |
+| ר | Resh | Fertilidade | Desolação | Mercúrio | Sexta-feira | Narina esquerda | A Germinadora |
 | ת | Tav | Domínio | Subjugação | Lua | Shabat | Boca | A Soberana |
 
 **Nota:** “Fealdade”, “Desolação” e “Subjugação” seguem as escolhas lexicais registradas nas fichas. Explicações como esterilidade, submissão ou servidão podem esclarecer nuances, mas não devem substituir silenciosamente a correspondência adotada.
@@ -216,11 +216,11 @@ A polaridade Graça/Fealdade apresenta uma oposição de valor e expressão. A l
 ## 8. RESH — ר — A Germinadora
 
 **Valor numérico:** 200  
-**Correspondências da versão curta adotada:** Semente/Desolação; Mercúrio; Sexta-feira; narina esquerda.
+**Correspondências da versão curta adotada:** Fertilidade/Desolação; Mercúrio; Sexta-feira; narina esquerda.
 
 ### Significado e leitura simbólica
 
-A semente representa um potencial que ainda não alcançou expressão plena. Ela contém possibilidade de desenvolvimento, mas depende de condições adequadas para germinar, crescer e frutificar. “Desolação” acompanha a escolha lexical da tabela adotada; “esterilidade” pode explicar uma interpretação, mas não deve ser apresentada como tradução direta desta ficha.
+A correspondência textual registrada no Livro 1 é Fertilidade/Desolação. A imagem da semente e seu desenvolvimento é uma interpretação HNK para explicar a fertilidade; não deve substituir o termo do texto como se fosse tradução literal.
 
 ### Personalidade e princípio HNK
 
@@ -296,7 +296,7 @@ As sete letras podem ser usadas como um mapa pedagógico de dimensões complemen
 3. **Dalet — Sabedoria:** converter conhecimento em frutos.
 4. **Kaf — Riqueza:** administrar recursos com sustentabilidade.
 5. **Pe — Graça:** expressar benevolência e reconhecer dignidade.
-6. **Resh — Semente:** cultivar potenciais até sua manifestação.
+6. **Resh — Fertilidade:** cultivar potenciais até sua manifestação.
 7. **Tav — Domínio:** exercer autoridade responsável e estabelecer direção.
 
 Esta integração é uma organização conceitual HNK, não uma sequência ritual ou ordem de poderes do Sêfer Yetzirá. As sete dimensões podem ser mobilizadas conforme a necessidade, sem hierarquia automática.
@@ -317,7 +317,7 @@ Registre as respostas e escolha uma ação concreta. O protocolo é ferramenta r
 
 ## 12. Controle recensional e proveniência
 
-As correspondências desta unidade seguem as fichas individuais já aprovadas e a linha “Short Version, Raavad” da Tabela 33 de Kaplan. As fichas registram diferenças em relação à versão do Gra, inclusive atribuições distintas para várias letras. Não misturar as recensões.
+As correspondências principais desta unidade foram conferidas no Livro 1, capítulo IV, versículos 1 e 4–11. Kaplan, Tabela 33, permanece referência secundária para a identificação recensional “Short Version, Raavad”. Não tratar essa identificação como colação manuscrita independente nem misturar recensões.
 
 A identificação da tabela de Kaplan não equivale a colação manuscrita independente. A localização de trechos corridos do apêndice e a verificação direta dos testemunhos permanecem pendentes em algumas fichas, especialmente Resh e Tav. Essas pendências não devem ser ocultadas nem preenchidas por suposição.
 
@@ -339,3 +339,8 @@ As personalidades, princípios, habilidades, desequilíbrios e exercícios são 
 - Revisão editorial cruzada e aprovação do proprietário: pendentes.
 
 **Conclusão:** o grupo das sete Duplas está reunido em uma unidade prática HNK. O conteúdo preserva as correspondências recensionais adotadas, distingue interpretação de fonte e transforma as polaridades em capacidades e exercícios reflexivos sem atribuir poderes automáticos às letras.
+
+
+## 14. Atualização de proveniência — cotejo dos dois livros
+
+O cotejo documental publicado em `HNK_SEFER_YETZIRAH_22_LETTERS_PRIMARY_SOURCE_COLLATION_V0.1.md` confirmou que os pares e as atribuições principais das sete Duplas estão expressos no Livro 1, capítulo IV, versículos 1 e 4–11, e são retomados/representados no Livro 2, páginas impressas 88–95. A referência a Kaplan foi rebaixada a apoio secundário de identificação recensional. Correção textual aplicada: Resh registra **Fertilidade/Desolação**; “semente” permanece apenas como imagem interpretativa HNK, não como substituição do termo-fonte.
