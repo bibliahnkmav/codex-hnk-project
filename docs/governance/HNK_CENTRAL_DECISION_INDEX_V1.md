@@ -265,3 +265,6 @@ Toda decisão material nova deve:
 
 | [Revisão documental das três Letras-Mães](../research/yetzirah/HNK_THREE_MOTHERS_PRIMARY_SOURCE_REVIEW_V0.1.md) | RELATÓRIO DE PESQUISA | Correspondências de Alef, Mem e Shin conferidas no Livro 1; distinção elemento/Espaço preservada. |
 | [CHAT-070 — Revisão das três Letras-Mães](chat-history/CHAT-2026-12-30-070-REVISAO-TRES-MAES.md) | REGISTRO PUBLICADO | Revisão documental e correção das correspondências espaciais. |
+
+| [Revisão editorial integrada do Sêfer Yetzirá](../research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRATED_EDITORIAL_REVIEW_V0.1.md) | RELATÓRIO DE REVISÃO | Identifica correções integradas e gates ainda pendentes antes da aprovação final. |
+| [CHAT-071 — Revisão integrada do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-071-REVISAO-INTEGRADA-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Revisão cruzada, correção da hierarquia de fontes e pendências de fechamento. |
