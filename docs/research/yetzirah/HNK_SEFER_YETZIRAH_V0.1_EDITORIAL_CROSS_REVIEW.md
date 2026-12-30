@@ -75,3 +75,7 @@ Os documentos individuais usam “APROVADA” no inventário, mas os documentos 
 4. Aprovação final do guia integral.
 
 **Conclusão:** a revisão estrutural está concluída, mas o guia ainda não está pronto para ser declarado versão final. A pendência mais importante é a fidelidade ao escopo de fontes definido pelo proprietário.
+
+## 5. Deliberação posterior — DEC-2026-12-30-016
+
+O proprietário aprovou a hierarquia de fontes: os dois PDFs fornecidos são as fontes principais; Kaplan pode permanecer apenas como referência secundária, identificada como tal, para proveniência recensional e correspondências específicas. A divergência de política editorial está resolvida. A confirmação direta de cada correspondência nos dois PDFs e a revisão terminológica permanecem pendentes.
