@@ -133,3 +133,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-24 — Redefinição aprovada do escopo do Sêfer Yetzirá e fontes exclusivas](chat-history/CHAT-2026-12-24-001-YETZIRAH-SCOPE-RESET-AND-SOURCES.md)
 
 - [2026-12-30 — Sêfer Yetzirá: explicação geral](chat-history/CHAT-2026-12-30-001-YETZIRAH-GENERAL-EXPLANATION.md)
+
+- [2026-12-30 — CHAT-062: Desenvolvimento das três Letras-Mães](chat-history/CHAT-2026-12-30-062-TRES-LETRAS-MAES.md)
