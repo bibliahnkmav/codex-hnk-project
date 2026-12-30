@@ -238,3 +238,6 @@ Toda decisão material nova deve:
 
 | [Guia HNK do Sêfer Yetzirá — Fundamentos e mapa das 22 letras V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_GUIDE_FOUNDATIONS_AND_22_LETTERS_V0.1.md) | RASCUNHO V0.1 | Primeiro guia baseado nos dois PDFs fornecidos; separa texto, interpretação visual e elaboração HNK. |
 | [CHAT-061 — Guia geral do Sêfer Yetzirá](chat-history/CHAT-2026-12-24-061-GUIA-GERAL-SEFER-YETZIRA-V0.1.md) | REGISTRO PUBLICADO | Recuperação e leitura dos dois livros; mapa geral e próxima sequência editorial. |
+
+| [As Três Letras-Mães — Alef, Mem e Shin V0.1](../research/yetzirah/HNK_THREE_MOTHERS_ALEF_MEM_SHIN_V0.1.md) | RASCUNHO V0.1 | Três fichas práticas, ciclo integrado e distinção entre texto, interpretação visual e elaboração HNK. |
+| [CHAT-062 — Desenvolvimento das três Letras-Mães](chat-history/CHAT-2026-12-30-062-TRES-LETRAS-MAES.md) | REGISTRO PUBLICADO | Fontes conferidas e desenvolvimento das três Mães. |
