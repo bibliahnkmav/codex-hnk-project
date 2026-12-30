@@ -244,3 +244,6 @@ Toda decisão material nova deve:
 
 | [As Sete Letras Duplas — Bet, Gimel, Dalet, Kaf, Pe, Resh e Tav V0.1](../research/yetzirah/HNK_SEVEN_DOUBLE_LETTERS_V0.1.md) | RASCUNHO V0.1 | Unidade prática integrada das sete Duplas, preservando proveniência recensional e fichas individuais aprovadas. |
 | [CHAT-063 — Desenvolvimento das sete Letras Duplas](chat-history/CHAT-2026-12-30-063-SETE-LETRAS-DUPLAS.md) | REGISTRO PUBLICADO | Conteúdo coletivo V0.1 e próxima etapa das doze Simples. |
+
+| [As Doze Letras Simples — He a Qof V0.1](../research/yetzirah/HNK_TWELVE_SIMPLE_LETTERS_V0.1.md) | RASCUNHO V0.1 | Unidade coletiva baseada na versão curta registrada no inventário, com limites recensionais e terminológicos preservados. |
+| [CHAT-064 — Desenvolvimento das doze Letras Simples](chat-history/CHAT-2026-12-30-064-DOZE-LETRAS-SIMPLES.md) | REGISTRO PUBLICADO | Integração das doze fichas aprovadas em documento coletivo V0.1. |
