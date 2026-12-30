@@ -1,57 +1,56 @@
 # ב Bet — A Vivificadora
 
-**Estado:** APROVADA  
+**Estado:** APROVADA — CONSOLIDAÇÃO PRÁTICA  
 **Grupo:** 7 Duplas  
 **Transliteração:** Bet  
-**Valor numérico:** 2
+**Valor numérico:** 2  
+**Personalidade simbólica HNK:** A Vivificadora
 
-## Proveniência e controle textual
+## 1. Significado e fundamento textual
 
-- **Fonte de correspondências:** Aryeh Kaplan, *Sefer Yetzirah: The Book of Creation*, Revised Edition, Weiser Books, 1997, ISBN 978-0-87728-855-8.
-- **Recensão/coluna:** Tabela 33, linha B — “Short Version, Raavad”. É a identificação editorial da tabela de Kaplan, não colação manuscrita independente.
-- **Locus comparativo:** Tabela 33, pp. 178–179; conferir também a seção correspondente da Short Version no Apêndice I para o texto corrido.
-- **Forma original/transliteração:** correspondências apresentadas conforme a tradução/tabela inglesa de Kaplan; leitura hebraica por testemunho ainda não cotejada nesta ficha.
-- **Estado da verificação:** edição e tabela identificadas; testemunhos manuscritos e aparato crítico pendentes.
-- **Limite da evidência:** não universalizar estas correspondências para todas as recensões do *Sefer Yetzirah*.
+Bet é a segunda letra do alfabeto hebraico e integra o grupo das sete Duplas. No Livro 1, as Duplas são caracterizadas por sua dupla pronúncia e por correspondências organizadas em pares. Para Bet, a polaridade apresentada é **Vida ↔ Morte**.
 
-## Camada textual
+Essa oposição é o fundamento textual para desenvolver sua função simbólica.
 
-**Recensão de trabalho:** versão curta, conforme a tabela de correspondências de Aryeh Kaplan adotada nesta sequência editorial.
+## 2. Explicação
 
-| Dimensão | Correspondência |
-|---|---|
-| Qualidade | Vida |
-| Oposto | Morte |
-| Astro | Saturno |
-| Dia | Domingo |
-| Corpo | Olho direito |
+Bet representa, nesta leitura, a relação entre a existência e sua vulnerabilidade. A vida precisa de condições que a sustentem, protejam e permitam sua continuidade. A oposição com a morte evidencia a importância dessas condições.
 
-O inventário das sete Duplas inclui Bet. As atribuições acima são próprias da tabela recensional adotada, não devem ser universalizadas para todos os testemunhos.
+A Vivificadora nasce dessa leitura: o princípio que favorece a vida, protege sua integridade e contribui para sua continuidade.
 
-## O que o texto não afirma diretamente
+## 3. Habilidades e capacidades — elaboração HNK
 
-“A Vivificadora” e as capacidades abaixo são desenvolvimento simbólico HNK; não são uma lista literal do Sêfer Yetzirá.
-
-## Camada interpretativa
-
-A oposição Vida/Morte organiza Bet por uma polaridade fundamental. Na tabela curta adotada, Saturno, Domingo e olho direito são correspondências adicionais da mesma letra; a fonte as apresenta como parte de um sistema, sem explicar por si só uma psicologia de Bet. Interpretativamente, a polaridade permite estudar preservação e vulnerabilidade da vida, mas essa aplicação não deve ser confundida com o enunciado textual nem com a personalidade HNK.
-
-## Camada HNK
-
-**Personalidade simbólica:** A Vivificadora.  
-**Princípio central:** preservar, nutrir e favorecer a continuidade da vida.
-
-### Capacidades HNK
 - **Vitalização:** favorecer manifestação e continuidade da vida.
 - **Sustentação:** manter condições necessárias à existência.
-- **Preservação:** proteger o que possui valor vital.
-- **Nutrição:** favorecer desenvolvimento por meio do que sustenta.
-- **Recuperação:** simbolizar restauração e retorno da vitalidade.
+- **Preservação:** proteger aquilo que possui valor vital.
+- **Nutrição:** favorecer o desenvolvimento por meio do que sustenta.
+- **Recuperação:** representar a restauração da vitalidade.
 
-**Função distintiva:** sustentar a vida, proteger sua integridade e favorecer sua continuidade.
+## 4. Personalidade simbólica HNK — A Vivificadora
 
-**Síntese HNK:** VITALIZAR · SUSTENTAR · PRESERVAR.
+A Vivificadora representa uma natureza que fortalece, protege e favorece a continuidade da vida.
 
-## Controle recensional
+**Potencial:** cuidado, proteção, fortalecimento, renovação e capacidade de sustentar.
 
-Na versão do Gra, Bet recebe atribuições diferentes (sabedoria, Lua, primeiro dia e olho direito). Não misturar essa tabela com a versão curta.
+**Desequilíbrio interpretativo:** apego excessivo à preservação, superproteção ou resistência a mudanças necessárias.
+
+Essas características psicológicas e comportamentais são elaboração HNK; não são descrições literais do Sêfer Yetzirá.
+
+## 5. Função no sistema HNK
+
+Bet representa o princípio da vitalização e sustentação. Sua função é favorecer a continuidade da vida, protegendo as condições que permitem seu desenvolvimento.
+
+## 6. Síntese
+
+**VITALIZAR · SUSTENTAR · PRESERVAR**
+
+Bet é o princípio da vida sustentada: fortalece, protege e favorece a continuidade da existência.
+
+## 7. Proveniência e distinção das camadas
+
+- **Base textual:** Livro 1, reprodução portuguesa baseada na tradução de Elias Lipiner, *As Letras do Alfabeto na Criação do Mundo* (Imago, 1992), capítulo IV, passagem sobre as sete letras Duplas e a polaridade Vida/Morte.
+- **Fonte complementar:** Livro 2, utilizado como apoio à leitura geral e espacial do sistema, sem atribuir a ele correspondências específicas que não estejam identificadas.
+- **Interpretação:** leitura da oposição Vida/Morte como indicação da vulnerabilidade da existência e da necessidade de sustentação.
+- **Elaboração HNK:** personalidade “A Vivificadora”, capacidades, potencial, desequilíbrio e aplicação prática.
+
+**Limite da evidência:** esta consolidação não incorpora tabelas de fontes externas nem combina recensões. Utiliza os dois livros fornecidos como fontes exclusivas desta etapa. Não constitui tradução independente do hebraico nem afirma colação manuscrita.
