@@ -3,15 +3,16 @@
 - **Domínio:** Sêfer Yetzirá
 - **Estado:** RASCUNHO DE ESTUDO E APLICAÇÃO HNK
 - **Grupo:** Doze Letras Simples
-- **Base recensional:** versão curta (*Short Version*) registrada nas fichas individuais HNK, com atribuição da sequência das faculdades à nota de Kaplan sobre Raavad.
-- **Proveniência:** Aryeh Kaplan, *Sefer Yetzirah: The Book of Creation*, Revised Edition, Weiser Books, 1997, Tabela 48, coluna “Short”, p. 219; capítulo 5, §§1–2.
+- **Fonte primária desta unidade:** Livro 1, capítulo V, versículos 1–3, conforme o PDF fornecido no projeto.
+- **Fonte explicativa complementar:** Livro 2, páginas impressas 102–114.
+- **Referência secundária:** Aryeh Kaplan, Tabela 48, somente para discussão/identificação recensional quando pertinente; não substitui a evidência do Livro 1.
 - **Escopo:** reunir as doze fichas aprovadas do inventário, desenvolver suas aplicações HNK e preservar as lacunas terminológicas e textuais sem conjecturas.
 
 ## 1. Fundamento do grupo
 
-As doze Letras Simples compõem o terceiro grupo do sistema de 22 letras: três Mães, sete Duplas e doze Simples. Na recensão curta adotada pelo inventário, as doze letras são relacionadas a faculdades, signos, meses e partes do corpo.
+As doze Letras Simples compõem o terceiro grupo do sistema de 22 letras: três Mães, sete Duplas e doze Simples. No Livro 1, capítulo V, as doze letras são relacionadas a faculdades, signos, meses e partes do corpo. A forma específica do texto-base deve ser identificada como a versão portuguesa fornecida, sem generalizar suas atribuições para todas as recensões.
 
-**Nota de proveniência:** as faculdades são apresentadas em sequência em 5:1; a atribuição individual de cada faculdade à letra depende da ordem indicada pela nota 1 de Kaplan, que a relaciona a Raavad. As correspondências astrais, mensais e corporais são registradas na Tabela 48, coluna “Short”. Portanto, não se deve afirmar que toda essa lista aparece literalmente no corpo da versão curta. Tampouco se deve misturar a distribuição com a versão Gra, longa ou Saadiana.
+**Nota de proveniência:** esta unidade reproduz as correspondências visíveis no Livro 1, capítulo V, versículos 1–3, na edição portuguesa fornecida. Kaplan é referência secundária para comparação recensional, não a fonte primária das correspondências aqui transcritas. Não extrapolar esta edição para todas as recensões nem misturar distribuições de testemunhos distintos.
 
 As capacidades, personalidades, funções, desequilíbrios e exercícios abaixo são elaboração HNK baseada nas faculdades registradas. Não são epítetos antigos, poderes automáticos ou uma psicologia expressamente formulada pelo Sêfer Yetzirá.
 
@@ -363,9 +364,9 @@ Registre as respostas e escolha uma ação adequada. O protocolo é ferramenta d
 
 ## 17. Controle recensional, terminológico e editorial
 
-1. A base é a versão curta indicada no inventário, não a versão Gra apresentada no corpo principal de algumas traduções.
-2. A sequência das faculdades é associada à nota de Kaplan sobre Raavad; não declarar que toda a lista está explicitamente enumerada na versão curta.
-3. As correspondências astrais, mensais e corporais seguem a Tabela 48, coluna “Short”.
+1. A base desta unidade é a versão portuguesa do Livro 1 fornecida no projeto, capítulo V, vv. 1–3.
+2. O Livro 1 apresenta a sequência das faculdades e as correspondências de signos, meses e corpo; Kaplan é referência secundária de comparação recensional.
+3. O Livro 2 é apoio explicativo/visual, não substituto do Livro 1.
 4. “Massas”, “Kivah” e “Korkeban” permanecem como formas transliteradas/registradas até verificação terminológica; não impor anatomia moderna.
 5. As personalidades e exercícios são elaboração HNK.
 6. As fichas individuais aprovadas não foram sobrescritas. Este documento coletivo integra seu conteúdo, sem substituir a proveniência individual.
