@@ -135,3 +135,5 @@ Os relatórios em `docs/sources/biblia-hnk-mav/` foram congelados como históric
 - [2026-12-30 — Sêfer Yetzirá: explicação geral](chat-history/CHAT-2026-12-30-001-YETZIRAH-GENERAL-EXPLANATION.md)
 
 - [2026-12-30 — CHAT-062: Desenvolvimento das três Letras-Mães](chat-history/CHAT-2026-12-30-062-TRES-LETRAS-MAES.md)
+
+- [2026-12-30 — CHAT-063: Desenvolvimento das sete Letras Duplas](chat-history/CHAT-2026-12-30-063-SETE-LETRAS-DUPLAS.md)
