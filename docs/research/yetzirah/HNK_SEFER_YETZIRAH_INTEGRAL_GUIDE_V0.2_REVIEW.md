@@ -1202,3 +1202,15 @@ O guia de fundamentos declara como fontes exclusivas os dois livros fornecidos p
 - Aprovação final do proprietário: pendente.
 
 **Conclusão:** V0.2 corrige a estrutura do guia e torna explícita a divergência de proveniência. Não declara resolvida a restrição de fontes nem transforma o rascunho em versão aprovada.
+
+## 9. Decisão de fontes aprovada — DEC-016
+
+A divergência de hierarquia de fontes foi resolvida pela decisão **DEC-2026-12-30-016**:
+
+- Livro 1 e Livro 2 permanecem as fontes principais e exclusivas do conteúdo-fonte do guia.
+- Aryeh Kaplan permanece permitido somente como referência secundária para identificação recensional e proveniência de correspondências específicas já registradas.
+- Correspondências sem confirmação direta nos dois livros devem receber o rótulo “referência secundária de Kaplan, ainda não confirmada diretamente na fonte principal”.
+- Não acrescentar conteúdo externo nem harmonizar divergências silenciosamente.
+- A elaboração HNK continua separada da fonte e da referência secundária.
+
+A decisão resolve a regra editorial, mas não declara que todas as correspondências foram cotejadas diretamente. A verificação pontual das tabelas e dos termos incertos continua pendente.
