@@ -156,7 +156,12 @@ As habilidades, funções e aplicações HNK são elaboração do CODEX, não tr
 
 - Dois arquivos de referência localizados: **2/2**.
 - Leitura visual do Livro 1: **10/10 páginas digitais**.
-- Leitura visual do Livro 2: **páginas 1–65 de 66**; falta apenas conferir a última página.
+- Leitura visual do Livro 2: **66/66 páginas digitais conferidas**.
 - Inventário das 22 letras: **22/22 unidades já registradas**.
 - Guia geral: **primeiro rascunho V0.1**.
 - Fichas práticas HNK completas: **pendentes de desenvolvimento e revisão**, sem alterar as fichas aprovadas existentes.
+
+
+## 12. Desenvolvimento das três Mães
+
+As fichas práticas completas de Alef, Mem e Shin foram desenvolvidas em [HNK — As Três Letras-Mães V0.1](HNK_THREE_MOTHERS_ALEF_MEM_SHIN_V0.1.md). O material permanece como rascunho editorial aguardando aprovação; as fichas anteriores não foram sobrescritas.
