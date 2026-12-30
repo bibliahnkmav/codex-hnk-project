@@ -254,3 +254,6 @@ Toda decisão material nova deve:
 | [Sêfer Yetzirá — Guia Integral HNK V0.2 (revisão estrutural)](../research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRAL_GUIDE_V0.2_REVIEW.md) | RASCUNHO REVISADO | Hierarquia editorial corrigida; divergência de proveniência explicitada; aprovação pendente. |
 | [Revisão editorial cruzada do Sêfer Yetzirá](../research/yetzirah/HNK_SEFER_YETZIRAH_V0.1_EDITORIAL_CROSS_REVIEW.md) | RELATÓRIO | Achados estruturais, de proveniência e terminologia. |
 | [CHAT-066 — Revisão editorial cruzada do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-066-REVISAO-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Revisão, preservação e decisão de fontes pendente. |
+
+| [DEC-016 — Hierarquia de fontes do Sêfer Yetzirá](DEC-2026-12-30-016-SEFER-YETZIRAH-SOURCE-HIERARCHY.md) | APROVADA | Livro 1 e Livro 2 são fontes principais; Kaplan é referência secundária explicitamente identificada. |
+| [CHAT-067 — Aprovação da hierarquia de fontes](chat-history/CHAT-2026-12-30-067-APROVACAO-FONTES-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Aprovação do proprietário e aplicação da regra de proveniência. |
