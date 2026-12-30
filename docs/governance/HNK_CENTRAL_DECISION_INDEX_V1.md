@@ -247,3 +247,6 @@ Toda decisão material nova deve:
 
 | [As Doze Letras Simples — He a Qof V0.1](../research/yetzirah/HNK_TWELVE_SIMPLE_LETTERS_V0.1.md) | RASCUNHO V0.1 | Unidade coletiva baseada na versão curta registrada no inventário, com limites recensionais e terminológicos preservados. |
 | [CHAT-064 — Desenvolvimento das doze Letras Simples](chat-history/CHAT-2026-12-30-064-DOZE-LETRAS-SIMPLES.md) | REGISTRO PUBLICADO | Integração das doze fichas aprovadas em documento coletivo V0.1. |
+
+| [Sêfer Yetzirá — Guia Integral de Estudo e Aplicação HNK V0.1](../research/yetzirah/HNK_SEFER_YETZIRAH_INTEGRAL_GUIDE_V0.1.md) | RASCUNHO V0.1 | Consolidação dos fundamentos, 22 letras, matriz e protocolo prático; revisão e aprovação final pendentes. |
+| [CHAT-065 — Consolidação integral do Sêfer Yetzirá](chat-history/CHAT-2026-12-30-065-CONSOLIDACAO-SEFER-YETZIRAH.md) | REGISTRO PUBLICADO | Consolidação integral do material dos três grupos. |
